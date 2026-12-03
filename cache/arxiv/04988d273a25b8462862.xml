@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/sDbc1tddTSSLk12S/I8j11pz3Zs</id>
+  <title>arXiv Query: search_query=all:"cyclic permutations" AND all:"descent set"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:26:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22cyclic+permutations%22+AND+all:%22descent+set%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0906.2795v2</id>
+    <title>Descent sets of cyclic permutations</title>
+    <updated>2012-01-31T22:48:10Z</updated>
+    <link href="https://arxiv.org/abs/0906.2795v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0906.2795v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a bijection between cyclic permutations of {1,2,...,n+1} and permutations of {1,2,...,n} that preserves the descent set of the first n entries and the set of weak excedances. This non-trivial bijection involves a Foata-like transformation on the cyclic notation of the permutation, followed by certain conjugations. We also give an alternate derivation of the consequent result about the equidistribution of descent sets using work of Gessel and Reutenauer. Finally, we prove a conjecture of the author in [SIAM J. Discrete Math. 23 (2009), 765-786] and a conjecture of Eriksen, Freij and Wästlund.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-06-15T20:25:51Z</published>
+    <arxiv:comment>22 pages, final journal version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Adv. in Appl. Math. 47 (2011), 688-709</arxiv:journal_ref>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1710.05103v3</id>
+    <title>Exact and asymptotic enumeration of cyclic permutations according to descent set</title>
+    <updated>2019-07-15T16:28:21Z</updated>
+    <link href="https://arxiv.org/abs/1710.05103v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1710.05103v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using a result of Gessel and Reutenauer, we find a simple formula for the number of cyclic permutations with a given descent set, by expressing it in terms of ordinary descent numbers (i.e., those counting all permutations with a given descent set). We then use this formula to show that, for almost all sets $I \subseteq [n-1]$, the fraction of size-$n$ permutations with descent set $I$ which are $n$-cycles is asymptotically $1/n$. As a special case, we recover a result of Stanley for alternating cycles. We also use our formula to count the cycles that do not have two consecutive descents.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-10-13T23:59:14Z</published>
+    <arxiv:comment>31 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>J. Combin. Theory Ser. A 165 (2019), 360-391</arxiv:journal_ref>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+    <author>
+      <name>Justin M. Troyka</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2019.02.012</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2019.02.012" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.02432v1</id>
+    <title>Descent sets of cyclic permutations in types B and D</title>
+    <updated>2025-08-04T13:50:01Z</updated>
+    <link href="https://arxiv.org/abs/2508.02432v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02432v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Elizalde constructed a bijection $φ$ from the cyclic permutations $π\in S_{n+1}$ to the symmetric group $S_n$ satisfying $\operatorname{Des}(π)\cap \{1,2,\ldots,n-1\}=\operatorname{Des}(φ(π))$. We give a corresponding result on the signed symmetric group $B_n$ by constructing a function $Φ$ from the cyclic signed permutations $π\in B_{n+1}$ to $B_n$ satisfying $\operatorname{Des}(π)\cap \{0,1,\ldots,n-1\}=\operatorname{Des}(Φ(π))$. Moreover, letting $D_{n+1}\subseteq B_{n+1}$ be the subgroup consisting of signed permutations with an even number of sign changes, we show that the restriction of $Φ$ to the cyclic signed permutations in $D_{n+1}$ or its complement is a bijection. Our function $Φ$ reduces to Elizalde's original bijection $φ$ under the natural identification of the symmetric groups as subgroups of the signed symmetric groups. One application of our results is asymptotic normality of the descent and flag major index statistics on the cyclic signed permutations in $B_{n}$ and $D_n$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-04T13:50:01Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kevin Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1304.7790v1</id>
+    <title>Cyclic permutations realized by signed shifts</title>
+    <updated>2013-04-29T20:08:46Z</updated>
+    <link href="https://arxiv.org/abs/1304.7790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1304.7790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The periodic (ordinal) patterns of a map are the permutations realized by the relative order of the points in its periodic orbits. We give a combinatorial characterization of the periodic patterns of an arbitrary signed shift, in terms of the structure of the descent set of a certain cyclic permutation associated to the pattern. Signed shifts are an important family of one-dimensional dynamical systems that includes shift maps and the tent map as particular cases. Defined as a function on the set of infinite words on a finite alphabet, a signed shift deletes the first letter and, depending on its value, possibly applies the complementation operation on the remaining word. For shift maps, reverse shift maps, and the tent map, we give exact formulas for their number of periodic patterns. As a byproduct of our work, we recover results of Gessel--Reutenauer and Weiss--Rogers and obtain new enumeration formulas for pattern-avoiding cycles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-04-29T20:08:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.2433v3</id>
+    <title>Descents of $λ$-unimodal cycles in a character formula</title>
+    <updated>2016-06-04T02:24:25Z</updated>
+    <link href="https://arxiv.org/abs/1401.2433v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.2433v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove an identity conjectured by Adin and Roichman involving the descent set of $λ$-unimodal cyclic permutations. These permutations appear in formulas for characters of certain representations of the symmetric group. Such formulas have previously been proven algebraically. In this paper, we present a combinatorial proof for one such formula and discuss the consequences for the distribution of the descent set on cyclic permutations.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-10T19:41:15Z</published>
+    <arxiv:comment>16 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,10 @@
+X  |det[D|i-j| - D(i+j+2)]|/4^n | local: [] | web: [] None
+C  odd part of det[P|i-j|(0)+P(i+j)(0)] | local: [] | web: [] None
+E  odd part of FH +H1 | local: [] | web: [] None
+s  sqrt|W_(2m+1)|/2^(2m+1) | local: [] | web: [] None
+s' sqrt of Schroeder +H0 /4 | local: [] | web: [] None
+B  odd part A059488 | local: [] | web: [] None
+Xratio numerators | local: [] | web: [] None
+OEIS kw Toeplitz Hankel determinant Schroeder numbers -> [('A000045', 'Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1.'), ('A000108', 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).'), ('A001006', 'Motzkin numbers: number of ways of drawing any number of nonintersecting chords ')] None
+OEIS kw Toeplitz Hankel determinant Legendre polynomials -> [('A000045', 'Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1.'), ('A000108', 'Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!).'), ('A000142', 'Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of p')] None
+OEIS kw Delannoy Toeplitz determinant -> [('A001006', 'Motzkin numbers: number of ways of drawing any number of nonintersecting chords '), ('A000073', 'Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n >= 3 with a(0) = a(1) ')] None

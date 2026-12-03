@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/aNchAHRvmRGsQpCAvZQMUxYvqhg</id>
+  <title>arXiv Query: search_query=all:"number of cyclic permutations" AND all:avoiding AND all:patterns&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:25:37Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22number+of+cyclic+permutations%22+AND+(all:avoiding+AND+all:patterns)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1805.05196v5</id>
+    <title>Cyclic permutations avoiding pairs of patterns of length three</title>
+    <updated>2019-11-13T19:58:03Z</updated>
+    <link href="https://arxiv.org/abs/1805.05196v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1805.05196v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We complete the enumeration of cyclic permutations avoiding two patterns of length three each by providing explicit formulas for all but one of the pairs for which no such formulas were known. The pair $(123,231)$ proves to be the most difficult of these pairs. We also prove a lower bound for the growth rate of the number of cyclic permutations that avoid a single pattern $q$, where $q$ is an element of a certain infinite family of patterns.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-14T14:35:04Z</published>
+    <arxiv:comment>15 pages, two figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, Vol. 21 no. 2, Permutation Patters 2018, Permutation Patterns (November 26, 2019) dmtcs:5014</arxiv:journal_ref>
+    <author>
+      <name>Miklos Bona</name>
+    </author>
+    <author>
+      <name>Michael Cory</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-21-2-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-21-2-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.04456v1</id>
+    <title>Binary operations on pattern-avoiding cycles</title>
+    <updated>2025-05-07T14:27:15Z</updated>
+    <link href="https://arxiv.org/abs/2505.04456v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.04456v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Suppose $c_n(σ)$ denotes the number of cyclic permutations in $\mathcal{S}_n$ that avoid a pattern $σ$. In this paper, we define partial groupoid structures on cyclic pattern-avoiding permutations that allow us to build larger cyclic pattern-avoiding permutations from smaller ones. We use this structure to find recursive lower bounds on $c_n(σ)$. These bounds imply that $c_n(σ)$ has a growth rate of at least 3 for $σ\in\{231,312,321\}$ and a growth rate of at least 2.6 for $σ\in\{123,132,213\}$. In the process, we prove (and sometimes improve) a conjecture of Bóna and Cory that $c_n(σ)\geq 2 c_{n-1}(σ)$ for all $σ\in\mathcal{S}_3\setminus\{123\}$ and $n\geq 2.$</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-07T14:27:15Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Christina Graves</name>
+    </author>
+    <author>
+      <name>Robert Laudone</name>
+    </author>
+  </entry>
+</feed>

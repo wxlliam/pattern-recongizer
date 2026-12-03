@@ -1,0 +1,9 @@
+ok to n=10  f(n)=6  failures=0
+ok to n=100  f(n)=60  failures=0
+ok to n=1000  f(n)=586  failures=0
+ok to n=10000  f(n)=5858  failures=0
+ok to n=100000  f(n)=58580  failures=0
+ok to n=1000000  f(n)=585788  failures=0
+ok to n=10000000  f(n)=5857866  failures=0
+ok to n=100000000  f(n)=58578644  failures=0
+ok to n=1000000000  f(n)=585786438  failures=0

@@ -1,0 +1,33 @@
+<!--statement-->
+Take a row of cells, each holding 0, 1 or 2. At every tick each cell looks at the sum of itself and its two neighbours and becomes the distance from that sum to the nearest multiple of 4. Start from a single 1. Then the total of the row after <i>n</i> ticks is exactly 2·<i>G</i>(<i>n</i>)&nbsp;+&nbsp;1, where <i>G</i> is the inverse Gray code: the binary number you get from <i>n</i> by replacing each bit with the parity of all the bits at or above it.
+
+<!--caption-->
+Left: the first 32 rows of the automaton, drawn from the rows stored in <code>evidence/claim_01.json</code>. Right: the sum of each row. The sums run 1, 3, 7, 5, 15, 13, 9, 11, 31, … Each block of 2<sup>k</sup> rows is the previous block read backwards from 2<sup>k+2</sup>: that reflection is what a Gray code does.
+
+<!--plain-->
+<p>The rule is one of the 2,187 "three-colour totalistic" rules catalogued in Wolfram's <i>A New Kind of Science</i>, where it has code 1749. It is not one of the additive rules whose behaviour is understood through binomial coefficients: the update is not a linear function of the neighbours over any ring we tried.</p>
+<p>The Gray code is the way of counting in binary in which consecutive numbers differ in one bit; it is used in rotary encoders so that a half-turned dial never reads nonsense. Its inverse, <i>G</i>, starts 0, 1, 3, 2, 7, 6, 4, 5, 15, 14, 12, 13, 8, … The claim is that a mechanical cell-by-cell process and a bit-twiddling formula from engineering produce the same numbers forever.</p>
+<p>An analogy for why this is odd: it is as if the population of a growing mould, counted every minute, spelled out the readings of a dial encoder.</p>
+
+<!--evidence-->
+<ul>
+<li>Direct simulation, <i>n</i> = 0 … 32,768, zero mismatches (this paper's script, numpy).</li>
+<li>Independent implementation in Go (two bit-planes, boolean algebra, no lookup table, cross-checked inside the program against a byte-array simulator): identical rows 0–32, identical first 256 totals, identical checksum Σ(<i>n</i>+1)·<i>T</i>(<i>n</i>) = 21,995,064,492,031.</li>
+<li>The debunking agent's own simulator in C: <i>n</i> = 0 … 131,072, zero mismatches.</li>
+<li>The hunter found it on 200 rows and tested it on 20,000 before anyone tried to prove it.</li>
+<li>Siblings: among all 729 three-colour totalistic codes with a quiet background, 1749 is the only one with these totals. It is not one case of a family.</li>
+</ul>
+
+<!--novelty-->
+<p>The <em>numbers</em> are in the OEIS: 2·A006068(<i>n</i>)+1, which is also every second term of A105670 (a 2025 comment there by Jeffrey Shallit gives that description), and A309790 is a signed relative. None of those entries mentions a cellular automaton, and A006068 does not either.</p>
+<p>The <em>statement about the automaton</em> was not found: OEIS term searches for the totals and for the counts of 1s and 2s, OEIS name and keyword searches ("totalistic", "code 1749", "inverse Gray" with "cellular automaton"), eight arXiv phrasings, and two web searches, 43 logged queries by the debunker plus the hunter's. Wolfram's notes and the online atlas of rules were searched but not read page by page; a remark there would make this Known.</p>
+
+<!--proof-->
+{{proof_claim_01}}
+
+<!--wrong-->
+<ul>
+<li><b>The proof could have a hole.</b> It was written by one agent in one sitting and read by one other. Every intermediate statement is machine-checked up to row 2,048 and the final formula to row 131,072, so an error would have to sit in the logic that joins checked statements. It has not been formalised.</li>
+<li><b>It may be written down somewhere we did not look.</b> The number sequence is certainly known; only the link to this automaton was not found. Cellular-automaton folklore lives in notebooks and forum posts that our searches do not reach.</li>
+<li><b>It may be less surprising than it looks.</b> The parity of the cells follows the additive rule 150, and the Gray code is what you get from any process that reflects itself at powers of two. An expert might call this an exercise once the "wall" trick is seen; our own debunker said the label could reasonably be "lemma".</li>
+</ul>

@@ -109,7 +109,8 @@ class Fitter:
         self.nf = len(self.names)
         FD = self.F[1:DISC].astype(float)
         self.FD = FD
-        self.pinv = np.linalg.pinv(FD)
+        U, S, _ = np.linalg.svd(FD, full_matrices=False)
+        self.U = U[:, S > 1e-9 * S[0]]
         G = FD.T @ FD
         self.groups = []            # per subset size: (index array [m, size+1], pinv of Gram blocks [m, size+1, size+1])
         self.nsub = 0
@@ -120,8 +121,7 @@ class Fitter:
             self.nsub += len(idx)
 
     def in_span(self, y):
-        c = self.pinv @ y
-        return float(np.abs(self.FD @ c - y).max()) < 1e-6
+        return float(np.abs(y - self.U @ (self.U.T @ y)).max()) < 1e-6
 
     def sparse(self, yfull, known):
         """Smallest subset (with constant) reproducing y exactly on the discovery range; returns (subset, Fractions) or None."""
@@ -196,9 +196,15 @@ def main():
                     raw_val += fit.nsub
                     name = f"{spc[i][0]}/{zoo2.VARIANTS[var]}"
                     if key in seen:
-                        seen[key].append(name)
+                        seen[key][0].append(name)
+                        law = seen[key][1]
+                        if law is not None and law != "dense":
+                            nbad, first = fit.exact(law[0], law[1], v, DISC, N + 1, known)
+                            val_hits.append({"p": p, "name": name, "desc": spc[i][1], "var": zoo2.VARDESC[var], "law": fit.describe(*law),
+                                             "nparams": len(law[0]), "holdout_bad": nbad, "first_bad": first, "rep": seen[key][0][0],
+                                             "unknown": int((~known[1:]).sum()), "v_head": [int(x) for x in v[:40]]})
                         continue
-                    seen[key] = [name]
+                    seen[key] = [[name], None]
                     vk = v[1:][known[1:]]
                     if vk.min() == vk.max():
                         const_hits.append({"p": p, "name": name, "value": int(vk[0])})
@@ -208,15 +214,16 @@ def main():
                         got = fit.sparse(v, known)
                         if got:
                             sub, fr = got
+                            seen[key][1] = got
                             nbad, first = fit.exact(sub, fr, v, DISC, N + 1, known)
                             val_hits.append({"p": p, "name": name, "desc": spc[i][1], "var": zoo2.VARDESC[var], "law": fit.describe(sub, fr),
-                                             "nparams": len(sub), "holdout_bad": nbad, "first_bad": first,
-                                             "unknown": int((~known[1:]).sum()),
-                                             "v_head": [int(x) for x in v[:40]]})
+                                             "nparams": len(sub), "holdout_bad": nbad, "first_bad": first, "rep": name,
+                                             "unknown": int((~known[1:]).sum()), "v_head": [int(x) for x in v[:40]]})
                             continue
+                        seen[key][1] = "dense"
                         val_hits.append({"p": p, "name": name, "desc": spc[i][1], "var": zoo2.VARDESC[var], "law": "IN SPAN, not sparse",
-                                         "nparams": 99, "holdout_bad": -1, "first_bad": None, "unknown": int((~known[1:]).sum()),
-                                         "key": hash(key), "v_head": [int(x) for x in v[:40]]})
+                                         "nparams": 99, "holdout_bad": -1, "first_bad": None, "rep": name, "unknown": int((~known[1:]).sum()),
+                                         "v_head": [int(x) for x in v[:40]]})
                         continue
                     if not known.all():
                         continue
@@ -228,10 +235,6 @@ def main():
                     if r1 is not None and r2 is not None and r1 == r2 and r1 <= min(12, L // 3):
                         reg_hits.append({"p": p, "name": name, "desc": spc[i][1], "var": zoo2.VARDESC[var], "rank": r1,
                                          "depth": depth, "L": L, "v_head": [int(x) for x in v[:64]]})
-            first = {names[0]: names for names in seen.values()}
-            for h in val_hits:
-                if h["p"] == p:
-                    h["same_valuation"] = first[h["name"]][1:60]
             print(f"p={p}: features={fit.nf} subsets={fit.nsub} distinct valuation sequences={len(seen)}", flush=True)
         b["raw_hypotheses"] = raw_val + raw_reg
     (zoo2.DATA / "hits_val.json").write_text(json.dumps(val_hits, indent=0))

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/89o0rPMT3JVI3FszEcmcBCv4B3I</id>
+  <title>arXiv Query: search_query=all:"pattern avoidance" AND all:"n-cycles" AND all:"involutions"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:26:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22pattern+avoidance%22+AND+(all:%22n-cycles%22+AND+all:%22involutions%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0911.3604v1</id>
+    <title>The cycle structure of compositions of random involutions</title>
+    <updated>2009-11-18T17:16:01Z</updated>
+    <link href="https://arxiv.org/abs/0911.3604v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0911.3604v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this article we consider the cycle structure of compositions of pairs of involutions in the symmetric group S_n chosen uniformly at random. These can be modeled as modified 2-regular graphs, giving rise to exponential generating functions. A composition of two random involutions in S_n typically has about n^(1/2) cycles, and the cycles are characteristically of length n^(1/2). Compositions of two random fixed-point-free involutions, on the other hand, typically have about log n cycles and are closely related to permutations with all cycle lengths even. The number of factorizations of a random permutation into two involutions appears to be asymptotically lognormally distributed, which we prove for a closely related probabilistic model. This study is motivated by the observation that the number of involutions in [n] is (n!)^(1/2) times a subexponential factor; more generally the number of permutations with all cycle lengths in a finite set S is n!^(1-1/m) times a subexponential factor, and the typical number of k-cycles is nearly n^(k/m)/k. Connections to pattern avoidance in involutions are also considered.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-11-18T17:16:01Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michael Lugo</name>
+    </author>
+  </entry>
+</feed>

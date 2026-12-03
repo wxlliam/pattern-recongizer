@@ -4,3 +4,8 @@ n=150000 bits=348272 elapsed=10s violations=0
 n=200000 bits=464366 elapsed=16s violations=0
 n=250000 bits=580463 elapsed=24s violations=0
 n=300000 bits=696560 elapsed=36s violations=0
+n=350000 bits=812650 elapsed=52s violations=0
+n=400000 bits=928752 elapsed=66s violations=0
+n=450000 bits=1044848 elapsed=83s violations=0
+n=500000 bits=1160943 elapsed=104s violations=0
+n=550000 bits=1277041 elapsed=129s violations=0

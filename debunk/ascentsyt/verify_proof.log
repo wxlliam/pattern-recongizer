@@ -1,0 +1,22 @@
+== Lemma 2 (fibres): every up-down avoider c of length 2k is the core of exactly C(n,2k) avoiders of length n
+  n= 1  #avoiders=       1  #cores=    1  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 2  #avoiders=       2  #cores=    2  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 3  #avoiders=       4  #cores=    2  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 4  #avoiders=      10  #cores=    5  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 5  #avoiders=      26  #cores=    5  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 6  #avoiders=      75  #cores=   19  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 7  #avoiders=     225  #cores=   19  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 8  #avoiders=     715  #cores=  103  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n= 9  #avoiders=    2347  #cores=  103  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n=10  #avoiders=    7990  #cores=  697  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n=11  #avoiders=   27908  #cores=  697  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+  n=12  #avoiders=   99991  #cores= 5416  all fibres binomial & U_k=C_kC_{k+2}-C_{k+1}^2: True
+== Lemma 3 (cores <-> (x,z) sequences <-> pairs of Dyck paths P<=Q)
+  k=1  cores=1  distinct (x,z)-sequences from cores=1  equals rule-generated set: True  pairs P<=Q: 1  formula: 1
+  k=2  cores=3  distinct (x,z)-sequences from cores=3  equals rule-generated set: True  pairs P<=Q: 3  formula: 3
+  k=3  cores=14  distinct (x,z)-sequences from cores=14  equals rule-generated set: True  pairs P<=Q: 14  formula: 14
+  k=4  cores=84  distinct (x,z)-sequences from cores=84  equals rule-generated set: True  pairs P<=Q: 84  formula: 84
+  k=5  cores=594  distinct (x,z)-sequences from cores=594  equals rule-generated set: True  pairs P<=Q: 594  formula: 594
+  k=6  cores=4719  distinct (x,z)-sequences from cores=4719  equals rule-generated set: True  pairs P<=Q: 4719  formula: 4719
+== (x,z) rule vs determinant, larger k
+  (x,z)-tree level sizes == C_k C_{k+2} - C_{k+1}^2 for k = 1..60: True

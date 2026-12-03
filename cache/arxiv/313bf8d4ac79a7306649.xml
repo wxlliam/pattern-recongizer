@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/OXImoa/Mk7gRGlFgscQZOq5CYyI</id>
+  <title>arXiv Query: search_query=all:"arrow patterns" AND all:permutations&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:25:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22arrow+patterns%22+AND+all:permutations&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04218v1</id>
+    <title>Arrow pattern avoidance in permutations: structure and enumeration</title>
+    <updated>2026-03-04T16:03:07Z</updated>
+    <link href="https://arxiv.org/abs/2603.04218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns were introduced by Berman and Tenner as a generalization of vincular patterns. They observed that arrow patterns have the potential to bridge the divide between a permutation's cycle notation and its one-line notation; in support of this, they used arrow avoidance to enumerate shallow and cyclic shallow permutations. More recently, $321$-avoiding cyclic permutations were recharacterized entirely in terms of arrow avoidance. Motivated by these results, we initiate a systematic study of arrow avoidance. In this paper, we prove structural results about arrow patterns, including defining arrow-Wilf equivalence, and enumerate several arrow avoidance classes. Finally, we consider the avoidance of pairs of arrow patterns, focusing on cases that prohibit fixed points in the underlying permutation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T16:03:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.04094v2</id>
+    <title>When arrow patterns meet classical patterns</title>
+    <updated>2026-09-22T05:49:19Z</updated>
+    <link href="https://arxiv.org/abs/2607.04094v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.04094v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Seeking to bridge the structural divide between a permutation's cycle notation and its one-line notation, Berman and Tenner introduced a novel notion of permutation pattern known as the arrow pattern. Recently, Archer and Laudone initiated a systematic study of arrow pattern avoidance, leaving behind three intriguing conjectures. In this paper, we resolve all three conjectures. First, we enumerate all six subclasses of permutations that simultaneously avoid a classical pattern of length 3 and a fixed arrow pattern of length 3, thereby confirming the first two conjectures. Second, we settle the third conjecture (which involves a different arrow pattern) by providing two independent proofs. These proofs rely on a restriction of Biane's bijection to non-nesting involutions and Krattenthaler's bijection from 321-avoiding permutations to Dyck paths, respectively.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-05T03:13:12Z</published>
+    <arxiv:comment>20 pages, a new section 5 on real-rootedness is added</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+    <author>
+      <name>Zhenghe Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29392v1</id>
+    <title>Arrow-Wilf equivalences and enumerative results for short arrow patterns</title>
+    <updated>2026-09-24T11:20:22Z</updated>
+    <link href="https://arxiv.org/abs/2609.29392v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29392v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns, introduced by Berman and Tenner, provide a unified framework for studying permutation classes where both one-line and cycle structure constraints are present. In this paper, we continue the systematic study of arrow pattern avoidance initiated by Archer and Laudone. We establish several structural results, including a key lemma that translates arrow patterns into vincular patterns under certain conditions, and derive a series of arrow-Wilf equivalences arising from reversal, complementation, and insertion operations. We also resolve the two cases $(12;3\to 3)$ and $(21;3\to 3)$ left open by Archer and Laudone, and enumerate the arrow patterns of the form $(ν; b\to c)$ of size $3$ with $ν\in \{31, 23, 32\}$ and $b,c\in [3]$, providing explicit formulas connecting the results to Bell numbers, Bessel numbers, Catalan numbers, and derangement numbers. Together with earlier work of Archer and Laudone, this leaves only $(32;1\to 3)$ unresolved for $|ν|\le 2$, which we pose as an open problem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:20:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+    <author>
+      <name>Xinyang Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.11146v2</id>
+    <title>Pattern-functions, statistics, and shallow permutations</title>
+    <updated>2022-11-18T19:23:15Z</updated>
+    <link href="https://arxiv.org/abs/2110.11146v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.11146v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study relationships between permutation statistics and pattern-functions, counting the number of times particular patterns occur in a permutation. This allows us to write several familiar statistics as linear combinations of pattern counts, both in terms of a permutation and in terms of its image under the fundamental bijection. We use these enumerations to resolve the question of characterizing so-called "shallow" permutations, whose depth (equivalently, disarray/displacement) is minimal with respect to length and reflection length. We present this characterization in several ways, including vincular patterns, mesh patterns, and a new object that we call "arrow patterns." Furthermore, we specialize to characterizing and enumerating shallow involutions and shallow cycles, encountering the Motzkin and large Schröder numbers, respectively.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-21T13:51:37Z</published>
+    <arxiv:comment>17 pages, to appear in The Electronic Journal of Combinatorics</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Yosef Berman</name>
+    </author>
+    <author>
+      <name>Bridget Eileen Tenner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.05651v1</id>
+    <title>Characterizing avoidance in cycles via vincular patterns</title>
+    <updated>2025-05-08T21:16:22Z</updated>
+    <link href="https://arxiv.org/abs/2505.05651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.05651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that cyclic permutations avoiding $321$ are precisely those permutations whose image under the fundamental bijection avoid a set of vincular patterns. We do this by using pattern functions and arrow patterns, in combination with the characterization of $321$ avoidance in terms of equality of the upper bound of the Daiconis-Graham inequalities. We then explore some consequences of this result, including upper and lower bound results on the growth rate of $321$ avoiding cycles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-08T21:16:22Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+</feed>

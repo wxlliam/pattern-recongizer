@@ -1,6 +1,5 @@
 der      1-32,32-1                    der(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[512, 1024, 2048]
 even     1-23,2-13                    even(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[512, 1024, 2048]
-even     1-32,3-12                    even(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[512, 1024, 2048]
 even     123,132                      even(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[9496, 35696, 140152]
 even     132,231                      even(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[512, 1024, 2048]
 even     2-31,3-21                    even(n)*([-2]) = all(n)*([-1])  [coeffs low->high in n] check 8  all=[512, 1024, 2048]

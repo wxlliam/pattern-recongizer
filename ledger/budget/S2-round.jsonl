@@ -11,3 +11,4 @@
 {"strategy": "S2-round", "label": "wave2 scanB2: symmetric Toeplitz(p) +- Hankel(h), h != p, a(0) variants, 8 types", "wall_s": 8.84, "cpu_s": 4.74, "raw_hypotheses": 207936, "ts": "2026-12-03T05:20:52Z"}
 {"strategy": "S2-round", "label": "wave2 scanD: trinomial-coefficient determinants with index-tied power", "wall_s": 2.82, "cpu_s": 1.14, "raw_hypotheses": 20736, "ts": "2026-12-03T05:24:34Z"}
 {"strategy": "S2-round", "label": "wave2 spanning-tree scan: 31 parametrised graph families, matrix-tree theorem", "wall_s": 13.99, "cpu_s": 5.12, "raw_hypotheses": 93, "ts": "2026-12-03T05:24:48Z"}
+{"strategy": "S2-round", "label": "wave2 families.py: fit + holdout of the quarter-Jacobi T+-H cluster to n=50", "wall_s": 19.29, "cpu_s": 7.27, "raw_hypotheses": 24, "ts": "2026-12-03T05:25:40Z"}
