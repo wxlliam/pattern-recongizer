@@ -260,6 +260,8 @@ def part3(Ns, PMAX):
                         if any(int(q.q) % p == 0 for q in Bc + Cc + Ec):
                             continue
                         done = True
+                        if roots:
+                            diag['(triangle,p) with at least one embedding'] = diag.get('(triangle,p) with at least one embedding', 0) + 1
                         for r in roots:
                             for _ in range(3):
                                 r = (r - ev(P, r, M3) * pow(ev(dP, r, M3), -1, M3)) % M3
@@ -286,6 +288,7 @@ def part3(Ns, PMAX):
                             ok = (s - L) % M == 0
                             diag['L=%+d' % L] = diag.get('L=%+d' % L, 0) + 1
                             if (S_mod(p, bp + p, cp, M) - L) % M == 0:
+                                assert bp % p == 1, 'control b+p holds although b != 1 mod p'
                                 diag['control b+p still holds'] = diag.get('control b+p still holds', 0) + 1
                             if (S_mod(p, bp, cp + p, M) - L) % M == 0:
                                 diag['control c+p still holds'] = diag.get('control c+p still holds', 0) + 1
@@ -297,6 +300,8 @@ def part3(Ns, PMAX):
                     if not done:
                         skipped += 1
                         diag['skipped at p=%d' % p] = diag.get('skipped at p=%d' % p, 0) + 1
+                        if K.M % p != 0:
+                            diag['SKIPPED WITH p NOT DIVIDING 2N'] = diag.get('SKIPPED WITH p NOT DIVIDING 2N', 0) + 1
     print(f"irrational triangles tested: {ntri} (N in {Ns}), primes 3 <= p < {PMAX}")
     for key in sorted(stats, key=str):
         print("  ", key, stats[key])

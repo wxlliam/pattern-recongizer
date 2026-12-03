@@ -1,0 +1,37 @@
+<!--statement-->
+Consider the ways to arrange cards 1 to <i>n</i> in a row so that (i) no three cards, anywhere in the row, appear in decreasing order, and (ii) no three <em>neighbouring</em> cards appear in the order low, high, middle. Count the cards that sit in their own position (card 5 in fifth place). Added up over the whole family, the number of such cards equals the number of arrangements: on average, exactly one card is at home, for every <i>n</i>.
+
+<!--caption-->
+Average number of cards at home, for three families that all forbid a decreasing triple. Forbidding a neighbouring low-high-middle keeps the average at exactly 1 for every size. Forbidding a different neighbouring order pushes it up or down. Every point is an exact ratio of two counts from <code>evidence/claim_05.json</code>.
+
+<!--plain-->
+<p>"Exactly one fixed point on average" is true of all <i>n</i>! arrangements; that is a classical fact with a one-line proof (each card is at home in a fraction 1/<i>n</i> of the arrangements). It is also true if you only forbid decreasing triples, which is a known theorem about a family counted by Catalan numbers. Neither fact survives an arbitrary extra restriction, as the picture shows.</p>
+<p>The lemma says that one particular extra restriction, on neighbouring triples, keeps the average at exactly 1 although it throws away most of the family (at <i>n</i> = 14, 413,741 arrangements remain out of 2,674,440). Its mirror image (high-low… read backwards and upside down, the neighbouring order middle-low-high) does too, for the same reason. The other three neighbouring orders do not.</p>
+
+<!--evidence-->
+<ul>
+<li>This paper's script lists the family for <i>n</i> ≤ 14: sizes 1, 2, 4, 9, 23, 63, 178, 514, 1515, 4545, 13827, 42540, 132124, 413741, and the same numbers of cards at home.</li>
+<li>Independent implementation in Go (two enumerations plus a check over all <i>n</i>! arrangements for <i>n</i> ≤ 10): the same 399 values, including the comparison families.</li>
+<li>The debunker: an exact count by a different method (a five-state automaton on Dyck words) for every <i>n</i> up to 3,000, where the family size has 1,621 digits.</li>
+<li>Finer statement, proved: the number of members with card <i>k</i> at home is (size of the family on <i>k</i>−1 cards) × (number of members on <i>n</i>−<i>k</i> cards that do not start with a descent).</li>
+<li>Among longer neighbouring patterns that do not themselves contain a decreasing triple, the same equality holds only for 1&nbsp;3&nbsp;4&nbsp;2, 1&nbsp;3&nbsp;4&nbsp;5&nbsp;2 and their mirror images (tested to <i>n</i> = 11 and 12); the family 1&nbsp;3&nbsp;4&nbsp;…&nbsp;<i>k</i>&nbsp;2 is tested for <i>k</i> ≤ 9 and <i>n</i> ≤ 400 and not proved (ledger S3-0058).</li>
+</ul>
+
+<!--novelty-->
+<p>The <em>size</em> of the family is known: it is OEIS A135307, and follows from Pan, Qiu and Remmel (arXiv:1809.01384, Theorem 2). The statement about cards at home was not found: the two relevant OEIS entries read in full, 7 OEIS keyword searches, 19 arXiv phrasings and 8 web searches (52 logged queries by the debunker), plus the hunter's.</p>
+
+<!--proof-->
+<p>Proved in one page by the debunker (<code>debunk/fixedpoint/proof.md</code>). {{audit_fixedpoint}}</p>
+<div class="proof">
+<p><b>1.</b> Arrangements with no decreasing triple correspond to mountain paths (up-steps and down-steps that never go below ground). A card at home is a "hill": a peak of height one standing on the ground.</p>
+<p><b>2.</b> The forbidden neighbouring order becomes a forbidden local shape in the path.</p>
+<p><b>3.</b> Cut each path at the places where it touches the ground. The pieces can be described recursively, and comparing two such descriptions shows that the members that cannot be cut at all are exactly as numerous as the whole family on one card fewer.</p>
+<p><b>4.</b> A card at home cuts an arrangement into a left part and a right part; summing over where the cut falls and using step 3 gives the total.</p>
+</div>
+
+<!--wrong-->
+<ul>
+<li><b>It is a lemma</b>, and a relative of two known "average exactly one" facts. Its interest is that the property is fragile and survives here.</li>
+<li><b>The proof could have a slip</b> in the translation of the forbidden order into path shapes; the count is checked exactly to <i>n</i> = 3,000.</li>
+<li><b>It may be known.</b> Statistics on these families are an active area and only abstracts were read for most papers.</li>
+</ul>

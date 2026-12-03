@@ -1,0 +1,38 @@
+<!--statement-->
+A self-inverse shuffle of <i>n</i> cards only swaps pairs: written in the usual bracket notation it looks like (3&nbsp;1)(4&nbsp;2). Write each swapped pair with its larger card first, list the brackets by their smallest card, then rub the brackets out and read what is left, 3&nbsp;1&nbsp;4&nbsp;2, as a shuffle in its own right ("position 1 gets card 3, …"). That shuffle moves the cards round in one single loop for exactly as many of the starting shuffles as there are self-inverse shuffles of <i>n</i>&nbsp;−&nbsp;2 cards.
+
+<!--caption-->
+All ten self-inverse shuffles of four cards. Under each: the word left after the brackets are erased, and the arrows "position → card found there". Two of the ten words are a single loop, and there are two self-inverse shuffles of two cards. For five cards it is 4 out of 26, for six cards 10 out of 76. Drawn from <code>evidence/claim_04.json</code>.
+
+<!--plain-->
+<p>Self-inverse shuffles (involutions) are counted by 1, 2, 4, 10, 26, 76, 232, … The bracket-erasing trick is a known way of turning them into ordinary arrangements (a remark by David Callan in the OEIS entry for these numbers); the arrangements you get are exactly those in which no card is smaller than both of two neighbouring cards somewhere to its left. What was not known to us is what happens when you ask how the resulting arrangement <em>acts</em>.</p>
+<p>The analogy is the classical fact that a shuffle of <i>n</i> cards chosen completely at random is one big loop with probability exactly 1/<i>n</i>. Here, among the words that do not start with card 1, the probability is exactly 1/(<i>n</i>−1): the erased words behave, for this one question, like random shuffles of one card fewer.</p>
+
+<!--evidence-->
+<ul>
+<li>This paper's script lists every involution for <i>n</i> ≤ 14 (2,390,480 of them at <i>n</i> = 14) and counts the single loops: 1, 1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496, 35696, 140152 for <i>n</i> = 2 … 14.</li>
+<li>Independent implementation in Go (with its own check through all <i>n</i>! arrangements for <i>n</i> ≤ 9): the same 228 values.</li>
+<li>The debunker: enumeration to <i>n</i> = 21 (4,809,701,440 single loops, the number of involutions of 19 cards), and a filter over all <i>n</i>! arrangements for <i>n</i> ≤ 10.</li>
+<li>Refinement, proved: with exactly <i>k</i> swapped pairs the count is C(<i>n</i>−2, 2<i>k</i>−2)·(2<i>k</i>−3)!!.</li>
+<li>Tested only (to <i>n</i> = 16 by the debunker, to 14 by both of our programs): the loop through card 1 is equally likely to have any length from 2 to <i>n</i>.</li>
+<li>The mirror-image family (the same words read backwards, the family Claesson counted in 2001) fails: its single-loop counts 2, 3, 6, 14, 32, 92, … are not involution numbers. So this is not a property of every family counted by involutions.</li>
+</ul>
+
+<!--novelty-->
+<p>Not found: 13 OEIS term lookups, the entry A000085 read for cycles and patterns, 5 OEIS keyword searches, 32 arXiv phrasings, 7 web searches (61 logged queries by the debunker), plus the hunter's. The closest papers are about loops in other pattern-avoiding families (Archer and Laudone; Zhou and Yu, both read in full; Bóna and Cory; Archer and Lauderdale, read as abstracts). Claesson's 2001 paper was not fetched.</p>
+
+<!--proof-->
+<p>Proved in one page by the debunker (<code>debunk/cyclesinv/proof.md</code>). {{audit_cyclesinv}}</p>
+<div class="proof">
+<p><b>1.</b> The words are exactly those built block by block: take the smallest unused card <i>m</i>, and write either <i>m</i> alone or "<i>x</i> <i>m</i>" for any other unused card <i>x</i>.</p>
+<p><b>2.</b> Read the word left to right, drawing an arrow for each position. As long as no loop has closed, the unused cards are the starting points of open paths.</p>
+<p><b>3. The one idea.</b> The cards larger than the current position can be renamed among themselves without changing which words are allowed. So the open path that starts at the smallest unused card is equally likely to end at each of the remaining positions.</p>
+<p><b>4.</b> Hence each block closes a loop too early with exactly the same probability as it would for a completely random shuffle, and the product of the survival probabilities telescopes to 1/(<i>n</i>−1). The (<i>n</i>−1)·<i>I</i>(<i>n</i>−2) words that do not start with card 1 therefore contain <i>I</i>(<i>n</i>−2) single loops.</p>
+</div>
+
+<!--wrong-->
+<ul>
+<li><b>It is a lemma.</b> The proof is a page long and uses one symmetry. We present it because it was not found in print and because the hunter's first attempt at a proof failed for a real reason.</li>
+<li><b>The proof could have a slip</b> in the renaming step; the count itself is checked by brute force to <i>n</i> = 21.</li>
+<li><b>It may be an exercise somewhere.</b> A statement this short could sit in a paper on cycle structure of pattern classes under a name our searches did not use.</li>
+</ul>

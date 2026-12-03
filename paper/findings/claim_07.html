@@ -1,0 +1,36 @@
+<!--statement-->
+Expand (<i>t</i><sup>2</sup> + <i>bt</i> + <i>c</i>)<sup><i>n</i></sup> and keep the middle coefficient, the one of <i>t<sup>n</sup></i>. Add up these middle coefficients for <i>n</i> = 0, 1, …, <i>p</i>−1, where <i>p</i> is a prime. For twelve special pairs (<i>b</i>, <i>c</i>) the sum is always +1 or −1 plus a multiple of <i>p</i><sup>2</sup>, with a simple rule for the sign. The twelve pairs are exactly the ones that come from triangles with sides 1, √<i>u</i>, √<i>v</i> in which every angle is a rational number of degrees: <i>b</i> = <i>u</i>+<i>v</i>, <i>c</i> = <i>uv</i>.
+
+<!--caption-->
+The twelve triangles, each drawn to scale on the side of length 1, with the pair (<i>b</i>, <i>c</i>) it produces and its angles. For four of them (dashed) the congruence is in print. Pairs taken from <code>evidence/claim_07.json</code>; the angles are computed from the side lengths for the drawing.
+
+<!--plain-->
+<p>For <i>b</i> = 2, <i>c</i> = 1 the middle coefficients are the central binomial coefficients 1, 2, 6, 20, 70, …, and the statement is a theorem of Sun and Tauraso: their sum up to <i>p</i> is ±1 modulo <i>p</i><sup>2</sup>, the sign depending on <i>p</i> modulo 3. For <i>b</i> = 3, <i>c</i> = 2 they are the Delannoy numbers of the second finding, and the statement is a congruence of Z.-W. Sun.</p>
+<p>The sign in general is +1 if (<i>b</i>−1)<sup>2</sup> − 4<i>c</i> is a square modulo <i>p</i> and −1 if not. That such a sum is ±1 modulo <i>p</i> is routine. Modulo <i>p</i><sup>2</sup> it is a much stronger statement (a "supercongruence"), and for a pair (<i>b</i>, <i>c</i>) chosen at random it is false at almost every prime.</p>
+<p>The hunter found the eight unpublished pairs by brute force, then noticed that all twelve come from triangles, and that a blind scan of 40,596 rational pairs returns exactly these twelve. The triangle rule is the lemma.</p>
+
+<!--evidence-->
+<ul>
+<li>This paper's script: all twelve pairs at all 107 primes from 5 to 599, exact integers reduced modulo <i>p</i><sup>2</sup>; no failure. Five control pairs fail at 105 to 107 of the 107 primes.</li>
+<li>Independent implementation in Go (four different routes to each residue, all required to agree): the same 343 values.</li>
+<li>The debunker: all twelve pairs at every prime below 6,100, four of them below 10,500; triangles with irrational sides at 1,056 (triangle, prime) pairs; and a scan of all 33,292 rational pairs of small height, which returns the listed pairs and one degenerate extra.</li>
+</ul>
+
+<!--novelty-->
+<p>Four of the twelve are known: (2,1), (1,1/4) and (2/3,1/9) follow from Sun and Tauraso's theorem on sums of central binomial coefficients, and (3,2) is Sun's congruence for Delannoy numbers. The other eight, and the triangle rule that unifies all twelve, were not found: 12 arXiv searches and the relevant OEIS entries by the hunter, more by the debunker. Z.-W. Sun has published very long lists of conjectured congruences, and those lists were not searched exhaustively.</p>
+
+<!--proof-->
+<p>Proved in about twenty lines by the debunker (<code>debunk/trinomial/proof.md</code>). {{audit_trinomial}}</p>
+<div class="proof">
+<p><b>1. A formula for every pair.</b> Modulo <i>p</i><sup>2</sup>, the sum for (<i>u</i>+<i>v</i>, <i>uv</i>) equals a combination of three terms of Lucas sequences (cousins of the Fibonacci numbers), one for each side of the triangle. This needs only the binomial theorem and holds for all <i>u</i>, <i>v</i>.</p>
+<p><b>2. Triangles make the three terms collapse.</b> The three Lucas sequences have characteristic roots whose ratios are <i>e</i><sup>2<i>i</i>θ</sup> for the three angles θ of the triangle. When the angles are rational multiples of π these are roots of unity, and raising to the power <i>p</i> permutes roots of unity. Each of the three terms becomes ±1 times a number that is 1 modulo <i>p</i>, and the combination is ±1 modulo <i>p</i><sup>2</sup>.</p>
+<p><b>3. Only twelve.</b> A triangle with rational <i>b</i> and <i>c</i> and rational-multiple angles forces the angles to be multiples of 7.5°, and a finite search leaves twelve.</p>
+</div>
+<p>The three-term formula in step 1 is itself a statement we did not find in print in this generality.</p>
+
+<!--wrong-->
+<ul>
+<li><b>It is a lemma</b>, and the mechanism is the one behind the known cases. A specialist in these congruences would likely say the eight unpublished pairs are "the same theorem".</li>
+<li><b>The list of twelve</b> depends on an enumeration done numerically to 40 digits and on a short argument about which angles can occur.</li>
+<li><b>Novelty is the weakest label here.</b> The area has thousands of published and conjectured congruences; ours were compared with a small part of them.</li>
+</ul>

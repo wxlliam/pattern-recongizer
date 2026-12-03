@@ -1,0 +1,37 @@
+<!--statement-->
+Build a word of numbers one letter at a time, starting with 0, where each letter may be at most one more than the number of climbs so far (a climb is a letter larger than the one before it). Forbid two climbs in a row, and forbid any later letter from landing strictly between the bottom and the top of an earlier climb. The number of such words of length <i>n</i> equals the number of ways to fill <i>n</i> boxes, stacked in at most five left-justified rows of shrinking length, with 1 to <i>n</i> so that numbers increase along rows and down columns.
+
+<!--caption-->
+Left: the ten allowed words of length 4, each letter drawn as a bar. Right: the ten fillings of four boxes. The two lists have the same length for every <i>n</i>: 1, 2, 4, 10, 26, 75, 225, 715, … The proof does not match them one to one, and no natural matching is known to us. Drawn from <code>evidence/claim_06.json</code>.
+
+<!--plain-->
+<p>The words are "ascent sequences", introduced in 2010 because they count several unrelated-looking families at once. The box fillings are standard Young tableaux, central objects of algebra and combinatorics; "at most five rows" is a restriction whose counts were worked out by Gouyou-Beauchamps in 1989. With at most five rows the numbers leave the track of the simpler unrestricted count at <i>n</i> = 6 (75 against 76).</p>
+<p>What is odd is the number five. Nothing in the two rules for words mentions five of anything.</p>
+
+<!--evidence-->
+<ul>
+<li>This paper's script lists the words for <i>n</i> ≤ 15 (5,159,208 of them at <i>n</i> = 15) and separately counts tableaux by growing shapes box by box.</li>
+<li>Independent implementation in Go (with its own brute force from the definitions for <i>n</i> ≤ 11, and tableaux counted two ways): the same 194 values.</li>
+<li>The debunker: brute force to <i>n</i> = 18, and an exact count to <i>n</i> = 1,000 compared with the published table for tableaux.</li>
+<li>Refinement, proved: the number of words with exactly <i>k</i> climbs is C(<i>n</i>,2<i>k</i>)·(<i>C<sub>k</sub></i><i>C</i><sub><i>k</i>+2</sub> − <i>C</i><sub><i>k</i>+1</sub><sup>2</sup>), with <i>C</i> the Catalan numbers.</li>
+<li>The neighbouring statement is false: allowing two climbs in a row but not three gives 1, 2, 5, 14, 46, 165, 634, 2597, 11143, which matches a natural candidate up to <i>n</i> = 8 and misses it by one at <i>n</i> = 9. Of eleven other choices for the second rule, none gives the tableau numbers.</li>
+</ul>
+
+<!--novelty-->
+<p>Not found: the OEIS entries A049401 (the tableau numbers) and A108304 read in full, 5 OEIS keyword searches, 24 arXiv phrasings, 6 web searches (53 logged queries by the debunker), plus the hunter's. The closest paper, Lin and Yan, "Vincular patterns in inversion sequences" (2020), treats one rule at a time; it is paywalled and was not read in full.</p>
+
+<!--proof-->
+<p>Proved in one page by the debunker (<code>debunk/ascentsyt/proof.md</code>), resting on one published formula. {{audit_ascentsyt}}</p>
+<div class="proof">
+<p><b>1.</b> Because climbs never come in a row, a word with <i>k</i> climbs has a skeleton of 2<i>k</i> letters: the bottoms and tops of its climbs.</p>
+<p><b>2.</b> Every skeleton can be fleshed out to a word of length <i>n</i> in exactly C(<i>n</i>,2<i>k</i>) ways, whatever the skeleton is.</p>
+<p><b>3.</b> Skeletons correspond to pairs of mountain paths, one never rising above the other, and such pairs are counted by <i>C<sub>k</sub></i><i>C</i><sub><i>k</i>+2</sub> − <i>C</i><sub><i>k</i>+1</sub><sup>2</sup> (a standard determinant count).</p>
+<p><b>4.</b> Summing C(<i>n</i>,2<i>k</i>)·(<i>C<sub>k</sub></i><i>C</i><sub><i>k</i>+2</sub> − <i>C</i><sub><i>k</i>+1</sub><sup>2</sup>) over <i>k</i> is exactly Gouyou-Beauchamps' formula for tableaux with at most five rows.</p>
+</div>
+
+<!--wrong-->
+<ul>
+<li><b>It is a lemma</b>, and one that rests on someone else's theorem: the two sides are shown to equal the same formula, not matched directly.</li>
+<li><b>The quoted 1989 formula</b> was confirmed here only by direct count to <i>n</i> = 150, not re-proved.</li>
+<li><b>It may be in the paper we could not read</b>, or in a later one on pairs of patterns.</li>
+</ul>
