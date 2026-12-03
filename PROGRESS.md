@@ -26,7 +26,7 @@ Verdicts are in `debunk/<tag>/verdict.json`, reports in `debunk/<tag>/REPORT.md`
 | powersum | S5-0003 | KNOWN (Beluhov arXiv:2506.12789 Prop. 3) | status known |
 | fliptree | S4-0001 | TRIVIAL (one-page proof; Cloitre 2026 Thm 14 in tree language) | lemma, Proven / Known; in `paper/lemmas.json` |
 | graycode | S6-0016 | PROVED-NONTRIVIAL (proof in `debunk/graycode/proof.md`) | paper finding 1; proof audit in `debunk/graycode/audit/` |
-| delannoy | S2-0004..7 | PROVED-NONTRIVIAL (two-page proof via a Gauss continued fraction) | paper finding 2; audit: see debunk/delannoy/audit/verdict.json |
+| delannoy | S2-0004..7 | PROVED-NONTRIVIAL (two-page proof via a Gauss continued fraction) | paper finding 2; audit: sound with errata (debunk/delannoy/audit/audit.md) |
 | autocorr | S6-0030 | SURVIVES (no counterexample to pattern length 14 and 28 lamps; the self-overlap-free case is proved, the rest is open) | paper finding 3; truth "Tested to N" |
 | cyclesinv | S3-0001 | PROVED-NONTRIVIAL (one-page proof) | lemma by DECISIONS 19; paper lemma 4; audit SOUND |
 | fixedpoint | S3-0002 | TRIVIAL | paper lemma 5; audit SOUND-WITH-ERRATA |

@@ -1,0 +1,28 @@
+{
+  "verdict": "SOUND-WITH-ERRATA",
+  "gaps": [
+    {"id": "E1", "line": "4, 58", "severity": "cosmetic", "still_true": true,
+     "issue": "F(a,1-a;3/2;sin^2 z) = sin((2a-1)z)/((2a-1) sin z) is cited as DLMF 15.4.16; to the referee's recollection it is 15.4.15 (15.4.16 is F(a,2-a;3/2;sin^2 z)). Not confirmed offline. The formula itself is correct and was re-derived (ODE + uniqueness).",
+     "fix": "Cite by formula or correct the equation number after checking DLMF."},
+    {"id": "E2", "line": "17-25", "severity": "cosmetic", "still_true": true,
+     "issue": "Determinant names U_n,V_n,W_n,X_n clash with Chebyshev polynomials U_j,V_j,W_j (and are cross-paired: det U_n comes from W_j, W_n from V_j, X_n from U_j); the map from families (a)-(d) to letters is never stated.",
+     "fix": "State (a)->U_n, (b)->V_n, (c)->W_n, (d)->X_n and rename the polynomials."},
+    {"id": "E3", "line": "29, 44", "severity": "cosmetic", "still_true": true,
+     "issue": "s denotes both (t+1/t)/2 and sin(phi/2).", "fix": "Rename one of them."},
+    {"id": "E4", "line": "9", "severity": "cosmetic", "still_true": true,
+     "issue": "xi used in the Notation paragraph before it is defined (line 22).", "fix": "Define xi = x-1 in the Notation paragraph."},
+    {"id": "E5", "line": "79, 122", "severity": "minor (edge case)", "still_true": true,
+     "issue": "'H_n(mu) = 0 for n even' is false at n = 0 under the stated convention H_0 = 1; 'det[D(|i-j|)]_N vanishes iff 4 | N' is false at N = 0. Claims (a)-(d) concern n >= 1 and are unaffected.",
+     "fix": "Restrict to n even, n >= 2, and N >= 1."},
+    {"id": "T1", "line": "42", "severity": "terse (not a gap)", "still_true": true,
+     "issue": "Identities are proved on the real interval sigma > 2 via phi; passage to formal series in 1/sigma is asserted, not argued.",
+     "fix": "Add: all functions are analytic in |sigma| > 2 with principal branches matching the phi-formulas, so equality on sigma > 2 gives equality of Laurent expansions at infinity."},
+    {"id": "T4", "line": "122", "severity": "terse (remark only, not a claim)", "still_true": true,
+     "issue": "Toeplitz corollary stated without proof.",
+     "fix": "Block splitting: reorder indices so T_{2n} ~ [[A,B],[B,A]] and T_{2n+1} ~ [[D0,sqrt2 r],[sqrt2 r,A+B']] + (A-B'); details in audit.md."}
+  ],
+  "logical_gaps_found": 0,
+  "false_statements_found": 1,
+  "checked_to": "Direct integer determinants vs claims (a)-(d) and vs the Step-0 Hankel reductions for n <= 50; moments of L k <= 150; Jacobi coefficients of nu and kappa k < 70 from 140 exact moments; Gauss g_k exact to k <= 60 at (1/8,-1/8,1/2) and k <= 30 at three other rational triples, contiguous relation symbolic in a,b,c,n; DLMF forms via ODE (symbolic a) and series to w^8; formula (2) to sigma^-21 exactly and at 50 digits at four sigma values; Step-4/5 inductions exact to k < 119 / k < 109 and symbolically for both parities; S-fraction remark to 120 coefficients; Toeplitz corollary N <= 40. All algebraic steps also re-derived by hand.",
+  "script": "cd /home/user/pattern-recongizer && .venv/bin/python debunk/delannoy/audit/audit_check.py"
+}

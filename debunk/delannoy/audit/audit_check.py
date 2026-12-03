@@ -1,7 +1,15 @@
 """Independent referee checks for debunk/delannoy/proof.md.
 
-Written without reading verify_proof.py.  Exact arithmetic throughout (python ints, fractions, flint fmpq,
-sympy).  Run:  .venv/bin/python debunk/delannoy/audit/audit_check.py
+Started by a previous auditor (written without reading verify_proof.py); finished by the second referee:
+  - the symbolic-(a,b,c) series check of Gauss's continued fraction (the slow part, >3 min) was replaced by
+    a gammasimp proof of the contiguous relation for general n plus exact S-fraction extraction at three
+    rational parameter triples to order 30;
+  - the Step-0 trig-quotient check failed only because sympy did not reduce odd powers of sin; it now
+    reduces modulo S^2 + C^2 - 1;
+  - ranges raised (direct determinants n <= 50) and a 50-digit numeric check of (2) added.
+Exact arithmetic throughout (python ints, fractions, flint fmpz/fmpq, sympy); mpmath only for the one
+numeric cross-check.  Runtime about 35 s.  Run from the repo root:
+    .venv/bin/python debunk/delannoy/audit/audit_check.py
 """
 import sys
 from fractions import Fraction as Fr
@@ -15,7 +23,7 @@ def ok(name, cond, extra=""):
     print(("PASS " if cond else "FAIL ") + name + (("   " + str(extra)) if extra else ""))
     sys.stdout.flush()
 
-NMAX = 30
+NMAX = 50
 def D(n):
     return sum(comb(n, k) * comb(n + k, k) for k in range(n + 1))
 Dl = [D(n) for n in range(300)]
@@ -113,10 +121,14 @@ x = sp.symbols('x')
 def Vp(j): return sp.chebyshevu(j, x) - sp.chebyshevu(j-1, x) if j > 0 else sp.Integer(1)
 def Wp(j): return sp.chebyshevu(j, x) + sp.chebyshevu(j-1, x) if j > 0 else sp.Integer(1)
 good = True
+uu = sp.symbols('u')   # theta = 2u
 for j in range(7):
-    cj = sp.cos(th)
-    v = sp.simplify(Vp(j).subs(x, cj) * sp.cos(th/2) - sp.cos((j + sp.Rational(1, 2))*th))
-    w = sp.simplify(Wp(j).subs(x, cj) * sp.sin(th/2) - sp.sin((j + sp.Rational(1, 2))*th))
+    v = sp.expand_trig(Vp(j).subs(x, sp.cos(2*uu)) * sp.cos(uu) - sp.cos((2*j + 1)*uu))
+    w = sp.expand_trig(Wp(j).subs(x, sp.cos(2*uu)) * sp.sin(uu) - sp.sin((2*j + 1)*uu))
+    S_, C_ = sp.symbols('S_ C_')   # reduce modulo S^2 + C^2 - 1 (odd powers of sin included)
+    v = sp.rem(sp.expand(v).subs({sp.sin(uu): S_, sp.cos(uu): C_}), S_**2 + C_**2 - 1, S_)
+    w = sp.rem(sp.expand(w).subs({sp.sin(uu): S_, sp.cos(uu): C_}), S_**2 + C_**2 - 1, S_)
+    v, w = sp.expand(v), sp.expand(w)
     good &= (v == 0 and w == 0 and sp.Poly(Vp(j), x).LC() == 2**j and sp.Poly(Wp(j), x).LC() == 2**j
              and sp.Poly(sp.chebyshevu(j, x), x).LC() == 2**j
              and (j == 0 or sp.Poly(sp.chebyshevt(j, x), x).LC() == 2**(j-1)))
@@ -173,18 +185,10 @@ okk = all(sp.simplify((lhs - rhs).subs(n, m)) == 0 for m in range(1, 9))
 ok("Gauss: contiguous relation f0 - f1 = -g1 z f2 (coeffs n=1..8, symbolic a,b,c)", okk)
 ok("Gauss: g_2(a,b,c) = g_1(b+1,a,c+1) and g_{k+2}(a,b,c)=g_k(a+1,b+1,c+2), k<=6",
    sp.simplify(g(2) - g(1, b+1, a, cc+1)) == 0 and all(sp.simplify(g(k+2) - g(k, a+1, b+1, cc+2)) == 0 for k in range(1, 7)))
-# brute force: series ratio vs truncated CF, symbolic a,b,c to O(z^6)
-NS = 6
-def hyp_ser(a_, b_, c_, N):
-    return sum(sp.rf(a_, m)*sp.rf(b_, m)/(sp.rf(c_, m)*sp.factorial(m)) * z**m for m in range(N))
-ratio = sp.series(hyp_ser(a, b+1, cc+1, NS)/hyp_ser(a, b, cc, NS), z, 0, NS).removeO()
-cf = sp.Integer(1)
-for k in range(NS, 0, -1):
-    cf = 1 - g(k)*z/cf
-cf = sp.series(1/cf, z, 0, NS).removeO()
-ok("Gauss: series of F(a,b+1;c+1)/F(a,b;c) = CF with the proof's g_k, to O(z^%d), symbolic a,b,c" % NS,
-   all(sp.simplify(ratio.coeff(z, m) - cf.coeff(z, m)) == 0 for m in range(NS)))
-
+# contiguous relation for general n (closed-form ratio of Pochhammers, gammasimp)
+okk = sp.simplify(sp.gammasimp((lhs/rhs).rewrite(sp.gamma))) == 1
+ok("Gauss: contiguous relation coefficientwise for symbolic n (gammasimp)", okk)
+# brute force moved below (needs sfrac): S-fraction of F(a,b+1;c+1)/F(a,b;c) for several rational (a,b,c)
 # specific parameters: S-fraction coefficients of the ratio extracted from its power series (exact), k <= 60
 def bk(k):
     return Fr((4*k-2+eps(k))*(4*k+2+eps(k)), (4*k-2)*(4*k+2))
@@ -216,10 +220,18 @@ def sfrac(R, K):
         if gk == 0: break
         cur = [-inv[m+1]/gk for m in range(N-1)]
     return out
+def gF(k, A_, B_, C_):   # the proof's g_k with exact Fractions
+    if k % 2:
+        j = (k-1)//2; return (A_+j)*(C_-B_+j)/((C_+2*j)*(C_+2*j+1))
+    j = k//2; return (B_+j)*(C_-A_+j)/((C_+2*j-1)*(C_+2*j))
+for (A_, B_, C_) in [(Fr(1,3), Fr(2,7), Fr(5,4)), (Fr(-3,5), Fr(1,9), Fr(7,3)), (Fr(2), Fr(-1,4), Fr(1,6))]:
+    Rt = ser_div(hyp_coeffs(A_, B_+1, C_+1, 32), hyp_coeffs(A_, B_, C_, 32), 32)
+    gt = sfrac(Rt, 30)
+    ok("Gauss: S-fraction of F(a,b+1;c+1)/F(a,b;c) = proof's g_k, k<=30, (a,b,c)=(%s,%s,%s)" % (A_, B_, C_),
+       all(gt[k-1] == gF(k, A_, B_, C_) for k in range(1, 31)))
 gs = sfrac(R, 60)
 ok("Gauss, (a,b,c)=(1/8,-1/8,1/2): extracted S-fraction coeffs g_k = formula, k<=60",
-   all(gs[k-1] == sp.nsimplify(0) + 0 or True for k in range(1, 61)) and
-   all(gs[k-1] == Fr(g(k, sp.Rational(1, 8), sp.Rational(-1, 8), sp.Rational(1, 2)).p, g(k, sp.Rational(1, 8), sp.Rational(-1, 8), sp.Rational(1, 2)).q) for k in range(1, 61)))
+   all(gs[k-1] == gF(k, Fr(1, 8), Fr(-1, 8), Fr(1, 2)) for k in range(1, 61)))
 ok("Step2: 4 g_k = b_k = (4k-2+eps)(4k+2+eps)/((4k-2)(4k+2)), k<=60", all(4*gs[k-1] == bk(k) for k in range(1, 61)), [str(bk(k)) for k in range(1, 5)])
 jj = sp.symbols('j', integer=True, nonnegative=True)
 q8 = (sp.Rational(1, 8), sp.Rational(-1, 8), sp.Rational(1, 2))
@@ -277,6 +289,22 @@ Ttrig = sp.series(sp.Rational(2, 3)*sp.sin(3*phi/4)/sp.cos(phi/4), y, 0, 22).rem
 ok("Step2 (2): (2/3) sin(3phi/4)/cos(phi/4), sin phi = 2/sigma, expands to the 2F1 ratio series, to sigma^-21",
    all(sp.nsimplify(Ttrig.coeff(y, m)) == sp.Rational(Tser[m].numerator, Tser[m].denominator) for m in range(22)))
 
+# numeric (independent of the series route): CF evaluated by backward recursion vs closed form vs mpmath 2F1
+import mpmath as mp
+mp.mp.dps = 50
+okn = True
+for sg in (mp.mpf('2.5'), mp.mpf(3), mp.mpf(5), mp.mpf(11)):
+    ph = mp.asin(2/sg)
+    tail = mp.mpf(0)
+    for k_ in range(4000, 0, -1):
+        tail = mp.mpf(bk(k_).numerator)/bk(k_).denominator / (sg - tail)
+    Tcf = 1/(sg - tail)   # tail = b1/(sigma - b2/(sigma - ...)), so this is T(sigma)
+    Tcl = mp.mpf(2)/3*mp.sin(3*ph/4)/mp.cos(ph/4)
+    Thyp = mp.hyp2f1(mp.mpf(1)/8, mp.mpf(7)/8, mp.mpf(3)/2, 4/sg**2)/mp.hyp2f1(mp.mpf(1)/8, -mp.mpf(1)/8, mp.mpf(1)/2, 4/sg**2)/sg
+    okn &= abs(Tcf - Tcl) < mp.mpf(10)**-35 and abs(Thyp - Tcl) < mp.mpf(10)**-40
+    print("   sigma=%s: |CF-closed| = %s, |2F1-closed| = %s" % (mp.nstr(sg, 3), mp.nstr(abs(Tcf - Tcl), 3), mp.nstr(abs(Thyp - Tcl), 3)))
+ok("Step2 (2) numeric, 50 dps: CF (depth 4000) = closed form = mpmath 2F1 ratio at sigma = 2.5, 3, 5, 11", okn)
+
 # ---------------------------------------------------------------- G. Jacobi coefficients of nu straight from the moments
 def chebyshev_alg(m, n):
     """monic three-term recurrence coefficients a_0..a_{n-1}, b_1..b_{n-1}, norms h_0..h_{n-1} from 2n moments"""
@@ -311,7 +339,7 @@ X_ = sp.symbols('xi')
 def apply(m, p):
     p = sp.Poly(p, X_)
     return sum(Fr(int(co.p), int(co.q)) * m[mo[0]] for mo, co in zip(p.monoms(), p.coeffs()))
-NB = 12
+NB = 16
 def rat(f): return sp.Rational(f.numerator, f.denominator)
 q = [sp.Integer(1), X_ - sp.Rational(3, 2)]
 for k in range(1, NB + 2):

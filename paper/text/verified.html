@@ -3,7 +3,7 @@
 <li>Every numbered finding and lemma is recomputed by two programs that share no code: a Python script under <code>verify/</code> and a Go program under <code>independent/</code> written by an agent that saw only the plain statement and the output format (the briefs are in <code>independent/briefs/</code>). The two outputs are compared value by value; they agree on all 8,013 values. The twelve graveyard counterexamples are compared the same way.</li>
 <li>All integer and rational evidence is exact. No floating-point number is used as evidence anywhere; floats appear only in the layout of figures.</li>
 <li>Every figure on this page is drawn by the build script from the evidence files that the verify scripts write.</li>
-<li>Every written proof behind a "Proven" label on this page was read by a second agent instructed to find an error. {{audit_summary}}</li>
+<li>Every written proof behind a "Proven" label on this page was read by a second agent instructed to find an error. Verdicts: sound for the Gray-code automaton, the involution lemma and the ascent-sequence lemma (the last conditional on a 1989 formula it quotes); sound with errata of wording or notation for the Delannoy determinants, the fixed-point lemma and the trinomial congruence, where the audit also closed one case the proof had not covered. No audit found a wrong step. The audit reports are in <code>debunk/*/audit/</code>.</li>
 <li>The engine's detectors are tested against planted theorems (Rogers&ndash;Ramanujan, Catalan numbers, the Aztec diamond, a Lucas congruence) and its kill stage against known small-case lies (G&ouml;bel's sequence, a Borwein-type pattern); see <code>tests/</code>.</li>
 </ul>
 <p><b>Not verified.</b></p>
