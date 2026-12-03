@@ -67,7 +67,8 @@ class GroupDiff(Hyp):
             r = rankdata(a)
             ties = tie_sum(r)
         m = M[v]
-        res = mwu(r, m, ties)
+        pk = sd.pkey()
+        res = mwu(r, m, ties, None if pk is None else pk[v])
         if res is None:
             return None
         z, rb, n1, n2, rho = res

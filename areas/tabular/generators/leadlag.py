@@ -1,7 +1,10 @@
 """Lead-lag relations: change in X at t against change in Y at t+k, for small k.
 
-Series are differenced (log returns for price-like columns) before anything is
-compared, so spurious level correlation between trending series never enters.
+Wandering series are differenced (log returns for price-like columns) so spurious level correlation
+between trending series never enters; stationary series are used as they are, because differencing
+them again creates a lag-1 cross-correlation of -corr/2 out of a purely same-day correlation.  Every
+series is then prewhitened (its own AR(5) past removed, fitted on discovery), so a same-day
+correlation combined with autocorrelation cannot pass for a lead.
 """
 from __future__ import annotations
 
@@ -62,10 +65,10 @@ class LeadLag(Hyp):
         return True, ""
 
     def statement(self, rd, rh=None, P=None):
-        up = "rises" if rd.effect > 0 else "falls"
-        s = (f"After {self.x} changes, {self.y} tends to move the {'same' if rd.effect > 0 else 'opposite'} way "
-             f"{self.k} step{'s' if self.k > 1 else ''} later "
-             f"(rank correlation of changes {rd.effect:+.2f} in discovery")
+        s = (f"After an unexpected rise in {self.x}, {self.y} tends to {'rise' if rd.effect > 0 else 'fall'} "
+             f"{self.k} step{'s' if self.k > 1 else ''} later, and the other way round after a fall "
+             f"('unexpected' = beyond what each column's own recent history predicts; "
+             f"rank correlation {rd.effect:+.2f} in discovery")
         if rh is not None:
             s += f", {rh.effect:+.2f} in the holdout"
         s += ")."
@@ -78,8 +81,9 @@ class LeadLag(Hyp):
         return s
 
     def formal(self):
-        return (f"Spearman correlation of d({self.x})[t] with d({self.y})[t+{self.k}]; d = log return for "
-                "price-like columns else first difference; z shrunk by the AR(1) factor of both series")
+        return (f"Spearman correlation of e({self.x})[t] with e({self.y})[t+{self.k}]; e = residual of an AR(5) fitted "
+                "on discovery to the log return (price-like columns), the first difference (wandering levels) or the "
+                "level itself (stationary columns); z shrunk by the AR(1) factor of both residual series")
 
     def how_wrong(self):
         w = ["Differences of both series may share a calendar rhythm (weekday, month) that the seasonality check only partly removes.",

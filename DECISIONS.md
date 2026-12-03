@@ -54,3 +54,9 @@ Reason: the brief allows fewer, with an explanation. Only three candidates survi
 From the final stage on, sub-agents ran on smaller models at the user's request. The audit of the Delannoy proof, which had been interrupted, was restarted on one. Its result is in `debunk/delannoy/audit/verdict.json` once written.
 
 Reason: the user asked for it. No result in the paper depends on which model ran an audit, because each audit's checks are scripts in `debunk/<tag>/audit/` that can be rerun.
+
+## 25. Round 2: the covering-design search stops after its scoping round
+
+One small round (40 parameter sets, about 54 core-minutes) matched the frozen La Jolla table on 12 easy instances, fell short on 28 and improved none. Plain annealing is already 1 to 3 blocks behind the best-known sizes at a few thousand t-subsets, and those entries come from thirty years of dedicated heuristics and algebraic constructions.
+
+Reason: the scoping round existed to find out cheaply whether the table has reachable slack; it does not, at this budget. The code, checker and results stay in `areas/coverings/`. No second math target is started without the user's say, because the user asked to limit compute. The downloaded table (8 MB) is not tracked; `areas/coverings/fetch.py` fetches it again.

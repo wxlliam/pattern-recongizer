@@ -11,6 +11,7 @@ import math
 import numpy as np
 
 from ..hypotheses import GenOut, Hyp, Result
+from ..stats import lag1
 
 MAX_REF_ROWS = 300
 SKIP_CLEAN = {"duplicate identifiers", "duplicate rows", "dates out of order", "sign convention"}
@@ -96,6 +97,10 @@ class Rule(Hyp):
         return {"type": "bars", "unit": "share of rows following the rule", "fixed01": True,
                 "discovery": panel(sd_d, rd), "holdout": panel(sd_h, rh),
                 "violations": {"count": int(len(idx)), "rows": [int(r) for r in rows[:MAX_REF_ROWS]], "examples": ex}}
+
+
+def _lag1(a):
+    return lag1(a[np.isfinite(a)])
 
 
 def _fmt(v):
@@ -205,7 +210,9 @@ def _date_order(table, P):
 def _sign_rules(table, P):
     out, tried = [], 0
     df = table.df
-    cols = [c for c, p in table.prof.items() if p.kind == "numeric"]
+    # sign conventions apply to flows (amounts, quantities); a wandering level such as an account
+    # balance or a cumulative total legitimately crosses zero for long stretches
+    cols = [c for c, p in table.prof.items() if p.kind == "numeric" and abs(_lag1(df[c].to_numpy(float))) < 0.9]
     colrule = {}
     for c in cols:
         x = df[c].to_numpy(float)

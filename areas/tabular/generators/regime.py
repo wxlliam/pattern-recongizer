@@ -7,7 +7,7 @@ import numpy as np
 from scipy.stats import norm, rankdata
 
 from ..hypotheses import GenOut, Hyp, Result
-from ..stats import deflate, lag1, p_from_z, surplus_bits, tie_sum
+from ..stats import deflate, lag1, p_from_z, panel_lag1, surplus_bits, tie_sum
 
 
 class Regime(Hyp):
@@ -52,7 +52,8 @@ class Regime(Hyp):
         U1 = r[m].sum() - n1 * (n1 + 1) / 2.0
         rb = 2 * U1 / (n1 * n2) - 1
         e = np.where(m, r - r[m].mean(), r - r[~m].mean())
-        z = deflate(bz, lag1(e))
+        pk = sd.pkey()
+        z = deflate(bz, panel_lag1(e, None if pk is None else pk[v]))
         a = sd.num(self.target)[v]
         pos = int(v[best])
         det = dict(cut_local=pos, label=self._label(sd, pos), z=z,
@@ -62,6 +63,10 @@ class Regime(Hyp):
     def replicate(self, sd_h, sd_d, rd, P):
         pre = sd_d.num(self.target)[:rd.detail["cut_local"]]
         hold = sd_h.num(self.target)
+        kd, kh = sd_d.pkey(), sd_h.pkey()
+        codes = None
+        if kd is not None:
+            codes = np.concatenate([kd[:rd.detail["cut_local"]][np.isfinite(pre)], kh[np.isfinite(hold)]])
         pre, hold = pre[np.isfinite(pre)], hold[np.isfinite(hold)]
         if len(pre) < P.min_group or len(hold) < P.min_group:
             return None
@@ -79,7 +84,7 @@ class Regime(Hyp):
         z = (U1 - n1 * n2 / 2.0) / math.sqrt(var)
         rb = 2 * U1 / (n1 * n2) - 1
         e = np.where(m, r - r[m].mean(), r - r[~m].mean())
-        z = deflate(z, lag1(e))
+        z = deflate(z, panel_lag1(e, codes))
         det = dict(med_before=float(np.median(pre)), med_after=float(np.median(hold)), z=z)
         return Result(rb, p_from_z(z), N, det)
 

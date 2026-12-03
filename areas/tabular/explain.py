@@ -2,7 +2,8 @@
 if re-running it on adjusted data makes it vanish, it is labelled as explained by that baseline.
 
 Baselines, in order:
-  1. a derived column (an exact function of other columns, or a pair made of a column and its own parts);
+  1. a derived column (an exact function of other columns, or a pair made of a column and its own parts),
+     or, for lead-lag, a delayed copy (one series repeats another k steps late: a stale print);
   2. an overall linear trend (straight line removed from the numeric columns);
   3. plain seasonality (weekday and month means removed), or, for calendar hypotheses, a simpler
      and stronger calendar hypothesis on the same column already found;
@@ -16,6 +17,9 @@ from .ingest import SIZE_HINT
 from .kill import still_holds
 from .stats import (detrend_transform, indicator_transform, seasonal_transform, stratify_transform)
 from scipy.stats import rankdata
+
+
+COPY_R = 0.9    # a lead-lag rank correlation this strong on both periods means one series repeats the other
 
 
 def size_column(table) -> str | None:
@@ -47,7 +51,19 @@ def related_sets(table, hyps) -> list:
     for h in hyps:
         if h.kind == "rule" and h.family in ("total = sum of parts", "total = product of parts", "running balance"):
             sets.append(set(h.columns))
-    return sets
+    # join groups that share a column: two running totals of the same amount (month-to-date and
+    # cumulative) are tied to each other through it, though no single rule names both
+    merged = []
+    for st in sets:
+        st = set(st)
+        keep = []
+        for g in merged:
+            if g & st:
+                st |= g
+            else:
+                keep.append(g)
+        merged = keep + [st]
+    return merged
 
 
 def explain(out, sd_d, sd_h, N, P, table, held_all, size_col, related=()):
@@ -76,6 +92,16 @@ def explain(out, sd_d, sd_h, N, P, table, held_all, size_col, related=()):
             for o in held_all:
                 if o is not out and o.h.family == h.family and o.h.key() == h.key() and set(o.h.targets()) & set(dm[tgt]):
                     return "a derived column", f"{tgt} is computed from {', '.join(dm[tgt])}, which show the same pattern"
+    # 1b. a delayed copy: y repeats x (or something moving with x) k steps late, a stale or late print
+    if h.family == "lead-lag":
+        for o in held_all:
+            if (o.h.family == "lead-lag" and o.h.y == h.y and o.h.k == h.k and o.rh is not None
+                    and abs(o.rh.effect) >= COPY_R and abs(o.rd.effect) >= COPY_R):
+                if o is out:
+                    return ("a delayed copy", f"{h.y} repeats {h.x} {h.k} step(s) later (rank correlation "
+                            f"{o.rh.effect:+.2f}): a stale or late print of the same quantity, not a lead to act on")
+                return ("a delayed copy", f"{h.y} repeats {o.h.x} {h.k} step(s) later (rank correlation {o.rh.effect:+.2f}); "
+                        f"{h.x} only moves with {o.h.x} on the same day")
     # 2. linear trend
     if h.family != "lead-lag":
         T = detrend_transform

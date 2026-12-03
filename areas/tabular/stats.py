@@ -48,7 +48,19 @@ def tie_sum(ranks: np.ndarray) -> float:
     return float((c.astype(float) ** 3 - c).sum())
 
 
-def mwu(r: np.ndarray, m: np.ndarray, ties: float):
+def panel_lag1(e: np.ndarray, codes: np.ndarray | None) -> float:
+    """Lag-1 autocorrelation of residuals in row order and, for a long-format panel (several
+    entities per date), along each entity's own time line; the larger one is used.  In a panel the
+    rows of one entity are interleaved with the others, so row order alone hides how persistent
+    each entity's values are (a random-walk price looks independent from row to row)."""
+    rho = lag1(e)
+    if codes is not None and len(codes) == len(e) and len(e) >= 5:
+        o = np.lexsort((np.arange(len(e)), codes))
+        rho = max(rho, lag1(e[o]))
+    return rho
+
+
+def mwu(r: np.ndarray, m: np.ndarray, ties: float, codes: np.ndarray | None = None):
     """Rank-sum test of group m against the rest on precomputed ranks r.
     Returns (z_adjusted, rank_biserial, n1, n2, rho) or None."""
     N = len(r)
@@ -64,7 +76,7 @@ def mwu(r: np.ndarray, m: np.ndarray, ties: float):
     z = (U1 - n1 * n2 / 2.0) / math.sqrt(var)
     rb = 2.0 * U1 / (n1 * n2) - 1.0
     m1, m2 = R1 / n1, (float(r.sum()) - R1) / n2
-    rho = lag1(np.where(m, r - m1, r - m2))
+    rho = panel_lag1(np.where(m, r - m1, r - m2), codes)
     return deflate(z, rho), rb, n1, n2, rho
 
 
@@ -152,6 +164,11 @@ class SliceData:
     def cat(self, col: str) -> np.ndarray:
         return self.t.df[col].to_numpy()[self.lo:self.hi]
 
+    def pkey(self) -> np.ndarray | None:
+        """Entity codes of a long-format panel (one row per entity and date), or None."""
+        k = getattr(self.t, "panel_codes", None)
+        return None if k is None else k[self.lo:self.hi]
+
     def times(self):
         return self.t.df[self.t.time_col].to_numpy()[self.lo:self.hi]
 
@@ -171,10 +188,21 @@ class SliceData:
             self._srank[col] = a
         return self._srank[col]
 
+    def swnum(self, col: str) -> np.ndarray:
+        """The prewhitened series (own past removed); what lead-lag ranks are computed on."""
+        key = ("w", col)
+        if key not in self._srank:
+            src = self.t.series_w if self.t.series_w is not None else self.t.series
+            a = src[col].to_numpy()[self.slo:self.shi]
+            if self.transform is not None:
+                a = self.transform(self, col, a, True)
+            self._srank[key] = a
+        return self._srank[key]
+
     def srank(self, col: str) -> np.ndarray:
         key = ("r", col)
         if key not in self._srank:
-            a = self.snum(col)
+            a = self.swnum(col)
             out = np.full(len(a), np.nan)
             v = np.isfinite(a)
             if v.any():

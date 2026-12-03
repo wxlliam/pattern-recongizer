@@ -97,13 +97,57 @@ def _loose_date(s: pd.Series, name: str) -> pd.Series | None:
     sample = nn.head(50)
     if not (sample.str.match(DATE_RE).mean() > 0.8):
         return None
+    dayfirst, note = _day_month_order(nn, name)
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         try:
-            d = pd.to_datetime(s, errors="coerce", format="mixed")
+            d = pd.to_datetime(s, errors="coerce", format="mixed", dayfirst=dayfirst)
         except (ValueError, TypeError):
-            d = pd.to_datetime(s, errors="coerce")
-    return d if d.notna().sum() >= 0.9 * len(nn) else None
+            d = pd.to_datetime(s, errors="coerce", dayfirst=dayfirst)
+    if d.notna().sum() < 0.9 * len(nn):
+        return None
+    if note:
+        d.attrs["note"] = note
+    return d
+
+
+DM_RE = re.compile(r"^\s*(\d{1,2})[/.-](\d{1,2})[/.-](\d{2,4})\b")
+
+
+def _monotone_share(d: pd.Series) -> float:
+    v = d.dropna().to_numpy().astype("datetime64[ns]").astype(np.int64)
+    if len(v) < 3:
+        return 0.0
+    dv = np.diff(v)
+    return max(float((dv >= 0).mean()), float((dv <= 0).mean()))
+
+
+def _day_month_order(nn: pd.Series, name: str) -> tuple[bool, str]:
+    """Decide once, for the whole column, whether dd/mm/yyyy or mm/dd/yyyy is meant.
+
+    Parsing value by value lets '05/03/2021' and '13/03/2021' be read with different conventions,
+    which silently scrambles the time order of every row with a day of 12 or less."""
+    m = nn.str.extract(DM_RE)
+    m = m.dropna()
+    if len(m) < 0.8 * len(nn) or not len(m):
+        return False, ""                      # ISO (yyyy-mm-dd) or other unambiguous formats
+    a, b = m[0].astype(int), m[1].astype(int)
+    if (a > 12).any() and not (b > 12).any():
+        return True, ""
+    if (b > 12).any() and not (a > 12).any():
+        return False, ""
+    if (a > 12).any() and (b > 12).any():
+        return False, f"{name}: day and month positions are inconsistent within the column; parsed value by value"
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        mdy = pd.to_datetime(nn, errors="coerce", format="mixed", dayfirst=False)
+        dmy = pd.to_datetime(nn, errors="coerce", format="mixed", dayfirst=True)
+    sd, sm = _monotone_share(dmy), _monotone_share(mdy)
+    df_ = sd > sm
+    why = ("because that keeps the file in date order better" if sd != sm
+           else "by default: both readings are equally plausible, so check the dates")
+    return bool(df_), (f"{name}: no value shows whether it is day/month or month/day; read as "
+                       f"{'day/month' if df_ else 'month/day'}/year {why}")
 
 
 def _lag1(x: np.ndarray) -> float:
@@ -115,7 +159,42 @@ def _lag1(x: np.ndarray) -> float:
     return float((x[:-1] * x[1:]).sum() / d) if d > 0 else 0.0
 
 
-def clean_frame(df: pd.DataFrame) -> pd.DataFrame:
+LEVEL_LAG1 = 0.9      # a non-price column whose lag-1 autocorrelation reaches this is differenced for lead-lag
+WHITEN_P = 5          # AR order removed from every lead-lag series before cross-correlating
+
+
+def prewhiten(series: pd.DataFrame, cut: int, p: int = WHITEN_P) -> pd.DataFrame:
+    """Remove each column's own AR(p) dynamics, fitted on the discovery rows [0, cut) only.
+
+    What is left is the part of each series its own past does not predict.  Two series that are
+    only correlated on the same day then have no cross-correlation at any lag k >= 1, whatever
+    their autocorrelation (Box-Jenkins prewhitening); a genuine lead survives.
+    """
+    out = {}
+    for c in series.columns:
+        a = series[c].to_numpy(float)
+        n = len(a)
+        if n < 4 * p + 10:
+            out[c] = a.copy()
+            continue
+        X = np.column_stack([a[p - i - 1:n - i - 1] for i in range(p)])     # lags 1..p for targets a[p:]
+        y = a[p:]
+        ok = np.isfinite(X).all(1) & np.isfinite(y)
+        fit = ok & (np.arange(p, n) < cut)
+        e = np.full(n, np.nan)
+        if fit.sum() < 3 * p + 10:
+            out[c] = a - np.nanmean(a[:max(cut, 1)])
+            continue
+        A = np.column_stack([X[fit], np.ones(int(fit.sum()))])
+        coef, *_ = np.linalg.lstsq(A, y[fit], rcond=None)
+        pred = np.where(ok, np.nan_to_num(X) @ coef[:p] + coef[p], np.nan)
+        e[p:] = y - pred
+        out[c] = e
+    return pd.DataFrame(out)
+
+
+def clean_frame(df: pd.DataFrame, notes: list | None = None) -> pd.DataFrame:
+    notes = [] if notes is None else notes
     df = df.copy()
     df.columns = [str(c).strip() for c in df.columns]
     df = df.loc[:, ~df.columns.duplicated()]
@@ -127,6 +206,8 @@ def clean_frame(df: pd.DataFrame) -> pd.DataFrame:
         if s.dtype == object or pd.api.types.is_string_dtype(s):
             d = _loose_date(s, c)
             if d is not None:
+                if d.attrs.get("note"):
+                    notes.append(d.attrs["note"])
                 df[c] = d
                 continue
             n = _loose_numeric(s)
@@ -284,6 +365,10 @@ class Table:
     series_feat: dict = field(default_factory=dict)
     series_price: dict = field(default_factory=dict)
     series_time: np.ndarray | None = None
+    series_w: pd.DataFrame | None = None          # series with each column's own AR(p) past removed (lead-lag ranks)
+    series_level: list = field(default_factory=list)  # columns used as levels, not differenced
+    panel_key: str | None = None                  # entity column of a long-format panel
+    panel_codes: np.ndarray | None = None
     cut: tuple | None = None                      # (main_cut_pos, series_cut_pos)
 
     @property
@@ -338,6 +423,7 @@ class Table:
         df = self.df
         cols = [c for c, p in self.prof.items() if p.kind == "numeric"]
         self.series, self.series_feat, self.series_price, self.series_time = None, {}, {}, None
+        self.series_w, self.series_level = None, []
         if len(cols) < 2:
             return
         if self.time_col is not None:
@@ -357,10 +443,14 @@ class Table:
             pl = self.prof[c].price_like and np.nanmin(v) > 0
             if pl:
                 with np.errstate(divide="ignore", invalid="ignore"):
-                    d = np.diff(np.log(v))
+                    out[c] = np.concatenate([[np.nan], np.diff(np.log(v))])
+            elif _lag1(v) >= LEVEL_LAG1:
+                out[c] = np.concatenate([[np.nan], np.diff(v)])     # a level that wanders: use its changes
             else:
-                d = np.diff(v)
-            out[c] = np.concatenate([[np.nan], d])
+                # already stationary (daily sales, returns, counts): differencing it again would
+                # manufacture a lag-1 cross-correlation of -corr/2 between any two correlated columns
+                out[c] = v.copy()
+                self.series_level.append(c)
             self.series_price[c] = bool(pl)
         self.series = pd.DataFrame(out)
         self.series_time = tt
@@ -384,6 +474,7 @@ class Table:
                 sc = int(np.searchsorted(self.series_time, ct, side="left"))
             else:
                 sc = int(round(len(self.series) * (1 - P.holdout_frac)))
+            self.series_w = prewhiten(self.series, sc)
         self.cut = (mc, sc)
 
     # -------- scrambled copy for the shuffled-data control
@@ -394,13 +485,14 @@ class Table:
                 continue
             df[c] = df[c].to_numpy()[rng.permutation(len(df))]
         t = Table(self.name, df, self.prof, self.time_col, [], [], 0, list(self.notes), scrambled=True)
+        t.panel_key, t.panel_codes = self.panel_key, self.panel_codes
         t.prepare(P)
         return t
 
 
 def build_table(name: str, raw: pd.DataFrame, P) -> Table:
-    df = clean_frame(raw)
     notes = []
+    df = clean_frame(raw, notes)
     df["__row"] = np.arange(1, len(df) + 1)
     prof = profile_columns(df.drop(columns="__row"))
     tc = pick_time_col(df, prof)
@@ -418,6 +510,11 @@ def build_table(name: str, raw: pd.DataFrame, P) -> Table:
         df["__ooo"] = (t < prevmax).to_numpy()
         df = df.sort_values(tc, kind="mergesort").reset_index(drop=True)
     tab = Table(name, df, prof, tc, notes=notes)
+    pk = panel_key(df, prof, tc)
+    if pk is not None:
+        tab.panel_key = pk
+        tab.panel_codes = pd.factorize(df[pk])[0]
+        notes.append(f"long format: one row per {pk} and {tc}; how persistent values are is measured along each {pk}'s own dates")
     nums = [c for c, p in prof.items() if p.kind == "numeric"][:40]
     if len(df) >= 30 and len(nums) >= 2:
         cand, tried = scan_relations(df, nums)
@@ -426,6 +523,19 @@ def build_table(name: str, raw: pd.DataFrame, P) -> Table:
     tab.monotone = monotone_pairs(df, nums)
     tab.prepare(P)
     return tab
+
+
+def panel_key(df, prof, tc) -> str | None:
+    """The entity column of a long-format panel: dates repeat, and (date, entity) is (almost) unique."""
+    if tc is None or len(df) < 30 or df[tc].nunique() >= 0.95 * len(df):
+        return None
+    best = None
+    for c, p in prof.items():
+        if p.kind not in ("categorical", "identifier") or not (2 <= p.n_unique <= 0.5 * len(df)):
+            continue
+        if df.duplicated([tc, c]).mean() < 0.05 and (best is None or p.n_unique > prof[best].n_unique):
+            best = c
+    return best
 
 
 def monotone_pairs(df, cols, thresh: float = 0.999):
