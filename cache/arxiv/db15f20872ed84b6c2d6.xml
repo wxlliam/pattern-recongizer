@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3xdrltOu1oRJhivX69h0GjZ+pKY</id>
+  <title>arXiv Query: search_query=all:"fundamental bijection" AND all:"cyclic permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:25:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22fundamental+bijection%22+AND+all:%22cyclic+permutations%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2505.05651v1</id>
+    <title>Characterizing avoidance in cycles via vincular patterns</title>
+    <updated>2025-05-08T21:16:22Z</updated>
+    <link href="https://arxiv.org/abs/2505.05651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.05651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that cyclic permutations avoiding $321$ are precisely those permutations whose image under the fundamental bijection avoid a set of vincular patterns. We do this by using pattern functions and arrow patterns, in combination with the characterization of $321$ avoidance in terms of equality of the upper bound of the Daiconis-Graham inequalities. We then explore some consequences of this result, including upper and lower bound results on the growth rate of $321$ avoiding cycles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-08T21:16:22Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+</feed>
