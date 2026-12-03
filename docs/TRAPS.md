@@ -76,3 +76,15 @@ The agent that found a pattern is the worst judge of it.
 
 - Each paper candidate goes to a fresh agent that has not seen the hunter's reasoning and is asked only to destroy it, three ways: counterexample, short proof, prior art.
 - Killed candidates are kept, with the counterexample. The ledger of failures is part of the result.
+
+## Addendum after the survey (`PRIOR_SYSTEMS.md`)
+
+The survey confirmed the nine traps above and added five points that change how the engine is run. The label vocabulary stays as the brief fixed it; the extra distinctions go in `novelty_detail` and `notes`.
+
+10. **Three tiers hide inside "Known".** The Ramanujan Machine dispute separated (a) literally in the literature, (b) a specialisation of a classical parametric family (Gauss's continued fraction), and (c) unexplained. Tier (b) is the easy one to miss. Rule: a candidate that is an instance of a classical family is `Known`, with the family named in `novelty_detail`, even if that exact instance is printed nowhere.
+11. **"Provable in principle" is its own state.** Anything inside a decidable class (holonomic identities, C-finite identities, automatic sequences modulo prime powers) is routine once someone runs the algorithm. Rule: such candidates carry the note "provable in principle by <method>", rank low on surprise, and go in the paper only if the statement itself is striking.
+12. **Some kills need a different kind of computation, not more terms.** Göbel needs modular arithmetic, Mertens needed lattice reduction, the Borwein integrals need exact rationals. Rule: the debunking agent is told to attack with a different method from the one that produced the evidence.
+13. **Feed counterexamples back.** Graffiti and TxGraffiti add each counterexample to the test set so the refuted family stops reappearing. Rule: a kill is recorded with its parameters, and a hunter that sees a family die once tests its siblings at the killing point first.
+14. **Look for families among survivors.** The lasting result of the Ramanujan Machine was the structure found by clustering thousands of hits, not any one formula. Rule: after wave 1 there is a cross-area pass that groups survivors and asks whether several are one statement.
+
+Two numbers worth keeping in mind from the survey: in one OEIS-mining system, 10 to 22 percent of programs that reproduced every listed term of a sequence were wrong on the next hundred terms; and the search with the best record of genuinely unknown output (Kanade and Russell's partition identities) used a narrow structured family with a filter that is very hard to pass by accident. Strategy S1 copies that design on purpose.
