@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# OEIS bulk snapshot: fetched by `python -m hunter fetch-oeis`, not redistributed here
+cache/oeis/stripped.gz
+cache/oeis/names.gz
+cache/.ratelimit-*
+*.lock
+/independent/*/bin/
+scratch/
