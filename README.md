@@ -5,7 +5,8 @@ A reusable engine that searches for patterns in mathematics, tries hard to kill 
 - **The paper:** `paper/paper.html` (self-contained; open it in a browser).
 - **The ledger:** `ledger/ledger.csv` / `ledger/ledger.jsonl`, one row per examined candidate. Every lookup made is in `ledger/queries.jsonl`.
 - **Rerun all evidence:** `./reproduce.sh`
-- **Status of the work:** `PROGRESS.md`. Choices made along the way: `DECISIONS.md`.
+- **Status of the work:** `PROGRESS.md` (all phases done). Choices made along the way: `DECISIONS.md`.
+- **Debunk reports:** `debunk/<tag>/REPORT.md` and `verdict.json`; proof audits in `debunk/<tag>/audit/`.
 
 ## Setup
 
@@ -39,9 +40,11 @@ Labels. Truth: Proven / Tested to N / Numerical / Refuted. Novelty: Known / Not 
 
 The design reasons are in `docs/TRAPS.md`: each known way a machine-found pattern turns out worthless, and the rule in the code that guards against it.
 
-## Pointing it at a new area
+## Pointing it at another area
 
-1. Copy `areas/example_dyck/` to `areas/<your_area>/`. It is a complete pass through the pipeline in 80 lines.
+An area is a folder `areas/<name>/` with one required file, `hunt.py`. `python -m hunter hunt <name> [args...]` runs that file as a script and passes the remaining arguments to it. Nothing else is required by the engine.
+
+1. Copy `areas/example_dyck/` to `areas/<name>/`. `hunt.py` there is a complete pass through the pipeline in 80 lines. It prints what it would record and appends to the ledger only when run with `--write`; keep that convention.
 2. Write generators that return exact integers (or `Fraction`s). Check one against a known OEIS entry.
 3. Pick detectors from `hunter/detect/`:
    - `recur.cfinite`, `recur.precursive`, `recur.hypergeometric`, `recur.polynomial` for recurrences;
@@ -50,25 +53,79 @@ The design reasons are in `docs/TRAPS.md`: each known way a machine-found patter
    - `series.roundness` for counts with only small prime factors;
    - `congr.prime_congruence`, `congr.periodic_mod`, `congr.valuation_profile` for arithmetic patterns;
    - `constants.certified_cf`, `constants.engel_expansion` for exact expansions of constants.
-4. Follow `docs/HUNTER_PROTOCOL.md` for each candidate: kill, explain away, prior art, record.
-5. Run it: `.venv/bin/python -m hunter hunt <your_area>`, then `.venv/bin/python -m hunter ledger` and `.venv/bin/python -m hunter yield`.
+4. Follow `docs/HUNTER_PROTOCOL.md` for each candidate: kill (`hunter.kill`), explain away (`hunter.explain`), prior art (`hunter.prior_art`), record.
+5. Write the ledger shard through the API. Choose a strategy name of the form `S<k>-<name>` (for example `S3-patterns`); `Ledger("S3-patterns").add(**fields)` appends to `ledger/shards/S3-patterns.jsonl` and hands out ids `S3-0001`, `S3-0002`, .... Each strategy has its own shard so parallel hunters never touch the same file. A record can be written again as a candidate moves through the pipeline (`Ledger.update`); the last line for an id wins on merge and earlier lines stay as history. `Candidate.validate` (in `hunter/candidate.py`) rejects labels outside the allowed sets, a dropped candidate without a `drop_reason`, a "Tested to N" without N, and the words "new" or "novel" in `novelty_detail`.
+6. Write the budget by wrapping the work in `with budget("S3-patterns", "label") as b:` and setting `b["raw_hypotheses"]` to the number of statements screened, including those that failed at once and never became ledger rows. This appends CPU and wall time to `ledger/budget/<strategy>.jsonl`.
+7. Optional, for the cross-area pass: write `areas/<name>/sequences.jsonl` (also read from `areas/<name>/<subfolder>/sequences.jsonl`), one line per sequence: `{"name": ..., "desc": ..., "offset": ..., "terms": [...]}`.
+8. Run it: `.venv/bin/python -m hunter hunt <name> --write`, then `.venv/bin/python -m hunter ledger` and `.venv/bin/python -m hunter yield`.
+
+### Compute estimates
+
+`budget()` times only the Python process that calls it. Work done in compiled helpers or earlier shell jobs is invisible to it. A strategy can file a correction in `ledger/budget/estimates.json`:
+
+```json
+{"S6-automata": {"cpu_s": 1800, "raw_hypotheses": 220000, "source": "hunter's estimate"}}
+```
+
+An estimate replaces the logged figure for the fields it gives, and `hunter yield` marks the row `estimate`. The file currently holds figures for each strategy, with the source of each.
+
+### Cross-area matcher
+
+`python -m hunter.crossarea [min_terms]` compares every sequence in every `sequences.jsonl` against every sequence from a different area, directly and through a small transform menu, and reports hits with surplus bits corrected for the number of comparisons. `python -m hunter.crossarea_report [min_terms]` (default 12) filters those hits: it drops matches in which a sequence is a polynomial or satisfies a constant-coefficient recurrence of order 3 or less, and groups the rest by pair of areas.
 
 ## Commands
 
-```bash
-.venv/bin/python -m hunter lookup 1,1,2,5,14,42,132
-```
+All are run as `.venv/bin/python -m hunter <command>`.
+
+| Command | What it does |
+|---|---|
+| `fetch-oeis` | download the OEIS bulk snapshot (once) |
+| `lookup 1,1,2,5,14,42` | look terms up in the local snapshot; logged |
+| `search "words or terms"` | cached, rate-limited OEIS web search; logged |
+| `hunt <area> [args...]` | run `areas/<area>/hunt.py` |
+| `ledger` | merge the shards, write the merged ledger, print statistics and top survivors |
+| `yield` | compare strategies by survivors per CPU hour |
+| `validate` | check the "done when" conditions: label rules on every ledger row, at least 200 candidates, every claim in `paper/claims.json` has its files and the right ledger status, independent code does not refer to the primary code, the paper does not use the words "new" or "novel" as claims |
+| `paper` | rebuild `paper/paper.html` (same as `python paper/build.py`) |
+
+Two scripts at the repository root record the coordinator's work and are run from the root:
+
+- `.venv/bin/python tools_apply_verdict.py <tag> [key=value ...]` reads `debunk/<tag>/verdict.json`, adds its query ids to the `searches` of each ledger id it names, appends the verdict text to `notes`, and sets the fields given (`status=`, `truth=`, `truth_detail=`, `novelty=`, `novelty_detail=`, `drop_reason=`).
+- `.venv/bin/python tools_save_report.py <agent-id> <target REPORT.md> [heading prefix]` copies a sub-agent's hand-back report out of its transcript into `REPORT.md` unchanged, with one line saying the coordinator saved it. The harness refuses sub-agent writes of files with that name. It reads transcripts under `/root/.claude/projects/` and is of use only in that setting.
+
+## Registering a paper item
+
+The paper is built from files; `paper/build.py` numbers findings and lemmas separately, in the order of `paper/claims.json`.
+
+1. Debunk first (`docs/DEBUNK_PROTOCOL.md`): `debunk/<tag>/REPORT.md` and `verdict.json`, then `tools_apply_verdict.py`. A complete elementary proof of about a page or less makes a lemma (DECISIONS 19); anything else that survives is a finding.
+2. Add an entry to `paper/claims.json` with the fields `n`, `kind` (`"finding"` or `"lemma"`), `title`, `area`, `ledger_ids`, `debunk`, `truth_short`, `novelty_short`, `verify`, `independent`, `evidence`, `independent_evidence`. The ledger status of each id must be `paper` for a finding and `lemma` for a lemma; `validate` checks this and that every path exists.
+3. `verify/claim_NN.py` writes `evidence/claim_NN.json`.
+4. `independent/claim_NN/` (see the next section) writes `evidence/claim_NN.independent.json`; `verify/compare.py` compares the two value by value.
+5. `paper/findings/claim_NN.html` holds the prose, split by markers `<!--caption-->`, `<!--evidence-->`, `<!--novelty-->`, `<!--plain-->`, `<!--proof-->`, `<!--statement-->`, `<!--wrong-->`.
+6. `paper/figures.py`: add `FIGURES[n]`, a function taking the parsed `evidence/claim_NN.json` and returning an SVG string, so the picture cannot drift from the evidence.
+7. Proved statements that were explained away but not given their own page go in `paper/lemmas.json` (`id`, `plain`, `proof`, optional `ref`). Plain-language summaries of each debunked candidate go in `paper/debunk_notes.json`, keyed by tag (`plain`, `decided`).
+8. `paper/leads.json` is optional: it maps a ledger id to a plain-language rewording for the "Still standing, not promoted" table. That table lists every ledger row with status `survivor`; where `leads.json` has no entry (the file does not exist at present) the row's own statement is shown.
+9. Other prose is in `paper/frontmatter.html` (summary, method, closing sections, with `{{placeholders}}` filled by `paper/sections.py`) and `paper/text/*.html` (`findings_intro.html`, `short_version.html`, `verified.html`, `yield_comment.html`).
+
+## Independent implementations
+
+Each paper item is recomputed a second time in Go, sharing no code with the first. The rules are in `docs/INDEPENDENT_PROTOCOL.md`:
+
+- Go standard library only (`math/big` for large integers), exact arithmetic, no floating point.
+- Work only in `independent/claim_NN/`, with `go.mod` (module `claimNN`, no dependencies) and a `NOTES.md` saying what was computed, how, and how long it took.
+- `go run .` prints one JSON object and nothing else on stdout: `{"claim": N, "data": {...}}`, with the keys and shapes given in the brief and integers as decimal strings.
+- Source files must not mention the primary code; `validate` greps for `hunter`, `areas` and `verify/`.
+- The brief given to the implementer is in `independent/briefs/` (`common.txt` plus `c2.txt` .. `c7.txt`). The implementer is not shown the primary code, the debunk folders or the evidence.
+- If the two sets of numbers disagree, `verify/compare.py` reports it; nothing is adjusted to make them agree.
+
+`independent/graveyard/` does the same for the refuted guesses in `verify/graveyard.py`.
+
+## Rerunning everything
 
 ```bash
-.venv/bin/python -m hunter ledger
+./reproduce.sh
 ```
 
-```bash
-.venv/bin/python -m hunter yield
-```
-
-```bash
-.venv/bin/python -m hunter validate
-```
+runs the calibration tests, every `verify/claim_*.py` and `verify/graveyard.py`, every Go program under `independent/`, `verify/compare.py` (the two implementations agree on 8,013 values), rebuilds the paper, and ends with `.venv/bin/python -m hunter validate`. It needs no network access and takes about 80 seconds. Go must be installed.
 
 OEIS content is used under the OEIS End-User License; lookups are cached in `cache/` and spaced at least 4 seconds apart.

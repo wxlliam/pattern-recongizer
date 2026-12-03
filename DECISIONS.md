@@ -36,3 +36,21 @@ Reason: the brief asks to keep lemmas "labelled as such", and a curious reader g
 ## 21. Sub-agent reports are saved from their hand-back text
 
 The harness refuses sub-agent writes of files named REPORT.md. `tools_save_report.py` copies the report text out of the agent's transcript unchanged and adds one line saying the coordinator saved it.
+
+## 22. Wave-2 survivors were not sent to debunkers
+
+The three wave-2 hunters (S2, S3, S5) finished with survivors of their own. None was sent to a blind debunker. They are listed in the paper under "Still standing, not promoted", as leads, together with the wave-1 survivors that were never sent.
+
+Reason: twelve debunks had already shown that most hunter survivors are explained or found in print, and the paper says so. Presenting untested leads as findings would overclaim.
+
+## 23. The paper presents three findings, not five to ten
+
+The brief hoped for five to ten findings. The paper has three (S6-0016, S2-0004..7, S6-0030) and four proved lemmas shown separately.
+
+Reason: the brief allows fewer, with an explanation. Only three candidates survived a blind debunker without a proof of a page or less (DECISIONS 19), so adding more would have meant relabelling lemmas or untested leads as findings.
+
+## 24. Smaller models for sub-agents from the final stage on
+
+From the final stage on, sub-agents ran on smaller models at the user's request. The audit of the Delannoy proof, which had been interrupted, was restarted on one. Its result is in `debunk/delannoy/audit/verdict.json` once written.
+
+Reason: the user asked for it. No result in the paper depends on which model ran an audit, because each audit's checks are scripts in `debunk/<tag>/audit/` that can be rerun.
