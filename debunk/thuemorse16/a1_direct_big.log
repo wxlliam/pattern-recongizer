@@ -1,0 +1,2 @@
+full: all n <= 200000 checked from the definition: 200001 values, 0 violations of the mod-16 law
+recurrence vs direct mod 64 identical for all n<=200000

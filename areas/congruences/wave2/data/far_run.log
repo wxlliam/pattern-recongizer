@@ -1,3 +1,8 @@
 p=2 done
 p=3 done
 p=5 done
+p=7 done
+
+real	10m9.363s
+user	4m6.191s
+sys	0m0.457s

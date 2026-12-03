@@ -1,0 +1,927 @@
+{
+ "val2": {
+  "B[2,0,0,0,2;1]": {
+   "variant": "base",
+   "law": "e11(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[2,0,0,0,2;-3]": {
+   "variant": "base",
+   "law": "e11(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[1,0,0,0,2;-1]": {
+   "variant": "base",
+   "law": "e11(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[1,0,0,0,2;3]": {
+   "variant": "base",
+   "law": "e11(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[0,2,0,0,2;1]": {
+   "variant": "base",
+   "law": "e10(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 7
+  },
+  "B[0,2,0,0,2;-3]": {
+   "variant": "base",
+   "law": "e10(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 7
+  },
+  "B[0,0,0,0,2;1]": {
+   "variant": "base",
+   "law": "s2(n)-[n odd]",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[0,0,0,0,4;1]": {
+   "variant": "base",
+   "law": "s2(n)-[n odd]",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[0,0,0,0,4;-3]": {
+   "variant": "base",
+   "law": "s2(n)-[n odd]",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "B[2,0,0,0,0;-3]": {
+   "variant": "base",
+   "law": "s2(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "B[4,0,0,0,0;-3]": {
+   "variant": "base",
+   "law": "s2(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "B[1,0,0,1,2;1]": {
+   "variant": "base",
+   "law": "1+e01(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 7
+  },
+  "B[0,0,1,1,2;-1]": {
+   "variant": "base",
+   "law": "-1+2s2(n)-e01(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 27
+  },
+  "B[2,2,0,0,0;1]": {
+   "variant": "altpsum",
+   "law": "3 v2(n+1) - [n odd] (alternating partial sums)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 41
+  },
+  "B[1,1,0,0,0;1]": {
+   "variant": "altpsum",
+   "law": "v2(n+1) (alternating partial sums)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T1^2": {
+   "variant": "base",
+   "law": "s2(n-1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T1^4": {
+   "variant": "base",
+   "law": "s2(n-1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T1^6": {
+   "variant": "base",
+   "law": "s2(n-1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T1^8": {
+   "variant": "base",
+   "law": "s2(n-1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T7^2": {
+   "variant": "base",
+   "law": "s2(n+1)-1",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "T7^4": {
+   "variant": "base",
+   "law": "s2(n+1)-1",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "T7^6": {
+   "variant": "base",
+   "law": "s2(n+1)-1",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "T7^8": {
+   "variant": "base",
+   "law": "s2(n+1)-1",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 13
+  },
+  "T6^2": {
+   "variant": "base",
+   "law": "s2(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T6^4": {
+   "variant": "base",
+   "law": "s2(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T4^1": {
+   "variant": "base",
+   "law": "v2(n+1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T4^2": {
+   "variant": "base",
+   "law": "v2(n+1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T4^3": {
+   "variant": "base",
+   "law": "v2(n+1)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  },
+  "T0^6": {
+   "variant": "base",
+   "law": "s2(n)",
+   "tested_to": 20000,
+   "unknown": 0,
+   "failures": 0,
+   "first_bad": null,
+   "max_valuation": 14
+  }
+ },
+ "res2": {
+  "B[2,0,2,0,0;1]": {
+   "variant": "base",
+   "law": "a(n) == 1 + 4 s2(n) (mod 16)",
+   "tested_to": 20000,
+   "failures": 0,
+   "first_fail_mod32_of_5^s2": 2
+  },
+  "B[2,0,2,0,0;-3]": {
+   "variant": "base",
+   "law": "a(n) == 1 + 4 s2(n) (mod 16)",
+   "tested_to": 20000,
+   "failures": 0,
+   "first_fail_mod32_of_5^s2": 1
+  },
+  "B[0,0,1,2,1;-1]": {
+   "variant": "binom",
+   "law": "a(n) == 1 + 4 s2(n) (mod 16)",
+   "tested_to": 20000,
+   "failures": 0,
+   "first_fail_mod32_of_5^s2": 4
+  }
+ },
+ "digit": {
+  "3|B[2,1,0,0,0;1]/base": {
+   "digit_valuations": [
+    0,
+    1,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(n+k,k)^1"
+  },
+  "3|B[1,0,2,0,0;1]/binom": {
+   "digit_valuations": [
+    0,
+    1,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^1 C(2k,k)^2"
+  },
+  "3|B[3,0,1,0,0;1]/binom": {
+   "digit_valuations": [
+    0,
+    0,
+    1
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^3 C(2k,k)^1"
+  },
+  "3|zagierB/base": {
+   "digit_valuations": [
+    0,
+    1,
+    2
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "Zagier B, A006077-type: sum_k (-1)^k 3^(n-3k) C(n,3k) (3k)!/k!^3"
+  },
+  "3|T0^6/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_k T(n,k)^6, T = binomial C(n,k)"
+  },
+  "5|B[3,0,0,0,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^3"
+  },
+  "5|B[3,0,0,0,0;1]/binom": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^3"
+  },
+  "5|B[2,0,1,0,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2k,k)^1"
+  },
+  "5|B[2,0,1,0,0;1]/invbinom": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2k,k)^1"
+  },
+  "5|B[2,0,0,1,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2n-2k,n-k)^1"
+  },
+  "5|B[2,0,0,1,0;1]/invbinom": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2n-2k,n-k)^1"
+  },
+  "5|B[1,0,1,1,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^1 C(2k,k)^1 C(2n-2k,n-k)^1"
+  },
+  "5|B[0,0,1,1,1;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(2k,k)^1 C(2n-2k,n-k)^1 C(n,2k)^1"
+  },
+  "5|B[0,0,1,1,1;1]/binom": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(2k,k)^1 C(2n-2k,n-k)^1 C(n,2k)^1"
+  },
+  "5|B[1,0,2,0,1;-1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 30,
+   "first_bad": 2341,
+   "first_bad_digits": "33331",
+   "v_at_bad": 6,
+   "pred_at_bad": 4,
+   "all_bad": [
+    2341,
+    2342,
+    2344,
+    5466,
+    5467,
+    5469,
+    8591,
+    8592,
+    8594,
+    11705,
+    11706,
+    11707
+   ],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (-1)^k C(n,k)^1 C(2k,k)^2 C(n,2k)^1"
+  },
+  "5|CLF/base": {
+   "digit_valuations": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "Catalan-Larcombe-French A053175: sum_k C(n,2k) C(2k,k)^2 4^(n-2k)"
+  },
+  "7|B[3,0,0,0,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^3"
+  },
+  "7|B[2,1,0,0,0;-1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (-1)^k C(n,k)^2 C(n+k,k)^1"
+  },
+  "7|B[2,0,1,0,0;1]/invbinom": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2k,k)^1"
+  },
+  "7|B[2,0,0,1,0;1]/invbinom": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^2 C(2n-2k,n-k)^1"
+  },
+  "7|B[1,2,0,0,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^1 C(n+k,k)^2"
+  },
+  "7|B[1,1,0,0,1;-1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (-1)^k C(n,k)^1 C(n+k,k)^1 C(n,2k)^1"
+  },
+  "7|B[1,0,1,1,0;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(n,k)^1 C(2k,k)^1 C(2n-2k,n-k)^1"
+  },
+  "7|B[0,0,2,0,1;-3]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (-3)^k C(2k,k)^2 C(n,2k)^1"
+  },
+  "7|B[0,0,1,1,1;1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (1)^k C(2k,k)^1 C(2n-2k,n-k)^1 C(n,2k)^1"
+  },
+  "7|B[1,1,1,0,1;-1]/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 8,
+   "first_bad": 1600,
+   "first_bad_digits": "4444",
+   "v_at_bad": 5,
+   "pred_at_bad": 4,
+   "all_bad": [
+    1600,
+    11200,
+    11201,
+    11202,
+    11203,
+    11205,
+    11206,
+    18407
+   ],
+   "unknown": 0,
+   "desc": "sum_{k=0}^n (-1)^k C(n,k)^1 C(n+k,k)^1 C(2k,k)^1 C(n,2k)^1"
+  },
+  "7|zagierB/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "Zagier B, A006077-type: sum_k (-1)^k 3^(n-3k) C(n,3k) (3k)!/k!^3"
+  },
+  "7|CLF/base": {
+   "digit_valuations": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "tested_to": 20000,
+   "failures": 0,
+   "first_bad": null,
+   "first_bad_digits": null,
+   "v_at_bad": null,
+   "pred_at_bad": null,
+   "all_bad": [],
+   "unknown": 0,
+   "desc": "Catalan-Larcombe-French A053175: sum_k C(n,2k) C(2k,k)^2 4^(n-2k)"
+  }
+ },
+ "points": {
+  "3|B[2,1,0,0,0;1]/base": {
+   "n_tested": 46,
+   "max_n": 976562,
+   "failures": []
+  },
+  "3|zagierB/base": {
+   "n_tested": 50,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[3,0,0,0,0;1]/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[2,0,1,0,0;1]/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[2,0,0,1,0;1]/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[1,0,1,1,0;1]/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[0,0,1,1,1;1]/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "5|B[1,0,2,0,1;-1]/base": {
+   "n_tested": 31,
+   "max_n": 823542,
+   "failures": []
+  },
+  "5|CLF/base": {
+   "n_tested": 36,
+   "max_n": 976562,
+   "failures": []
+  },
+  "7|B[3,0,0,0,0;1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[2,1,0,0,0;-1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[1,2,0,0,0;1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[1,1,0,0,1;-1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[1,0,1,1,0;1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[0,0,2,0,1;-3]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[0,0,1,1,1;1]/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|B[1,1,1,0,1;-1]/base": {
+   "n_tested": 23,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|zagierB/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  },
+  "7|CLF/base": {
+   "n_tested": 17,
+   "max_n": 797161,
+   "failures": []
+  }
+ }
+}
