@@ -1,0 +1,26 @@
+## all:"flat partitions" b130cbf6e1d8 None
+    2212.11840v2 2022 Local minimizers of the interface length functional based on a concept of local paired calibrations | Julian Fischer, Sebastian Hensel, Tim Laux
+    2609.34369v1 2026 The Shape of Speed: Impacts of Partition Geometry and Rank Density in Distributed Quantum Circuit Simulations | Yikai Mao, Yuan He, Shaowen Li
+    2002.00300v2 2020 Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect cr | Isaac Konan
+    2603.19139v3 2026 Hierarchical Latent Structure Learning through Online Inference | Ines Aitsahalia, Kiyohito Iigaya
+    2504.11185v1 2025 Standard bubbles (and other Möbius-flat partitions) on model spaces are stable | Emanuel Milman, Botong Xu
+    2502.00380v3 2025 CoHiRF: Hierarchical Consensus for Interpretable Clustering Beyond Scalability Limits | Katia Meziani, Bruno Belucci, Karim Lounici
+    1902.00790v1 2019 A variant of ${\texttt{IdentityFinder}}$ and some new identities of Rogers-Ramanujan-MacMahon type | Shashank Kanade, Debajyoti Nandi, Matthew C. Russell
+    1904.09716v1 2019 Moments of $k$-hop counts in the random-connection model | Nicolas Privault
+## all:"Stockhofe-Keith" 0ccfe91d3743 None
+    2610.03437v1 2026 $k$-Pairing: A Generalization of the Partition Pairing Theorems | Xiaorui Niu, Diane Y. H. Shi
+## all:"Xiong" AND all:"Keith" AND all:"MacMahon" 8ca456dec670 None
+    2307.16753v1 2023 A refinement of and a companion to MacMahon's partition identity | Matthew C. Russell
+## all:"MacMahon" AND all:"Russell" AND all:partition AND all:"modulo 6" 8fc730749d64 None
+    2602.15232v1 2026 A Weighted Words Study of MacMahon's and Russell's Modulo 6 Identities | Ali K. Uncu
+## all:"partitions with modular multiplicities" eeb06567aea3 None
+## all:"length type" AND all:"alternating sum type" ee657f8ecaef None
+## all:"m-regular partitions" AND all:"m-flat partitions" d31d245e5677 None
+## all:partitions AND all:"gap conditions" AND all:"residue classes" AND all:"infinite product" 384dcad1b54a None
+## all:"Glaisher" AND all:"weighted words" d1bc17a32d4a None
+    2001.10927v2 2020 Weighted words at degree two, I: Bressoud's algorithm as an energy transfer | Isaac Konan
+    2207.12366v1 2022 The arithmetical combinatorics of $k,l$-regular partitions | Isaac Konan
+    2002.00300v2 2020 Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect cr | Isaac Konan
+## all:"Rogers-Ramanujan-MacMahon type" 15010a41e83b None
+    1902.00790v1 2019 A variant of ${\texttt{IdentityFinder}}$ and some new identities of Rogers-Ramanujan-MacMahon type | Shashank Kanade, Debajyoti Nandi, Matthew C. Russell
+['b130cbf6e1d8', '0ccfe91d3743', '8ca456dec670', '8fc730749d64', 'eeb06567aea3', 'ee657f8ecaef', 'd31d245e5677', '384dcad1b54a', 'd1bc17a32d4a', '15010a41e83b']

@@ -1,0 +1,9 @@
+1038 base sequences, 5190 with variants
+p=2 done
+p=3 done
+p=5 done
+p=7 done
+
+real	3m6.649s
+user	2m4.932s
+sys	0m0.470s

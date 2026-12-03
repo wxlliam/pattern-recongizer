@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9gMg4M7U8y0tXUnExQ0PHcPyo8w</id>
+  <title>arXiv Query: search_query=all:"flat partitions"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:21:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22flat+partitions%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>11</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2212.11840v2</id>
+    <title>Local minimizers of the interface length functional based on a concept of local paired calibrations</title>
+    <updated>2023-02-21T10:29:04Z</updated>
+    <link href="https://arxiv.org/abs/2212.11840v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.11840v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish that regular flat partitions are locally minimizing for the interface energy with respect to $L^1$ perturbations of the phases. Regular flat partitions are partitions of open sets in $\mathbb{R}^2$ whose network of interfaces consists of finitely many straight segments with a singular set made up of finitely many triple junctions at which the Herring angle condition is satisfied. This result not only holds for the case of the perimeter functional but for a general class of surface tension matrices. Our proof relies on a localized version of the paired calibration method which was introduced by Lawlor and Morgan (Pac. J. Appl. Math., 166(1), 1994) in conjunction with a relative energy functional that precisely captures the suboptimality of classical calibration estimates. Vice versa, we show that any stationary point of the length functional (in a sense of metric spaces) has to be a regular flat partition.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-22T16:19:57Z</published>
+    <arxiv:comment>36 pages, 9 figures. We added a number of references</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Julian Fischer</name>
+    </author>
+    <author>
+      <name>Sebastian Hensel</name>
+    </author>
+    <author>
+      <name>Tim Laux</name>
+    </author>
+    <author>
+      <name>Theresa M. Simon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.34369v1</id>
+    <title>The Shape of Speed: Impacts of Partition Geometry and Rank Density in Distributed Quantum Circuit Simulations</title>
+    <updated>2026-09-28T05:44:55Z</updated>
+    <link href="https://arxiv.org/abs/2609.34369v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.34369v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In distributed quantum circuit simulation, a poorly shaped partition can halve performance before computation begins. Evaluation on Fugaku across 764 validated configurations (twelve algorithms, thirteen torus partition geometries, and six rank densities for 39-qubit simulations on 1,024 nodes) shows that partition geometry dominates runtime. All twelve algorithms run 1.73-2.31x slower on flat partitions than on near-cubic ones despite identical data transfer, proving the slowdown stems from network delivery rather than communication volume. This penalty scales with the 3D torus partition aspect ratio (runtime $\propto a^{0.39}$, $r = 0.72$). Rank density is secondary, cutting runtime by 11% at 16 ranks per node only on compact geometries. Ultimately, requesting a near-cubic partition with 16 ranks per node roughly halves time-to-solution relative to flat partitions, which also consume 1.82x more energy. A simulator-free all-to-all microbenchmark confirms a similar geometry penalty for collective-dominated workloads.</summary>
+    <category term="cs.ET" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-28T05:44:55Z</published>
+    <arxiv:comment>Accepted to be published in: SC26 Workshops, November 15-20, 2026, Chicago, Illinois, US. Final version pending</arxiv:comment>
+    <arxiv:primary_category term="cs.ET"/>
+    <arxiv:journal_ref>SC26 Workshops, November 15-20, 2026, Chicago, Illinois, US</arxiv:journal_ref>
+    <author>
+      <name>Yikai Mao</name>
+    </author>
+    <author>
+      <name>Yuan He</name>
+    </author>
+    <author>
+      <name>Shaowen Li</name>
+    </author>
+    <author>
+      <name>Masaaki Kondo</name>
+    </author>
+    <arxiv:doi>10.1109/SCW72768.2026.00217</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SCW72768.2026.00217" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.00300v2</id>
+    <title>Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect crystals</title>
+    <updated>2021-05-20T07:45:26Z</updated>
+    <link href="https://arxiv.org/abs/2002.00300v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.00300v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent work, Keith and Xiong gave a refinement of Glaisher's theorem by using a Sylvester-style bijection. In this paper, we introduce two families of colored partitions, flat and regular partitions, and generalize the bijection of Keith and Xiong to these partitions. We then state two results, the first at degree one, where partitions have parts with primary colors, and the second result at degree two for secondary-colored partitions, using the result of the first paper of this series. These results allow us to easily retrieve the Frenkel-Kac character formulas of level one standard modules for the type $A_{2n}^{(2)}, D_{n+1}^{(2)}$ and $B_n^{(1)}$, and also to make the connection between the result stated in paper one and the representation theory.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-02T01:42:11Z</published>
+    <arxiv:comment>27 pages, 4 figures, the first paper of the series on arXiv:2001.10927</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.19139v3</id>
+    <title>Hierarchical Latent Structure Learning through Online Inference</title>
+    <updated>2026-11-18T22:34:42Z</updated>
+    <link href="https://arxiv.org/abs/2603.19139v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.19139v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Learning systems must balance generalization across experiences with discrimination of task-relevant details. Effective learning therefore requires representations that support both. Online latent-cause models support incremental inference but assume flat partitions, whereas hierarchical Bayesian models capture multilevel structure but typically require offline inference. We introduce the \textbf{Hierarchical Online Learning of Multiscale Experience Structure (HOLMES) model}, a computational framework for hierarchical latent structure learning through online inference. HOLMES combines a variation on the nested Chinese Restaurant Process prior with sequential Monte Carlo inference to perform tractable trial-by-trial inference over hierarchical latent representations without explicit supervision over the latent structure. In simulations, HOLMES matched the predictive performance of flat models while learning more compact representations that supported one-shot backward transfer to higher-level latent categories. In a forward transfer task, HOLMES additionally achieved above-chance outcome prediction for stimuli with never-before-seen feature combinations, by exploiting abstract shape-level representations learned across diverse training instances. These results provide a tractable computational framework for discovering hierarchical structure in sequential data.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-19T16:57:36Z</published>
+    <arxiv:comment>4 figures, 6 supplementary figures under review Neural Computation</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Ines Aitsahalia</name>
+    </author>
+    <author>
+      <name>Kiyohito Iigaya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.11185v1</id>
+    <title>Standard bubbles (and other Möbius-flat partitions) on model spaces are stable</title>
+    <updated>2025-04-15T13:41:57Z</updated>
+    <link href="https://arxiv.org/abs/2504.11185v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.11185v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We verify that for all $n \geq 3$ and $2 \leq k \leq n+1$, the standard $k$-bubble clusters, conjectured to be minimizing total perimeter in $\mathbb{R}^n$, $\mathbb{S}^n$ and $\mathbb{H}^n$, are stable -- an infinitesimal regular perturbation preserving volume to first order yields a non-negative second variation of area modulo the volume constraint. In fact, stability holds for all standard $\textit{partitions}$, in which several cells are allowed to have infinite volume. In the Gaussian setting, any partition in $\mathbb{G}^n$ ($n\geq 2$) obeying Plateau's laws and whose interfaces are all $\textit{flat}$, is stable. Our results apply to non-standard partitions as well - starting with any (regular) flat Voronoi partition in $\mathbb{S}^n$ and applying Möbius transformations and stereographic projections, the resulting partitions in $\mathbb{R}^n$, $\mathbb{S}^n$ and $\mathbb{H}^n$ are stable. Our proof relies on a new conjugated Brascamp-Lieb inequality on partitions with conformally flat umbilical boundary, and the construction of a good conformally flattening boundary potential.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-15T13:41:57Z</published>
+    <arxiv:comment>52 pages, 9 figures. Comments welcome!</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Emanuel Milman</name>
+    </author>
+    <author>
+      <name>Botong Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.00380v3</id>
+    <title>CoHiRF: Hierarchical Consensus for Interpretable Clustering Beyond Scalability Limits</title>
+    <updated>2026-02-06T23:49:15Z</updated>
+    <link href="https://arxiv.org/abs/2502.00380v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.00380v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce CoHiRF (Consensus Hierarchical Random Features), a hierarchical consensus framework that enables existing clustering methods to operate beyond their usual computational and memory limits. CoHiRF is a meta-algorithm that operates exclusively on the label assignments produced by a base clustering method, without modifying its objective function, optimization procedure, or geometric assumptions. It repeatedly applies the base method to multiple low-dimensional feature views or stochastic realizations, enforces agreement through consensus, and progressively reduces the problem size via representative-based contraction. Across a diverse set of synthetic and real-world experiments involving centroid-based, kernel-based, density-based, and graph-based methods, we show that CoHiRF can improve robustness to high-dimensional noise, enhance stability under stochastic variability, and enable scalability to regimes where the base method alone is infeasible. We also provide an empirical characterization of when hierarchical consensus is beneficial, highlighting the role of reproducible label relations and their compatibility with representative-based contraction. Beyond flat partitions, CoHiRF produces an explicit Cluster Fusion Hierarchy, offering a multi-resolution and interpretable view of the clustering structure. Together, these results position hierarchical consensus as a practical and flexible tool for large-scale clustering, extending the applicability of existing methods without altering their underlying behavior.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-01T09:38:44Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Katia Meziani</name>
+    </author>
+    <author>
+      <name>Bruno Belucci</name>
+    </author>
+    <author>
+      <name>Karim Lounici</name>
+    </author>
+    <author>
+      <name>Vladimir R. Kostic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.00790v1</id>
+    <title>A variant of ${\texttt{IdentityFinder}}$ and some new identities of Rogers-Ramanujan-MacMahon type</title>
+    <updated>2019-02-02T20:55:14Z</updated>
+    <link href="https://arxiv.org/abs/1902.00790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.00790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We report on findings of a variant of ${\texttt{IdentityFinder}}$ - a Maple program that was used by two of the authors to conjecture several new identities of Rogers-Ramanujan kind. In the present search, we modify the parametrization of the search space by taking into consideration several aspects of Lepowsky and Wilson's $Z$-algebraic mechanism and its variant by Meurman and Primc. We search for identities based on forbidding the appearance of "flat" partitions as sub-partitions. Several new identities of Rogers-Ramanujan-MacMahon type are found and proved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-02T20:55:14Z</published>
+    <arxiv:comment>subsumes arXiv:1703.04715</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shashank Kanade</name>
+    </author>
+    <author>
+      <name>Debajyoti Nandi</name>
+    </author>
+    <author>
+      <name>Matthew C. Russell</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.09716v1</id>
+    <title>Moments of $k$-hop counts in the random-connection model</title>
+    <updated>2019-04-22T04:21:52Z</updated>
+    <link href="https://arxiv.org/abs/1904.09716v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.09716v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive moment identities for the stochastic integrals of multiparameter processes in a random-connection model based on a point process admitting a Papangelou intensity. Those identities are written using sums over partitions, and they reduce to sums over non-flat partition diagrams in case the multiparameter processes vanish on diagonals. As an application, we obtain general identities for the moments of $k$-hop counts in the random-connection model, which simplify the derivations available in the literature.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-22T04:21:52Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Nicolas Privault</name>
+    </author>
+  </entry>
+</feed>

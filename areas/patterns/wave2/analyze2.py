@@ -11,16 +11,37 @@ for name, s in seqs.items():
 # dedupe classes that are literally the same set written with redundant patterns: identical on every statistic
 sig = {}
 for p in sorted(cls, key=lambda p: (len(p), p)):
-    k = tuple(tuple(cls[p][f]) for f in STATS)
+    k = tuple(tuple(cls[p][f]) for f in STATS if f != "totexc")
     sig.setdefault(k, []).append(p)
 alias = {v[0]: v[1:] for v in sig.values()}
+# are the members of a signature group the same set up to inverse / reverse-complement?  (checked on S_7)
+def classset(p, n=7): return frozenset(brute_class(n, p.split(",")))
+def orbit_key(S):
+    n = len(next(iter(S)))
+    def inv_(w):
+        o = [0] * n
+        for i, x in enumerate(w): o[x] = i
+        return tuple(o)
+    def rc_(w): return tuple(n - 1 - x for x in reversed(w))
+    ims = [S, frozenset(map(inv_, S)), frozenset(map(rc_, S)), frozenset(inv_(rc_(w)) for w in S)]
+    return min(tuple(sorted(I)) for I in ims)
+unexplained = []
+import os
+if os.environ.get("W2_SETS", "1") == "1":
+    for k, v in sig.items():
+        if len(v) > 1 and len(set(cls[v[0]]["all"][3:9])) >= 5:
+            orb = defaultdict(list)
+            for p in v: orb[orbit_key(classset(p))].append(p)
+            if len(orb) > 1: unexplained.append([o for o in orb.values()])
+json.dump(unexplained, open(HERE / "data" / "samesig_unexplained.json", "w"), indent=0)
+print("signature groups with >1 set-orbit (same 19 statistics, sets not related by inverse/rc):", len(unexplained))
+for u in unexplained: print("   ", u, cls[u[0][0]]["all"][-2:])
 json.dump(alias, open(HERE / "data" / "aliases.json", "w"), indent=0)
 print("classes before dedupe", len(cls), "after", len(alias))
 cls = {p: cls[p] for p in alias}
 for p, d in cls.items():
     d["imb"] = [abs(2 * e - a) for e, a in zip(d["even"], d["all"])]     # |even - odd|
-    d["notinv"] = None
-    del d["notinv"]
+    d["totaexc"] = [n * a - fx - e for n, (a, fx, e) in enumerate(zip(d["all"], d["totfix"], d["totexc"]), 1)]
 def nontriv(w): return len(set(w)) >= 5 and max(w) > 40
 LO, HI = 4, 9
 keys = defaultdict(list)
@@ -32,8 +53,8 @@ for p, d in cls.items():
             if len(s) < HI + j: continue
             w = tuple(s[LO + j - 1:HI + j])
             if nontriv(w): keys[w].append((p, f, j))
-raw = 0; clusters = []
-for w, mem in keys.items():
+raw = 0; clusters = []; seenrel = set()
+for w, mem in sorted(keys.items(), key=lambda kv: min(x[2] for x in kv[1])):
     # dedupe 'all' members by full symmetry class
     seen, m2 = set(), []
     for p, f, j in mem:
@@ -49,6 +70,10 @@ for w, mem in keys.items():
     groups = defaultdict(list)
     L = min(len(tail(*m)) for m in m2)
     for m in m2: groups[tuple(tail(*m)[:L])].append(m)
+    rel = frozenset((p, f) for p, f, j in m2)
+    relk = (rel, tuple(sorted((p, f, j - min(x[2] for x in m2)) for p, f, j in m2)))
+    if min(x[2] for x in m2) > 0 and relk in seenrel: raw -= len(m2) - 1; continue
+    seenrel.add(relk)
     clusters.append({"window": list(w), "L": L, "groups": [[list(k), v] for k, v in groups.items()]})
 json.dump(clusters, open(HERE / "data" / "clusters2.json", "w"))
 print("classes", len(cls), "sequences", sum(len(d) for d in cls.values()), "discovery collisions (raw hyps)", raw, "clusters", len(clusters))

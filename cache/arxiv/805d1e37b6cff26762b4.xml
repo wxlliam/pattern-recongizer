@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jLl1eF7+eTTnrCV+OZrVsecnI1w</id>
+  <title>arXiv Query: search_query=all:"consecutive pattern" AND all:"classical pattern" AND all:"Dyck paths" AND all:"permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:23:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22consecutive+pattern%22+AND+(all:%22classical+pattern%22+AND+(all:%22Dyck+paths%22+AND+all:%22permutations%22))&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0904.0079v1</id>
+    <title>The distribution of consecutive patterns of length 3 in $3\textrm{-}1\textrm{-}2$-avoiding permutations</title>
+    <updated>2009-04-01T07:25:05Z</updated>
+    <link href="https://arxiv.org/abs/0904.0079v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0904.0079v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We exploit Krattenthaler's bijection between the set $S_n(3\textrm{-}1\textrm{-}2)$ of permutations in $S_n$ avoiding the classical pattern $3\textrm{-}1\textrm{-}2$ and Dyck $n$-paths to study the distribution of every consecutive pattern of length 3 on the set $S_n(3\textrm{-}1\textrm{-}2)$. We show that these consecutive patterns split into 3 equidistribution classes, by means of an involution on Dyck paths due to E.Deutsch. In addition, we state equidistribution theorems concerning triplets of statistics relative to the occurrences of the consecutive patterns of length 3 in a permutation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-04-01T07:25:05Z</published>
+    <arxiv:comment>18 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>M. Barnabei</name>
+    </author>
+    <author>
+      <name>F. Bonetti</name>
+    </author>
+    <author>
+      <name>M. Silimbani</name>
+    </author>
+  </entry>
+</feed>

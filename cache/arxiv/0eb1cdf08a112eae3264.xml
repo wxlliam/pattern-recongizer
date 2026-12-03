@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ooxezsJ5ASEIiieoa2keWEOVVnA</id>
+  <title>arXiv Query: search_query=all:"fixed points and excedances" AND all:"restricted permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:23:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22fixed+points+and+excedances%22+AND+all:%22restricted+permutations%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0212221v1</id>
+    <title>Fixed points and excedances in restricted permutations</title>
+    <updated>2002-12-16T23:39:44Z</updated>
+    <link href="https://arxiv.org/abs/math/0212221v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0212221v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we prove that among the permutations of length n with i fixed points and j excedances, the number of 321-avoiding ones equals the number of 132-avoiding ones, for all given i,j&lt;=n. We use a new technique involving diagonals of non-rational generating functions. This theorem generalizes a recent result of Robertson, Saracino and Zeilberger, for which we also give another, more direct proof.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2002-12-16T23:39:44Z</published>
+    <arxiv:comment>12 pages, 10 figures, submitted to FPSAC'03</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.03764v4</id>
+    <title>Restricted permutations refined by number of crossings and nestings</title>
+    <updated>2020-02-03T12:59:31Z</updated>
+    <link href="https://arxiv.org/abs/1808.03764v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.03764v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $st=\{st_1,\ldots,st_k\}$ be a set of $k$ statistics on permutations with $k\geq 1$. We say that two given subset of permutations $T$ and $T'$ are $st$-Wilf-equivalent if the joint distributions of all statistics in $st$ over the sets of $T$-avoiding permutations $S_n(T)$ and $T'$-avoiding permutations $S_n(T')$ are the same. The main purpose of this paper is the (cr,nes)-Wilf-equivalence classes for all single patterns in $S_3$, where cr and nes denote respectively the statistics number of crossings and nestings. One of the main tools that we use is the bijection $Θ:S_n(321)\rightarrow S_n(132)$ which was originally exhibited by Elizalde and Pak in \cite{ElizP}. They proved that the bijection $Θ$ preserves the number of fixed points and excedances. Since the given formulation of $Θ$ is not direct, we show that it can be defined directly by a recursive formula. Then, we prove that it also preserves the number of crossings. Due to the fact that the sets of non-nesting permutations and 321-avoiding permutations are the same, these properties of the bijection $Θ$ leads to an unexpected result related to the q,p-Catalan numbers of Randrianarivony defined in \cite{ARandr}.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-11T07:31:52Z</published>
+    <arxiv:comment>22 pages, 8 tables and 8 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics, Vol. 343 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Paul M. Rakotomamonjy</name>
+    </author>
+  </entry>
+</feed>

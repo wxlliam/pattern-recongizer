@@ -1,0 +1,108 @@
+n=3 total=4
+ class   #cycles: 1 2 1
+ class   len(cycle of 1): 2 1 1
+ class   #fixed: 1 2 0 1
+ class   involutions: 3
+ reverse #cycles: 2 2 0
+ reverse len(cycle of 1): 0 2 2
+ reverse #fixed: 2 2 0 0
+ reverse involutions: 2
+n=4 total=10
+ class   #cycles: 2 4 3 1
+ class   len(cycle of 1): 4 2 2 2
+ class   #fixed: 3 3 3 0 1
+ class   involutions: 5
+ reverse #cycles: 3 5 2 0
+ reverse len(cycle of 1): 0 4 3 3
+ reverse #fixed: 5 3 2 0 0
+ reverse involutions: 4
+n=5 total=26
+ class   #cycles: 4 9 8 4 1
+ class   len(cycle of 1): 10 4 4 4 4
+ class   #fixed: 7 9 5 4 0 1
+ class   involutions: 8
+ reverse #cycles: 6 12 7 1 0
+ reverse len(cycle of 1): 0 10 4 6 6
+ reverse #fixed: 12 11 2 1 0 0
+ reverse involutions: 6
+n=6 total=76
+ class   #cycles: 10 24 23 13 5 1
+ class   len(cycle of 1): 26 10 10 10 10 10
+ class   #fixed: 21 25 17 7 5 0 1
+ class   involutions: 13
+ reverse #cycles: 14 33 24 5 0 0
+ reverse len(cycle of 1): 0 26 10 12 14 14
+ reverse #fixed: 38 28 10 0 0 0 0
+ reverse involutions: 10
+n=7 total=232
+ class   #cycles: 26 67 70 43 19 6 1
+ class   len(cycle of 1): 76 26 26 26 26 26 26
+ class   #fixed: 63 77 50 26 9 6 0 1
+ class   involutions: 21
+ reverse #cycles: 32 87 81 29 3 0 0
+ reverse len(cycle of 1): 0 76 28 31 33 32 32
+ reverse #fixed: 110 90 26 6 0 0 0 0
+ reverse involutions: 16
+n=8 total=764
+ class   #cycles: 76 206 229 149 70 26 7 1
+ class   len(cycle of 1): 232 76 76 76 76 76 76 76
+ class   #fixed: 211 253 165 80 36 11 7 0 1
+ class   involutions: 34
+ reverse #cycles: 92 259 267 122 23 1 0 0
+ reverse len(cycle of 1): 0 232 74 94 91 93 88 92
+ reverse #fixed: 364 292 94 12 2 0 0 0 0
+ reverse involutions: 28
+n=9 total=2620
+ class   #cycles: 232 660 779 537 264 105 34 8 1
+ class   len(cycle of 1): 764 232 232 232 232 232 232 232 232
+ class   #fixed: 725 873 564 275 114 47 13 8 0 1
+ class   involutions: 55
+ reverse #cycles: 282 825 912 475 116 10 0 0 0
+ reverse len(cycle of 1): 0 764 216 284 274 266 288 246 282
+ reverse #fixed: 1318 992 270 40 0 0 0 0 0 0
+ reverse involutions: 46
+n=10 total=9496
+ class   #cycles: 764 2258 2796 2022 1030 424 149 43 9 1
+ class   len(cycle of 1): 2620 764 764 764 764 764 764 764 764 764
+ class   #fixed: 2665 3179 2037 974 405 152 59 15 9 0 1
+ class   involutions: 89
+ reverse #cycles: 872 2699 3261 1959 611 90 4 0 0 0
+ reverse len(cycle of 1): 0 2620 700 952 862 890 881 931 788 872
+ reverse #fixed: 4646 3626 1058 150 16 0 0 0 0 0 0
+ reverse involutions: 82
+n=11 total=35696
+ class   #cycles: 2620 8022 10384 7863 4151 1750 639 203 53 10 1
+ class   len(cycle of 1): 9496 2620 2620 2620 2620 2620 2620 2620 2620 2620 2620
+ class   #fixed: 10089 12029 7648 3613 1468 555 194 72 17 10 0 1
+ class   involutions: 144
+ reverse #cycles: 2832 9244 12019 8025 2946 578 51 1 0 0 0
+ reverse len(cycle of 1): 0 9496 2348 3352 2872 2986 3041 2963 3170 2636 2832
+ reverse #fixed: 17192 13772 4048 632 48 4 0 0 0 0 0 0
+ reverse involutions: 142
+n=12 total=140152
+ class   #cycles: 9496 29948 40242 31712 17295 7431 2764 920 268 64 11 1
+ class   len(cycle of 1): 35696 9496 9496 9496 9496 9496 9496 9496 9496 9496 9496 9496
+ class   #fixed: 40079 47503 29951 13930 5558 2048 726 240 86 19 11 0 1
+ class   involutions: 233
+ reverse #cycles: 10090 33917 46114 32987 13490 3155 382 17 0 0 0 0
+ reverse len(cycle of 1): 0 35696 8280 12380 10274 10726 10725 10907 10566 11478 9030 10090
+ reverse #fixed: 69102 53612 15124 2144 170 0 0 0 0 0 0 0 0
+ reverse involutions: 256
+n=13 total=568504
+ class   #cycles: 35696 115684 160866 131586 74127 32474 12207 4151 1279 345 76 12 1
+ class   len(cycle of 1): 140152 35696 35696 35696 35696 35696 35696 35696 35696 35696 35696 35696 35696
+ class   #fixed: 163859 193849 121364 55711 21787 7871 2719 919 290 101 21 12 0 1
+ class   involutions: 377
+ reverse #cycles: 36692 127306 181517 139356 63279 17374 2759 216 5 0 0 0 0
+ reverse len(cycle of 1): 0 140152 30592 47188 38076 40356 39802 40011 40811 39108 42946 32770 36692
+ reverse #fixed: 279048 217158 62016 9416 816 50 0 0 0 0 0 0 0 0
+ reverse involutions: 452
+n=14 total=2390480
+ class   #cycles: 140152 465084 666304 563334 327030 146044 55303 18959 6003 1729 435 89 13 1
+ class   len(cycle of 1): 568504 140152 140152 140152 140152 140152 140152 140152 140152 140152 140152 140152 140152 140152
+ class   #fixed: 695677 819457 509309 230638 88471 31227 10581 3487 1135 344 117 23 13 0 1
+ class   involutions: 610
+ reverse #cycles: 139368 497886 740130 602957 297905 92463 17742 1933 95 1 0 0 0 0
+ reverse len(cycle of 1): 0 568504 117992 188128 147748 157864 155130 156247 156352 158841 151948 166990 125368 139368
+ reverse #fixed: 1165210 917528 263342 40400 3790 200 10 0 0 0 0 0 0 0 0
+ reverse involutions: 836

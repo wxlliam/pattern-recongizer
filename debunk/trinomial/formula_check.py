@@ -18,17 +18,18 @@ def rhs(b,c,p):
     for n in range(2,p+1): V.append((b*V[-1]-c*V[-2])%M)
     corr=sum(U[n]*V[p-n]*pow(n,-1,p) for n in range(1,p))%p
     return (U[p]+p*corr)%M
-bad=0;tot=0
-for p in (3,5,7,11,13):
-    M=p*p
-    for b in range(M):
-        for c in range(M):
-            tot+=1
+if __name__=="__main__":
+    bad=0;tot=0
+    for p in (3,5,7,11,13):
+        M=p*p
+        for b in range(M):
+            for c in range(M):
+                tot+=1
+                if S_rec(b,c,p)!=rhs(b,c,p): bad+=1
+    print("exhaustive p in 3..13: pairs",tot,"mismatches",bad)
+    random.seed(1); bad=0;tot=0
+    for p in primerange(17,700):
+        for _ in range(6):
+            b=random.randrange(p*p); c=random.randrange(p*p); tot+=1
             if S_rec(b,c,p)!=rhs(b,c,p): bad+=1
-print("exhaustive p in 3..13: pairs",tot,"mismatches",bad)
-random.seed(1); bad=0;tot=0
-for p in primerange(17,700):
-    for _ in range(6):
-        b=random.randrange(p*p); c=random.randrange(p*p); tot+=1
-        if S_rec(b,c,p)!=rhs(b,c,p): bad+=1
-print("random, 17<=p<700: pairs",tot,"mismatches",bad)
+    print("random, 17<=p<700: pairs",tot,"mismatches",bad)

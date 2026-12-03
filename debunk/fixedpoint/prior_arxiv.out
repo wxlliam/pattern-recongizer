@@ -1,0 +1,30 @@
+## all:"321-avoiding" AND all:"consecutive pattern" qid ee47c7edda0a err None
+    2609.33137v1 2026 Maximal Lehmer Codes for Permutations with Classical and Consecutive 321-Avoidance | Andrew Beveridge, Yufan Hu, Yucheng Liu
+## all:"321-avoiding" AND all:"fixed points" AND all:"consecutive" qid 3d641c847ef3 err None
+## all:"consecutive patterns" AND all:"restricted permutations" qid c5feb8ad8555 err None
+    1902.02213v3 2019 Consecutive patterns in restricted permutations and involutions | M. Barnabei, F. Bonetti, N. Castronuovo
+    1912.03674v3 2019 Inversion sequences avoiding pairs of patterns | Chunyan Yan, Zhicong Lin
+    1401.0337v1 2014 Refining enumeration schemes to count according to permutation statistics | Andrew M. Baxter
+## all:"fixed points" AND all:"pattern-avoiding permutations" AND all:"Dyck paths" AND all:"hills" qid 7742a819269a err None
+## all:"321-avoiding permutations" AND all:"fixed points" qid 0406611d9d67 err None
+    2212.11347v1 2022 Rowmotion on 321-avoiding permutations | Ben Adenbaum, Sergi Elizalde
+    2204.13764v3 2022 Homological algebra of Nakayama algebras and 321-avoiding permutations | Eirini Chavli, Rene Marczinzik
+    2609.27096v2 2026 Motzkin paths, 321-avoiding permutations, and standard Young tableaux with rows of equal parity | Ryan J. Amaral, Juan B. Gil, Michael D. Weiner
+    1607.08742v1 2016 Fixed points of 321-avoiding permutations | Christopher Hoffman, Douglas Rizzolo, Erik Slivken
+    1808.03764v4 2018 Restricted permutations refined by number of crossings and nestings | Paul M. Rakotomamonjy
+    2407.21116v1 2024 Smooth Points on Positroid Varieties | Joseph Fluegemann
+## all:"vincular" AND all:"321" AND all:"fixed points" qid c3562c3e3514 err None
+    2603.04218v1 2026 Arrow pattern avoidance in permutations: structure and enumeration | Kassie Archer, Robert P. Laudone
+## all:"expected number of fixed points" AND all:"pattern" qid 9a923fae7ecf err None
+## all:"UDDU" AND all:"Dyck paths" qid 9abf4f57a162 err None
+## all:"consecutive pattern" AND all:"classical pattern" AND all:"Dyck paths" AND all:"permutations" qid 6434379b28cf err None
+    0904.0079v1 2009 The distribution of consecutive patterns of length 3 in $3\textrm{-}1\textrm{-}2$-avoiding permutations | M. Barnabei, F. Bonetti, M. Silimbani
+## all:"snow leopard permutations" qid 85c8f47dccee err None
+    1508.05310v3 2015 Snow Leopard Permutations and Their Even and Odd Threads | Eric S. Egge, Kailee Rubin
+## all:"Dyck paths" AND all:"no ascents of length 2" qid 29962dda25db err None
+## all:"fixed points and excedances" AND all:"restricted permutations" qid d8b242c36af6 err None
+    math/0212221v1 2002 Fixed points and excedances in restricted permutations | Sergi Elizalde
+    1808.03764v4 2018 Restricted permutations refined by number of crossings and nestings | Paul M. Rakotomamonjy
+## all:"321-avoiding" AND all:"132" AND all:"consecutive" AND all:"generating function" qid bb785110b0b1 err None
+## all:"pattern-avoiding" AND all:"fixed points" AND all:"vincular patterns" qid 585d003a850a err None
+    2603.04218v1 2026 Arrow pattern avoidance in permutations: structure and enumeration | Kassie Archer, Robert P. Laudone

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/oWWTZNN6Jpwjm/aeswgqNtm6aN8</id>
+  <title>arXiv Query: search_query=all:"Xiong" AND all:"Keith" AND all:"MacMahon"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:21:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Xiong%22+AND+(all:%22Keith%22+AND+all:%22MacMahon%22)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2307.16753v1</id>
+    <title>A refinement of and a companion to MacMahon's partition identity</title>
+    <updated>2023-07-31T15:24:34Z</updated>
+    <link href="https://arxiv.org/abs/2307.16753v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.16753v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a refinement of MacMahon's partition identity on sequence-avoiding partitions, and use it to produce another mod 6 partition identity. In addition, we show that our technique also extends to cover Andrews's generalization of MacMahon's identity. Our proofs are bijective in nature, exploiting a theorem of Xiong and Keith.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-31T15:24:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Matthew C. Russell</name>
+    </author>
+  </entry>
+</feed>

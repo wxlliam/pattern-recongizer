@@ -1,0 +1,59 @@
+== |C_n| = total fixed points [1, 2, 4, 9, 23, 63, 178, 514, 1515, 4545, 13827, 42540] -> [('A135307', 'Number of Dyck paths of semilength n that do not contain the string UDDU.', 'as given')] qid 5cac88b1cb85
+== B_n = members not starting with a descent = fixed points at position 1 (shift) [1, 1, 2, 6, 17, 46, 128, 372, 1109, 3349, 10221, 31527] -> [('A102403', 'Number of Dyck paths of semilength n having no ascents of length 2.', 'as given')] qid 95e2085aa2b8
+== E class (no N,R,N) 321-avoiders [1, 2, 4, 10, 26, 71, 201, 585, 1739, 5262] -> [] qid 73f161e954fc
+== fixed points sibling 321+c231 [1, 2, 5, 12, 30, 76, 196, 512, 1353] -> [('A002026', 'Generalized ballot numbers (first differences of Motzkin numbers).', 'as given'), ('A105695', 'Expansion of (1-x)*c(x/(1+x)), where c(x) is the g.f. of the Catalan numbers (A000108).', 'as given'), ('A244884', 'Expansion of (-2 +x^2 +x -x*sqrt(1-2*x-3*x^2))/(-1 +x -sqrt(1-2*x-3*x^2)).', 'as given')] qid c6767ac54ae7
+== count sibling 321+c231 (Motzkin?) [1, 2, 4, 9, 21, 51, 127, 323, 835] -> [('A001006', 'Motzkin numbers: number of ways of drawing any number of nonintersecting chords joining n ', 'as given'), ('A086246', 'Expansion of (1 + x - sqrt(1 - 2*x - 3*x^2)) / 2 in powers of x.', 'as given'), ('A094286', 'Number of (s(0), s(1), ..., s(n)) such that 0 < s(i) < 6 and |s(i) - s(i-1)| <= 1 for i = ', 'as given'), ('A094287', 'Number of (s(0), s(1), ..., s(n)) such that 0 < s(i) < 7 and |s(i) - s(i-1)| <= 1 for i = ', 'as given'), ('A094288', 'Number of (s(0), s(1), ..., s(n)) such that 0 < s(i) < 8 and |s(i) - s(i-1)| <= 1 for i = ', 'as given'), ('A168049', 'Expansion of (3 -x -sqrt(1-2*x-3*x^2))/2.', 'as given')] qid f6b39f7e5b6b
+== count sibling 321+c123 [1, 2, 4, 7, 10, 19, 28, 56, 84] -> [('A059348', 'Third diagonal of array in A059347.', 'drop first 2'), ('A104722', 'Self-convolution of repeated Catalan numbers.', 'drop first 2')] qid f9ba7e67ecb2
+== fp sibling 321+c123 [1, 2, 2, 4, 4, 10, 10, 28, 28] -> [] qid 07288a170766
+== triangle fixed points by position [1, 1, 1, 1, 1, 2, 2, 1, 2, 4, 6, 2] -> [] qid 26023a35a660
+## names ~ UDDU qid 98401fb05579
+    A114848 Triangle read by rows T(n,k) = the number of Dyck paths of semilength n with k UUDDU's, 0<=k<=[(n-1)/2].
+    A135306 Triangle read by rows: T(n,k) = the number of Dyck paths of semilength n with k UDDU's.
+    A135307 Number of Dyck paths of semilength n that do not contain the string UDDU.
+    A135328 Triangle read by rows: T(n,k) is the number of Dyck paths of semilength n having k UDDU's starting at level 1.
+    A135334 Number of Dyck paths of semilength n having no UDDU's starting at level 1.
+    A242450 Number T(n,k) of Dyck paths of semilength n having exactly k (possibly overlapping) occurrences of the consecutive steps UUDDUDUUUUDUDDDDUUDD (with U=
+    A243838 Number T(n,k) of Dyck paths of semilength n having exactly k (possibly overlapping) occurrences of the consecutive steps UDUUDDUUUUDUDDDDUDUD (with U=
+    A244235 Number of Dyck paths of semilength n having exactly one occurrence of the consecutive pattern UDDU.
+    A261418 The UUDDUUD sequence, or the 3/7 sequence: start with 4, then successively add or subtract the integers 1,2,3,..., using the repeating sign pattern  +
+## names ~ 321.*consecutive qid b5efdec07d7b
+    A153281 Triangle read by rows, A130321 * A127647. Also, number of subsets of [n+2] with consecutive integers that start at k.
+## names ~ consecutive.*321 qid ca46d58822b3
+    A202213 Number of permutations of [n] avoiding the consecutive pattern 45321.
+    A264781 Number T(n,k) of permutations of [n] with exactly k (possibly overlapping) occurrences of the consecutive pattern 45321; triangle T(n,k), n >= 0, 0 <=
+    A264896 Number of permutations of [n] with exactly one occurrence of the consecutive pattern 45321.
+    A383128 Consecutive internal states of the linear congruential pseudo-random number generator (321*s + 123) mod 10^5 when started at 1.
+    A399289 Number of permutations of [n] avoiding simultaneously consecutive patterns 1234 and 321.
+## names ~ fixed points.*321 qid 0d9b8af78c6c
+    A123514 Triangle read by rows: T(n,k) is the number of involutions of {1,2,...,n} with exactly k fixed points and which contain the pattern 321 exactly once (
+    A242421 Fixed points of A153212: After a(1) = 1, numbers of the form p_i1^i1 * p_i2^(i2-i1) * p_i3^(i3-i2) * ... * p_ik^(ik-i_{k-1}), where p_i's are distinct
+## names ~ 321-avoiding.*fixed qid e3d53adf2fbb
+## names ~ avoid.*321.*132 qid 5f4115352a2c
+    A111280 Number of permutations avoiding the patterns {4231, 4321, 35142, 45312, 42513, 45132, 35412, 45213, 43512, 456123, 351624, 451623, 356124}; number of 
+    A111283 Number of permutations avoiding the patterns {4321, 45132, 45231, 35412, 53412, 45213, 43512, 45312, 456123, 451623, 356124}; number of strong sorting
+    A111284 Number of permutations of [n] avoiding the patterns {2143, 2341, 2413, 2431, 3142, 3241, 3412, 3421, 4123, 4213, 4231, 4321, 4132, 4312}; number of st
+    A116731 Number of permutations of length n which avoid the patterns 321, 2143, 3124; or avoid the patterns 132, 2314, 4312, etc.
+    A116733 Number of permutations of length n which avoid the patterns 321, 1324, 2341.
+    A116738 Number of permutations of length n which avoid the patterns 3214, 4123, 4132.
+    A116760 Number of permutations of length n which avoid the patterns 2341, 3214, 4213; or avoid the patterns 1324, 2341, 3214.
+    A116794 Number of permutations of length n which avoid the patterns 2341, 3214, 4132.
+    A165524 Number of permutations of length n which avoid the patterns 4321 and 1324.
+    A179257 Number of permutations of length n which avoid the patterns 321 and 1324.
+    A191721 Permutations in S_n avoiding the patterns {4321, 34512, 45123, 35412, 43512, 45132, 45213, 53412, 45312, 45231}.
+    A294760 Number of permutations of [n] avoiding {4321, 1324, 1234}.
+    A368299 a(n) is the number of permutations pi of [n] that avoid {231,321} so that pi^4 avoids 132.
+## names ~ 1-32|13-2|1-3-2.*321 qid 9135b17a4533
+    A086226 Number of permutations of length n containing exactly one occurrence of the pattern 1-32.
+    A143717 (1, 2, 3, 2^2, 5, 2*3, 7, 2^3, 3^2, 2*5, 11, 2^2*3, 13, 2*7, 3*5,..) becomes (abs(1-2-3, 2-2-5, 2-3-7, 2-3-3, 2-2-5, 11-2-2, 3-13-2, 7-3-5,..)).
+    A170752 Expansion of g.f.: (1+x)/(1-32*x).
+    A188919 Triangle read by rows: T(n,k) = number of permutations of length n with k inversions that avoid the "dashed pattern" 1-32.
+    A189077 Number of compositions of n that avoid the pattern 13-2.
+    A216358 G.f.: 1/( (1-32*x)*(1+11*x-x^2)^2 )^(1/5).
+    A228411 G.f.: ( (1 - sqrt(1-32*x)) / (16*x) )^(1/4).
+    A264496 Number of permutations of [n] with exactly nine (possibly overlapping) occurrences of the generalized pattern 13-2.
+    A264497 Number of permutations of [n] with exactly ten (possibly overlapping) occurrences of the generalized pattern 13-2.
+    A287328 Number of permutations of [n] with exactly n (possibly overlapping) occurrences of the generalized pattern 13-2 (alternatively: 2-13, 2-31, or 31-2).
+    A308436 Expansion of 1/((1-2*x)*(1-4*x)*(1-8*x)*(1-16*x)*(1-32*x)).
+    A375137 Numbers k such that the k-th composition in standard order (row k of A066099) matches the dashed pattern 1-32.
+    A375297 Number of integer compositions of n matching both of the dashed patterns 23-1 and 1-32.
+    A375407 Numbers k such that the k-th composition in standard order (row k of A066099) matches both of the dashed patterns 23-1 and 1-32.

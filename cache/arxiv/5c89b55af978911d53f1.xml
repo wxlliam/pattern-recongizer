@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Qycf4Wpkk3rH/O9kdl671yNjeNk</id>
+  <title>arXiv Query: search_query=all:"consecutive patterns" AND all:"restricted permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:22:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22consecutive+patterns%22+AND+all:%22restricted+permutations%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1902.02213v3</id>
+    <title>Consecutive patterns in restricted permutations and involutions</title>
+    <updated>2019-05-28T13:35:51Z</updated>
+    <link href="https://arxiv.org/abs/1902.02213v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.02213v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is well-known that the set $\mathbf I_n$ of involutions of the symmetric group $\mathbf S_n$ corresponds bijectively - by the Foata map $F$ - to the set of $n$-permutations that avoid the two vincular patterns $\underline{123},$ $\underline{132}.$ We consider a bijection $Γ$ from the set $\mathbf S_n$ to the set of histoires de Laguerre, namely, bicolored Motzkin paths with labelled steps, and study its properties when restricted to $\mathbf S_n(1\underline{23},1\underline{32}).$ In particular, we show that the set $\mathbf S_n(\underline{123},{132})$ of permutations that avoids the consecutive pattern $\underline{123}$ and the classical pattern $132$ corresponds via $Γ$ to the set of Motzkin paths, while its image under $F$ is the set of restricted involutions $\mathbf I_n(3412).$ We exploit these results to determine the joint distribution of the statistics des and inv over
+  $\mathbf S_n(\underline{123},{132})$ and over $\mathbf I_n(3412).$
+  Moreover, we determine the distribution in these two sets of every consecutive pattern of length three. To this aim, we use a modified version of the well-known Goulden-Jacson cluster method.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-06T14:49:24Z</published>
+    <arxiv:comment>24 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, Vol. 21 no. 3 , Combinatorics (June 5, 2019) dmtcs:5175</arxiv:journal_ref>
+    <author>
+      <name>M. Barnabei</name>
+    </author>
+    <author>
+      <name>F. Bonetti</name>
+    </author>
+    <author>
+      <name>N. Castronuovo</name>
+    </author>
+    <author>
+      <name>M. Silimbani</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-21-3-21</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-21-3-21" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.03674v3</id>
+    <title>Inversion sequences avoiding pairs of patterns</title>
+    <updated>2020-06-07T07:53:07Z</updated>
+    <link href="https://arxiv.org/abs/1912.03674v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.03674v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The enumeration of inversion sequences avoiding a single pattern was initiated by Corteel--Martinez--Savage--Weselcouch and Mansour--Shattuck independently. Their work has sparked various investigations of generalized patterns in inversion sequences, including patterns of relation triples by Martinez and Savage, consecutive patterns by Auli and Elizalde, and vincular patterns by Lin and Yan. In this paper, we carried out the systematic study of inversion sequences avoiding two patterns of length $3$. Our enumerative results establish further connections to the OEIS sequences and some classical combinatorial objects, such as restricted permutations, weighted ordered trees and set partitions. Since patterns of relation triples are some special multiple patterns of length $3$, our results complement the work by Martinez and Savage. In particular, one of their conjectures regarding the enumeration of $(021,120)$-avoiding inversion sequences is solved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-08T13:08:27Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, vol. 22 no. 1, Combinatorics (June 29, 2020) dmtcs:5964</arxiv:journal_ref>
+    <author>
+      <name>Chunyan Yan</name>
+    </author>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-22-1-23</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-22-1-23" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1401.0337v1</id>
+    <title>Refining enumeration schemes to count according to permutation statistics</title>
+    <updated>2014-01-01T21:32:42Z</updated>
+    <link href="https://arxiv.org/abs/1401.0337v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1401.0337v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the question of computing the distribution of a permutation statistics over restricted permutations via enumeration schemes. The restricted permutations are those avoiding sets of vincular patterns (which include both classical and consecutive patterns), and the statistics are described in the number of copies of certain vincular patterns such as the descent statistic and major index. An enumeration scheme is a polynomial-time algorithm (specifically, a system of recurrence relations) to compute the number of permutations avoiding a given set of vincular patterns. Enumeration schemes' most notable feature is that they may be discovered and proven via only finite computation. We prove that when a finite enumeration scheme exists to compute the number of permutations avoiding a given set of vincular patterns, the scheme can also compute the distribution of certain permutation statistics with very little extra computation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-01-01T21:32:42Z</published>
+    <arxiv:comment>25 pages. Presented at Permutation Patterns 2013 conference</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Andrew M. Baxter</name>
+    </author>
+  </entry>
+</feed>

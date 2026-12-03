@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/y1XzWCDVPuSY5HjL5uc6YjQ8Z3U</id>
+  <title>arXiv Query: search_query=all:Hankel OR all:determinant OR all:sequence OR all:even OR all:terms OR all:central OR all:binomial OR all:odd OR all:terms OR all:binomial OR (all:4k+2,2k+1) OR all:product OR all:formula&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T05:22:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hankel+OR+(all:determinant+OR+(all:sequence+OR+(all:even+OR+(all:terms+OR+(all:central+OR+(all:binomial+OR+(all:odd+OR+(all:terms+OR+(all:binomial+OR+(all:4k%2B2,2k%2B1+OR+(all:product+OR+all:formula)))))))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1157967</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1310.8138v1</id>
+    <title>On Lehmer Binomial Series</title>
+    <updated>2013-10-25T22:07:31Z</updated>
+    <link href="https://arxiv.org/abs/1310.8138v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.8138v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give evaluations in closed form of certain Lehmer-binomial series</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-25T22:07:31Z</published>
+    <arxiv:comment>Series, Binomial, Lehmer</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Nikos Bagis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.14422v2</id>
+    <title>Products of extended binomial coefficients and their partial factorizations</title>
+    <updated>2025-01-15T04:59:31Z</updated>
+    <link href="https://arxiv.org/abs/2112.14422v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.14422v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies properties of the integer sequence $\overline{\overline{G}}_n=\prod_{k=0}^n\binom{n}{k}_{\mathbb{Z},\mathbb{N}}$ which is analogous to $\overline{G}_n=\prod_{k=0}^n\binom{n}{k}$, the product of the elements of the $n$-th row of Pascal's triangle. Here $\binom{n}{k}_{\mathbb{Z},\mathbb{N}}$ is an extended binomial coefficient, defined in the paper, constructed using an extended version of M. Bhargava's theory of generalized factorials. In 1996 M. Bhargava introduced a generalization of the factorial function, $n!_S=\prod_pν_n(S,p)$ in terms of their prime factorization, and defines associated binomial coefficients. The last two authors extended Bhargava's invariants further to define such invariants attached to each integer $b\ge2$. One obtains extended factorials and extended binomial coefficients, and the maximal extension defines extended factorials $n!_{\mathbb{Z},\mathbb{N}}=\prod_{b\ge2}b^{α_n(\mathbb{Z},b)}$ including all $b\ge2$, with associated extended binomial coefficients $\binom{n}{k}_{\mathbb{Z},\mathbb{N}}$, yielding $\overline{\overline{G}}_n$. We have $\overline{\overline{G}}_n=\prod_{b=2}^nb^{\overlineν(n,b)}$ and the partial factorizations $\overline{\overline{G}}(n,x)=\prod_{b=2}^{\lfloor x\rfloor}b^{\overlineν(n,b)}$. This paper shows $\log\overline{\overline{G}}(n,αn)$ is well approximated by $f_{\overline{\overline{G}}}(α)n^2\log n+g_{\overline{\overline{G}}}(α)n^2$ as $n\to\infty$ for limit functions $f_{\overline{\overline{G}}}(α)$ and $g_{\overline{\overline{G}}}(α)$ defined for all $0\leα\le1$. The remainder term has a power saving in $n$. The main results are deduced from study of functions $\overline{A}(n,x)$ and $\overline{B}(n,x)$ that encode statistics of the base $b$ radix expansions of the integer $n$ (and smaller integers), where the base $b$ ranges over all integers $2\le b\le x$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-29T07:00:28Z</published>
+    <arxiv:comment>v2 changed title, added material on extended binomial coefficients, 45 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Lara Du</name>
+    </author>
+    <author>
+      <name>Jeffrey Lagarias</name>
+    </author>
+    <author>
+      <name>Wijit Yangjit</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1501.05142v2</id>
+    <title>Binomial fibers and indispensable binomials</title>
+    <updated>2015-10-08T15:00:16Z</updated>
+    <link href="https://arxiv.org/abs/1501.05142v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1501.05142v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $I$ be an arbitrary ideal generated by binomials. We show that certain equivalence classes of fibers are associated to any minimal binomial generating set of $I$. We provide a simple and efficient algorithm to compute the indispensable binomials of a binomial ideal from a given generating set of binomials and an algorithm to detect whether a binomial ideal is generated by indispensable binomials.</summary>
+    <category term="math.AC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-01-21T11:45:06Z</published>
+    <arxiv:comment>15 pages, 2 figures. All results have been extended to the general case of binomial ideals. Several proofs were added/modified and there is a new theorem, Theorem 1.8. The paper will appear in Journal of Symbolic Computation</arxiv:comment>
+    <arxiv:primary_category term="math.AC"/>
+    <author>
+      <name>Hara Charalambous</name>
+    </author>
+    <author>
+      <name>Apostolos Thoma</name>
+    </author>
+    <author>
+      <name>Marius Vladoiu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.15191v2</id>
+    <title>Binomial ideals in quantum tori and quantum affine spaces</title>
+    <updated>2024-05-29T19:51:46Z</updated>
+    <link href="https://arxiv.org/abs/2311.15191v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.15191v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The article targets binomial ideals in quantum tori and quantum affine spaces. First, noncommutative analogs of known results for commutative (Laurent) polynomial rings are obtained, including the following: Under the assumption of an algebraically closed base field, it is proved that primitive ideals are binomial, as are radicals of binomial ideals and prime ideals minimal over binomial ideals. In the case of a quantum torus $\mathcal{T}_{\bf{q}}$, the results are strongest: In this situation, the binomial ideals are parametrized by characters on sublattices of the free abelian group whose group algebra is the center of $\mathcal{T}_{\bf{q}}$; the sublattice-character pairs corresponding to primitive ideals as well as to radicals and minimal primes of binomial ideals are determined. As for occurrences of binomial ideals in quantum algebras: It is shown that cocycle-twisted group algebras of finitely generated abelian groups are quotients of quantum tori modulo binomial ideals. Another appearance is as follows: Cocycle-twisted semigroup algebras of finitely generated commutative monoids, as well as quantum affine toric varieties, are quotients of quantum affine spaces modulo certain types of binomial ideals.</summary>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-26T05:03:07Z</published>
+    <arxiv:comment>Some changes made to notation; some results on binomial algebras added. Paper to appear in Journal of Algebra</arxiv:comment>
+    <arxiv:primary_category term="math.QA"/>
+    <author>
+      <name>K. R. Goodearl</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.17220v1</id>
+    <title>Leading coefficient in the Hankel determinants related to binomial and $q$-binomial transforms</title>
+    <updated>2024-01-30T18:05:37Z</updated>
+    <link href="https://arxiv.org/abs/2401.17220v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.17220v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is a standard result that the Hankel determinants for a sequence stay invariant after performing the binomial transform on this sequence. In this work, we extend the scenario to $q$-binomial transforms and study the behavior of the leading coefficient in such Hankel determinants. We also investigate the leading coefficient in the Hankel determinants for even-indexed Bernoulli polynomials with recourse to a curious binomial transform. In particular, the degrees of these Hankel determinants share the same nature as those in one of the $q$-binomial cases.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-30T18:05:37Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Shane Chern</name>
+    </author>
+    <author>
+      <name>Lin Jiu</name>
+    </author>
+    <author>
+      <name>Shuhan Li</name>
+    </author>
+    <author>
+      <name>Liuquan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.11438v1</id>
+    <title>Let's Burn a hole in the Binomial state of the radiation field</title>
+    <updated>2020-11-20T18:36:17Z</updated>
+    <link href="https://arxiv.org/abs/2011.11438v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.11438v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In quantum optics, nonclassical properties of various quantum states of radiation field are frequently studied. Some of those states are finite dimensional and referred to as qudits. These states are important because of their potential applications in quantum information processing. Further, nonclassical states are those which do not have any classical counterpart. Consequently, to establish quantum supremacy, we always require nonclassical state. Recently, Sivakumar and Meher have studied the nonclassical properties of the number state filtered coherent state, and shown that the number state filtering introduces nonclassical features into coherent state which is otherwise classical. This observation motivated us to investigate the role of hole burning (state filtering) on a state which is already nonclassical. Specifically, we have selected a Binomial state which is known to be nonclassical as our test bed and burnt a hole at vacuum (equivalently filtered the vacuum state). To check the nonclassical properties of vacuum filtered binomial state, we have used Vogel's criterion, criterion of higher- and lower-order antibunching, criterion of higher-order sub-Poissonian photon statistics, Linear entropy etc. The investigation results show that vacuum filtered binomial state studied here is highly nonclassical, and the hole burning process enhances the nonclassical depth.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-20T18:36:17Z</published>
+    <arxiv:comment>Nonclassicality of vacuum filtered binomial state has been studied</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Priya Malpani</name>
+    </author>
+  </entry>
+</feed>

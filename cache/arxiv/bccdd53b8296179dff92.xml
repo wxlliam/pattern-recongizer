@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/AW6Np5P6XqRUmPvDWZzZp6TVml0</id>
+  <title>arXiv Query: search_query=all:"snow leopard permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:23:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22snow+leopard+permutations%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1508.05310v3</id>
+    <title>Snow Leopard Permutations and Their Even and Odd Threads</title>
+    <updated>2016-05-12T21:01:34Z</updated>
+    <link href="https://arxiv.org/abs/1508.05310v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1508.05310v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Caffrey, Egge, Michel, Rubin and Ver Steegh recently introduced snow leopard permutations, which are the anti-Baxter permutations that are compatible with the doubly alternating Baxter permutations. Among other things, they showed that these permutations preserve parity, and that the number of snow leopard permutations of length $2n-1$ is the Catalan number $C_n$. In this paper we investigate the permutations that the snow leopard permutations induce on their even and odd entries; we call these the even threads and the odd threads, respectively. We give recursive bijections between these permutations and certain families of Catalan paths. We characterize the odd (resp. even) threads which form the other half of a snow leopard permutation whose even (resp. odd) thread is layered in terms of pattern avoidance, and we give a constructive bijection between the set of permutations of length $n$ which are both even threads and odd threads and the set of peakless Motzkin paths of length $n+1$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-08-21T15:26:44Z</published>
+    <arxiv:comment>25 pages, 6 figures. Version 3 is modified to use standard Discrete Mathematics and Theoretical Computer Science but is otherwise unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, Vol. 18 no. 2, Permutation Patterns 2015, Permutation Patterns (June 1, 2016) dmtcs:1279</arxiv:journal_ref>
+    <author>
+      <name>Eric S. Egge</name>
+    </author>
+    <author>
+      <name>Kailee Rubin</name>
+    </author>
+    <arxiv:doi>10.46298/dmtcs.1279</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.46298/dmtcs.1279" title="doi"/>
+  </entry>
+</feed>

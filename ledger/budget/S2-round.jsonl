@@ -7,3 +7,5 @@
 {"strategy": "S2-round", "label": "lozenge bowtie scan + kill stage to n=10 [recorded from run logs]", "wall_s": 50, "cpu_s": 50, "raw_hypotheses": 761, "ts": "2026-12-03T04:50:32Z"}
 {"strategy": "S2-round", "label": "identity-plus-array scan, symbolic Legendre, exploration scripts [recorded from run logs]", "wall_s": 40, "cpu_s": 40, "raw_hypotheses": 810, "ts": "2026-12-03T04:50:32Z"}
 {"strategy": "S2-round", "label": "wave2 scanA: symmetric T+-H over Gegenbauer/Jacobi/Legendre-type/Narayana/Schroeder/q=-1/one-sided pools x a(0) variants x 8 types", "wall_s": 9.22, "cpu_s": 5.51, "raw_hypotheses": 29824, "ts": "2026-12-03T05:18:52Z"}
+{"strategy": "S2-round", "label": "wave2 scanB1: non-symmetric Toeplitz symbol (pos seq p, neg seq q) +- Hankel(p), 8 a(0) variants, 8 types", "wall_s": 20.15, "cpu_s": 12.23, "raw_hypotheses": 207936, "ts": "2026-12-03T05:20:42Z"}
+{"strategy": "S2-round", "label": "wave2 scanB2: symmetric Toeplitz(p) +- Hankel(h), h != p, a(0) variants, 8 types", "wall_s": 8.84, "cpu_s": 4.74, "raw_hypotheses": 207936, "ts": "2026-12-03T05:20:52Z"}

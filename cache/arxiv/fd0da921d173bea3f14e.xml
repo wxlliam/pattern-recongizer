@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zKGH7ehesdKb/AZWrZKjjTHm/W0</id>
+  <title>arXiv Query: search_query=all:Hankel OR all:determinants OR all:Gauss OR all:continued OR all:fraction OR all:ratio OR all:hypergeometric OR all:interleaved OR all:central OR all:binomial OR all:coefficients OR all:even OR all:odd OR all:moments&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T05:22:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hankel+OR+(all:determinants+OR+(all:Gauss+OR+(all:continued+OR+(all:fraction+OR+(all:ratio+OR+(all:hypergeometric+OR+(all:interleaved+OR+(all:central+OR+(all:binomial+OR+(all:coefficients+OR+(all:even+OR+(all:odd+OR+all:moments))))))))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1050550</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05993v2</id>
+    <title>Hankel continued fractions and Hankel determinants for $q$-deformed metallic numbers</title>
+    <updated>2026-01-17T09:21:16Z</updated>
+    <link href="https://arxiv.org/abs/2502.05993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05993v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fix $n$ a positive integer. Take the $n$-th metallic number $φ_n=\frac{n+\sqrt{n^2+4}}{2}$ (e.g. $φ_1$ is the golden number) and let $Φ_n(q)$ be its $q$-deformation in the sense of S. Morier-Genoud and V. Ovsienko. This is an algebraic continued fraction which admits an expansion into a Taylor series around $q=0$, with integral coefficients. By using the notion of Hankel continued fraction introduced by the first author in 2016 we determine explicitly the first $n+2$ sequences of shifted Hankel determinants of $Φ_n$ and show that they satisfy the following properties:
+  1) They are periodic and consist of $-1,0,1$ only.
+  2) They satisfy a three-term Gale-Robinson recurrence, i.e. they form discrete integrable dynamical systems.
+  3) They are all completely determined by the first sequence.
+  This article thus validates a conjecture formulated by V. Ovsienko and the second author in a recent paper and establishes new connections between $q$-deformations of real numbers and sequences of Catalan or Motzkin numbers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T18:54:27Z</published>
+    <arxiv:comment>51 pages, 5 figures. Version 2 improvements: new theorem on the periodicity modulo a prime of the Hankel determinants, bibliography updates and minor corrections</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Emmanuel Pedon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.00103v2</id>
+    <title>Hankel Continued fractions and Hankel determinants of the Euler numbers</title>
+    <updated>2019-10-09T07:05:36Z</updated>
+    <link href="https://arxiv.org/abs/1906.00103v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.00103v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Euler numbers occur in the Taylor expansion of $\tan(x)+\sec(x)$. Since Stieltjes, continued fractions and Hankel determinants of the even Euler numbers, on the one hand, of the odd Euler numbers, on the other hand, have been widely studied separately. However, no Hankel determinants of the (mixed) Euler numbers have been obtained and explicitly calculated. The reason for that is that some Hankel determinants of the Euler numbers are null. This implies that the Jacobi continued fraction of the Euler numbers does not exist. In the present paper, this obstacle is bypassed by using the Hankel continued fraction, instead of the $J$-fraction. Consequently, an explicit formula for the Hankel determinants of the Euler numbers is being derived, as well as a full list of Hankel continued fractions and Hankel determinants involving Euler numbers. Finally, a new $q$-analog of the Euler numbers $E_n(q)$ based on our continued fraction is proposed. We obtain an explicit formula for $E_n(-1)$ and prove a conjecture by R. J. Mathar on these numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-31T22:14:41Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.17220v1</id>
+    <title>Leading coefficient in the Hankel determinants related to binomial and $q$-binomial transforms</title>
+    <updated>2024-01-30T18:05:37Z</updated>
+    <link href="https://arxiv.org/abs/2401.17220v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.17220v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is a standard result that the Hankel determinants for a sequence stay invariant after performing the binomial transform on this sequence. In this work, we extend the scenario to $q$-binomial transforms and study the behavior of the leading coefficient in such Hankel determinants. We also investigate the leading coefficient in the Hankel determinants for even-indexed Bernoulli polynomials with recourse to a curious binomial transform. In particular, the degrees of these Hankel determinants share the same nature as those in one of the $q$-binomial cases.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-30T18:05:37Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Shane Chern</name>
+    </author>
+    <author>
+      <name>Lin Jiu</name>
+    </author>
+    <author>
+      <name>Shuhan Li</name>
+    </author>
+    <author>
+      <name>Liuquan Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1508.00617v2</id>
+    <title>Hankel determinants of random moment sequences</title>
+    <updated>2016-06-27T08:58:34Z</updated>
+    <link href="https://arxiv.org/abs/1508.00617v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1508.00617v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For $ t \in [0,1]$ let $\underline{H}_{2\lfloor nt \rfloor} = ( m_{i+j})_{i,j=0}^{\lfloor nt \rfloor} $ denote the Hankel matrix of order $2\lfloor nt \rfloor$ of a random vector $(m_1,\ldots ,m_{2n})$ on the moment space $\mathcal{M}_{2n}(I)$ of all moments (up to the order $2n$) of probability measures on the interval $I \subset \mathbb{R} $. In this paper we study the asymptotic properties of the stochastic process $\{ \log \det \underline{H}_{2\lfloor nt \rfloor} \}_{t\in [0,1]}$ as $n \to \infty$. In particular weak convergence and corresponding large deviation principles are derived after appropriate standardization.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-08-03T23:25:20Z</published>
+    <arxiv:comment>Keyword and Phrases: Hankel determinant, random moment sequences, weak convergence, large deviation principle, canonical moments, arcsine distribution AMS Subject Classification: 60F05, 60F10, 30E05, 15B52</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Holger Dette</name>
+    </author>
+    <author>
+      <name>Dominik Tomecki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.14492v3</id>
+    <title>Hankel determinants of middle binomial coefficients and conjectures for some polynomial extensions and modifications</title>
+    <updated>2021-12-30T09:46:06Z</updated>
+    <link href="https://arxiv.org/abs/2111.14492v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.14492v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The middle binomial coefficients can be interpreted as numbers of Motzkin paths which have no horizontal steps at positive heights. Assigning suitable weights gives some nice polynomial extensions. We determine the Hankel determinants and their generating functions for the middle binomial coefficients and derive many conjectures for their polynomial extensions. Finally, we explore experimentally some modifications of the middle binomial coefficients whose Hankel determinants show an interesting modular pattern and obtain some q-analogs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-29T12:34:28Z</published>
+    <arxiv:comment>some typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Johann Cigler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.21968v1</id>
+    <title>Shifted Hankel determinants via Hankel continued fractions</title>
+    <updated>2026-11-16T22:52:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.21968v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.21968v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Hankel determinants $H_n(F)$ of a power series $F(x)$, as well as the shifted ones $H_n^{(1)}(F)$ and $H_n^{(2)}(F)$, can be read off from its Jacobi continued fraction, provided that all $H_n(F)$ are nonzero. Without any condition on $F$, the Hankel continued fraction ($H$-fraction) still yields all $H_n(F)$. We show that the $H$-fraction of $F$ also determines the shifted Hankel determinants $H_n^{(1)}(F)$, $H_n^{(2)}(F)$ and the backward shifted ones $H_n^{(-1)}(F)$, and we give explicit formulas for them. As applications, we provide simple proofs of Hankel determinant evaluations that were previously established by means of complicated explicit $H$-fractions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T22:52:34Z</published>
+    <arxiv:comment>136 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Lihong Yang</name>
+    </author>
+  </entry>
+</feed>

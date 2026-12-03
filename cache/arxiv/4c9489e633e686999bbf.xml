@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/v3ZfygcYHH09SOLQ2FoXjbpx9gI</id>
+  <title>arXiv Query: search_query=all:"Glaisher" AND all:"weighted words"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:21:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Glaisher%22+AND+all:%22weighted+words%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2001.10927v2</id>
+    <title>Weighted words at degree two, I: Bressoud's algorithm as an energy transfer</title>
+    <updated>2021-05-20T07:50:12Z</updated>
+    <link href="https://arxiv.org/abs/2001.10927v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.10927v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent paper, we generalized a partition identity stated by Siladić in his study of the level one standard module of type $A_2^{(2)}$. The proof used weighted words with an arbitrary number of primary colors and all the secondary colors obtained from these primary colors, and a brand new variant of the bijection of Bressoud for Schur's partition identity. In this paper, the first of two, we analyze this variant of Bressoud's algorithm in the framework of statistical mechanics, where an integer partition is viewed as an amount of energy shared, according to certain properties, between several states. This viewpoint allows us to generalize the previous result by considering a more general family of minimal difference conditions. For example, we generalize the Siladić identity to overpartitions. In the second paper, we connect this result to the Glaisher theorem and give some applications to level one perfect crystals.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-29T16:17:27Z</published>
+    <arxiv:comment>26 pages. Accepted for publication in Annales of Institut Henri Poincare D</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.12366v1</id>
+    <title>The arithmetical combinatorics of $k,l$-regular partitions</title>
+    <updated>2022-07-25T17:32:33Z</updated>
+    <link href="https://arxiv.org/abs/2207.12366v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.12366v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For all positive integers $k,l,n$, the Little Glaisher theorem states that the number of partitions of $n$ into parts not divisible by $k$ and occurring less than $l$ times is equal to the number of partitions of $n$ into parts not divisible by $l$ and occurring less than $k$ times. While this refinement of Glaisher theorem is easy to establish by computation of the generating function, there is still no one-to-one canonical correspondence explaining it. Our paper brings an answer to this open problem through an arithmetical approach. Furthermore, in the case $l=2$, we discuss the possibility of constructing a Schur-type companion of the Little Glaisher theorem via the weighted words.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-25T17:32:33Z</published>
+    <arxiv:comment>8 pp</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.00300v2</id>
+    <title>Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect crystals</title>
+    <updated>2021-05-20T07:45:26Z</updated>
+    <link href="https://arxiv.org/abs/2002.00300v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.00300v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent work, Keith and Xiong gave a refinement of Glaisher's theorem by using a Sylvester-style bijection. In this paper, we introduce two families of colored partitions, flat and regular partitions, and generalize the bijection of Keith and Xiong to these partitions. We then state two results, the first at degree one, where partitions have parts with primary colors, and the second result at degree two for secondary-colored partitions, using the result of the first paper of this series. These results allow us to easily retrieve the Frenkel-Kac character formulas of level one standard modules for the type $A_{2n}^{(2)}, D_{n+1}^{(2)}$ and $B_n^{(1)}$, and also to make the connection between the result stated in paper one and the representation theory.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-02T01:42:11Z</published>
+    <arxiv:comment>27 pages, 4 figures, the first paper of the series on arXiv:2001.10927</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+</feed>

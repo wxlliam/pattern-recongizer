@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9XFDu+LdTJl2sWmbKL3QInzgh5k</id>
+  <title>arXiv Query: search_query=all:Hankel OR all:determinants OR all:sum OR all:of OR all:arcsine OR all:measures OR all:Stieltjes OR all:continued OR all:fraction OR all:alternating OR all:sign OR all:matrices OR all:2-enumeration OR all:product&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T05:22:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hankel+OR+(all:determinants+OR+(all:sum+OR+(all:of+OR+(all:arcsine+OR+(all:measures+OR+(all:Stieltjes+OR+(all:continued+OR+(all:fraction+OR+(all:alternating+OR+(all:sign+OR+(all:matrices+OR+(all:2-enumeration+OR+all:product))))))))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1224614</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05993v2</id>
+    <title>Hankel continued fractions and Hankel determinants for $q$-deformed metallic numbers</title>
+    <updated>2026-01-17T09:21:16Z</updated>
+    <link href="https://arxiv.org/abs/2502.05993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05993v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fix $n$ a positive integer. Take the $n$-th metallic number $φ_n=\frac{n+\sqrt{n^2+4}}{2}$ (e.g. $φ_1$ is the golden number) and let $Φ_n(q)$ be its $q$-deformation in the sense of S. Morier-Genoud and V. Ovsienko. This is an algebraic continued fraction which admits an expansion into a Taylor series around $q=0$, with integral coefficients. By using the notion of Hankel continued fraction introduced by the first author in 2016 we determine explicitly the first $n+2$ sequences of shifted Hankel determinants of $Φ_n$ and show that they satisfy the following properties:
+  1) They are periodic and consist of $-1,0,1$ only.
+  2) They satisfy a three-term Gale-Robinson recurrence, i.e. they form discrete integrable dynamical systems.
+  3) They are all completely determined by the first sequence.
+  This article thus validates a conjecture formulated by V. Ovsienko and the second author in a recent paper and establishes new connections between $q$-deformations of real numbers and sequences of Catalan or Motzkin numbers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T18:54:27Z</published>
+    <arxiv:comment>51 pages, 5 figures. Version 2 improvements: new theorem on the periodicity modulo a prime of the Hankel determinants, bibliography updates and minor corrections</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Emmanuel Pedon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1311.0326v4</id>
+    <title>Bounds for the Stieltjes Transform and the Density of States of Wigner Matrices</title>
+    <updated>2014-12-04T12:54:46Z</updated>
+    <link href="https://arxiv.org/abs/1311.0326v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1311.0326v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider ensembles of Wigner matrices, whose entries are (up to the symmetry constraints) independent and identically distributed random variables. We show the convergence of the Stieltjes transform towards the Stieltjes transform of the semicircle law on optimal scales and with the optimal rate. Our bounds improve previous results, in particular from [22,10], by removing the logarithmic corrections. As applications, we establish the convergence of the eigenvalue counting functions with the rate $(\log N)/N$ and the rigidity of the eigenvalues of Wigner matrices on the same scale. These bounds improve the results of [22,10,23].</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-11-02T01:03:20Z</published>
+    <arxiv:comment>New title, former title "Optimal Bounds on the Stieltjes Transform of Wigner Matrices". Updated references</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Claudio Cacciapuoti</name>
+    </author>
+    <author>
+      <name>Anna Maltsev</name>
+    </author>
+    <author>
+      <name>Benjamin Schlein</name>
+    </author>
+    <arxiv:doi>10.1007/s00440-014-0586-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00440-014-0586-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.00103v2</id>
+    <title>Hankel Continued fractions and Hankel determinants of the Euler numbers</title>
+    <updated>2019-10-09T07:05:36Z</updated>
+    <link href="https://arxiv.org/abs/1906.00103v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.00103v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Euler numbers occur in the Taylor expansion of $\tan(x)+\sec(x)$. Since Stieltjes, continued fractions and Hankel determinants of the even Euler numbers, on the one hand, of the odd Euler numbers, on the other hand, have been widely studied separately. However, no Hankel determinants of the (mixed) Euler numbers have been obtained and explicitly calculated. The reason for that is that some Hankel determinants of the Euler numbers are null. This implies that the Jacobi continued fraction of the Euler numbers does not exist. In the present paper, this obstacle is bypassed by using the Hankel continued fraction, instead of the $J$-fraction. Consequently, an explicit formula for the Hankel determinants of the Euler numbers is being derived, as well as a full list of Hankel continued fractions and Hankel determinants involving Euler numbers. Finally, a new $q$-analog of the Euler numbers $E_n(q)$ based on our continued fraction is proposed. We obtain an explicit formula for $E_n(-1)$ and prove a conjecture by R. J. Mathar on these numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-31T22:14:41Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.05200v2</id>
+    <title>Continued Fractions and $q$-Series Generating Functions for the Generalized Sum-of-Divisors Functions</title>
+    <updated>2017-05-04T18:35:52Z</updated>
+    <link href="https://arxiv.org/abs/1704.05200v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.05200v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct new continued fraction expansions of Jacobi-type J-fractions in $z$ whose power series expansions generate the ratio of the $q$-Pochhamer symbols, $(a; q)_n / (b; q)_n$, for all integers $n \geq 0$ and where $a,b,q \in \mathbb{C}$ are non-zero and defined such that $|q| &lt; 1$ and $|b/a| &lt; |z| &lt; 1$. If we set the parameters $(a, b) := (q, q^2)$ in these generalized series expansions, then we have a corresponding J-fraction enumerating the sequence of terms $(1-q) / (1-q^{n+1})$ over all integers $n \geq 0$. Thus we are able to define new $q$-series expansions which correspond to the Lambert series generating the divisor function, $d(n)$, when we set $z \mapsto q$ in our new J-fraction expansions. By repeated differentiation with respect to $z$, we also use these generating functions to formulate new $q$-series expansions of the generating functions for the sums-of-divisors functions, $σ_α(n)$, when $α\in \mathbb{Z}^{+}$. To expand the new $q$-series generating functions for these special arithmetic functions we define a generalized classes of so-termed Stirling-number-like "$q$-coefficients", or Stirling $q$-coefficients, whose properties, relations to elementary symmetric polynomials, and relations to the convergents to our infinite J-fractions are also explored within the results proved in the article.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-18T04:33:23Z</published>
+    <arxiv:comment>Keywords: divisor function; sum of divisors function; continued fraction; J-fraction. MSC Subject Class (2010): 11J70; 11Y65; 40A30; 11B65; 11A25</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Number Theory 180 (2017), 579--605</arxiv:journal_ref>
+    <author>
+      <name>Maxie D. Schmidt</name>
+    </author>
+    <arxiv:doi>10.1016/j.jnt.2017.05.023</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jnt.2017.05.023" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.08022v2</id>
+    <title>A new determinant for the $Q$-enumeration of alternating sign matrices</title>
+    <updated>2021-01-27T13:56:53Z</updated>
+    <link href="https://arxiv.org/abs/1810.08022v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.08022v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fischer provided a new type of binomial determinant for the number of alternating sign matrices involving the third root of unity. In this paper we prove that her formula, when replacing the third root of unity by an indeterminate $q$, is actually the $(2+q+q^{-1})$-enumeration of alternating sign matrices. By evaluating a generalisation of this determinant we are able to reprove a conjecture of Mills, Robbins and Rumsey stating that the $Q$-enumeration is a product of two polynomials in $Q$. Further we provide a closed product formula for the generalised determinant in the 0-,1- 2- and 3-enumeration case, leading to a new proof of the $1$-,$2$- and $3$-enumeration of alternating sign matrices, and a factorisation in the $4$-enumeration case. Finally we relate the $1$-enumeration of our generalised determinant to the determinant evaluations of Ciucu, Eisenkölbl, Krattenthaler and Zare, which counts weighted cyclically symmetric lozenge tilings of a hexagon with a triangular hole and is a generalisation of a famous result by Andrews.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-18T13:00:50Z</published>
+    <arxiv:comment>replaced with revised version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>J. Combin. Theory Ser. A 180 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Florian Aigner</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2021.105412</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2021.105412" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.21968v1</id>
+    <title>Shifted Hankel determinants via Hankel continued fractions</title>
+    <updated>2026-11-16T22:52:34Z</updated>
+    <link href="https://arxiv.org/abs/2611.21968v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.21968v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Hankel determinants $H_n(F)$ of a power series $F(x)$, as well as the shifted ones $H_n^{(1)}(F)$ and $H_n^{(2)}(F)$, can be read off from its Jacobi continued fraction, provided that all $H_n(F)$ are nonzero. Without any condition on $F$, the Hankel continued fraction ($H$-fraction) still yields all $H_n(F)$. We show that the $H$-fraction of $F$ also determines the shifted Hankel determinants $H_n^{(1)}(F)$, $H_n^{(2)}(F)$ and the backward shifted ones $H_n^{(-1)}(F)$, and we give explicit formulas for them. As applications, we provide simple proofs of Hankel determinant evaluations that were previously established by means of complicated explicit $H$-fractions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T22:52:34Z</published>
+    <arxiv:comment>136 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Lihong Yang</name>
+    </author>
+  </entry>
+</feed>

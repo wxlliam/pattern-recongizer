@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YRpJ+u6EkQqDJ5UxOPWpv3s7URk</id>
+  <title>arXiv Query: search_query=all:"Rogers-Ramanujan-MacMahon type"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:21:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Rogers-Ramanujan-MacMahon+type%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1902.00790v1</id>
+    <title>A variant of ${\texttt{IdentityFinder}}$ and some new identities of Rogers-Ramanujan-MacMahon type</title>
+    <updated>2019-02-02T20:55:14Z</updated>
+    <link href="https://arxiv.org/abs/1902.00790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.00790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We report on findings of a variant of ${\texttt{IdentityFinder}}$ - a Maple program that was used by two of the authors to conjecture several new identities of Rogers-Ramanujan kind. In the present search, we modify the parametrization of the search space by taking into consideration several aspects of Lepowsky and Wilson's $Z$-algebraic mechanism and its variant by Meurman and Primc. We search for identities based on forbidding the appearance of "flat" partitions as sub-partitions. Several new identities of Rogers-Ramanujan-MacMahon type are found and proved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-02T20:55:14Z</published>
+    <arxiv:comment>subsumes arXiv:1703.04715</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shashank Kanade</name>
+    </author>
+    <author>
+      <name>Debajyoti Nandi</name>
+    </author>
+    <author>
+      <name>Matthew C. Russell</name>
+    </author>
+  </entry>
+</feed>

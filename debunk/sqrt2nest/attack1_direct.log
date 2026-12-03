@@ -1,0 +1,8 @@
+ok to n=10  a(n)=6  mismatches=0  max index read=6
+ok to n=100  a(n)=60  mismatches=0  max index read=58
+ok to n=1000  a(n)=586  mismatches=0  max index read=586
+ok to n=10000  a(n)=5858  mismatches=0  max index read=5858
+ok to n=100000  a(n)=58580  mismatches=0  max index read=58578
+ok to n=1000000  a(n)=585788  mismatches=0  max index read=585786
+ok to n=10000000  a(n)=5857866  mismatches=0  max index read=5857864
+ok to n=100000000  a(n)=58578644  mismatches=0  max index read=58578644

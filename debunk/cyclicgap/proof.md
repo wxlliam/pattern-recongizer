@@ -58,9 +58,10 @@ Length: about 15 lines with MacMahon's theorem as a black box, 8 lines with Xion
 Tools: conjugation / gap insertion, telescoping, one textbook theorem (Andrews, The Theory of Partitions,
 Thm 3.7), Euler's 1/(x;q)_inf expansion. The bijective version is: admissible partition <-> (partition into
 multiples of m, M-flat partition with residues in {0} u S) <-(Stockhofe-Keith map)-> (multiples of m, parts
-in S mod M); it also preserves, for each j, the number of parts in class j mod m of the A-partition that...
-(more precisely: the number of parts = r_j mod M of the minimal partition equals the number of parts
-= r_j mod M on the B side), which is the refinement Russell states for his cases.
+in S mod M). It gives a refinement for free: for each j = 1..m-1, the number of parts = j (mod m) of the
+A-partition equals the number of parts = r_j (mod M) of the B-partition (pi, mu and the word have the same
+classes position by position, and Xiong-Keith / MacMahon preserve letter counts). Checked numerically for six
+parameter sets to n = 24. This is the refinement Russell states for his cases (arXiv:2307.16753, Thms 7, 9, 10).
 
 Numerical audit of every step: `audit_proof.py` (bijection and weight identities on every admissible
 partition of n <= 24 for 81 parameter sets; W by direct enumeration of minimal partitions to n = 60 equals the

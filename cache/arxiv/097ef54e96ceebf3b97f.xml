@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/veRuOqFNLaZsixfE6UgifbQbiVU</id>
+  <title>arXiv Query: search_query=all:"321-avoiding permutations" AND all:"fixed points"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:23:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22321-avoiding+permutations%22+AND+all:%22fixed+points%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2212.11347v1</id>
+    <title>Rowmotion on 321-avoiding permutations</title>
+    <updated>2022-12-21T20:38:48Z</updated>
+    <link href="https://arxiv.org/abs/2212.11347v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.11347v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a natural definition of rowmotion for $321$-avoiding permutations, by translating, through bijections involving Dyck paths and the Lalanne--Kreweras involution, the analogous notion for antichains of the positive root poset of type $A$. We prove that some permutation statistics, such as the number of fixed points, are homomesic under rowmotion, meaning that they have a constant average over its orbits.
+  Our setting also provides a more natural description of the celebrated Armstrong--Stump--Thomas equivariant bijection between antichains and non-crossing matchings in types $A$ and $B$, by showing that it is equivalent to the Robinson--Schensted--Knuth correspondence on $321$-avoiding permutations permutations.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-21T20:38:48Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ben Adenbaum</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.13764v3</id>
+    <title>Homological algebra of Nakayama algebras and 321-avoiding permutations</title>
+    <updated>2025-05-26T09:48:11Z</updated>
+    <link href="https://arxiv.org/abs/2204.13764v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.13764v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Linear Nakayama algebras over a field $K$ are in natural bijection to Dyck paths and Dyck paths are in natural bijection to 321-avoiding bijections via the Billey-Jockusch-Stanley bijection. Thus to every 321-avoiding permutation $π$ we can associate in a natural way a linear Nakayama algebra $A_π$. We give a homological interpretation of the fixed points statistic of 321-avoiding permutations using Nakayama algebras with a linear quiver. We furthermore show that the space of self-extension for the Jacobson radical of a linear Nakayama algebra $A_π$ is isomorphic to $K^{\mathfrak{s}(π)}$, where $\mathfrak{s}(π)$ is defined as the cardinality $k$ such that $π$ is the minimal product of transpositions of the form $s_i=(i,i+1)$ and $k$ is the number of distinct $s_i$ that appear.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-28T20:36:19Z</published>
+    <arxiv:comment>15 pages, 2 figures, 8 diagrams</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Eirini Chavli</name>
+    </author>
+    <author>
+      <name>Rene Marczinzik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.27096v2</id>
+    <title>Motzkin paths, 321-avoiding permutations, and standard Young tableaux with rows of equal parity</title>
+    <updated>2026-09-28T13:17:59Z</updated>
+    <link href="https://arxiv.org/abs/2609.27096v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.27096v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Motzkin paths of length $n$ and standard Young tableaux (SYT) with $n$ cells and at most three rows are both counted by the Motzkin numbers, and many bijections between them are known. The Riordan numbers count the subfamilies of Riordan paths (Motzkin paths with no horizontal step on the $x$-axis) and of tableaux whose three row lengths have the same parity, but none of the known bijections restricts to these subfamilies. We introduce the set of $321$-avoiding permutations in which every left-to-right maximum is either a descent or a fixed point. This family is counted by the Motzkin numbers, and its fixed-point-free elements are the ``Riordan permutations'' of Callan. We give a bijection from Motzkin paths to these permutations under which Riordan paths correspond to Riordan permutations. We then give a bijection from these permutations to SYT of height at most three, obtained from Robinson--Schensted insertion followed by a parity correction, under which Riordan permutations correspond to tableaux with rows of equal parity and the number of left-to-right maxima becomes a simple tableau statistic. Via Dyck paths, we connect these objects to further families counted by the Riordan numbers, including derangements of genus zero and SYT of shape $(k,k,1^{n-2k})$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-22T21:53:29Z</published>
+    <arxiv:comment>14 pages, 3 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ryan J. Amaral</name>
+    </author>
+    <author>
+      <name>Juan B. Gil</name>
+    </author>
+    <author>
+      <name>Michael D. Weiner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.08742v1</id>
+    <title>Fixed points of 321-avoiding permutations</title>
+    <updated>2016-07-29T09:29:54Z</updated>
+    <link href="https://arxiv.org/abs/1607.08742v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.08742v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe the distribution of the number and location of the fixed points of permu- tations that avoid the pattern 321 via a bijection with rooted plane trees on n + 1 vertices. Using the local limit theorem for Galton-Watson trees, we are able to give an explicit description of the limit of this distribution.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-29T09:29:54Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Proc. Amer. Math. Soc. 147 (2019), 861-872</arxiv:journal_ref>
+    <author>
+      <name>Christopher Hoffman</name>
+    </author>
+    <author>
+      <name>Douglas Rizzolo</name>
+    </author>
+    <author>
+      <name>Erik Slivken</name>
+    </author>
+    <arxiv:doi>10.1090/proc/14299</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/proc/14299" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.03764v4</id>
+    <title>Restricted permutations refined by number of crossings and nestings</title>
+    <updated>2020-02-03T12:59:31Z</updated>
+    <link href="https://arxiv.org/abs/1808.03764v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.03764v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $st=\{st_1,\ldots,st_k\}$ be a set of $k$ statistics on permutations with $k\geq 1$. We say that two given subset of permutations $T$ and $T'$ are $st$-Wilf-equivalent if the joint distributions of all statistics in $st$ over the sets of $T$-avoiding permutations $S_n(T)$ and $T'$-avoiding permutations $S_n(T')$ are the same. The main purpose of this paper is the (cr,nes)-Wilf-equivalence classes for all single patterns in $S_3$, where cr and nes denote respectively the statistics number of crossings and nestings. One of the main tools that we use is the bijection $Θ:S_n(321)\rightarrow S_n(132)$ which was originally exhibited by Elizalde and Pak in \cite{ElizP}. They proved that the bijection $Θ$ preserves the number of fixed points and excedances. Since the given formulation of $Θ$ is not direct, we show that it can be defined directly by a recursive formula. Then, we prove that it also preserves the number of crossings. Due to the fact that the sets of non-nesting permutations and 321-avoiding permutations are the same, these properties of the bijection $Θ$ leads to an unexpected result related to the q,p-Catalan numbers of Randrianarivony defined in \cite{ARandr}.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-11T07:31:52Z</published>
+    <arxiv:comment>22 pages, 8 tables and 8 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics, Vol. 343 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Paul M. Rakotomamonjy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.21116v1</id>
+    <title>Smooth Points on Positroid Varieties</title>
+    <updated>2024-07-30T18:18:36Z</updated>
+    <link href="https://arxiv.org/abs/2407.21116v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.21116v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the Grassmannian $Gr_{\mathbb{C}}(k,n)$ we have positroid varieties $Π_f$, each indexed by a bounded affine permutation $f$ and containing torus-fixed points $λ\in Π_f$. In this paper we consider the partially ordered set consisting of quadruples $(k,n,Π_f,λ)$ (or \textit{(positroid) pairs} $(Π_f,λ)$ for short). The partial order is the ordering given by the covering relation $\lessdot$ where $(Π_f',λ') \lessdot (Π_f,λ)$ if $Π_f'$ is obtained by $Π_f$ by \textit{deletion} or \textit{contraction.} Using the results of Snider [2010], we know that positroid varieties can be studied in a neighborhood of each of these points by \textit{affine pipe dreams.} Our main theorem provides a quick test of when a positroid variety is smooth at one of these given points. It is sufficient to test smoothness of a positroid variety by using the main result to test smoothness at each of these points. These results can also be applied to the question of whether Schubert varieties in flag manifolds are smooth at points given by 321-avoiding permutations, as studied in Graham/Kreimer [2020]. We have a secondary result, which describes the minimal singular positroid pairs in our ordering - these are the positroid pairs where any deletion or contraction causes it to become smooth.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-30T18:18:36Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joseph Fluegemann</name>
+    </author>
+  </entry>
+</feed>

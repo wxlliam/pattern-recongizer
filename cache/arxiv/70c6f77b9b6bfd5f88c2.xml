@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fk0Zwkq9kCJwaDBrKXagOHjGKbc</id>
+  <title>arXiv Query: search_query=all:"321-avoiding" AND all:"consecutive pattern"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:22:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22321-avoiding%22+AND+all:%22consecutive+pattern%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.33137v1</id>
+    <title>Maximal Lehmer Codes for Permutations with Classical and Consecutive 321-Avoidance</title>
+    <updated>2026-09-27T03:10:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.33137v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.33137v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${S}_n(321)$ and ${S}_n(\underline{321})$ denote the sets of $n$-permutations avoiding the classical pattern $321$ and the consecutive pattern $\underline{321}$, respectively. Permutations are in bijection with Lehmer codes, a type of inversion sequence. Using Lehmer codes, we create the corresponding weighted posets ${L}_n(321)$ and ${L}_n(\underline{321})$, where the weight of a code is the inversion number of its permutation. We show that there are $2^{n-2}$ maximal elements of ${L}_n(321)$, while the maximal elements of ${L}_n(\underline{321})$ are enumerated by the Padovan numbers. We also show that when $n$ is even, each of these posets has a unique maximum weight element, and that when $n$ is odd, there are two maximum weight elements. These maximum weight Lehmer codes correspond to the pattern avoiding permutations with maximum inversion number.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-27T03:10:53Z</published>
+    <arxiv:comment>19 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Andrew Beveridge</name>
+    </author>
+    <author>
+      <name>Yufan Hu</name>
+    </author>
+    <author>
+      <name>Yucheng Liu</name>
+    </author>
+  </entry>
+</feed>
