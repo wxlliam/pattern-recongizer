@@ -40,3 +40,16 @@ with open(HERE / "sequences.jsonl", "w") as f:
                                 "offset": 1, "terms": best[:60]}) + "\n")
             n += 1
 print("sequences written:", n)
+# ---- parking functions (separate small census, not in clusters.json)
+from collections import defaultdict
+kb = defaultdict(list)
+for k, v in seqs.items():
+    if k.startswith("K|") and len(v) >= 8 and v[7] > 30 and len(set(v)) >= 6: kb[tuple(v[:8])].append(k)
+with open(HERE / "sequences.jsonl", "a") as f:
+    for pre, g in sorted(kb.items()):
+        best = max((seqs[m] for m in g), key=len)
+        name = sorted(g, key=lambda m: (len(m), m))[0]
+        S = "{" + ", ".join(name.split("|")[1].split(",")) + "}"
+        f.write(json.dumps({"name": "S3:" + name, "desc": f"number of parking functions of length n (words over 0..n-1 whose i-th smallest letter is < i) avoiding S = {S} (vincular patterns, letters 0-based, dash = letters need not be adjacent)" + (f"; same terms for {len(g)-1} other census classes" if len(g) > 1 else ""), "offset": 1, "terms": best[:60]}) + "\n")
+        n += 1
+print("with parking functions:", n)

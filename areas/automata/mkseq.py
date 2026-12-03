@@ -12,9 +12,12 @@ def emit(name, desc, offset, terms):
     terms = [int(x) for x in terms[:60]]
     key = tuple(terms)
     if len(terms) < 8 or key in seen or match.is_boring(terms): return
+    d = [y - x for x, y in zip(terms, terms[1:])]
+    # also drop linear / quasi-linear sequences (first differences eventually periodic with period <= 6)
+    if any(all(d[i] == d[i + p] for i in range(len(d) // 3, len(d) - p)) for p in range(1, 7)): return
     seen.add(key); out.append({"name": name, "desc": desc, "offset": offset, "terms": terms})
 
-ECA = {"pop": "number of live cells at step n", "tot": "total number of live cells in steps 0..n", "ever": "number of distinct space-time positions in the light cone rows 0..n that are live (cumulative, counted with the engine's diagonal alignment)",
+ECA = {"pop": "number of live cells at step n", "tot": "total number of live cells in steps 0..n", "ever": "number of cells that have been live at some step in 0..n",
        "centre": "number of steps t in 0..n at which the centre cell is live", "width": "distance between leftmost and rightmost live cell plus 1 at step n"}
 S1 = json.load(open(D + "seq1d_400.json"))
 for k, v in S1.items():

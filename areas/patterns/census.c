@@ -70,7 +70,12 @@ static void dfs(int k){
   if(k>0){ if(type=='P')leafP(w,k); else if(type=='Q')leafQ(w,k); else cnt[0][k]++; }
   if(k==N)return;
   int*c=stk[k+1];
-  if(type=='I'||type=='A'||type=='R'){
+  if(type=='K'){
+    memcpy(c,w,sizeof(int)*k);
+    for(int v=0;v<N;v++){c[k]=v; if(bad_last(c,k))continue;
+      int ok=1; for(int t=v;t>=1&&ok;t--){int q=0;for(int i=0;i<=k;i++)if(c[i]>=t)q++; if(q>N-t)ok=0;}
+      if(ok)dfs(k+1);}
+  } else if(type=='I'||type=='A'||type=='R'){
     int top=0;
     if(type=='I')top=k;
     else if(k==0)top=0;
@@ -103,6 +108,10 @@ int main(void){
       if(names[0])strcat(names,","); strcat(names,tok);
     }
     memset(cnt,0,sizeof cnt);
+    if(type=='K'){ int NN=N; long long res[MAXN+1];
+      for(N=1;N<=NN;N++){ cnt[0][N]=0; dfs(0); res[N]=cnt[0][N]; }
+      N=NN; for(int n=1;n<=N;n++)cnt[0][n]=res[n];
+    } else
     dfs(0);
     int nf=(type=='P')?NF:(type=='Q')?6:1;
     for(int f=0;f<nf;f++){

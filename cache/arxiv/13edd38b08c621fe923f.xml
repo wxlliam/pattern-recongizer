@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fMiuVUGWk249+UQCwHcM1Gqty1k</id>
+  <title>arXiv Query: search_query=all:"pattern-avoiding parking functions"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:04:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22pattern-avoiding+parking+functions%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2605.24092v1</id>
+    <title>Enumerating Pattern Avoiding Parking Functions</title>
+    <updated>2026-05-22T18:00:07Z</updated>
+    <link href="https://arxiv.org/abs/2605.24092v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.24092v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we complete the enumeration of the number of parking functions of length $n$ avoiding, in the sense defined by Qiu and Remmel, a permutation of length 3, answering several questions of Adeniran and Pudwell. Additionally, we provide explicit growth rates for the number of parking functions of length $n$ avoiding a monotonic pattern of any length. As a consequence of our techniques we additionally provide a combinatorial enumeration for the number of equivalence classes of words with a fixed content under the Sylvester congruence.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-22T18:00:07Z</published>
+    <arxiv:comment>18 Pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ben Adenbaum</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2209.04068v2</id>
+    <title>Pattern Avoidance in Parking Functions</title>
+    <updated>2023-01-26T21:09:54Z</updated>
+    <link href="https://arxiv.org/abs/2209.04068v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.04068v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we view parking functions viewed as labeled Dyck paths in order to study a notion of pattern avoidance first introduced by Remmel and Qiu. In particular we enumerate the parking functions avoiding any set of two or more patterns of length 3, and we obtain a number of well-known combinatorial sequences as a result. Along the way, we find bijections between specific sets of pattern-avoiding parking functions and a number of combinatorial objects such as partitions of polygons and trees with certain restrictions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-09T00:44:55Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ayomikun Adeniran</name>
+    </author>
+    <author>
+      <name>Lara Pudwell</name>
+    </author>
+  </entry>
+</feed>

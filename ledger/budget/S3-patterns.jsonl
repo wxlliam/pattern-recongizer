@@ -2,3 +2,5 @@
 {"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 1.1, "cpu_s": 1.09, "raw_hypotheses": 35718, "ts": "2026-12-03T04:43:18Z"}
 {"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 2.19, "cpu_s": 2.15, "raw_hypotheses": 35718, "ts": "2026-12-03T04:47:36Z"}
 {"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 2.49, "cpu_s": 2.42, "raw_hypotheses": 35718, "ts": "2026-12-03T04:55:13Z"}
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 0.0, "cpu_s": 0.0, "raw_hypotheses": 35718, "ts": "2026-12-03T04:57:14Z"}
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 0.0, "cpu_s": 0.0, "raw_hypotheses": 35718, "ts": "2026-12-03T04:57:20Z"}

@@ -1,0 +1,18 @@
+r=3 autocorrelation=(0,) words=2 n=4..17 first widths with a difference: {'indegree': [6, 9, 12, 15], 'shift+1': [], 'shift-1': []}
+r=4 autocorrelation=(0,) words=3 n=5..17 first widths with a difference: {'indegree': [8, 12, 16], 'shift+1': [], 'shift-1': []}
+r=4 autocorrelation=(0, 3) words=3 n=5..17 first widths with a difference: {'indegree': [6, 8, 9, 12], 'shift+1': [], 'shift-1': []}
+r=5 autocorrelation=(0,) words=6 n=6..17 first widths with a difference: {'indegree': [10, 15], 'shift+1': [], 'shift-1': []}
+r=5 autocorrelation=(0, 3) words=2 n=6..17 first widths with a difference: {'indegree': [], 'shift+1': [], 'shift-1': []}
+r=5 autocorrelation=(0, 4) words=5 n=6..17 first widths with a difference: {'indegree': [8, 12, 16], 'shift+1': [], 'shift-1': []}
+r=6 autocorrelation=(0,) words=10 n=7..17 first widths with a difference: {'indegree': [12], 'shift+1': [], 'shift-1': []}
+r=6 autocorrelation=(0, 3) words=2 n=7..17 first widths with a difference: {'indegree': [9, 12, 15], 'shift+1': [], 'shift-1': []}
+r=6 autocorrelation=(0, 4) words=3 n=7..17 first widths with a difference: {'indegree': [8, 12, 16], 'shift+1': [], 'shift-1': []}
+r=6 autocorrelation=(0, 4, 5) words=3 n=7..17 first widths with a difference: {'indegree': [8, 12, 16], 'shift+1': [], 'shift-1': []}
+r=6 autocorrelation=(0, 5) words=11 n=7..17 first widths with a difference: {'indegree': [10, 12, 15], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0,) words=20 n=8..17 first widths with a difference: {'indegree': [14], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0, 3, 6) words=3 n=8..17 first widths with a difference: {'indegree': [9, 12, 15], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0, 4) words=4 n=8..17 first widths with a difference: {'indegree': [], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0, 5) words=8 n=8..17 first widths with a difference: {'indegree': [], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0, 5, 6) words=6 n=8..17 first widths with a difference: {'indegree': [10, 12, 15], 'shift+1': [], 'shift-1': []}
+r=7 autocorrelation=(0, 6) words=19 n=8..17 first widths with a difference: {'indegree': [12], 'shift+1': [], 'shift-1': []}
+classes with a difference: {'indegree': 14, 'shift+1': 0, 'shift-1': 0} of 17 multi-word classes; 1181 (word, n) cases

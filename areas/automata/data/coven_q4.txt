@@ -1,0 +1,6 @@
+q=4 r=2 autocorrelation=(0,) words=12 n=3..8 identical statistics: True []
+q=4 r=2 autocorrelation=(0, 1) words=4 n=3..8 identical statistics: True []
+q=4 r=3 autocorrelation=(0,) words=48 n=4..8 identical statistics: True []
+q=4 r=3 autocorrelation=(0, 1, 2) words=4 n=4..8 identical statistics: True []
+q=4 r=3 autocorrelation=(0, 2) words=12 n=4..8 identical statistics: True []
+classes: 5 classes with a difference: 0 functional graphs computed: 416

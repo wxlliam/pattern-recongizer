@@ -1,0 +1,107 @@
+m= 3 j= 2 order  2  holds for levels 4..30 (27 equations)  max children 2  x(N)/N=0.61803  ok
+m= 4 j= 2 order  2  holds for levels 4..30 (27 equations)  max children 2  x(N)/N=0.61803  ok
+m= 4 j= 3 order  3  holds for levels 5..38 (34 equations)  max children 2  x(N)/N=0.68233  ok
+m= 5 j= 2 order  2  holds for levels 4..30 (27 equations)  max children 2  x(N)/N=0.61803  ok
+m= 5 j= 3 order  3  holds for levels 5..38 (34 equations)  max children 2  x(N)/N=0.68233  ok
+m= 5 j= 4 order  4  holds for levels 6..45 (40 equations)  max children 2  x(N)/N=0.72449  ok
+m= 6 j= 2 order  5  holds for levels 7..34 (28 equations)  max children 2  x(N)/N=0.65405  ok
+m= 6 j= 3 order  3  holds for levels 5..38 (34 equations)  max children 2  x(N)/N=0.68233  ok
+m= 6 j= 4 order  4  holds for levels 6..45 (40 equations)  max children 2  x(N)/N=0.72449  ok
+m= 6 j= 5 order  5  holds for levels 7..51 (45 equations)  max children 2  x(N)/N=0.75488  ok
+m= 7 j= 2 order  3  holds for levels 5..37 (33 equations)  max children 2  x(N)/N=0.68233  ok
+m= 7 j= 3 order  7  holds for levels 9..41 (33 equations)  max children 2  x(N)/N=0.70533  ok
+m= 7 j= 4 order  4  holds for levels 6..45 (40 equations)  max children 2  x(N)/N=0.72449  ok
+m= 7 j= 5 order  5  holds for levels 7..51 (45 equations)  max children 2  x(N)/N=0.75488  ok
+m= 7 j= 6 order  6  holds for levels 8..57 (50 equations)  max children 2  x(N)/N=0.77809  ok
+m= 8 j= 2 order  7  holds for levels 9..41 (33 equations)  max children 2  x(N)/N=0.70531  ok
+m= 8 j= 3 order  4  holds for levels 6..44 (39 equations)  max children 2  x(N)/N=0.72449  ok
+m= 8 j= 4 order  9  holds for levels 11..48 (38 equations)  max children 2  x(N)/N=0.74093  ok
+m= 8 j= 5 order  5  holds for levels 7..51 (45 equations)  max children 2  x(N)/N=0.75488  ok
+m= 8 j= 6 order  6  holds for levels 8..57 (50 equations)  max children 2  x(N)/N=0.77809  ok
+m= 8 j= 7 order  7  holds for levels 9..63 (55 equations)  max children 2  x(N)/N=0.79655  ok
+m= 9 j= 2 order  4  holds for levels 6..44 (39 equations)  max children 2  x(N)/N=0.72449  ok
+m= 9 j= 3 order  9  holds for levels 11..47 (37 equations)  max children 2  x(N)/N=0.74074  ok
+m= 9 j= 4 order  5  holds for levels 7..51 (45 equations)  max children 2  x(N)/N=0.75488  ok
+m= 9 j= 5 order 11  holds for levels 13..54 (42 equations)  max children 2  x(N)/N=0.76700  ok
+m= 9 j= 6 order  6  holds for levels 8..57 (50 equations)  max children 2  x(N)/N=0.77809  ok
+m= 9 j= 7 order  7  holds for levels 9..63 (55 equations)  max children 2  x(N)/N=0.79655  ok
+m= 9 j= 8 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81165  ok
+m=10 j= 2 order  9  holds for levels 11..47 (37 equations)  max children 2  x(N)/N=0.74081  ok
+m=10 j= 3 order  5  holds for levels 7..50 (44 equations)  max children 2  x(N)/N=0.75488  ok
+m=10 j= 4 order 11  holds for levels 13..54 (42 equations)  max children 2  x(N)/N=0.76731  ok
+m=10 j= 5 order  6  holds for levels 8..57 (50 equations)  max children 2  x(N)/N=0.77809  ok
+m=10 j= 6 order 13  holds for levels 15..60 (46 equations)  max children 2  x(N)/N=0.78760  ok
+m=10 j= 7 order  7  holds for levels 9..63 (55 equations)  max children 2  x(N)/N=0.79655  ok
+m=10 j= 8 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81165  ok
+m=10 j= 9 order  9  holds for levels 11..74 (64 equations)  max children 2  x(N)/N=0.82431  ok
+m=11 j= 2 order  5  holds for levels 7..50 (44 equations)  max children 2  x(N)/N=0.75488  ok
+m=11 j= 3 order 11  holds for levels 13..53 (41 equations)  max children 2  x(N)/N=0.76723  ok
+m=11 j= 4 order  6  holds for levels 8..57 (50 equations)  max children 2  x(N)/N=0.77809  ok
+m=11 j= 5 order 13  holds for levels 15..60 (46 equations)  max children 2  x(N)/N=0.78771  ok
+m=11 j= 6 order  7  holds for levels 9..63 (55 equations)  max children 2  x(N)/N=0.79654  ok
+m=11 j= 7 order 15  holds for levels 17..66 (50 equations)  max children 2  x(N)/N=0.80407  ok
+m=11 j= 8 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81165  ok
+m=11 j= 9 order  9  holds for levels 11..74 (64 equations)  max children 2  x(N)/N=0.82431  ok
+m=11 j=10 order 10  holds for levels 12..79 (68 equations)  max children 2  x(N)/N=0.83510  ok
+m=12 j= 2 order 11  holds for levels 13..53 (41 equations)  max children 2  x(N)/N=0.76717  ok
+m=12 j= 3 order  6  holds for levels 8..56 (49 equations)  max children 2  x(N)/N=0.77809  ok
+m=12 j= 4 order 13  holds for levels 15..59 (45 equations)  max children 2  x(N)/N=0.78805  ok
+m=12 j= 5 order  7  holds for levels 9..62 (54 equations)  max children 2  x(N)/N=0.79654  ok
+m=12 j= 6 order 15  holds for levels 17..65 (49 equations)  max children 2  x(N)/N=0.80473  ok
+m=12 j= 7 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81165  ok
+m=12 j= 8 order 17  holds for levels 19..71 (53 equations)  max children 2  x(N)/N=0.81871  ok
+m=12 j= 9 order  9  holds for levels 11..74 (64 equations)  max children 2  x(N)/N=0.82431  ok
+m=12 j=10 order 10  holds for levels 12..79 (68 equations)  max children 2  x(N)/N=0.83510  ok
+m=12 j=11 order 11  holds for levels 13..84 (72 equations)  max children 2  x(N)/N=0.84439  ok
+m=13 j= 2 order  6  holds for levels 8..56 (49 equations)  max children 2  x(N)/N=0.77809  ok
+m=13 j= 3 order 13  holds for levels 15..59 (45 equations)  max children 2  x(N)/N=0.78770  ok
+m=13 j= 4 order  7  holds for levels 9..62 (54 equations)  max children 2  x(N)/N=0.79654  ok
+m=13 j= 5 order 15  holds for levels 17..65 (49 equations)  max children 2  x(N)/N=0.80459  ok
+m=13 j= 6 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81166  ok
+m=13 j= 7 order 17  holds for levels 19..71 (53 equations)  max children 2  x(N)/N=0.81835  ok
+m=13 j= 8 order  9  holds for levels 11..74 (64 equations)  max children 2  x(N)/N=0.82431  ok
+m=13 j= 9 order 19  holds for levels 21..76 (56 equations)  max children 2  x(N)/N=0.82947  ok
+m=13 j=10 order 10  holds for levels 12..79 (68 equations)  max children 2  x(N)/N=0.83510  ok
+m=13 j=11 order 11  holds for levels 13..84 (72 equations)  max children 2  x(N)/N=0.84439  ok
+m=13 j=12 order 12  holds for levels 14..89 (76 equations)  max children 2  x(N)/N=0.85251  ok
+m=14 j= 2 order 13  holds for levels 15..59 (45 equations)  max children 2  x(N)/N=0.78783  ok
+m=14 j= 3 order  7  holds for levels 9..62 (54 equations)  max children 2  x(N)/N=0.79654  ok
+m=14 j= 4 order 15  holds for levels 17..65 (49 equations)  max children 2  x(N)/N=0.80418  ok
+m=14 j= 5 order  8  holds for levels 10..68 (59 equations)  max children 2  x(N)/N=0.81166  ok
+m=14 j= 6 order 17  holds for levels 19..71 (53 equations)  max children 2  x(N)/N=0.81789  ok
+m=14 j= 7 order  9  holds for levels 11..73 (63 equations)  max children 2  x(N)/N=0.82431  ok
+m=14 j= 8 order 19  holds for levels 21..76 (56 equations)  max children 2  x(N)/N=0.83021  ok
+m=14 j= 9 order 10  holds for levels 12..79 (68 equations)  max children 2  x(N)/N=0.83508  ok
+m=14 j=10 order 21  holds for levels 23..82 (60 equations)  max children 2  x(N)/N=0.83927  ok
+m=14 j=11 order 11  holds for levels 13..84 (72 equations)  max children 2  x(N)/N=0.84439  ok
+m=14 j=12 order 12  holds for levels 14..89 (76 equations)  max children 2  x(N)/N=0.85251  ok
+m=14 j=13 order 13  holds for levels 15..94 (80 equations)  max children 2  x(N)/N=0.85975  ok
+m=15 j= 2 order  7  holds for levels 9..61 (53 equations)  max children 2  x(N)/N=0.79654  ok
+m=15 j= 3 order 15  holds for levels 17..64 (48 equations)  max children 2  x(N)/N=0.80459  ok
+m=15 j= 4 order  8  holds for levels 10..67 (58 equations)  max children 2  x(N)/N=0.81166  ok
+m=15 j= 5 order 17  holds for levels 19..70 (52 equations)  max children 2  x(N)/N=0.81844  ok
+m=15 j= 6 order  9  holds for levels 11..73 (63 equations)  max children 2  x(N)/N=0.82429  ok
+m=15 j= 7 order 19  holds for levels 21..76 (56 equations)  max children 2  x(N)/N=0.83043  ok
+m=15 j= 8 order 10  holds for levels 12..79 (68 equations)  max children 2  x(N)/N=0.83509  ok
+m=15 j= 9 order 21  holds for levels 23..81 (59 equations)  max children 2  x(N)/N=0.83948  ok
+m=15 j=10 order 11  holds for levels 13..84 (72 equations)  max children 2  x(N)/N=0.84439  ok
+m=15 j=11 order 23  holds for levels 25..86 (62 equations)  max children 2  x(N)/N=0.84808  ok
+m=15 j=12 order 12  holds for levels 14..89 (76 equations)  max children 2  x(N)/N=0.85251  ok
+m=15 j=13 order 13  holds for levels 15..94 (80 equations)  max children 2  x(N)/N=0.85975  ok
+m=15 j=14 order 14  holds for levels 16..98 (83 equations)  max children 2  x(N)/N=0.86629  ok
+m=16 j= 2 order 15  holds for levels 17..64 (48 equations)  max children 2  x(N)/N=0.80443  ok
+m=16 j= 3 order  8  holds for levels 10..67 (58 equations)  max children 2  x(N)/N=0.81166  ok
+m=16 j= 4 order 17  holds for levels 19..70 (52 equations)  max children 2  x(N)/N=0.81839  ok
+m=16 j= 5 order  9  holds for levels 11..73 (63 equations)  max children 2  x(N)/N=0.82430  ok
+m=16 j= 6 order 19  holds for levels 21..76 (56 equations)  max children 2  x(N)/N=0.82966  ok
+m=16 j= 7 order 10  holds for levels 12..78 (67 equations)  max children 2  x(N)/N=0.83509  ok
+m=16 j= 8 order 21  holds for levels 23..81 (59 equations)  max children 2  x(N)/N=0.84025  ok
+m=16 j= 9 order 11  holds for levels 13..84 (72 equations)  max children 2  x(N)/N=0.84437  ok
+m=16 j=10 order 23  holds for levels 25..86 (62 equations)  max children 2  x(N)/N=0.84801  ok
+m=16 j=11 order 12  holds for levels 14..89 (76 equations)  max children 2  x(N)/N=0.85251  ok
+m=16 j=12 order 25  holds for levels 27..91 (65 equations)  max children 2  x(N)/N=0.85546  ok
+m=16 j=13 order 13  holds for levels 15..94 (80 equations)  max children 2  x(N)/N=0.85975  ok
+m=16 j=14 order 14  holds for levels 16..98 (83 equations)  max children 2  x(N)/N=0.86629  ok
+m=16 j=15 order 15  holds for levels 17..103 (87 equations)  max children 2  x(N)/N=0.87209  ok
+seeds tested: 105, failures: 0, fewest verified equations: 27, N = 4000000
+ALL OK

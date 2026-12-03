@@ -1,0 +1,10 @@
+q=3 r=2 autocorrelation=(0,) words=6 n=3..10 identical statistics: True []
+q=3 r=2 autocorrelation=(0, 1) words=3 n=3..10 identical statistics: True []
+q=3 r=3 autocorrelation=(0,) words=18 n=4..10 identical statistics: True []
+q=3 r=3 autocorrelation=(0, 1, 2) words=3 n=4..10 identical statistics: True []
+q=3 r=3 autocorrelation=(0, 2) words=6 n=4..10 identical statistics: True []
+q=3 r=4 autocorrelation=(0,) words=48 n=5..10 identical statistics: True []
+q=3 r=4 autocorrelation=(0, 1, 2, 3) words=3 n=5..10 identical statistics: True []
+q=3 r=4 autocorrelation=(0, 2) words=6 n=5..10 identical statistics: True []
+q=3 r=4 autocorrelation=(0, 3) words=24 n=5..10 identical statistics: True []
+classes: 9 classes with a difference: 0 functional graphs computed: 747

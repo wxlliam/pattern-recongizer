@@ -1,0 +1,34 @@
+[
+	{
+		"number": 243688,
+		"data": "1,3,13,69,417,2759,19517,145353,1127649,9043787,74557581,629098893,5414566337,47408631951,421361152253,3794711856273,34576859275329,318370709407123,2959117215496589,27738298012656597,262027748776257633,2492702803497220439,23866706508597243453",
+		"name": "Number of Sylvester classes of 1-multiparking functions of length n.",
+		"comment": [
+			"See Novelli-Thibon (2014) for precise definition.",
+			"Number of intervals in the ascent lattice of size n. - _Mireille Bousquet-Mélou_, Sep 25 2025"
+		],
+		"link": [
+			"Andrew Howroyd, \u003ca href=\"/A243688/b243688.txt\"\u003eTable of n, a(n) for n = 1..500\u003c/a\u003e",
+			"J.-L. Baril, M. Bousquet-Mélou, S. Kirgizov and M. Naima, \u003ca href=\"https://doi.org/10.37236/13436\"\u003eThe ascent lattice of Dyck paths\u003c/a\u003e, Elec. J. Combinatorics. Vol. 32 (2) 2025. Article P2.36.",
+			"J.-C. Novelli and J.-Y. Thibon, \u003ca href=\"https://arxiv.org/abs/1403.5962\"\u003eHopf Algebras of m-permutations, (m+1)-ary trees, and m-parking functions\u003c/a\u003e, arXiv preprint arXiv:1403.5962 [math.CO], 2014-2020. See Fig. 26."
+		],
+		"formula": [
+			"From _Mireille Bousquet-Mélou_, Sep 25 2025: (Start)",
+			"n*(2*n + 1)*a(n) + 2*(11*n^2 + 44*n + 42)*a(n + 1) - (n + 4)*(2*n + 7)*a(n + 2) = 0.",
+			"G.f. A(t) satisfies: A(t) = (2*Z^3 - 2*Z + 1)*Z where t = Z/(1+Z)/(1+2*Z)^2. (End)"
+		],
+		"program": [
+			"(PARI) seq(n)={my(z=serreverse(x/(1+x)/(1+2*x)^2 + O(x*x^n))); Vec((2*z^3 - 2*z + 1)*z)} \\\\ _Andrew Howroyd_, Sep 25 2025"
+		],
+		"keyword": "nonn",
+		"offset": "1,2",
+		"author": "_N. J. A. Sloane_, Jun 14 2014",
+		"ext": [
+			"a(7) and beyond from _Mireille Bousquet-Mélou_, Sep 25 2025"
+		],
+		"references": 1,
+		"revision": 33,
+		"time": "2025-12-24T22:47:30-05:00",
+		"created": "2014-06-14T09:36:41-04:00"
+	}
+]

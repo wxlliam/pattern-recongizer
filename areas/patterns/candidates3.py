@@ -67,3 +67,11 @@ E(tag="fam4", status="weak", kind="equality",
   notes="Kept as one entry so the matches are on record for the cross-area pass.",
   jobs=["A 11 0-12 0-21", "I 10 0-11 10-1", "I 10 00-0 01-1", "I 10 0-00 0-1-1"],
   checks=[("ref", "A|0-12,0-21|all", "A084261", 0), ("ref", "I|0-11,10-1|all", "A138265", 0), ("ref", "I|00-0,01-1|all", "A225588", 0), ("ref", "I|0-00,0-1-1|all", "A229046", 0)])
+E(tag="k9", status="killed", kind="equality", truth="Refuted",
+  statement="The match between ascent sequences avoiding 012 and 13-2 and tableaux of height at most five looked like the first case of a family (bounded rise runs correspond to bounded block sizes in set partitions without 3-crossings); the next two cases agree for eight sizes and then fail by one.",
+  formal=PW + "Background (holds as far as tested): |A_n(02-1)| = #{set partitions of [n] with no 3-crossing} (A108304, n <= 12) and |A_n(012, 02-1)| = #{partial matchings of [n] with no 3-crossing} = A049401(n) (n <= 16). Hypothesis: for k = 3, 4, |A_n(01..k, 02-1)| (no k+1 consecutive strictly increasing letters, no 02-1) = #{set partitions of [n] with no 3-crossing and all blocks of size <= k}. A 3-crossing is three arcs (consecutive elements of a block) a1<b1<c1<a2<b2<c2.",
+  source="follow-up probe on survivor syt5 (probe_cross.py, brute force over all set partitions of [n], n <= 10)", discovery_range="n = 1..8",
+  truth_detail="k = 3: agree for n <= 8; at n = 9: ascent sequences 11143, partitions 11144 (n = 10: 49745 vs 49755). k = 4: agree for n <= 8; at n = 9: 16758 vs 16757 (n = 10: 81956 vs 81942). The 3-nonnesting variants fail earlier (k = 3 at n = 8: 2597 vs 2598). Reproduce: .venv/bin/python areas/patterns/probe_cross.py 10 and  printf 'A 10 0123 02-1\\nA 10 01234 02-1\\n' | areas/patterns/census",
+  novelty="Not found by us", nd="no searches run: refuted first", seqs=[], hyp=4, tags=[],
+  drop="counterexample at n = 9 for both k = 3 and k = 4",
+  notes="Instructive: the k = 2 case survives to n = 16 while its obvious generalisation dies at n = 9 with a difference of exactly 1, in opposite directions for k = 3 and k = 4. So the tableau match is not explained by 'rise runs = blocks'.")

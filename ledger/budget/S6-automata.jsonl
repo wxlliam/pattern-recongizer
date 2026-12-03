@@ -1,1 +1,3 @@
 {"strategy": "S6-automata", "label": "census of CA / ring / sandpile sequences and candidate recording", "wall_s": 0.01, "cpu_s": 0.01, "raw_hypotheses": 196666, "ts": "2026-12-03T04:55:17Z"}
+{"strategy": "S6-automata", "label": "S6-0030 kill-stage summary (autocorrelation grouping)", "wall_s": 0.06, "cpu_s": 0.06, "raw_hypotheses": 10883, "ts": "2026-12-03T04:58:56Z"}
+{"strategy": "S6-automata", "label": "S6-0030 kill-stage summary (autocorrelation grouping)", "wall_s": 0.07, "cpu_s": 0.06, "raw_hypotheses": 10936, "ts": "2026-12-03T05:01:54Z"}

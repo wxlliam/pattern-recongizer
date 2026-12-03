@@ -1,0 +1,15 @@
+  y in {1,0,-1}: c = 1/16, 1/8, 3/16: cases 2340, first failure p = None
+  y = 2cos(2pi/5), 2cos(4pi/5): y^2 + y - 1: cases 768, first failure p = None
+  y = +-sqrt2 (theta = pi/8, 3pi/8): cases 774, first failure p = None
+  y = +-sqrt3 (theta = pi/12, 5pi/12): cases 764, first failure p = None
+  y = 2cos(2pi k/7): y^3 + y^2 - 2y - 1: cases 768, first failure p = None
+  y = 2cos(2pi k/9): y^3 - 3y + 1: cases 777, first failure p = None
+  CONTROL y -> y + 1 for the pi/5 family (c = (1 - y)/16): cases 768, first failure p = None
+  CONTROL y -> y + 1 for sqrt2 family: cases 773, first failure p = 7
+  rational control c = 1/12: first failure p = 7
+  rational control c = 1/5: first failure p = 7
+  rational control c = 5/16: first failure p = 7
+  rational control c = 1/32: first failure p = 11
+  rational control c = 3/32: first failure p = 7
+  rational control c = -1/16: first failure p = 7
+  rational control c = 1/20: first failure p = 7

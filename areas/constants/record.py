@@ -1,4 +1,4 @@
-"""Write the ledger shard for S7-constants.  Run once:  python areas/constants/record.py --write"""
+"""Write the ledger shard for S7-constants.  Was run once (python areas/constants/record.py --write); later corrections are in fixups.py."""
 import sys, json, math
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2])); sys.path.insert(0, str(Path(__file__).resolve().parent))

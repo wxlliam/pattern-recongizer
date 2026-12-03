@@ -33,3 +33,7 @@
 {"strategy": "S5-congruences", "label": "kill_far super B(2,2,0,-1) 3000", "wall_s": 1.42, "cpu_s": 0.68, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:18Z"}
 {"strategy": "S5-congruences", "label": "arith forbidden residues N=300000", "wall_s": 16.98, "cpu_s": 16.25, "raw_hypotheses": 234, "ts": "2026-12-03T04:38:47Z"}
 {"strategy": "S5-congruences", "label": "val_far 30000", "wall_s": 5.47, "cpu_s": 5.45, "raw_hypotheses": 0, "ts": "2026-12-03T04:40:48Z"}
+{"strategy": "S5-congruences", "label": "explore b=0 companion law", "wall_s": 1.99, "cpu_s": 1.96, "raw_hypotheses": 16, "ts": "2026-12-03T04:59:16Z"}
+{"strategy": "S5-congruences", "label": "explore b=0 companion law", "wall_s": 17.8, "cpu_s": 17.69, "raw_hypotheses": 16, "ts": "2026-12-03T05:01:15Z"}
+{"strategy": "S5-congruences", "label": "trinomial partial-sum scans (integer box 806 + rational 40825 pairs; re-run of the rational scan)", "wall_s": 0.61, "cpu_s": 0.6, "raw_hypotheses": 41631, "ts": "2026-12-03T05:01:16Z"}
+{"strategy": "S5-congruences", "label": "explore b=0 companion law", "wall_s": 0.63, "cpu_s": 0.61, "raw_hypotheses": 16, "ts": "2026-12-03T05:01:26Z"}
