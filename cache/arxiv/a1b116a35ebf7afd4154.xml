@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/w1q7njDcZNF8DIt0ejnfm2UQ4bI</id>
+  <title>arXiv Query: search_query=all:"central Delannoy" AND all:"p^2" AND all:sum&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:19:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22central+Delannoy%22+AND+(all:%22p%5E2%22+AND+all:sum)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

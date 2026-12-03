@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/rb/BJjJ0uEQzKeTfSYWwEYJz2nI</id>
+  <title>arXiv Query: search_query=all:"Xiong" AND all:"Keith" AND all:"conjecture" AND all:partitions&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:18:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Xiong%22+AND+(all:%22Keith%22+AND+(all:%22conjecture%22+AND+all:partitions))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1409.7038v2</id>
+    <title>The number of simultaneous core partitions</title>
+    <updated>2014-10-12T15:13:44Z</updated>
+    <link href="https://arxiv.org/abs/1409.7038v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.7038v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Amdeberhan conjectured that the number of $(t,t+1, t+2)$-core partitions is $\sum_{0\leq k\leq [\frac{t}{2}]}\frac{1}{k+1}\binom{t}{2k}\binom{2k}{k}$. In this paper, we obtain the generating function of the numbers $f_t$ of $(t, t + 1, ..., t + p)$-core partitions. In particular, this verifies that Amdeberhan's conjecture is true. We also prove that the number of $(t_1,t_2,..., t_m)$-core partitions is finite if and only if gcd$(t_1,t_2,..., t_m)=1,$ which extends Anderson's result on the finiteness of the number of $(t_1,t_2)$-core partitions for coprime positive integers $t_1$ and $t_2$ and thus rediscover a result of Keith and Nath with a different proof.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-24T18:29:27Z</published>
+    <arxiv:comment>9 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Huan Xiong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1607.07583v2</id>
+    <title>Euler's partition theorem for all moduli and new companions to Rogers-Ramanujan-Andrews-Gordon identities</title>
+    <updated>2020-05-17T01:01:50Z</updated>
+    <link href="https://arxiv.org/abs/1607.07583v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.07583v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we give a conjecture, which generalises Euler's partition theorem involving odd parts and different parts for all moduli. We prove this conjecture for two family partitions. We give $q$-difference equations for the related generating function if the moduli is three. We provide new companions to Rogers-Ramanujan-Andrews-Gordon identities under this conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-07-26T08:27:40Z</published>
+    <arxiv:comment>12 pages, revised version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Ramanujan. J 2019</arxiv:journal_ref>
+    <author>
+      <name>Xinhua Xiong</name>
+    </author>
+    <author>
+      <name>William J. Keith</name>
+    </author>
+  </entry>
+</feed>

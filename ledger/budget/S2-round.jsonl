@@ -6,3 +6,4 @@
 {"strategy": "S2-round", "label": "Aztec/square landmark-hole scans, aztec_holes n<=16, misc_checks (holdouts to n=30..40) [recorded from run logs]", "wall_s": 190, "cpu_s": 190, "raw_hypotheses": 3446, "ts": "2026-12-03T04:50:32Z"}
 {"strategy": "S2-round", "label": "lozenge bowtie scan + kill stage to n=10 [recorded from run logs]", "wall_s": 50, "cpu_s": 50, "raw_hypotheses": 761, "ts": "2026-12-03T04:50:32Z"}
 {"strategy": "S2-round", "label": "identity-plus-array scan, symbolic Legendre, exploration scripts [recorded from run logs]", "wall_s": 40, "cpu_s": 40, "raw_hypotheses": 810, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "wave2 scanA: symmetric T+-H over Gegenbauer/Jacobi/Legendre-type/Narayana/Schroeder/q=-1/one-sided pools x a(0) variants x 8 types", "wall_s": 9.22, "cpu_s": 5.51, "raw_hypotheses": 29824, "ts": "2026-12-03T05:18:52Z"}

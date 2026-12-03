@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/hR9fvJgxYnT2vjcfe2eCzpE/Umk</id>
+  <title>arXiv Query: search_query=all:Subbarao AND all:MacMahon AND all:Andrews AND all:bijective AND all:partition&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:18:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Subbarao+AND+(all:MacMahon+AND+(all:Andrews+AND+(all:bijective+AND+all:partition)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03015v3</id>
+    <title>On generalizations of theorems of MacMahon and Subbarao</title>
+    <updated>2022-01-19T18:39:41Z</updated>
+    <link href="https://arxiv.org/abs/2201.03015v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03015v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider various theorems of P.A. MacMahon and M.V. Subbarao. For a non-negative integer $n$, MacMahon proved that the number of partitions of $n$ wherein parts have multiplicity greater than 1 is equal to the number of partitions of $n$ in which odd parts are congruent to 3 modulo 6. We give a new bijective proof for this theorem and its generalization, which consequently provides a new proof of Andrews' extension of the theorem. We also generalize Subbarao's finitization of Andrews' extension. This generalization is based on Glaisher's extension of Euler's mapping for odd-distinct partitions and as a result, a bijection given by Sellers and Fu is also extended. Unlike in the case of Sellers and Fu where two residue classes are fixed, ours takes into consideration all possible residue classes. Furthermore, some arithmetic properties of related partition functions are derived</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-09T14:01:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Darlison Nyirenda</name>
+    </author>
+    <author>
+      <name>Beaullah Mugwangwavari</name>
+    </author>
+  </entry>
+</feed>

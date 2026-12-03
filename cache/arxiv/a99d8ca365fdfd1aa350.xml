@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Jwk5Z7prrZo/eTB4MhtKab11KDs</id>
+  <title>arXiv Query: search_query=id:2508.11766&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:18:01Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=id:2508.11766&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2508.11766v2</id>
+    <title>Separable integer partition classes with restrictions on consecutive parts</title>
+    <updated>2025-10-02T14:50:17Z</updated>
+    <link href="https://arxiv.org/abs/2508.11766v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.11766v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Andrews introduced separable integer partition classes and studied some well-known theorems. In this article, we will consider the types of partitions with restrictions on consecutive parts. We will show that such partitions are separable integer partition classes and then give the generating functions for such partitions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-15T18:34:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Y. Q. Chen</name>
+    </author>
+    <author>
+      <name>Thomas Y. He</name>
+    </author>
+    <author>
+      <name>X. M. Huang</name>
+    </author>
+    <author>
+      <name>T. T. Zou</name>
+    </author>
+  </entry>
+</feed>

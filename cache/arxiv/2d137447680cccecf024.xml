@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/sCc6wVFTfA5CZ7AKXLr8TyaHgM0</id>
+  <title>arXiv Query: search_query=all:cellular OR all:automaton OR all:reflection OR all:symmetry OR all:domain OR all:walls OR all:complement OR all:exact OR all:solution OR all:Gray OR all:code OR all:binary OR all:reflected&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:19:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:cellular+OR+(all:automaton+OR+(all:reflection+OR+(all:symmetry+OR+(all:domain+OR+(all:walls+OR+(all:complement+OR+(all:exact+OR+(all:solution+OR+(all:Gray+OR+(all:code+OR+(all:binary+OR+all:reflected)))))))))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1052338</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01434v2</id>
+    <title>The X-rule: universal computation in a non-isotropic Life-like Cellular Automaton</title>
+    <updated>2015-04-26T16:11:07Z</updated>
+    <link href="https://arxiv.org/abs/1504.01434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new Life-like cellular automaton (CA) capable of logic universality -- the X-rule. The CA is 2D, binary, with a Moore neighborhood and $λ$ parameter similar to the game-of-Life, but is not based on birth/survival and is non-isotropic. We outline the search method. Several glider types and stable structures emerge spontaneously within X-rule dynamics. We construct glider-guns based on periodic oscillations between stable barriers, and interactions to create logical gates.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-06T23:01:19Z</published>
+    <arxiv:comment>34 pages, 45 figures, to appear in "Journal of Cellular Automata"</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of CELLULAR AUTOMATA (JCA), Vol.10, No.3-4 (2015)</arxiv:journal_ref>
+    <author>
+      <name>José Manuel Gómez Soto</name>
+    </author>
+    <author>
+      <name>Andrew Wuensche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.16534v4</id>
+    <title>A cellular automaton decoder for a noise-bias tailored color code</title>
+    <updated>2023-03-06T19:36:50Z</updated>
+    <link href="https://arxiv.org/abs/2203.16534v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.16534v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-correcting quantum memories demonstrate robust properties that can be exploited to improve active quantum error-correction protocols. Here we propose a cellular automaton decoder for a variation of the color code where the bases of the physical qubits are locally rotated, which we call the XYZ color code. The local transformation means our decoder demonstrates key properties of a two-dimensional fractal code if the noise acting on the system is infinitely biased towards dephasing, namely, no string-like logical operators. As such, in the high-bias limit, our local decoder reproduces the behavior of a partially self-correcting memory. At low error rates, our simulations show that the memory time diverges polynomially with system size without intervention from a global decoder, up to some critical system size that grows as the error rate is lowered. Furthermore, although we find that we cannot reproduce partially self-correcting behavior at finite bias, our numerics demonstrate improved memory times at realistic noise biases. Our results therefore motivate the design of tailored cellular automaton decoders that help to reduce the bandwidth demands of global decoding for realistic noise models.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-30T17:59:59Z</published>
+    <arxiv:comment>19 pages, 10 figures. v2 fixed error where an incorrect cellular automaton rule was referenced</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 7, 940 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Jonathan F. San Miguel</name>
+    </author>
+    <author>
+      <name>Dominic J. Williamson</name>
+    </author>
+    <author>
+      <name>Benjamin J. Brown</name>
+    </author>
+    <arxiv:doi>10.22331/q-2023-03-09-940</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2023-03-09-940" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1306.5577v2</id>
+    <title>A Note on Elementary Cellular Automata Classification</title>
+    <updated>2013-06-27T13:40:35Z</updated>
+    <link href="https://arxiv.org/abs/1306.5577v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.5577v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We overview and compare classifications of elementary cellular automata, including Wolfram's, Wuensche's, Li and Packard, communication complexity, power spectral, topological, surface, compression, lattices, and morphological diversity classifications. This paper summarises several classifications of elementary cellular automata (ECA) and compares them with a newly proposed one, that induced by endowing rules with memory.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-24T11:15:17Z</published>
+    <arxiv:comment>26 pages, 4 figures, accepted by publish in Journal of Cellular Automata</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of Cellular Automata, Volume 8, Number 3-4, p. 233-259, 2013</arxiv:journal_ref>
+    <author>
+      <name>Genaro J. Martinez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.01777v11</id>
+    <title>Penalty Method for Obliquely Reflected Diffusions</title>
+    <updated>2021-08-06T08:36:51Z</updated>
+    <link href="https://arxiv.org/abs/1509.01777v11" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.01777v11" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Take a multidimensional normally or obliquely reflected diffusion in a smooth domain. Approximate it by solutions of stochastic differential equations without reflection using the penalty method. That is, we approximate the reflection term with an additional drift term. In the existing literature, usually a specific approximating sequence is provided in order to prove existence of a reflected diffusion. In this article, we provide general sufficient conditions on the approximating coefficients.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-06T07:19:40Z</published>
+    <arxiv:comment>30 pages. Keywords: reflected diffusion, reflected Brownian motion, stochastic differential equation, oblique reflection, weak convergence, penalty method</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Andrey Sarantsev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.11279v2</id>
+    <title>Isotropic Cellular Automata: the DDLab iso-rule paradigm</title>
+    <updated>2021-03-01T13:25:57Z</updated>
+    <link href="https://arxiv.org/abs/2008.11279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.11279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To respect physics and nature, cellular automata (CA) models of self-organisation, emergence, computation and logical universality should be isotropic, having equivalent dynamics in all directions. We present a novel paradigm, the iso-rule, a concise expression for isotropic CA by the output table for each isotropic neighborhood group, allowing an efficient method of navigating and exploring iso-rule-space. We describe new functions and tools in DDLab to generate iso-groups and iso-rules, for multi-value as well as binary, in one, two and three dimensions. These methods include filing, filtering, mutating, analysing dynamics by input-frequency and entropy, identifying the critical iso-groups for glider-gun/eater dynamics, and automatically classifying iso-rule-space. We illustrate these ideas and methods for two dimensional CA on square and hexagonal lattices.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-25T21:25:20Z</published>
+    <arxiv:comment>to appear in Journal of Cellular Automata, minor revisions, 32 pages, 31 figures</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of CELLULAR AUTOMATA (JCA) ,Vol.15, No.5-6,439-470, 2021</arxiv:journal_ref>
+    <author>
+      <name>Andrew Wuensche</name>
+    </author>
+    <author>
+      <name>José Manuel Gómez Soto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.10892v1</id>
+    <title>A hierarchical cellular automaton model of distributed traffic signal control</title>
+    <updated>2018-09-28T07:33:05Z</updated>
+    <link href="https://arxiv.org/abs/1809.10892v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.10892v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a hierarchical cellular automaton (HCA)model for simulation of distributed self-organizing control of traffic signals at intersections in road network. The proposed HCA consists of three hierarchy levels that describe the movement of particular vehicles, occupancy of traffic lanes, and signal phases at intersections. Update rule of the HCA was designed to control traffic signals and minimize delays of vehicles in the road network. The introduced update rule takes into account states of cells from different hierarchy levels of the HCA that represent neighboring traffic lanes and intersections. Simulation experiments were conducted for a wide range of traffic conditions - from free flow to saturated traffic in two scenarios: anhattan-like grid road network, and arterial road. Results of the simulations show that the proposed HCA-based traffic control strategy achieves better effectiveness in comparison with the state-of-the-art back pressure algorithm.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-28T07:33:05Z</published>
+    <arxiv:comment>12 pages, 5 figures, 24th IFIP WG 1.5 International Workshop, AUTOMATA 2018, Ghent, Belgium, June 20-22, 2018</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>Bartłomiej Płaczek, A hierarchical cellular automaton model of distributed traffic signal control. Cellular Automata and Discrete Complex Systems, 2018, pp. 1-12</arxiv:journal_ref>
+    <author>
+      <name>Bartłomiej Płaczek</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/nlin/0510032v1</id>
+    <title>A fractal set from the binary reflected Gray code</title>
+    <updated>2005-10-14T14:44:58Z</updated>
+    <link href="https://arxiv.org/abs/nlin/0510032v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/nlin/0510032v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The permutation associated with the decimal expression of the binary reflected Gray code with $N$ bits is considered. Its cycle structure is studied. Considered as a set of points, its self-similarity is pointed out. As a fractal, it is shown to be the attractor of a IFS. For large values of $N$ the set is examined from the point of view of time series analysis</summary>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-10-14T14:44:58Z</published>
+    <arxiv:comment>15 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="nlin.CD"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Gen. 38 (2005) 8935-8949</arxiv:journal_ref>
+    <author>
+      <name>J. A. Oteo</name>
+    </author>
+    <author>
+      <name>J. Ros</name>
+    </author>
+    <arxiv:doi>10.1088/0305-4470/38/41/007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0305-4470/38/41/007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0903.4615v2</id>
+    <title>On Decidability Properties of One-Dimensional Cellular Automata</title>
+    <updated>2009-06-01T19:14:13Z</updated>
+    <link href="https://arxiv.org/abs/0903.4615v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0903.4615v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In a recent paper Sutner proved that the first-order theory of the phase-space $\mathcal{S}_\mathcal{A}=(Q^\mathbb{Z}, \longrightarrow)$ of a one-dimensional cellular automaton $\mathcal{A}$ whose configurations are elements of $Q^\mathbb{Z}$, for a finite set of states $Q$, and where $\longrightarrow$ is the "next configuration relation", is decidable. He asked whether this result could be extended to a more expressive logic. We prove in this paper that this is actuallly the case. We first show that, for each one-dimensional cellular automaton $\mathcal{A}$, the phase-space $\mathcal{S}_\mathcal{A}$ is an omega-automatic structure. Then, applying recent results of Kuske and Lohrey on omega-automatic structures, it follows that the first-order theory, extended with some counting and cardinality quantifiers, of the structure $\mathcal{S}_\mathcal{A}$, is decidable. We give some examples of new decidable properties for one-dimensional cellular automata. In the case of surjective cellular automata, some more efficient algorithms can be deduced from results of Kuske and Lohrey on structures of bounded degree. On the other hand we show that the case of cellular automata give new results on automatic graphs.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-03-26T15:39:35Z</published>
+    <arxiv:comment>Final version; to appear in the Journal of Cellular Automata</arxiv:comment>
+    <arxiv:primary_category term="cs.LO"/>
+    <arxiv:journal_ref>Journal of Cellular Automata 6, 2-3 (2011) 181-193</arxiv:journal_ref>
+    <author>
+      <name>Olivier Finkel</name>
+      <arxiv:affiliation>ELM, Lip</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

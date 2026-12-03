@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wV7ESLCXXr5jJgxkCRzHiAc6hLM</id>
+  <title>arXiv Query: search_query=ti:supercongruences AND all:"central trinomial"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:19:41Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:supercongruences+AND+all:%22central+trinomial%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2012.05121v3</id>
+    <title>Supercongruences for central trinomial coefficients</title>
+    <updated>2026-03-13T16:21:49Z</updated>
+    <link href="https://arxiv.org/abs/2012.05121v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.05121v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For each $n=0,1,2,\ldots$, the central trinomial coefficient $T_n$ is the coefficient of $x^n$ in the expansion of $(x^2+x+1)^n$. Let $p&gt;3$ be a prime, and let $n$ be any positive integer. In 2016, the second author conjectured that the quotient $(T_{pn}-T_n)/(pn)^2$ is always a $p$-adic integer. In this paper, we confirm this conjecture, and further prove that $$\frac{T_{pn}-T_n}{(pn)^2}\equiv\frac{T_{n-1}}6\left(\frac p3\right)B_{p-2}\left(\frac13\right)\pmod p,$$ where $(\frac p3)$ is the Legendre symbol and $B_{p-2}(x)$ is the Bernoulli polynomial of degree $p-2$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-09T15:50:55Z</published>
+    <arxiv:comment>9 pages, final version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Frontiers in Combinatorics and Number Theory 2 (2026), 55--62</arxiv:journal_ref>
+    <author>
+      <name>Hao Pan</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.10275v1</id>
+    <title>Supercongruences involving Motzkin numbers and central trinomial coefficients</title>
+    <updated>2022-08-22T12:53:48Z</updated>
+    <link href="https://arxiv.org/abs/2208.10275v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.10275v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $M_n$ and $T_n$ denote the $n$th Motzkin number and the $n$th central trinomial coefficient respectively. We prove that for any prime $p\ge 5$, \begin{align*} &amp;\sum_{k=0}^{p-1}M_k^2\equiv \left(\frac{p}{3}\right)\left(2-6p\right)\pmod{p^2},\\ &amp;\sum_{k=0}^{p-1}kM_k^2\equiv \left(\frac{p}{3}\right)\left(9p-1\right)\pmod{p^2},\\ &amp;\sum_{k=0}^{p-1}T_kM_k\equiv \frac{4}{3}\left(\frac{p}{3}\right)+\frac{p}{6}\left(1-9\left(\frac{p}{3}\right)\right)\pmod{p^2}, \end{align*} where $\left(-\right)$ is the Legendre symbol. These results confirm three 12-year-old supercongruence conjectures of Z.-W. Sun.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-22T12:53:48Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Ji-Cai Liu</name>
+    </author>
+  </entry>
+</feed>
