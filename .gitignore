@@ -9,3 +9,8 @@ cache/.ratelimit-*
 *.lock
 /independent/*/bin/
 scratch/
+# compiled binaries built by hunters (sources are alongside)
+/areas/patterns/census
+/areas/recurrences/nested
+/areas/recurrences/rowland
+/areas/automata/ring
