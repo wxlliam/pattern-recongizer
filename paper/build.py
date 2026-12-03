@@ -63,7 +63,7 @@ a{color:var(--accent)}
 .kicker{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);margin:0 0 .3rem}
 .statement{font-size:1.22rem;line-height:1.45;margin:.4rem 0 1rem;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent)}
 .labels{display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1rem;font-size:.82rem}
-.chip{background:var(--chip);border-radius:999px;padding:.22rem .7rem;white-space:nowrap}
+.chip{background:var(--chip);border-radius:14px;padding:.22rem .7rem;max-width:100%}
 .chip b{font-weight:650}
 .chip.proven b{color:var(--good)} .chip.refuted b{color:var(--bad)} .chip.tested b{color:var(--accent)} .chip.known b{color:var(--warn)}
 figure{margin:1.4rem 0;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:14px 14px 10px;overflow-x:auto}
