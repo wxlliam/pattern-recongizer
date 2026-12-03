@@ -1,9 +1,34 @@
 {
-  "S1-partitions": {"cpu_s": 960, "raw_hypotheses": 1781442, "source": "hunter's report: 678 s logged plus about 300 s unlogged; raw count is distinct rule sets (the log double-counts re-runs)"},
-  "S2-round": {"cpu_s": 1240, "source": "hunter's hand-written log"},
-  "S3-patterns": {"cpu_s": 2400, "raw_hypotheses": 36900, "source": "hunter's report: about 40 CPU-minutes of compiled census runs; the recorder logged its batch six times"},
-  "S4-recurrences": {"cpu_s": 1740, "source": "hunter's report: about 29 CPU-minutes including compiled runs"},
-  "S5-congruences": {"cpu_s": 600, "source": "hunter's report: 287 s logged, about 10 CPU-minutes in total"},
-  "S6-automata": {"cpu_s": 1800, "source": "hunter's report: about 30 CPU-minutes of compiled runs outside budget()"},
-  "S7-constants": {"cpu_s": 3600, "source": "hunter's report: about 1 CPU-hour"}
+ "S1-partitions": {
+  "cpu_s": 960,
+  "raw_hypotheses": 1781442,
+  "source": "hunter's report: 678 s logged plus about 300 s unlogged; raw count is distinct rule sets (the log double-counts re-runs)"
+ },
+ "S2-round": {
+  "cpu_s": 1540,
+  "raw_hypotheses": 1040000,
+  "source": "wave 1: hunter's hand-written log (1240 s); wave 2: hunter's estimate of 4 to 6 CPU-minutes; raw count is distinct hypotheses (the log double-counts re-runs)"
+ },
+ "S3-patterns": {
+  "cpu_s": 4800,
+  "raw_hypotheses": 76300,
+  "source": "hunters' reports: about 40 CPU-minutes of compiled census runs in each of the two waves; 36,900 + 39,400 raw hypotheses"
+ },
+ "S4-recurrences": {
+  "cpu_s": 1740,
+  "source": "hunter's report: about 29 CPU-minutes including compiled runs"
+ },
+ "S5-congruences": {
+  "cpu_s": 1380,
+  "raw_hypotheses": 139000000,
+  "source": "wave 1: about 10 CPU-minutes; wave 2: about 13 CPU-minutes (516 s logged plus unlogged checks); raw count is distinct hypotheses, 4.09 million in wave 1 and 134.9 million in wave 2"
+ },
+ "S6-automata": {
+  "cpu_s": 1800,
+  "source": "hunter's report: about 30 CPU-minutes of compiled runs outside budget()"
+ },
+ "S7-constants": {
+  "cpu_s": 3600,
+  "source": "hunter's report: about 1 CPU-hour"
+ }
 }

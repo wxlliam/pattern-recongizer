@@ -10,7 +10,7 @@
   <div class="stat"><div class="v">{{n_known}}</div><div class="k">already known</div></div>
   <div class="stat"><div class="v">{{n_weak}}</div><div class="k">too weak or duplicate</div></div>
   <div class="stat"><div class="v">{{n_debunked}}</div><div class="k">sent to a blind debunker</div></div>
-  <div class="stat"><div class="v">{{n_claims}}</div><div class="k">presented as findings</div></div>
+  <div class="stat"><div class="v">{{n_claims_word}} + {{n_lemmas_word}}</div><div class="k">findings + proved lemmas presented</div></div>
 </div>
 
 <h2>The short version</h2>
@@ -22,18 +22,23 @@ Truth: <b>Proven</b> (a proof is written out in the repository) · <b>Tested to 
 Novelty: <b>Known</b> (with a reference) · <b>Not found by us</b> (with the list of searches). The second label means what it says. We searched the OEIS, arXiv and the web; we did not read every paper, and absence from our searches is not proof of absence.
 </div>
 
-<h2>Findings</h2>
+<h2>Findings and lemmas</h2>
 <ul class="toc">{{toc}}</ul>
 {{findings_intro}}
 
-{{findings}}
+{{findings_only}}
+
+<h2>Proved lemmas, not found in print</h2>
+<p>The next four were on the shortlist as possible findings. In each case the debunker came back with a proof short enough that the statement has to be called a lemma.</p>
+
+{{lemmas_only}}
 
 <h2>What the debunkers did to the shortlist</h2>
 <p>Every candidate that a hunter put forward as a survivor was handed to a fresh agent that had seen none of the reasoning behind it. Its only job was to destroy the claim, by three attacks: compute further and look for a counterexample; find a short proof or a trivial reason; find it in the literature under another name. The table is the result. It is the most important table in this report, because most of what looked like discovery ended here.</p>
 {{debunk_table}}
 
-<h2>Explained away: true, proved, and not discoveries</h2>
-<p>A pattern with a short elementary proof is a lemma. These are the lemmas that were interesting enough to have fooled a hunter for a while. Each has its proof in the repository.</p>
+<h2>More lemmas: true, proved, and not discoveries</h2>
+<p>A pattern with a short elementary proof is a lemma. Besides the four shown in full above, these were interesting enough to have fooled a hunter for a while. Each has its proof in the repository; the ledger holds {{n_lemma}} in all.</p>
 {{lemma_table}}
 
 <h2>Still standing, not promoted</h2>
@@ -68,7 +73,7 @@ Novelty: <b>Known</b> (with a reference) · <b>Not found by us</b> (with the lis
 </ul>
 
 <h2>Which strategies paid</h2>
-<p>Seven hunters ran in parallel in a first wave, one per area. The table counts what each produced. "Survivors" here means survivors by the hunter's own judgement, before the blind debunking above; the last column is what was left after it.</p>
+<p>Seven hunters ran in parallel in a first wave, one per area; the three with the best early yield ran a second wave. The table counts what each produced. "Survivors" here means survivors by the hunter's own judgement, before the blind debunking above; the last column is what was left after it.</p>
 {{yield_table_full}}
 <p>{{yield_comment}}</p>
 

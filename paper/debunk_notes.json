@@ -1,0 +1,50 @@
+{
+ "graycode": {
+  "plain": "A three-colour cellular automaton whose row sums follow the inverse Gray code.",
+  "decided": "Proved by the debunker with two nested inductions (a page and a half); no counterexample to row 131,072; statement not found. Finding 1."
+ },
+ "delannoy": {
+  "plain": "Four determinants built from Delannoy numbers have exact product formulas.",
+  "decided": "Proved by the debunker in two pages via a Gauss continued fraction; exact to n = 140; determinants not found in print. Finding 2."
+ },
+ "autocorr": {
+  "plain": "Flip maps on a ring: the census of the state diagram depends only on the pattern's self-overlaps.",
+  "decided": "No counterexample up to pattern length 14 and 28 lamps; proved for patterns with no self-overlap, open for the rest; not found. Finding 3."
+ },
+ "cyclesinv": {
+  "plain": "Erase the brackets of an involution: the word is one loop for exactly I(n&minus;2) of them.",
+  "decided": "Proved in one page (an exchangeability argument). By our rule a lemma; shown as Lemma 1."
+ },
+ "fixedpoint": {
+  "plain": "A restricted family of arrangements has exactly one fixed point on average.",
+  "decided": "Proved in one page (mountain paths cut at the ground). Lemma 2."
+ },
+ "ascentsyt": {
+  "plain": "Certain restricted words are counted by Young tableaux with at most five rows.",
+  "decided": "Proved in one page, using a 1989 formula of Gouyou-Beauchamps. Lemma 3."
+ },
+ "trinomial": {
+  "plain": "Sums of trinomial middle coefficients are &plusmn;1 modulo p&sup2; for pairs coming from rational-angle triangles.",
+  "decided": "Proved in twenty lines from three Lucas sequences; four of the twelve cases are in print. Lemma 4."
+ },
+ "thuemorse16": {
+  "plain": "An Ap&eacute;ry-like sequence is &plusmn;1 modulo 16, with the sign following the Thue&ndash;Morse sequence.",
+  "decided": "True for a routine reason: congruences of this kind reduce to a finite automaton (33 states here). The same kind of result is in print for the Ap&eacute;ry numbers."
+ },
+ "sqrt2nest": {
+  "plain": "A self-referential recurrence started at 2, 2, 2 equals 2(n &minus; &lfloor;n/&radic;2&rfloor;) forever.",
+  "decided": "Proved in one page by the standard method for such closed forms; checked to 10<sup>9</sup>. A sporadic case: of 15,400 neighbouring recurrences, the others with irrational slope all involve the golden ratio."
+ },
+ "fliptree": {
+  "plain": "Hofstadter's G and H trees, mirrored, all obey one nested recurrence.",
+  "decided": "One-page proof, and already in print in tree language (Cloitre 2026, Theorem 14)."
+ },
+ "cyclicgap": {
+  "plain": "A family of partition identities with gaps depending on residues.",
+  "decided": "A corollary of Xiong and Keith (2019), found through Russell's 2023 survey."
+ },
+ "powersum": {
+  "plain": "The power of 2 dividing the sum of even powers of a row of Pascal's triangle is 2 to the number of binary 1s of n.",
+  "decided": "Already proved: Beluhov, arXiv:2506.12789, Proposition 3. Our searches had missed it; the debunker's did not."
+ }
+}

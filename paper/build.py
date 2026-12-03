@@ -204,7 +204,8 @@ def main() -> None:
     for k, fn in extra.items():
         ph[k] = fn(cands_list)
     body = (ROOT / "paper" / "frontmatter.html").read_text()
-    body = re.sub(r"\{\{(\w+)\}\}", lambda m: str(ph.get(m.group(1), m.group(0))), body)
+    for _ in range(3):                                  # prose blocks may themselves contain placeholders
+        body = re.sub(r"\{\{(\w+)\}\}", lambda m: str(ph.get(m.group(1), m.group(0))), body)
     title = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
     page = ("<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
