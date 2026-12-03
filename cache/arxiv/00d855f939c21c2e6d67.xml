@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZmGSOZm0Im2qU8sK6j6f2WIQa1k</id>
+  <title>arXiv Query: search_query=all:"ascent sequences" AND all:"3-nonnesting"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:16:39Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ascent+sequences%22+AND+all:%223-nonnesting%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1208.1915v2</id>
+    <title>Ascent sequences and 3-nonnesting set partitions</title>
+    <updated>2012-08-21T05:57:41Z</updated>
+    <link href="https://arxiv.org/abs/1208.1915v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.1915v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A sequence x=x_1 x_2...x_n $ is said to be an ascent sequence of length $n$ if it satisfies x_1=0 and $0\leq x_i\leq asc(x_1x_2...x_{i-1})+1$ for all $2\leq i\leq n$, where $asc(x_1x_2... x_{i-1})$ is the number of ascents in the sequence $x_1x_2... x_{i-1}$. Recently, Duncan and Steingrímsson proposed the conjecture that 210-avoiding ascent sequences of length $n$ are equinumerous with 3-nonnesting set partitions of $\{1,2,..., n\}$. In this paper, we confirm this conjecture by showing that 210-avoiding ascent sequences of length $n$ are in bijection with 3-nonnesting set partitions of $\{1,2,..., n\}$ via an intermediate structure of growth diagrams for 01-fillings of Ferrers shapes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-09T14:03:10Z</published>
+    <arxiv:comment> arXiv admin note: text overlap with arXiv:math/0510676 by other authors</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sherry H. F. Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.02408v1</id>
+    <title>Bijections for inversion sequences, ascent sequences and 3-nonnesting set partitions</title>
+    <updated>2017-07-08T07:37:15Z</updated>
+    <link href="https://arxiv.org/abs/1707.02408v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.02408v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Set partitions avoiding $k$-crossing and $k$-nesting have been extensively studied from the aspects of both combinatorics and mathematical biology. By using the generating tree technique, the obstinate kernel method and Zeilberger's algorithm, Lin confirmed a conjecture due independently to the author and Martinez-Savage that asserts inversion sequences with no weakly decreasing subsequence of length 3 and enhanced 3-nonnesting partitions have the same cardinality. In this paper, we provide a bijective proof of this conjecture. Our bijection also enables us to provide a new bijective proof of a conjecture posed by Duncan and Steingrímsson, which was proved by the author via an intermediate structure of growth diagrams for $01$-fillings of Ferrers shapes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-08T07:37:15Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sherry H. F. Yan</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZVhxgAHwwkFRu3PSNDID3JNFjS8</id>
+  <title>arXiv Query: search_query=all:Toeplitz OR all:Hankel OR all:determinants OR all:combinatorial OR all:sequences OR all:Catalan OR all:Motzkin OR all:Delannoy OR all:evaluation&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:13:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Toeplitz+OR+(all:Hankel+OR+(all:determinants+OR+(all:combinatorial+OR+(all:sequences+OR+(all:Catalan+OR+(all:Motzkin+OR+(all:Delannoy+OR+all:evaluation)))))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>736735</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05993v2</id>
+    <title>Hankel continued fractions and Hankel determinants for $q$-deformed metallic numbers</title>
+    <updated>2026-01-17T09:21:16Z</updated>
+    <link href="https://arxiv.org/abs/2502.05993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05993v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fix $n$ a positive integer. Take the $n$-th metallic number $φ_n=\frac{n+\sqrt{n^2+4}}{2}$ (e.g. $φ_1$ is the golden number) and let $Φ_n(q)$ be its $q$-deformation in the sense of S. Morier-Genoud and V. Ovsienko. This is an algebraic continued fraction which admits an expansion into a Taylor series around $q=0$, with integral coefficients. By using the notion of Hankel continued fraction introduced by the first author in 2016 we determine explicitly the first $n+2$ sequences of shifted Hankel determinants of $Φ_n$ and show that they satisfy the following properties:
+  1) They are periodic and consist of $-1,0,1$ only.
+  2) They satisfy a three-term Gale-Robinson recurrence, i.e. they form discrete integrable dynamical systems.
+  3) They are all completely determined by the first sequence.
+  This article thus validates a conjecture formulated by V. Ovsienko and the second author in a recent paper and establishes new connections between $q$-deformations of real numbers and sequences of Catalan or Motzkin numbers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T18:54:27Z</published>
+    <arxiv:comment>51 pages, 5 figures. Version 2 improvements: new theorem on the periodicity modulo a prime of the Hankel determinants, bibliography updates and minor corrections</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Emmanuel Pedon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.27208v1</id>
+    <title>Hankel determinants of Catalan-like sequences</title>
+    <updated>2026-08-27T14:54:10Z</updated>
+    <link href="https://arxiv.org/abs/2608.27208v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.27208v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we compute the (shifted) Hankel determinants of Catalan-like sequences, which arise naturally from the weighted enumerations of nonintersecting Motzkin meanders. Among these determinant evaluations, one and a half are newly discovered, featuring generic shifted Hankel determinants; two were formulated earlier by Cigler and Krattenthaler in an equivalent combinatorial form; and the rest were conjectured by Cigler. As an application, we further confirm a conjectural binomial determinant identity proposed by Cigler and Krattenthaler.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-27T14:54:10Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shane Chern</name>
+    </author>
+    <author>
+      <name>Wenle Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1801.05608v3</id>
+    <title>Catalan numbers, Hankel determinants and Fibonacci polynomials</title>
+    <updated>2018-04-08T12:13:16Z</updated>
+    <link href="https://arxiv.org/abs/1801.05608v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1801.05608v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This (partly expository) paper originated from the study of Hankel determinants of convolution powers of Catalan numbers and of Narayana polynomials. This led to some Hankel determinants of signed Catalan numbers whose values are multiples of Fibonacci numbers and to some Hankel determinants of signed central binomial coefficients whose values are multiples of Lucas numbers. Most proofs are computational but we also include a combinatorial one due to Christian Krattenthaler. Finally we formulate some conjectures.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-17T09:50:31Z</published>
+    <arxiv:comment>31 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Johann Cigler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.23747v3</id>
+    <title>Generalization of Toeplitz + Hankel operators in the polydisc</title>
+    <updated>2026-10-04T17:44:25Z</updated>
+    <link href="https://arxiv.org/abs/2606.23747v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.23747v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we obtain a complete classification of Toeplitz + Hankel operators on the vector-valued Hardy space $H^2_{\mathcal{E}}(\mathbb{D}^n)$ over the polydisc $\mathbb{D}^n$ in $\mathbb{C}^n$ for $n\geq 1$. We also characterize the paired operators on $L^2(\mathbb{T}^n)$. Furthermore, we give a complete characterization for the class of essentially Toeplitz + essentially Hankel operators on the vector-valued Hardy space $H^2_{\mathcal{E}}(\mathbb{D})$ for finite-dimensional Hilbert space $\mathcal{E}$.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-21T20:15:24Z</published>
+    <arxiv:comment>Pages 23. Title revised. Sections 2 and 3 revised to introduce a new notion of Hankel-type operators on the polydisc</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Kritika Babbar</name>
+    </author>
+    <author>
+      <name>Mo Javed</name>
+    </author>
+    <author>
+      <name>Amit Maji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.2004v2</id>
+    <title>A q-analogue of Catalan Hankel determinants</title>
+    <updated>2010-10-13T03:13:54Z</updated>
+    <link href="https://arxiv.org/abs/1009.2004v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.2004v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we shall survey the various methods of evaluating Hankel determinants and as an illustration we evaluate some Hankel determinants of a q-analogue of Catalan numbers. Here we consider $\frac{(aq;q)_{n}}{(abq^{2};q)_{n}}$ as a q-analogue of Catalan numbers $C_{n}=\frac1{n+1}\binom{2n}{n}$, which is known as the moments of the little q-Jacobi polynomials. We also give several proofs of this q-analogue, in which we use lattice paths, the orthogonal polynomials, or the basic hypergeometric series. We also consider a q-analogue of Schröder Hankel determinants, and give a new proof of Moztkin Hankel determinants using an addition formula for ${}_2F_{1}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-10T12:59:20Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>RIMS Kôkyûroku Bessatsu, B11 (2009), 19--42</arxiv:journal_ref>
+    <author>
+      <name>Masao Ishikawa</name>
+    </author>
+    <author>
+      <name>Hiroyuki Tagawa</name>
+    </author>
+    <author>
+      <name>Jiang Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.21050v1</id>
+    <title>Hankel determinants for convolution powers of Motzkin numbers</title>
+    <updated>2025-02-28T13:49:32Z</updated>
+    <link href="https://arxiv.org/abs/2502.21050v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.21050v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We evaluate the Hankel determinants of the convolution powers of Motzkin numbers for $r\leq 27$ by finding shifted periodic continued fractions, which arose in application of Sulanke and Xin's continued fraction method. We also conjecture some polynomial characterization of these determinants.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-28T13:49:32Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ying Wang</name>
+    </author>
+    <author>
+      <name>Yingrui Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.03479v2</id>
+    <title>Convergence of high dimensional Toeplitz and related matrices with correlated inputs</title>
+    <updated>2024-10-19T11:32:05Z</updated>
+    <link href="https://arxiv.org/abs/2310.03479v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.03479v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the joint convergence of independent random Toeplitz matrices with complex input entries that have a pair-correlation structure, along with deterministic Toeplitz matrices and the backward identity permutation matrix. Further, we study the joint convergence of independent generalized Toeplitz matrices along with other related matrices. The limits depend only on the correlation structure but are universal otherwise, in that they do not depend on the underlying distributions of the entries. In particular, these results provide the joint convergence of asymmetric Hankel matrices. Earlier results in the literature on the joint convergence of random symmetric Toeplitz and symmetric Hankel matrices with real entries follow as special cases.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-05T11:46:28Z</published>
+    <arxiv:comment>42 pages, Keywords: Correlated Toeplitz and Hankel matrices, permutation matrix, tracial convergence, empirical and limiting spectral distribution</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Kartick Adhikari</name>
+    </author>
+    <author>
+      <name>Arup Bose</name>
+    </author>
+    <author>
+      <name>Shambhu Nath Maurya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0407326v1</id>
+    <title>Congruences for Catalan and Motzkin numbers and related sequences</title>
+    <updated>2004-07-19T16:23:28Z</updated>
+    <link href="https://arxiv.org/abs/math/0407326v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0407326v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove various congruences for Catalan and Motzkin numbers as well as related sequences. The common thread is that all these sequences can be expressed in terms of binomial coefficients. Our techniques are combinatorial and algebraic: group actions, induction, and Lucas' congruence for binomial coefficients come into play. A number of our results settle conjectures of Benoit Cloitre and Reinhard Zumkeller. The Thue-Morse sequence appears in several contexts.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-07-19T16:23:28Z</published>
+    <arxiv:comment>22 pages, 2 figures, Latex, see related papers at http://www.math.msu.edu/~sagan</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Emeric Deutsch</name>
+      <arxiv:affiliation>Polytechnic U.</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+      <arxiv:affiliation>Michigan State U.</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

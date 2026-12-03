@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/TqA6jsmoqzyck+c4L5g6eMQGiUw</id>
+  <title>arXiv Query: search_query=all:nested OR all:recurrence OR all:slow OR all:solution OR all:reversal OR all:Narayana OR all:morphism&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:14:00Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:nested+OR+(all:recurrence+OR+(all:slow+OR+(all:solution+OR+(all:reversal+OR+(all:Narayana+OR+all:morphism)))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>469144</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28691v2</id>
+    <title>Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels</title>
+    <updated>2026-11-13T11:22:48Z</updated>
+    <link href="https://arxiv.org/abs/2610.28691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study two $q$-deformations of the continuous interpolation between type $B$ and shifted type $A$ Narayana polynomials, both based on the continuous $q$-ultraspherical (Rogers) functional. For the affine-moment deformation, we establish coefficientwise Hankel total positivity via a continuant criterion and determine Hankel determinants and extremal coefficients of minors. The Askey--Wilson basis deformation yields a basic-hypergeometric Narayana kernel whose row polynomials have simple negative zeros, strict interlacing, and $γ$-positivity after palindromic normalization. A $q^2$-Askey--Wilson integral gives a continuous-parameter moment proof of the Krattenthaler--Wachs super $q$-Narayana expansion; an ordinary-power expansion recovers Pan's Touchard identity. For $0&lt;q&lt;1$ and $θ&gt;-1$, we establish total positivity of the kernel triangle and strict total positivity of its associated square, extending Wang--Yang's results simultaneously in $(θ,q)$. We also prove coefficientwise total nonnegativity through order two for endpoint triangles and give an exact triangular change of basis between the deformations. Finally, we identify Tevlin's dual super $q$-Narayana polynomials with a normalized kernel, derive the recurrence for their index-two $q$-$γ$ coefficients via Rogers-functional Pearson--Christoffel identities, and deduce total positivity of the dual triangles and strict total positivity of their squares.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T06:46:50Z</published>
+    <arxiv:comment>39 pages. Added a Rogers-functional derivation of Tevlin's recurrence, results on dual \(q\)-Narayana triangles, and further total-positivity consequences</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jiang Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.1948v5</id>
+    <title>Solution of Polynomial Equations with Nested Radicals</title>
+    <updated>2022-12-19T03:56:59Z</updated>
+    <link href="https://arxiv.org/abs/1406.1948v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.1948v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article we present solutions of certain polynomial equations in periodic nested radicals. We also present a new way to solve the general tetranomial equation with new functions. As application of these new functions we solve the general sextic equation.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-08T05:09:56Z</published>
+    <arxiv:comment>Bring Radicals, Nested Radicals</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Nikos Bagis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.01026v3</id>
+    <title>The Narayana Morphism and Related Words</title>
+    <updated>2025-03-12T17:12:22Z</updated>
+    <link href="https://arxiv.org/abs/2503.01026v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.01026v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Narayana morphism $ν$ maps $0 \rightarrow 01$, $1 \rightarrow 2$, $2 \rightarrow 0$ and has a fixed point $\mathbf{n} = n_0 n_1 n_2 \cdots = {\tt 0120010120120}\cdots$. In this paper we study the properties of this word and related words using automata theory.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-02T21:19:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jeffrey Shallit</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.05816v1</id>
+    <title>Snowballing Nested Sampling</title>
+    <updated>2023-08-10T18:33:19Z</updated>
+    <link href="https://arxiv.org/abs/2308.05816v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.05816v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A new way to run nested sampling, combined with realistic MCMC proposals to generate new live points, is presented. Nested sampling is run with a fixed number of MCMC steps. Subsequently, snowballing nested sampling extends the run to more and more live points. This stabilizes MCMC proposals over time, and leads to pleasant properties, including that the number of live points and number of MCMC steps do not have to be calibrated, that the evidence and posterior approximation improves as more compute is added and can be diagnosed with convergence diagnostics from the MCMC literature. Snowballing nested sampling converges to a ``perfect'' nested sampling run with infinite number of MCMC steps.</summary>
+    <category term="stat.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-10T18:33:19Z</published>
+    <arxiv:comment>Accepted as a proceeding for MaxEnt2023. A central-limit-theorem-like result for nested sampling</arxiv:comment>
+    <arxiv:primary_category term="stat.CO"/>
+    <author>
+      <name>Johannes Buchner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02613v1</id>
+    <title>Nested Recurrence Relations With Conolly-Like Solutions</title>
+    <updated>2015-09-09T02:42:46Z</updated>
+    <link href="https://arxiv.org/abs/1509.02613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A nondecreasing sequence of positive integers is $(α,β)$-Conolly, or Conolly-like for short, if for every positive integer $m$ the number of times that $m$ occurs in the sequence is $α+ βr_m$, where $r_m$ is $1$ plus the 2-adic valuation of $m$. A recurrence relation is $(α, β)$-Conolly if it has an $(α, β)$-Conolly solution sequence. We discover that Conolly-like sequences often appear as solutions to nested (or meta-Fibonacci) recurrence relations of the form $A(n) = \sum_{i=1}^k A(n-s_i-\sum_{j=1}^{p_i} A(n-a_{ij}))$ with appropriate initial conditions. For any fixed integers $k$ and $p_1,p_2,\ldots, p_k$ we prove that there are only finitely many pairs $(α, β)$ for which $A(n)$ can be $(α, β)$-Conolly. For the case where $α=0$ and $β=1$, we provide a bijective proof using labelled infinite trees to show that, in addition to the original Conolly recurrence, the recurrence $H(n)=H(n-H(n-2)) + H(n-3-H(n-5))$ also has the Conolly sequence as a solution. When $k=2$ and $p_1=p_2$, we construct an example of an $(α,β)$-Conolly recursion for every possible ($α,β)$ pair, thereby providing the first examples of nested recursions with $p_i&gt;1$ whose solutions are completely understood. Finally, in the case where $k=2$ and $p_1=p_2$, we provide an if and only if condition for a given nested recurrence $A(n)$ to be $(α,0)$-Conolly by proving a very general ceiling function identity.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-09T02:42:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>SIAM J. Discrete Mathematics, 26 2012, pp. 206-238 (33 pages)</arxiv:journal_ref>
+    <author>
+      <name>Alejandro Erickson</name>
+    </author>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Bradley W. Jackson</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+    <author>
+      <name>Stephen M. Tanny</name>
+    </author>
+    <arxiv:doi>10.1137/100795425</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1137/100795425" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.08032v4</id>
+    <title>On Liu morphisms in non-Archimedean geometry</title>
+    <updated>2026-03-15T12:22:54Z</updated>
+    <link href="https://arxiv.org/abs/2106.08032v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.08032v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define Liu morphisms and quasi-Liu morphisms between Berkovich analytic spaces. We show that Liu morphisms and quasi-Liu morphisms behave exactly as affine morphisms and quasi-affine morphisms of schemes.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-15T10:35:02Z</published>
+    <arxiv:comment>Correct a mistake pointed out by Marco Maculan: The Liu morphism is not G-local on the target</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Mingchen Xia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.09340v2</id>
+    <title>Connecting Slow Solutions to Nested Recurrences with Linear Recurrent Sequences</title>
+    <updated>2022-11-03T23:54:31Z</updated>
+    <link href="https://arxiv.org/abs/2203.09340v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.09340v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Labeled infinite trees provide combinatorial interpretations for many integer sequences generated by nested recurrence relations. Typically, such sequences are monotone increasing. Several of these sequences also have straightforward descriptions in terms of how often each value in the sequence occurs. In this paper, we generalize the most classical examples to a larger family of sequences parametrized by linear recurrence relations. Each of our sequences can be constructed in three different ways: via a nested recurrence relation, from labeled infinite trees, or by using Zeckendorf-like strings of digits to describe its frequency sequence. We conclude the paper by discussing the asymptotic behaviors of our sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-17T14:17:38Z</published>
+    <arxiv:comment>48 pages, 10 figures, 3 tables, 4 algorithms To be published in Journal of Difference Equations and Applications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Nathan Fox</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.06117v1</id>
+    <title>Nested Weighted Automata</title>
+    <updated>2015-04-23T10:19:46Z</updated>
+    <link href="https://arxiv.org/abs/1504.06117v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.06117v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently there has been a significant effort to handle quantitative properties in formal verification and synthesis. While weighted automata over finite and infinite words provide a natural and flexible framework to express quantitative properties, perhaps surprisingly, some basic system properties such as average response time cannot be expressed using weighted automata, nor in any other know decidable formalism. In this work, we introduce nested weighted automata as a natural extension of weighted automata which makes it possible to express important quantitative properties such as average response time. In nested weighted automata, a master automaton spins off and collects results from weighted slave automata, each of which computes a quantity along a finite portion of an infinite word. Nested weighted automata can be viewed as the quantitative analogue of monitor automata, which are used in run-time verification. We establish an almost complete decidability picture for the basic decision problems about nested weighted automata, and illustrate their applicability in several domains. In particular, nested weighted automata can be used to decide average response time properties.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-23T10:19:46Z</published>
+    <arxiv:comment>The full version of the paper "Nested Weighted Automata" accepted to LICS 2015</arxiv:comment>
+    <arxiv:primary_category term="cs.FL"/>
+    <author>
+      <name>Krishnendu Chatterjee</name>
+    </author>
+    <author>
+      <name>Thomas A. Henzinger</name>
+    </author>
+    <author>
+      <name>Jan Otop</name>
+    </author>
+  </entry>
+</feed>

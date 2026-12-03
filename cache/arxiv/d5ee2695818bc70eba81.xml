@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ai0aoguRB7s3cEugorRzWBG8tbI</id>
+  <title>arXiv Query: search_query=au:Cloitre AND all:Conway&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T05:14:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Cloitre+AND+all:Conway&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.29631v1</id>
+    <title>Perturbing the Conway sequence</title>
+    <updated>2026-10-21T12:13:58Z</updated>
+    <link href="https://arxiv.org/abs/2610.29631v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.29631v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the alternating perturbation of Conway's nested recurrence, $C(n)=C(C(n-1))+C(n-C(n-1))+(-1)^n$ for $n\geq 3$, with $C(1)=C(2)=1$. We prove that the sequence is well defined and satisfies $C(n)=ψ^{-3}n+O(n/\sqrt{\log n})$, where $ψ&gt;1$ is the real root of $ψ^3=ψ^2+1$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-21T12:13:58Z</published>
+    <arxiv:comment>12 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.15815v1</id>
+    <title>Meta-Nested Recurrences</title>
+    <updated>2026-11-11T18:30:56Z</updated>
+    <link href="https://arxiv.org/abs/2611.15815v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.15815v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study recurrences in which a previous sequence value determines the number of iterations of an inner map. Campbell's example has an explicit power-of-three formula and inner orbits of eventual period at most two. Its normalized lower and upper limits are $2/5$ and $3/4$. For a variable-depth Conway recurrence $C$, we prove the golden-ratio lower bound, its exact equality set, a Fibonacci upper cap, and the landing of the inner orbit at every Fibonacci index $F_k$ with $k\ge6$. These proofs are elementary and start from twenty-four initial values. The plateau of $C$ to the left of $F_k$ has width exactly $\lfloor(2k-9)/3\rfloor$, and $C(F_k+t)=F_{k-1}+t$ for $0\le t\le\lfloor(k-8)/6\rfloor$. A maximum principle turns a finite exact computation into the bound $\limsup C(n)/n&lt;0.65446923$. We characterize the convergence of $C(n)/n$ to $α=(\sqrt5-1)/2$ in terms of negative selected orbit jumps and of a limiting convex profile, and we derive entropy and variance budgets for the recursive splits. Along inverse rays of the map $x\mapsto C(x)$, the relative errors are absolutely summable and the growth is asymptotically Fibonacci. For Grytczuk's fixed-depth recurrence, we give a Pascal-word proof of convergence with the sharp error order $n/\sqrt{\log n}$ along interval maxima. The full variable-depth limit remains open.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T18:30:56Z</published>
+    <arxiv:comment>35 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Benoît Cloitre</name>
+    </author>
+    <author>
+      <name>Haobo Ma</name>
+    </author>
+    <author>
+      <name>Wenlin Zhang</name>
+    </author>
+  </entry>
+</feed>

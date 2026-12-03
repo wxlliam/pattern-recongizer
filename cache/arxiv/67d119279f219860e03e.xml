@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/WPeYE3cOGcgOvX04sl/zzoiaqR0</id>
+  <title>arXiv Query: search_query=all:"ascent sequences" AND all:"pairs of patterns"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:16:46Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ascent+sequences%22+AND+all:%22pairs+of+patterns%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1406.4100v2</id>
+    <title>Ascent sequences avoiding pairs of patterns</title>
+    <updated>2015-02-15T02:27:45Z</updated>
+    <link href="https://arxiv.org/abs/1406.4100v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.4100v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences were introduced by Bousquet-Melou et al. in connection with (2+2)-avoiding posets and their pattern avoidance properties were first considered by Duncan and Steingrimsson. In this paper, we consider ascent sequences of length $n$ avoiding two patterns of length 3, and we determine an exact enumeration for 16 different pairs of patterns. Methods include simple recurrences, bijections to other combinatorial objects (including Dyck paths and pattern-avoiding permutations), and generating trees. We also provide an analogue of the Erdos-Szekeres Theorem to prove that any sufficiently long ascent sequence contains either many copies of the same number or a long increasing subsequence, with a precise bound.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-16T19:03:39Z</published>
+    <arxiv:comment>29 pages, 3 tables, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Andrew M. Baxter</name>
+    </author>
+    <author>
+      <name>Lara K. Pudwell</name>
+    </author>
+  </entry>
+</feed>

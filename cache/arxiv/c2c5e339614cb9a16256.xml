@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/46wXj8hhDzdTxLzVORrbnuiXsTY</id>
+  <title>arXiv Query: search_query=id:2607.08300 OR id:1910.06850 OR id:2012.04523 OR id:2505.05728 OR id:2609.31423 OR id:1101.0600&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:13:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=id:2607.08300+OR+(id:1910.06850+OR+(id:2012.04523+OR+(id:2505.05728+OR+(id:2609.31423+OR+id:1101.0600))))&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2012.04523v1</id>
+    <title>Congruences concerning generalized central trinomial coefficients</title>
+    <updated>2020-12-08T16:11:47Z</updated>
+    <link href="https://arxiv.org/abs/2012.04523v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.04523v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{Z}$, the generalized central trinomial coefficient $T_n(b,c)$ denotes the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$. Let $p$ be an odd prime. In this paper, we determine the summation $\sum_{k=0}^{p-1}T_k(b,c)^2/m^k$ modulo $p^2$ for integers $m$ with certain restrictions. As applications, we confirm some conjectural congruences of Sun [Sci. China Math. 57 (2014), 1375--1400].</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-08T16:11:47Z</published>
+    <arxiv:comment>13 pages. This is a preliminary manuscript</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jia-Yu Chen</name>
+    </author>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.05728v1</id>
+    <title>Congruences for sums of Delannoy numbers and polynomials</title>
+    <updated>2025-05-09T02:03:52Z</updated>
+    <link href="https://arxiv.org/abs/2505.05728v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.05728v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we apply the power-partible reduction to study arithmetic properties of sums involving Delannoy numbers $D_k$ and polynomials $D_k(z)$. Let $v\in\bN$ and $p$ be an odd prime. It is proved that, for any $z\in\bZ\setminus\{0,-1\}$, there exist $c_v\in z^{-v}\bZ[z]$ and $\tilde{c}_v\in (z+1)^{-v}\bZ[z]$, both free of $p$ and can be determined mechanically, such that \begin{equation*} \sum_{k=0}^{p-1}(2k+1)^{2v}D_k(z)\equiv c_v \left(\frac{-z}{p}\right) \pmod {p} \end{equation*} if $\gcd(p,z)=1$ and \begin{equation*} \sum_{k=0}^{p-1}(-1)^k(2k+1)^{2v}D_k(z)\equiv \tilde{c}_v \left(\frac{z+1}{p}\right) \pmod {p} \end{equation*} if $\gcd(p,z+1)=1$. Here $(-)$ denotes the Legendre symbol.
+  When $n$ is a power of $2$, we find there exist odd integers $ρ_v$ and even integers $\tildeρ_v$, both independent of $n$ and can be determined mechanically, such that \[ \sum_{k=0}^{n-1}(2k+1)^{2v+1}D_k\equiv ρ_v n \pmod {n^3} \] and \[ \sum_{k=0}^{n-1}(-1)^k(2k+1)^{2v+1}D_k\equiv \tildeρ_v n^2 \pmod {n^3}. \] The case $v=1$ in the last congruence confirms a conjecture of Guo and Zeng in 2012.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-09T02:03:52Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Rong-Hua Wang</name>
+    </author>
+    <author>
+      <name>Michael X. X. Zhong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.31423v2</id>
+    <title>A parametric Catalan-type congruence for generalized central trinomial coefficients</title>
+    <updated>2026-09-30T02:21:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.31423v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.31423v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p&gt;3$ be a prime, and let $b,c$ be integers with $p\nmid b+2c$. We obtain an explicit congruence modulo $p^2$ for the sum of $\binom{2k}{k}T_{2k}(b,c^2)/(4^k(k+1)(b+2c)^{2k})$ from $k=0$ to $(p-1)/2$, where $T_n(b,c)$ denotes the generalized central trinomial coefficient. This gives a parametric formula for the sum considered in a question of Wang and Cui. The proof uses a constant term representation and a logarithmic generating function to reduce the sum to two coefficients of an algebraic generating function. A differential identity and a coefficientwise polynomial congruence then yield the desired evaluation. The formula also applies when $p$ divides $b$ or $b-2c$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T15:44:42Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yuqi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.06850v3</id>
+    <title>Some parametric congruences involving generalized central trinomial coefficients</title>
+    <updated>2022-08-18T09:37:25Z</updated>
+    <link href="https://arxiv.org/abs/1910.06850v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.06850v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{Z}$, the $n$th generalized central trinomial coefficient $T_n(b,c)$ is the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$. In particular, $T_n=T_n(1,1)$ is the central trinomial coefficient. In this paper, we mainly establish some parametric congruences involving generalized central trinomial coefficients. As consequences, we prove that for any prime $p&gt;3$ $$ \sum_{k=0}^{p-1}\frac{\binom{2k}{k}}{12^k}T_k\equiv\left(\frac{p}{3}\right)\frac{3^{p-1}+3}{4}\pmod{p^2} $$ and $$ \sum_{k=0}^{p-1}\frac{T_kH_k}{3^k}\equiv\frac{3+\left(\frac{p}{3}\right)}{2}-p\left(1+\left(\frac{p}{3}\right)\right)\pmod{p^2}, $$ where $(-)$ denotes the Legendre symbol and $H_k:=\sum_{j=1}^k1/j$ denotes the $k$th harmonic number. These confirm two conjectural congruences of the second author.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-15T15:10:36Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.08300v2</id>
+    <title>Congruences concerning generalized central trinomial coefficients via the constant term method</title>
+    <updated>2026-07-19T09:23:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.08300v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08300v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{C}$, the $n$-th generalized central trinomial coefficient is defined as the constant term in the Laurent expansion of $(b+x+cx^{-1})^n$. In this paper, utilizing the constant term method and generating functions, we prove several congruences concerning generalized central trinomial coefficients. First, we establish a parametric congruence modulo $p^2$, from which several conjectural congruences of Z.-W. Sun follow as special cases. We also prove a Catalan-type congruence modulo $p^2$ and a congruence involving $\binom{3k}{k}T_{3k}(6,1)$ modulo $p$, thereby confirming another two conjectural congruences of Z.-W. Sun.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T09:42:06Z</published>
+    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+    <author>
+      <name>Xia-Han Cui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1101.0600v25</id>
+    <title>On sums related to central binomial and trinomial coefficients</title>
+    <updated>2014-10-22T15:07:42Z</updated>
+    <link href="https://arxiv.org/abs/1101.0600v25" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.0600v25" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A generalized central trinomial coefficient $T_n(b,c)$ is the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$ with $b,c\in\mathbb Z$. In this paper we investigate congruences and series for sums of terms related to central binomial coefficients and generalized central trinomial coefficients. The paper contains many conjectures on congruences related to representations of primes by certain binary quadratic forms, and 62 proposed new series for $1/π$ motivated by congruences and related dualities.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-03T20:56:03Z</published>
+    <arxiv:comment>54 pages, final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>In: M. B. Nathanson (ed.), Combinatorial and Additive Number Theory: CANT 2011 and 2012, in: Springer Proc. in Math. &amp; Stat., Vol. 101, Springer, New York, 2014, pp. 257-312</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/4Ar2pBTGJkOPYVwMTSZidu7+Dx0</id>
+  <title>arXiv Query: search_query=all:"central trinomial coefficients" AND all:"p^2" AND all:sum&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:14:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22central+trinomial+coefficients%22+AND+(all:%22p%5E2%22+AND+all:sum)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.31423v2</id>
+    <title>A parametric Catalan-type congruence for generalized central trinomial coefficients</title>
+    <updated>2026-09-30T02:21:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.31423v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.31423v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p&gt;3$ be a prime, and let $b,c$ be integers with $p\nmid b+2c$. We obtain an explicit congruence modulo $p^2$ for the sum of $\binom{2k}{k}T_{2k}(b,c^2)/(4^k(k+1)(b+2c)^{2k})$ from $k=0$ to $(p-1)/2$, where $T_n(b,c)$ denotes the generalized central trinomial coefficient. This gives a parametric formula for the sum considered in a question of Wang and Cui. The proof uses a constant term representation and a logarithmic generating function to reduce the sum to two coefficients of an algebraic generating function. A differential identity and a coefficientwise polynomial congruence then yield the desired evaluation. The formula also applies when $p$ divides $b$ or $b-2c$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T15:44:42Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yuqi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.24139v1</id>
+    <title>Arithmetic Progression-Free Subset-Sum Sets</title>
+    <updated>2026-06-23T04:46:44Z</updated>
+    <link href="https://arxiv.org/abs/2606.24139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.24139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a finite set $A$ of positive integers, let $H(A)$ be its set of subset sums, including the empty sum, and let $g_k(n)$ be the least $N$ for which some $n$-element set $A\subseteq[N]$ has $H(A)$ free of nonconstant $k$-term arithmetic progressions. The problem of determining $g_k(n)$ was posed by Erdős and Sárkőzy. In the three-term case, we prove a lower bound equal to the exact bandwidth of the ternary grid. If $T_m=[x^m](1+x+x^2)^m$ is the central trinomial coefficient, then \[ g_3(n)\ge \frac{T_n-1}{2}+\sum_{j=0}^{n-1}T_j
+  =\left(\frac{\sqrt{3}}{2\sqrtπ}+o(1)\right)\frac{3^n}{\sqrt{n}}. \] For general $k \ge 4$ we show \[ g_k(n)\gg_k \left(\frac{k-1}{k-2}\right)^n n^{-\log_2((k-1)/(k-2))} \] In the opposite direction, a carry-free digit construction based on nearly-regular graphs gives \[ \limsup_{n\to\infty}g_k(n)^{1/n}
+  \le \min_{p\ \mathrm{prime},\ p\ge3}p^{2/(\min\{p,k\}-1)}. \] Consequently, as $k\to\infty$, the logarithm of the lower exponential rate is at least $(1+o(1))/k$, while the logarithm of the upper exponential rate is at most $(2+o(1))\log k/k$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T04:46:44Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Samuel Korsky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.14453v2</id>
+    <title>New Congruences Involving $p$-adic dual sequences</title>
+    <updated>2026-08-19T21:57:19Z</updated>
+    <link href="https://arxiv.org/abs/2608.14453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.14453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(a_n)_{n\geqslant 0}$ be a sequence of integers. Its dual sequence $(a_n^*)_{n\geqslant 0}$ is defined by \begin{equation*}
+  a_n^* := \sum_{k=0}^{n} \binom{n}{k}(-1)^k a_k. \end{equation*}
+  Let $p&gt;3$ be a prime. In this paper we mainly investigate congruences modulo $p^2$ involving central binomial coefficients and $p$-adic dual sequences. For example, we prove that for any sequence $(a_k)_{k\ge0}$ of $p$-adic integers, \begin{align*} \sum^{(p-1)/2}_{k=0}\binom{2k}{k}^2\frac{a_{2k}}{16^k}\equiv\left( \frac{-1}{p}\right) \sum_{k=0}^{p-1}\frac{\mathcal{P}_{k}}{16 ^{k}}a_{k}^*\pmod{p^2}, \end{align*} where $(\mathcal{P}_n)_{n\ge0}$ are the Catalan--Larcombe--French numbers given by \begin{equation*}
+  \mathcal{P}_0=1,\quad \mathcal{P}_1=8, \quad n^2 \mathcal{P}_n = 8(3n^2-3n+1)\mathcal{P}_{n-1}-128(n-1)^2\mathcal{P}_{n-2}
+  \quad (n\ge2). \end{equation*}
+  We also establish a new formula for $\sum_{k=0}^{(p-1)/2}\binom{2k}{k}a_{2k}^*/4^k \pmod{p^2}$ and as a consequence we confirm some conjectures of Z.-W. Sun \cite{Sun2014CANT} on the generalized central trinomial coefficients $T_{2k}(b,c)$, i.e., the coefficient of $x^{2k}$ in $(x^2+bx+c)^{2k}$, where $b,c$ are integers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-14T16:39:17Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yassine Otmani</name>
+    </author>
+  </entry>
+</feed>

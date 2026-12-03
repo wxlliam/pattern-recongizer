@@ -30,3 +30,20 @@
     2111.10279v2 2021 Partition identities from higher level crystals of $A_1^{(1)}$ | Jehanne Dousse, Leonard Hardiman, Isaac Konan
     hep-th/0412327v3 2004 Five-Dimensional Supersymmetric Yang-Mills Theories and Random Plane Partitions | Takashi Maeda, Toshio Nakatsu, Kanehisa Takasaki
 ## all:partitions AND all:"consecutive parts" AND all:"residue classes" AND all:identity 3160de8e07c4 None
+## all:"Schur's partition theorem" AND all:"repeated parts" b20e65bd69ab None
+## all:"partitions with residue" AND all:"difference conditions" 2ae27fcd8fdb None
+## ti:"partition" AND all:"congruence conditions on consecutive parts" 7247ccb0a81c None
+## all:"regular partitions" AND all:"flat partitions" AND all:bijection 51faf4413dd1 None
+    2002.00300v2 2020 Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect cr | Isaac Konan
+## all:"Xiong" AND all:"Keith" AND all:partition d4c281e9a0bd None
+    1608.03635v2 2016 Euler's partition theorem for all moduli and new companions to Rogers-Ramanujan-Andrews-Gordon identities | XinHua Xiong, William J. Keith
+    2307.16753v1 2023 A refinement of and a companion to MacMahon's partition identity | Matthew C. Russell
+    2002.00300v2 2020 Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect cr | Isaac Konan
+    1902.00228v1 2019 A lecture hall theorem for $m$-falling partitions | Shishuo Fu, Dazhao Tang, Ae Ja Yee
+    1409.7038v2 2014 The number of simultaneous core partitions | Huan Xiong
+    1607.07583v2 2016 Euler's partition theorem for all moduli and new companions to Rogers-Ramanujan-Andrews-Gordon identities | Xinhua Xiong, William J. Keith
+    1502.00366v4 2015 Partitions into a small number of part sizes | William J. Keith
+    2011.08220v1 2020 Beck-type identities: new combinatorial proofs and a theorem for parts congruent to $t$ mod $r$ | Cristina Ballantine, Amanda Welch
+## all:"Glaisher" AND all:"residue" AND all:"flat" 0cfe89bfa1c6 None
+## all:"partitions with parity" AND all:"gap" AND all:MacMahon 8f5bdc9ecca8 None
+['b3aa929e8e62', 'bb2f45c5fec9', 'b29828605962', '5e22ed0bd4e8', '3c161d7b1ecc', '13037a10fe89', 'b7504a7213f9', '03040e902461', '70a472c521e0', 'af3f672bbcdb', '3160de8e07c4', 'b20e65bd69ab', '2ae27fcd8fdb', '7247ccb0a81c', '51faf4413dd1', 'd4c281e9a0bd', '0cfe89bfa1c6', '8f5bdc9ecca8']

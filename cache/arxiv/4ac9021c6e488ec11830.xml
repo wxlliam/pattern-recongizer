@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jGj5/Cdwk2N35Hjs2M5N5CxvjMs</id>
+  <title>arXiv Query: search_query=all:"ascent sequences" AND all:matchings AND all:"pattern"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:16:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ascent+sequences%22+AND+(all:matchings+AND+all:%22pattern%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.06735v3</id>
+    <title>Simultaneous avoidance of length-4 patterns in ascent sequences</title>
+    <updated>2026-10-19T17:22:10Z</updated>
+    <link href="https://arxiv.org/abs/2604.06735v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.06735v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences form a central class of combinatorial objects, as they are in bijection with several important families such as (2+2)-free posets, Stoimenow matchings, and other Fishburn objects, and are enumerated by the Fishburn numbers.
+  We study pattern avoidance in ascent sequences for the five patterns of length 4: $0101$, $0102$, $0112$, $0120$, and $0121$. These patterns arise naturally from recent work on pattern avoidance in related families of Fishburn objects, including Stoimenow matchings and (2+2)-free posets. We enumerate ascent sequences avoiding any subset of these patterns, with the exception of the sets $\{0120\}$, $\{0121\}$, and $\{0120,0121\}$, for which the enumeration remains open.
+  Our results reveal that the corresponding avoidance classes fall into $16$ Wilf equivalence classes and exhibit a wide range of enumerative behaviour, including connections to classical sequences such as the Catalan and Fibonacci numbers, as well as polynomial formulas and rational generating functions; several of the sequences we obtain appear to be new. Our methods combine structural decompositions with generating-tree techniques and, in several cases, rely on reductions to shorter patterns via restricted growth functions. This work contributes to the broader study of pattern avoidance across Fishburn families and highlights further connections between ascent sequences and other combinatorial structures.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-08T06:57:57Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, vol. 28:3, Combinatorics (October 20, 2026) dmtcs:17977</arxiv:journal_ref>
+    <author>
+      <name>Qi Liu</name>
+    </author>
+    <author>
+      <name>Sergey Kitaev</name>
+    </author>
+    <author>
+      <name>Philip B. Zhang</name>
+    </author>
+    <arxiv:doi>10.46298/dmtcs.17977</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.46298/dmtcs.17977" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1503.00914v1</id>
+    <title>p-Ascent Sequences</title>
+    <updated>2015-03-03T12:11:11Z</updated>
+    <link href="https://arxiv.org/abs/1503.00914v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.00914v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A sequence $(a_1, \ldots, a_n)$ of nonnegative integers is an {\em ascent sequence} if $a_0 =0$ and for all $i \geq 2$, $a_i$ is at most 1 plus the number of ascents in $(a_1, \ldots, a_{i-1})$. Ascent sequences were introduced by Bousquet-Mélou, Claesson, Dukes, and Kitaev, who showed that these sequences of length $n$ are in 1-to-1 correspondence with \tpt-free posets of size $n$, which, in turn, are in 1-to-1 correspondence with interval orders of size $n$. Ascent sequences are also in bijection with several other classes of combinatorial objects including the set of upper triangular matrices with nonnegative integer entries such that no row or column contains all zeros, permutations that avoid a certain mesh pattern, and the set of Stoimenow matchings.
+  In this paper, we introduce a generalization of ascent sequences, which we call {\em $p$-ascent sequences}, where $p \geq 1$. A sequence $(a_1, \ldots, a_n)$ of nonnegative integers is a $p$-ascent sequence if $a_0 =0$ and for all $i \geq 2$, $a_i$ is at most $p$ plus the number of ascents in $(a_1, \ldots, a_{i-1})$. Thus, in our terminology, ascent sequences are 1-ascent sequences. We generalize a result of the authors by enumerating $p$-ascent sequences with respect to the number of $0$s. We also generalize a result of Dukes, Kitaev, Remmel, and Steingrímsson by finding the generating function for the number of $p$-ascent sequences which have no consecutive repeated elements. Finally, we initiate the study of pattern-avoiding $p$-ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-03T12:11:11Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sergey Kitaev</name>
+    </author>
+    <author>
+      <name>Jeffrey Remmel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.15370v1</id>
+    <title>Difference ascent sequences</title>
+    <updated>2023-11-26T17:55:20Z</updated>
+    <link href="https://arxiv.org/abs/2311.15370v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.15370v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let alpha = a_1 a_2 ... a_n be a sequence of nonnegative integers. The ascent set of alpha, Asc(alpha), consists of all indices k where a_{k+1} &gt; a_k. An ascent sequence is alpha where the growth of the a_k is bounded by the elements of Asc(alpha). These sequences were introduced by Bousquet-Mélou, Claesson, Dukes and Kitaev and have many wonderful properties. In particular, they are in bijection with unlabeled (2+2)-free posets, permutations avoiding a particular bivincular pattern, certain upper-triangular nonnegative integer matrices, and a class of matchings. A weak ascent of alpha is an index k with a_{k+1} &gt;= a_k and weak ascent sequences are defined analogously to ascent sequences. These were studied by Bényi, Claesson and Dukes and shown to have analogous equinumerous sets. Given a nonnegative integer d, we define a difference d ascent to be an index k such that a_{k+1} &gt; a_k - d. We study the properties of the corresponding d-ascent sequences, showing that some of the maps from the weak case can be extended to bijections for general d while the extensions of others continue to be injective (but not surjective). We also make connections with other combinatorial objects such as rooted duplication trees and restricted growth functions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-26T17:55:20Z</published>
+    <arxiv:comment>31 pages, 9 figures, 3 tables</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Mark Dukes</name>
+      <arxiv:affiliation>University College Dublin</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bruce Sagan</name>
+      <arxiv:affiliation>Michigan State Univeristy</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.03275v2</id>
+    <title>Difference ascent sequences and related combinatorial structures</title>
+    <updated>2025-01-20T13:51:38Z</updated>
+    <link href="https://arxiv.org/abs/2405.03275v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.03275v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences were introduced by Bousquet-Mélou, Claesson, Dukes and Kitaev, and are in bijection with unlabeled $(2+2)$-free posets, Fishburn matrices, permutations avoiding a bivincular pattern of length $3$, and Stoimenow matchings. Analogous results for weak ascent sequences have been obtained by Bényi, Claesson and Dukes. Recently, Dukes and Sagan introduced a more general class of sequences which are called $d$-ascent sequences. They showed that some maps from the weak case can be extended to bijections for general $d$ while the extensions of others continue to be injective but not surjective. The main objective of this paper is to restore these injections to bijections. To be specific, we introduce a class of permutations which we call difference $d$ permutations and a class of factorial posets which we call difference $d$ posets, both of which are shown to be in bijection with $d$-ascent sequences. Moreover, we also give a direct bijection between a class of matrices with a certain column restriction and Fishburn matrices. Our results give answers to several questions posed by Dukes and Sagan.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-06T08:46:59Z</published>
+    <arxiv:comment>22 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>European Journal of Combinatorics, 2025</arxiv:journal_ref>
+    <author>
+      <name>Yongchun Zang</name>
+    </author>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.4535v1</id>
+    <title>Partitions and Partial Matchings Avoiding Neighbor Patterns</title>
+    <updated>2010-09-23T07:51:49Z</updated>
+    <link href="https://arxiv.org/abs/1009.4535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.4535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We obtain the generating functions for partial matchings avoiding neighbor alignments and for partial matchings avoiding neighbor alignments and left nestings. We show that there is a bijection between partial matchings avoiding three neighbor patterns (neighbor alignments, left nestings and right nestings) and set partitions avoiding right nestings via an intermediate structure of integer compositions. Such integer compositions are known to be in one-to-one correspondence with self-modified ascent sequences or $3\bar{1}52\bar{4}$-avoiding permutations, as shown by Bousquet-Mélou, Claesson, Dukes and Kitaev.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-23T07:51:49Z</published>
+    <arxiv:comment>15 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>William Y. C. Chen</name>
+    </author>
+    <author>
+      <name>Neil J. Y. Fan</name>
+    </author>
+    <author>
+      <name>Alina F. Y. Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.09115v2</id>
+    <title>Catalan structures arising from pattern-avoiding Stoimenow matchings and other Fishburn objects</title>
+    <updated>2026-07-05T21:22:34Z</updated>
+    <link href="https://arxiv.org/abs/2509.09115v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.09115v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In connection with Vassiliev's knot invariants, Stoimenow introduced in 1998 a class of matchings, also known as regular linearized chord diagrams. These matchings are linked to various combinatorial structures, all of which are associated with the Fishburn numbers. In this paper, we address a problem posed by Bevan et al.\ in 2025 concerning the identification of subsets of Stoimenow matchings that are counted by the Catalan numbers. We present five solutions in terms of pattern-avoiding matchings. We also consider four infinite families of patterns that generalize four of the five forbidden patterns appearing in the solution to the problem we solved and prove that the matchings avoiding them are equinumerous. Finally, we establish numerous results on distributions and joint equidistribution of statistics over these Catalan-counted subsets of Fishburn structures, namely Stoimenow matchings, $(2+2)$-free posets, ascent sequences, and Fishburn permutations, notably expressing some of them in terms of Narayana numbers and others in terms of ballot numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-11T02:52:32Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>European Journal of Combinatorics, 2026</arxiv:journal_ref>
+    <author>
+      <name>Shuzhen Lv</name>
+    </author>
+    <author>
+      <name>Sergey Kitaev</name>
+    </author>
+    <author>
+      <name>Philip B. Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1003.4728v2</id>
+    <title>n! matchings, n! posets</title>
+    <updated>2010-07-13T12:27:51Z</updated>
+    <link href="https://arxiv.org/abs/1003.4728v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1003.4728v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that there are $n!$ matchings on $2n$ points without, so called, left (neighbor) nestings. We also define a set of naturally labeled $(2+2)$-free posets, and show that there are $n!$ such posets on $n$ elements. Our work was inspired by Bousquet-Mélou, Claesson, Dukes and Kitaev [J. Combin. Theory Ser. A. 117 (2010) 884--909]. They gave bijections between four classes of combinatorial objects: matchings with no neighbor nestings (due to Stoimenow), unlabeled $(2+2)$-free posets, permutations avoiding a specific pattern, and so called ascent sequences. We believe that certain statistics on our matchings and posets could generalize the work of Bousquet-Mélou et al.\ and we make a conjecture to that effect. We also identify natural subsets of matchings and posets that are equinumerous to the class of unlabeled $(2+2)$-free posets.
+  We give bijections that show the equivalence of (neighbor) restrictions on nesting arcs with (neighbor) restrictions on crossing arcs. These bijections are thought to be of independent interest. One of the bijections maps via certain upper-triangular integer matrices that have recently been studied by Dukes and Parviainen [Electron. J. Combin. 17 (2010) \#R53]</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-03-24T19:59:16Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Anders Claesson</name>
+    </author>
+    <author>
+      <name>Svante Linusson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1006.3013v1</id>
+    <title>Two New Interpretations of the Fishburn Numbers and their Refined Generating Functions</title>
+    <updated>2010-06-15T15:36:12Z</updated>
+    <link href="https://arxiv.org/abs/1006.3013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1006.3013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that two classes of combinatorial objects--inversion tables with no subsequence of decreasing consecutive numbers and matchings with no 2-nestings--are enumerated by the Fishburn numbers. In particular, we give a simple bijection between matchings with no 2-nestings and inversion tables with no subsequence of decreasing consecutive numbers. We then prove using the involution principle that inversion tables with no subsequence of decreasing consecutive numbers have the same generating function as the Fishburn numbers. The Fishburn numbers have previously been shown by Bousquet-Mélou, Claesson, Dukes and Kitaev to enumerate $\textbf{(2+2)}$-avoiding posets, matchings with no left- or right-nestings, permutations avoiding a particular pattern, and so-called ascent sequences, and by Dukes and Parviainen to enumerate upper triangular matrices with non-negative entries and no empty rows or columns. Claesson and Linusson conjectured they also enumerated matchings with no 2-nestings. Using these new interpretations of the Fishburn numbers and another version of the involution, we prove the conjectured equality (also proven using matrices by Jelínek and by Yan) of two refinements by Remmel and Kitaev of the Fishburn generating function. In an appendix, we state and prove another conjecture of Claesson and Linusson giving the distribution of left-nestings over the set of all matchings.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-06-15T15:36:12Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Paul Levande</name>
+    </author>
+  </entry>
+</feed>

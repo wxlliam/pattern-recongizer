@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3xdRF73r6cwIvIN6QWq08wJ5/5k</id>
+  <title>arXiv Query: search_query=all:Hankel OR all:determinants OR all:linear OR all:combinations OR all:Delannoy OR all:Schroder OR all:Chebyshev&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:12:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hankel+OR+(all:determinants+OR+(all:linear+OR+(all:combinations+OR+(all:Delannoy+OR+(all:Schroder+OR+all:Chebyshev)))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>769914</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2502.05993v2</id>
+    <title>Hankel continued fractions and Hankel determinants for $q$-deformed metallic numbers</title>
+    <updated>2026-01-17T09:21:16Z</updated>
+    <link href="https://arxiv.org/abs/2502.05993v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.05993v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Fix $n$ a positive integer. Take the $n$-th metallic number $φ_n=\frac{n+\sqrt{n^2+4}}{2}$ (e.g. $φ_1$ is the golden number) and let $Φ_n(q)$ be its $q$-deformation in the sense of S. Morier-Genoud and V. Ovsienko. This is an algebraic continued fraction which admits an expansion into a Taylor series around $q=0$, with integral coefficients. By using the notion of Hankel continued fraction introduced by the first author in 2016 we determine explicitly the first $n+2$ sequences of shifted Hankel determinants of $Φ_n$ and show that they satisfy the following properties:
+  1) They are periodic and consist of $-1,0,1$ only.
+  2) They satisfy a three-term Gale-Robinson recurrence, i.e. they form discrete integrable dynamical systems.
+  3) They are all completely determined by the first sequence.
+  This article thus validates a conjecture formulated by V. Ovsienko and the second author in a recent paper and establishes new connections between $q$-deformations of real numbers and sequences of Catalan or Motzkin numbers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-09T18:54:27Z</published>
+    <arxiv:comment>51 pages, 5 figures. Version 2 improvements: new theorem on the periodicity modulo a prime of the Hankel determinants, bibliography updates and minor corrections</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Emmanuel Pedon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2101.04225v5</id>
+    <title>Hankel determinants of linear combinations of moments of orthogonal polynomials, II</title>
+    <updated>2021-09-10T22:40:41Z</updated>
+    <link href="https://arxiv.org/abs/2101.04225v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.04225v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a formula that expresses the Hankel determinants of a linear combination of length $d+1$ of moments of orthogonal polynomials in terms of a $d\times d$ determinant of the orthogonal polynomials. This formula exists somehow hidden in the folklore of the theory of orthogonal polynomials but deserves to be better known, and be presented correctly and with full proof. We present four fundamentally different proofs, one that uses classical formulae from the theory of orthogonal polynomials, one that uses a vanishing argument and is due to Elouafi [J. Math. Anal. Appl. 431} (2015), 1253-1274] (but given in an incomplete form there), one that is inspired by random matrix theory and is due to Brézin and Hikami [Comm. Math. Phys. 214 (2000), 111-135], and one that uses (Dodgson) condensation. We give two applications of the formula. In the first application, we explain how to compute such Hankel determinants in a singular case. The second application concerns the linear recurrence of such Hankel determinants for a certain class of moments that covers numerous classical combinatorial sequences, including Catalan numbers, Motzkin numbers, central binomial coefficients, central trinomial coefficients, central Delannoy numbers, Schröder numbers, Riordan numbers, and Fine numbers.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-11T22:54:33Z</published>
+    <arxiv:comment>AmS-TeX, 28 pages; some typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Ramanujan J. 61 (2023), 597-627</arxiv:journal_ref>
+    <author>
+      <name>Christian Krattenthaler</name>
+      <arxiv:affiliation>Universität Wien</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.01676v2</id>
+    <title>Hankel determinants of linear combinations of moments of orthogonal polynomials</title>
+    <updated>2021-01-13T12:32:30Z</updated>
+    <link href="https://arxiv.org/abs/2003.01676v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.01676v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove evaluations of Hankel determinants of linear combinations of moments of orthogonal polynomials (or, equivalently, of generating functions for Motzkin paths), thus generalising known results for Catalan numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-03T18:02:51Z</published>
+    <arxiv:comment>28 pages, AmS-TeX; some typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Int. J. Number Theory 17 (2021), 341-369</arxiv:journal_ref>
+    <author>
+      <name>Johann Cigler</name>
+      <arxiv:affiliation>Universität Wien</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christian Krattenthaler</name>
+      <arxiv:affiliation>Universität Wien</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.31647v2</id>
+    <title>Order-Moment Transport and Hankel Determinants in Special-Function Inequalities</title>
+    <updated>2026-07-01T18:46:35Z</updated>
+    <link href="https://arxiv.org/abs/2606.31647v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.31647v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scalar inequalities in an order parameter often arise as the $2\times2$ shadow of a stronger Hankel determinant statement. We record a moment-representation criterion: positive exponential and Mellin order representations, together with gamma-normalized completely monotone averages, generate totally nonnegative Hankel kernels, with strictness controlled by the support of the representing measure. The criterion packages the classical total-positivity mechanism as a recognition calculus for special-function inequalities, turning the order parameter into a moment exponent after the correct normalization.
+  The applications include three named determinant lifts. First, we prove the positive Jackson $q$-gamma Hankel conjecture of Karp--Vishnyakova--Zhang: for $0&lt;q&lt;1$, the kernel $(x,y)\mapstoΓ_q(x+y)$ is $\mathrm{STP}_\infty$. This is an atomic Mellin-moment instance of the general criterion; the reciprocal sign-regularity problem for $1/Γ_q$ is separate and is not addressed here. Second, we answer Yang's continuous half-gamma Mills-ratio log-convexity question and strengthen it to strict total positivity, hence to all higher Hankel Turan determinants. Third, we treat Tricomi rays and the one-dimensional Coulomb regularization as all-minor Hankel determinant hierarchies. For the Coulomb regularization, the $2\times2$ minor gives the scalar log-convexity question recorded by Baricz--Pogany, and the full theorem supplies the corresponding all-minor strengthening.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-30T13:29:14Z</published>
+    <arxiv:comment>v016 adds the Jackson q-gamma application proving the positive Hankel-kernel conjecture of Karp--Vishnyakova--Zhang; the earlier JMAA-submitted v014 did not contain this section</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Domingos S. P. Salazar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01141v3</id>
+    <title>Generalized Chebyshev polynomials of the second kind</title>
+    <updated>2015-10-29T06:18:45Z</updated>
+    <link href="https://arxiv.org/abs/1504.01141v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01141v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We characterize the generalized Chebyshev polynomials of the second kind (Chebyshev-II), and then we provide a closed form of the generalized Chebyshev-II polynomials using the Bernstein basis. These polynomials can be used to describe the approximation of continuous functions by Chebyshev interpolation and Chebyshev series and how to efficiently compute such approximations. We conclude the paper with some results concerning integrals of the generalized Chebyshev-II and Bernstein polynomials.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-05T17:14:27Z</published>
+    <arxiv:comment>Change the title (Tschebyscheff to Chebyshev), and adding few comments. Adding the Journal references</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Turk J Math, (2015) 39 (6): 842-850</arxiv:journal_ref>
+    <author>
+      <name>Mohammad A. AlQudah</name>
+    </author>
+    <arxiv:doi>10.3906/mat-1501-44</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3906/mat-1501-44" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1705.03313v2</id>
+    <title>Second Hankel Determinant for certain class of bi-univalent functions defined by Chebyshev polynomials</title>
+    <updated>2017-11-20T13:27:18Z</updated>
+    <link href="https://arxiv.org/abs/1705.03313v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1705.03313v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Making use of Chebyshev polynomials, we obtain upper bound estimate for the second Hankel determinant of a subclass $\mathcal{N}_{σ}^μ\left( λ,t\right) $ of bi-univalent function class $σ.$</summary>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-05-09T13:21:39Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CV"/>
+    <author>
+      <name>H. Orhan</name>
+    </author>
+    <author>
+      <name>N. Magesh</name>
+    </author>
+    <author>
+      <name>V. K. Balaji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.07937v2</id>
+    <title>Second Hankel determinant for certain subclasses of bi-univalent functions involving Chebyshev polynomials</title>
+    <updated>2017-07-10T10:13:35Z</updated>
+    <link href="https://arxiv.org/abs/1706.07937v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.07937v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper our purpose is to find upper bound estimate for the second Hankel determinant $|a_{2}a_{4}-a_{3}^{2}|$ for functions defined by convolution belonging to the class $\mathcal{N}_σ^{μ,δ}(λ,t)$ by using Chebyshev polynomials.</summary>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-24T10:43:39Z</published>
+    <arxiv:primary_category term="math.CV"/>
+    <author>
+      <name>Halit Orhan</name>
+    </author>
+    <author>
+      <name>Evrim Toklu</name>
+    </author>
+    <author>
+      <name>Ekrem Kadıoğlu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.08706v1</id>
+    <title>Improved error bound for multivariate Chebyshev polynomial interpolation</title>
+    <updated>2016-11-26T12:15:54Z</updated>
+    <link href="https://arxiv.org/abs/1611.08706v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.08706v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chebyshev interpolation is a highly effective, intensively studied method and enjoys excellent numerical properties. The interpolation nodes are known beforehand, implementation is straightforward and the method is numerically stable. For efficiency, a sharp error bound is essential, in particular for high-dimensional applications. For tensorized Chebyshev interpolation, we present an error bound that improves existing results significantly.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-26T12:15:54Z</published>
+    <arxiv:comment>Keywords: (Tensorized) Chebyshev Polynomials, Polynomial Interpolation, Error Bounds</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Kathrin Glau</name>
+    </author>
+    <author>
+      <name>Mirco Mahlstedt</name>
+    </author>
+  </entry>
+</feed>

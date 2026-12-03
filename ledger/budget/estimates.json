@@ -1,0 +1,9 @@
+{
+  "S1-partitions": {"cpu_s": 960, "raw_hypotheses": 1781442, "source": "hunter's report: 678 s logged plus about 300 s unlogged; raw count is distinct rule sets (the log double-counts re-runs)"},
+  "S2-round": {"cpu_s": 1240, "source": "hunter's hand-written log"},
+  "S3-patterns": {"cpu_s": 2400, "raw_hypotheses": 36900, "source": "hunter's report: about 40 CPU-minutes of compiled census runs; the recorder logged its batch six times"},
+  "S4-recurrences": {"cpu_s": 1740, "source": "hunter's report: about 29 CPU-minutes including compiled runs"},
+  "S5-congruences": {"cpu_s": 600, "source": "hunter's report: 287 s logged, about 10 CPU-minutes in total"},
+  "S6-automata": {"cpu_s": 1800, "source": "hunter's report: about 30 CPU-minutes of compiled runs outside budget()"},
+  "S7-constants": {"cpu_s": 3600, "source": "hunter's report: about 1 CPU-hour"}
+}

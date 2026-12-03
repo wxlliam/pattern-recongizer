@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fZP3gP8mu4vqhhwVeVWPEdlvMXw</id>
+  <title>arXiv Query: search_query=ti:"New congruences for central binomial coefficients"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:13:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22New+congruences+for+central+binomial+coefficients%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0805.0563v4</id>
+    <title>New congruences for central binomial coefficients</title>
+    <updated>2010-04-01T15:50:57Z</updated>
+    <link href="https://arxiv.org/abs/0805.0563v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0805.0563v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let p be a prime and let a be a positive integer. In this paper we determine $\sum_{k=0}^{p^a-1}\binom{2k}{k+d}/m^k$ and $\sum_{k=1}^{p-1}\binom{2k}{k+d}/(km^{k-1})$ modulo $p$ for all d=0,...,p^a, where m is any integer not divisible by p. For example, we show that if $p\not=2,5$ then $$\sum_{k=1}^{p-1}(-1)^k\frac{\binom{2k}k}k=-5\frac{F_{p-(\frac p5)}}p (mod p),$$ where F_n is the n-th Fibonacci number and (-) is the Jacobi symbol. We also prove that if p&gt;3 then $$\sum_{k=1}^{p-1}\frac{\binom{2k}k}k={8/9} p^2B_{p-3} (mod p^3),$$ where B_n denotes the n-th Bernoulli number.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-05-05T15:55:39Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Adv. in Appl. Math. 45(2010), no.1, 125-148.</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+</feed>

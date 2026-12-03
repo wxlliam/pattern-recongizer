@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/i1bRYk4IHuFfWIiG7Mt96EOEUIY</id>
+  <title>arXiv Query: search_query=all:Hofstadter OR all:flipped OR all:tree OR all:recursive OR all:equation&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:13:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hofstadter+OR+(all:flipped+OR+(all:tree+OR+(all:recursive+OR+all:equation)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>399417</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0804.4584v1</id>
+    <title>Feature Unification in TAG Derivation Trees</title>
+    <updated>2008-04-29T11:39:18Z</updated>
+    <link href="https://arxiv.org/abs/0804.4584v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0804.4584v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The derivation trees of a tree adjoining grammar provide a first insight into the sentence semantics, and are thus prime targets for generation systems. We define a formalism, feature-based regular tree grammars, and a translation from feature based tree adjoining grammars into this new formalism. The translation preserves the derivation structures of the original grammar, and accounts for feature unification.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-04-29T11:39:18Z</published>
+    <arxiv:comment>12 pages, 4 figures In TAG+9, Ninth International Workshop on Tree Adjoining Grammars and Related Formalisms, 2008</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>In TAG+9, Ninth International Workshop on Tree Adjoining Grammars and Related Formalisms, 2008</arxiv:journal_ref>
+    <author>
+      <name>Sylvain Schmitz</name>
+    </author>
+    <author>
+      <name>Joseph Le Roux</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1308.3334v4</id>
+    <title>A numerical study of the window condition for Chern numbers of Hofstadter Butterflies</title>
+    <updated>2014-04-22T20:33:11Z</updated>
+    <link href="https://arxiv.org/abs/1308.3334v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1308.3334v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Chern numbers for Hofstadter models with rational flux 2*pi*p/q are partially determined by a Diophantine equation. A Mod q ambiguity remains. The resolution of this ambiguity is only known for the rectangular lattice with nearest neighbors hopping where it has the form of a "window condition". We study a Hofstadter butterfly on the triangular lattice for which the resolution of ambiguity is open. In the model many pairs (p,q) satisfy a window condition which is shifted relative to the window of the square model. However, we also find pairs (p,q) where the Chern numbers do not belong to any contiguous window. This shows that the rectangular model and the one we study on the triangular lattice are not adiabatically connected: Many gaps must close. Our results suggest the conjecture that the mod q ambiguity in the Diophantine equation generically reduces to a sign ambiguity.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-08-15T08:11:42Z</published>
+    <arxiv:comment>12 pages. 4 figures, one of which is A phase diagram for the Hofstadter model on a triangular lattice. The flux through down triangles is pi/2</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Theor. 47 (2014) 185202</arxiv:journal_ref>
+    <author>
+      <name>J. E. Avron</name>
+    </author>
+    <author>
+      <name>O. Kenneth</name>
+    </author>
+    <author>
+      <name>G. Yehoshua</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.13946v1</id>
+    <title>Ice Giants Pre-Decadal Survey Mission Study Report</title>
+    <updated>2025-11-17T22:01:50Z</updated>
+    <link href="https://arxiv.org/abs/2511.13946v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.13946v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Ice Giants Study was commissioned by NASA to take a fresh look (as of 2017) at science priorities and concepts for missions to the Uranus and Neptune systems in preparation for the third Planetary Science Decadal Survey. This study was led by a Science Definition Team (SDT) and the Jet Propulsion Laboratory (JPL) with participation from Langley Research Center, Ames Research Center, The Aerospace Corporation, Purdue University, and the European Space Agency. The SDT was appointed by NASA and co-chaired by Mark Hofstadter (JPL) and Amy Simon (Goddard Space Flight Center). The Study Manager was Kim Reh (JPL) and the Study Lead was John Elliott (JPL). The study team assessed and prioritized science objectives taking into account advances since the last Decadal Survey, current and emerging technologies, mission implementation techniques and celestial mechanics. This study examined a wide range of mission architectures, flight elements, and instruments. Six of the prioritized concepts were studied via JPL's Team X process and resulting cost estimates were subjected to independent assessment by The Aerospace Corporation. Results presented herein show that high-value flagship-class mission concepts to either Uranus or Neptune are achievable within ground rule budgetary constraints.</summary>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-17T22:01:50Z</published>
+    <arxiv:comment>529 pages, 65 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.IM"/>
+    <author>
+      <name>M. Hofstadter</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Simon</name>
+      <arxiv:affiliation>GSFC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>K. Reh</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. Elliott</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>S. Atreya</name>
+      <arxiv:affiliation>Univ. Michigan</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. Banfield</name>
+      <arxiv:affiliation>Cornell</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. Fortney</name>
+      <arxiv:affiliation>UCSC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Hayes</name>
+      <arxiv:affiliation>Cornell</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Hedman</name>
+      <arxiv:affiliation>Univ. Idaho</arxiv:affiliation>
+    </author>
+    <author>
+      <name>G. Hospodarsky</name>
+      <arxiv:affiliation>Univ. Iowa</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Masters</name>
+      <arxiv:affiliation>Imperial College</arxiv:affiliation>
+    </author>
+    <author>
+      <name>K. Mandt</name>
+      <arxiv:affiliation>SwRI</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Showalter</name>
+      <arxiv:affiliation>SETI Institute</arxiv:affiliation>
+    </author>
+    <author>
+      <name>K. Soderlund</name>
+      <arxiv:affiliation>Univ. Texas</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. Turini</name>
+      <arxiv:affiliation>INAF-IAPS/UDA</arxiv:affiliation>
+    </author>
+    <author>
+      <name>E. Turtle</name>
+      <arxiv:affiliation>APL</arxiv:affiliation>
+    </author>
+    <author>
+      <name>P. Agrawal</name>
+      <arxiv:affiliation>ARC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>T. Anderson</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. Atkinson</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>N. Arora</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>C. Borden</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Brennan</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>J. Cutts</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>H. Hwang</name>
+      <arxiv:affiliation>ARC</arxiv:affiliation>
+    </author>
+    <author>
+      <name>M. Le</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>A. Petropoulos</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+    <author>
+      <name>S. Saikia</name>
+      <arxiv:affiliation>Purdue</arxiv:affiliation>
+    </author>
+    <author>
+      <name>T. Spilker</name>
+      <arxiv:affiliation>SSSE</arxiv:affiliation>
+    </author>
+    <author>
+      <name>W. Smythe</name>
+      <arxiv:affiliation>JPL/Caltech</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.05168v2</id>
+    <title>A degree-biased cutting process for random recursive trees</title>
+    <updated>2025-11-21T00:36:57Z</updated>
+    <link href="https://arxiv.org/abs/2408.05168v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.05168v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate a degree-biased cutting process on random recursive trees, where each vertex is deleted with probability proportional to its degree. We establish the splitting property and derive the explicit distribution of the number of vertices deleted in each cut. This leads to a recursive formula for Kn, the number of cuts needed to erase a random recursive tree with n vertices. Furthermore, we show that Kn is stochastically dominated by Jn, the number of jumps made by a related walk with a barrier. We prove that Jn converges in distribution to a random variable with a spectrally negative stable distribution. Finally, we examine connections between this cutting procedure and a coalescing process on the set of n elements.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-09T16:44:23Z</published>
+    <arxiv:comment>13 pages. In this version we improve the exposition and delete the relationship with the cut-tree</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Laura Eslava</name>
+    </author>
+    <author>
+      <name>Sergio I. López</name>
+    </author>
+    <author>
+      <name>Marco L. Ortiz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.13872v2</id>
+    <title>S-AI-Recursive: Convergent Recursive Reasoning</title>
+    <updated>2026-08-21T15:06:46Z</updated>
+    <link href="https://arxiv.org/abs/2605.13872v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.13872v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article introduces S-AI-Recursive, a bio-inspired Sparse Artificial Intelligence architecture in which reasoning is implemented as a hormonally regulated closed-loop iteration rather than a single feed-forward pass. The Recursive Reasoning Cycle (RRC) is governed by two recursive hormones: Clarifine, a convergence signal, and Confusionin, a residual-uncertainty signal. Their antagonistic interaction regulates state refinement, stopping, resource allocation, and recursive-engram retrieval. The revised framework distinguishes hormonal-subsystem stability from joint cognitive state-hormone convergence and gives explicit sufficient conditions for coupled contraction on fixed-point-structured tasks. It also includes Lyapunov analysis, conditional entropic contraction, multi-signal stopping, Euler-Maruyama discretization with projection, constrained agent selection, and warm-start memory. Experimental evaluation combines controlled SAI-UT+ simulations with exactly verifiable task-level tests. On convergent Maze instances, adaptive stopping reduces mean depth from 20.00 to 11.31 iterations at unchanged resolution, a 43.4 percent reduction. On compatible recurring Sudoku instances, warm-start reduces mean depth from 18.39 to 2.00 cycles, saving 16.39 cycles at unchanged resolution. ARC-style tasks are used to assess operator portability rather than full benchmark performance. Robustness tests show an advantage over residual-only stopping on deceptive plateaus, but not under homogeneous Gaussian noise. These results support adaptive temporal parsimony, memory-assisted acceleration, and selected robustness under stated conditions, without establishing superiority over independently trained external architectures.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-05T20:50:29Z</published>
+    <arxiv:comment>Preprint. 55 pages. No figures. S-AI-Recursive: Convergent Recursive Reasoning</arxiv:comment>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Said Slaoui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.06009v2</id>
+    <title>Oriented Flip Graphs and Noncrossing Tree Partitions</title>
+    <updated>2016-09-12T01:09:56Z</updated>
+    <link href="https://arxiv.org/abs/1604.06009v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.06009v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the lattice properties of posets of torsion pairs in the module category of a family of representation-finite gentle algebras called tiling algebras, introduced by Coelho Simoes and Parsons. We present a combinatorial model for torsion pairs using polyogonal subdivisions of a convex polygon. We use this model and the lattice theory to classify 2-term simple-minded collections in the bounded derived category of the corresponding tiling algebra. As a consequence, we obtain a characterization of c-matrices for any quiver mutation-equivalent to a type A Dynkin quiver.
+  Our model is developed using the dual tree of a polygonal subdivision. Given such a tree, we introduce a simplicial complex of noncrossing geodesics supported by the tree which we call the noncrossing complex. The facets of the noncrossing complex may be given the structure of an oriented flip graph. Special cases of the oriented flip graphs that may be expressed in this way include the Tamari order, type A Cambrian orders, oriented exchange graphs for quivers mutation-equivalent to a path quiver. We prove that the oriented flip graph of any noncrossing complex is a polygonal, congruence-uniform lattice. To do so, we express the oriented flip graph as a lattice quotient of a lattice of biclosed sets.
+  The facets of the noncrossing complex have an alternate ordering known as the shard intersection order. We prove that this shard intersection order is isomorphic to a lattice of noncrossing tree partitions. The oriented flip graph inherits a cyclic action from its congruence-uniform structure. On noncrossing tree partitions, this cyclic action generalizes the classical Kreweras complementation on noncrossing set partitions. We show that the data of a noncrossing tree partition and its Kreweras complement is equivalent to a 2-term simple-minded collection of the associated tiling algebra.</summary>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-20T15:53:34Z</published>
+    <arxiv:comment>53 pages, added Section 6.5 relating noncrossing tree partitions to wide subcategories, references added, exposition changed to emphasize that tiling algebras are gentle algebras</arxiv:comment>
+    <arxiv:primary_category term="math.RT"/>
+    <author>
+      <name>Alexander Garver</name>
+    </author>
+    <author>
+      <name>Thomas McConville</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1310.1676v3</id>
+    <title>Synopsis of the workshop on humor and cognition</title>
+    <updated>2019-07-04T21:04:15Z</updated>
+    <link href="https://arxiv.org/abs/1310.1676v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.1676v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We summarize the proceedings of the Workshop on Humor and. The principal type of humor considered, slippage humor, is defined and contrasted with aggression-based humor. A variety of slippage humor, based on Hofstadter's notion of a frame blend, is presented. Given that a frame is a small coherent cluster of concepts pertaining to a single topic (similar to a script), a frame blend results when elements extracted from two distinct frames are spliced together to yield a new hybrid frame. Diverse ways of blending two frames can produce varying degrees and types of humor. Studies of this phenomenon are presented. We discuss the connection between frame blends and analogies, focusing on the Copycat domain: an idealized microworld in which analogy making can be studied and modeled on computer. It is shown how jokes can be mapped into that domain, giving rise to a kind of abstract microworld humor. This highlights the relationships amongst good jokes, defective analogies, and frame blends. We discuss the notion that many jokes can share the same abstract structure, and propose the term ur-joke for the most abstract level of a joke. Several specific ur-jokes are presented, each with a set of fully fleshed-out jokes based on it. We recount efforts at translating two jokes from one subject matter to another in an attempt to determine whether a joke's funniness is due more to its underlying ur-joke or its subject matter. We discuss the relationship between the Raskin's overlapping-script theory of humor, Hofstadter's frame-blend theory, and a theory that incorporates multiple-level analysis of jokes. Finally, a speculative theory about the adaptive value of humor is presented.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-07T05:07:44Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <arxiv:journal_ref>(1989). Synopsis of the workshop on humor and cognition. Humor, 2(4), 417-440</arxiv:journal_ref>
+    <author>
+      <name>Douglas Hofstadter</name>
+    </author>
+    <author>
+      <name>Liane Gabora</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1007.4786v1</id>
+    <title>Effective models for conductance in magnetic fields: derivation of Harper and Hofstadter models</title>
+    <updated>2010-07-27T18:39:16Z</updated>
+    <link href="https://arxiv.org/abs/1007.4786v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1007.4786v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Some relevant transport properties of solids do not depend only on the spectrum of the electronic Hamiltonian, but on finer properties preserved only by unitary equivalence, the most striking example being the conductance. When interested in such properties, and aiming to a simpler model, it is mandatory to check that the simpler effective Hamiltonian is approximately unitarily equivalent to the original one, in the appropriate asymptotic regime. In this paper, we consider the Hamiltonian of an electron in a 2-dimensional periodic potential (e.g. generated by the ionic cores of a crystalline solid) under the influence of a uniform transverse magnetic field. We prove that such Hamiltonian is approximately unitarily equivalent to a Hofstadter-like (resp. Harper-like) Hamiltonian, in the limit of weak (resp. strong) magnetic field. The result concerning the case of weak magnetic field holds true in any dimension. Finally, in the limit of strong uniform magnetic field, we show that an additional periodic magnetic potential induces a non-trivial coupling of the Landau bands.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-07-27T18:39:16Z</published>
+    <arxiv:comment>54 pages, 2 figures. Key words: Hofstadter model, Harper model, magnetic Bloch electron</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Giuseppe De Nittis</name>
+    </author>
+    <author>
+      <name>Gianluca Panati</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,2 @@
+y5 shape DP  n<=16: [1, 2, 4, 10, 26, 75, 225, 715, 2347, 7990, 27908, 99991, 365587, 1362310, 5159208, 19831101]
+y5: shape-DP == hook-length (n<=45): True ; shape-DP == Gessel formula (n<=70): True

@@ -23,7 +23,7 @@ STATUS = (
 )
 KINDS = (
     "equality", "recurrence", "congruence", "closed_form", "product",
-    "round", "bijection_hint", "constant", "structure", "inequality",
+    "round", "bijection_hint", "constant", "structure", "inequality", "family",
 )
 
 

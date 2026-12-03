@@ -141,6 +141,48 @@ def lookup_local(terms: list[int], candidate: str = "", min_terms: int = 6, note
     return {"hits": hits, "qid": qid, "snapshot": _snapshot}
 
 
+def lookup_many(seqs: dict[str, list[int]], window: int = 8, skip: tuple[int, ...] = (0, 1, 2),
+                note: str = "") -> dict[str, list[tuple[str, str, str]]]:
+    """Batch version of `lookup_local`: one pass over the snapshot for any number of sequences.
+
+    For each sequence, and for each number of leading terms in `skip` dropped, the first
+    `window` terms are looked for as a contiguous run anywhere in an OEIS entry; candidates
+    are then confirmed on all the terms both sides have.  Cost is one scan of the snapshot
+    (about 20 s) however many sequences are given, against ~0.3 s per sequence for
+    `lookup_local`.  Use this to prescreen a census; use `lookup_local` (which also logs a
+    per-candidate query id) for anything that goes in the ledger.  The batch is logged as
+    one query.
+    """
+    _load()
+    want: dict[tuple, list[tuple[str, int]]] = {}
+    for key, terms in seqs.items():
+        terms = [int(t) for t in terms]
+        for k in skip:
+            w = tuple(terms[k:k + window])
+            if len(w) == window and len(set(w)) > 2:
+                want.setdefault(w, []).append((key, k))
+    hits: dict[str, list[tuple[str, str, str]]] = {}
+    for line in _blob.split(b"\n"):
+        if not line.startswith(b"A"):
+            continue
+        anum, _, rest = line.partition(b" ")
+        try:
+            t = [int(x) for x in rest.strip(b",").split(b",") if x]
+        except ValueError:
+            continue
+        for i in range(len(t) - window + 1):
+            for key, k in want.get(tuple(t[i:i + window]), ()):
+                mine = [int(x) for x in seqs[key]][k:]
+                n = min(len(mine), len(t) - i)
+                if mine[:n] == t[i:i + n]:
+                    a = anum.decode()
+                    if all(h[0] != a for h in hits.get(key, [])):
+                        hits.setdefault(key, []).append((a, _names.get(a, ""), f"drop first {k}, OEIS offset {i}, {n} terms"))
+    _log({"service": "oeis-local-batch", "snapshot": _snapshot, "query": f"batch of {len(seqs)} sequences, window {window}",
+          "n_hits": len(hits), "hits": [[k, v[0][0]] for k, v in list(hits.items())[:20]], "candidate": "", "note": note})
+    return hits
+
+
 def name(anum: str) -> str:
     _load()
     return _names.get(anum, "")

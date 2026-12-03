@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/eKmSYtxx0J8Jo/zYtOKP8Q7SJB0</id>
+  <title>arXiv Query: search_query=ti:"Vincular patterns in inversion sequences"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:16:43Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Vincular+patterns+in+inversion+sequences%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2003.11533v1</id>
+    <title>Wilf equivalences between vincular patterns in inversion sequences</title>
+    <updated>2020-03-25T17:47:50Z</updated>
+    <link href="https://arxiv.org/abs/2003.11533v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.11533v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inversion sequences are finite sequences of non-negative integers, where the value of each entry is bounded from above by its position. Patterns in inversion sequences have been studied by Corteel-Martinez-Savage-Weselcouch and Mansour-Shattuck in the classical case, where patterns can occur in any positions, and by Auli-Elizalde in the consecutive case, where only adjacent entries can form an occurrence of a pattern. These papers classify classical and consecutive patterns of length 3 into Wilf equivalence classes according to the number of inversion sequences avoiding them.
+  In this paper we consider vincular patterns in inversion sequences, which, in analogy to Babson-Steingrímsson patterns in permutations, require only certain entries of an occurrence to be adjacent, and thus generalize both classical and consecutive patterns. Solving a conjecture of Lin and Yan, we provide a complete classification of vincular patterns of length 3 in inversion sequences into Wilf equivalence classes, and into more restrictive classes that consider the number of occurrences of the pattern and the positions of such occurrences. We find the first known instance of patterns in inversion sequences where these two more restrictive classes do not coincide.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-25T17:47:50Z</published>
+    <arxiv:comment>18 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Juan S. Auli</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JL88qtmUHiVAPC43utGeXJaYlYQ</id>
+  <title>arXiv Query: search_query=id:1006.3069 OR id:1009.2486 OR id:0909.5648 OR id:0805.0563&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:14:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=id:1006.3069+OR+(id:1009.2486+OR+(id:0909.5648+OR+id:0805.0563))&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0805.0563v4</id>
+    <title>New congruences for central binomial coefficients</title>
+    <updated>2010-04-01T15:50:57Z</updated>
+    <link href="https://arxiv.org/abs/0805.0563v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0805.0563v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let p be a prime and let a be a positive integer. In this paper we determine $\sum_{k=0}^{p^a-1}\binom{2k}{k+d}/m^k$ and $\sum_{k=1}^{p-1}\binom{2k}{k+d}/(km^{k-1})$ modulo $p$ for all d=0,...,p^a, where m is any integer not divisible by p. For example, we show that if $p\not=2,5$ then $$\sum_{k=1}^{p-1}(-1)^k\frac{\binom{2k}k}k=-5\frac{F_{p-(\frac p5)}}p (mod p),$$ where F_n is the n-th Fibonacci number and (-) is the Jacobi symbol. We also prove that if p&gt;3 then $$\sum_{k=1}^{p-1}\frac{\binom{2k}k}k={8/9} p^2B_{p-3} (mod p^3),$$ where B_n denotes the n-th Bernoulli number.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-05-05T15:55:39Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Adv. in Appl. Math. 45(2010), no.1, 125-148.</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.2486v4</id>
+    <title>On Delannoy numbers and Schröder numbers</title>
+    <updated>2011-08-22T12:10:59Z</updated>
+    <link href="https://arxiv.org/abs/1009.2486v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.2486v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The n-th Delannoy number and the n-th Schröder number given by $D_n=\sum_{k=0}^n\binom{n}{k}\binom{n+k}{k}$ and $S_n=\sum_{k=0}^n\binom{n}{k}\binom{n+k}{k}/(k+1)$ respectively arise naturally from enumerative combinatorics. Let p be an odd prime. We mainly show that $$\sum_{k=1}^{p-1}D_k/k^2=2(-1/p)E_{p-3} (mod p)$$ and $$\sum_{k=1}^{p-1}S_k/m^k=(m^2-6m+1)/(2m)*(1-((m^2-6m+1)/p) (mod p),$$ where (-) is the Legendre symbol, E_0,E_1,E_2,... are Euler numbers and m is any integer not divisible by p. We also conjecture that $\sum_{k=1}^{p-1}D_k^2/k^2=-2q_p(2)^2 (mod p)$, where $q_p(2)=(2^{p-1}-1)/p$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-13T19:36:16Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Number Theory 131(2011), no.12, 2387-2397</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1006.3069v4</id>
+    <title>Some congruences involving binomial coefficients</title>
+    <updated>2015-04-27T16:55:23Z</updated>
+    <link href="https://arxiv.org/abs/1006.3069v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1006.3069v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Binomial coefficients and central trinomial coefficients play important roles in combinatorics. Let $p&gt;3$ be a prime. We show that $$T_{p-1}\equiv\left(\frac p3\right)3^{p-1}\ \pmod{p^2},$$ where the central trinomial coefficient $T_n$ is the constant term in the expansion of $(1+x+x^{-1})^n$. We also prove three congruences modulo $p^3$ conjectured by Sun, one of which is $$\sum_{k=0}^{p-1}\binom{p-1}k\binom{2k}k((-1)^k-(-3)^{-k})\equiv \left(\frac p3\right)(3^{p-1}-1)\ \pmod{p^3}.$$ In addition, we get some new combinatorial identities.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-06-15T19:59:20Z</published>
+    <arxiv:comment>9 pages, final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Colloq. Math. 139(2015), no.1, 127-136</arxiv:journal_ref>
+    <author>
+      <name>Hui-Qin Cao</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0909.5648v12</id>
+    <title>Binomial coefficients, Catalan numbers and Lucas quotients</title>
+    <updated>2016-02-15T16:20:00Z</updated>
+    <link href="https://arxiv.org/abs/0909.5648v12" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0909.5648v12" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p$ be an odd prime and let $a,m$ be integers with $a&gt;0$ and $m \not\equiv0\pmod p$. In this paper we determine $\sum_{k=0}^{p^a-1}\binom{2k}{k+d}/m^k$ mod $p^2$ for $d=0,1$; for example, $$\sum_{k=0}^{p^a-1}\frac{\binom{2k}k}{m^k}\equiv\left(\frac{m^2-4m}{p^a}\right)+\left(\frac{m^2-4m}{p^{a-1}}\right)u_{p-(\frac{m^2-4m}{p})}\pmod{p^2},$$ where $(-)$ is the Jacobi symbol, and $\{u_n\}_{n\geqslant0}$ is the Lucas sequence given by $u_0=0$, $u_1=1$ and $u_{n+1}=(m-2)u_n-u_{n-1}$ for $n=1,2,3,\ldots$. As an application, we determine $\sum_{0&lt;k&lt;p^a,\, k\equiv r\pmod{p-1}}C_k$ modulo $p^2$ for any integer $r$, where $C_k$ denotes the Catalan number $\binom{2k}k/(k+1)$. We also pose some related conjectures.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-09-30T19:57:32Z</published>
+    <arxiv:comment>24 pages. Correct few typos</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Sci. China Math. 53(2010), no.9, 2473-2488</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+    <arxiv:doi>10.1007/s11425-010-3151-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11425-010-3151-3" title="doi"/>
+  </entry>
+</feed>

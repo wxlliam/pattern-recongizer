@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wiTqaVksDzxcsWv3kMr2NJQ9EK0</id>
+  <title>arXiv Query: search_query=all:Toeplitz OR all:determinant OR all:Schroder OR all:Delannoy OR all:numbers OR all:product OR all:formula&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:12:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Toeplitz+OR+(all:determinant+OR+(all:Schroder+OR+(all:Delannoy+OR+(all:numbers+OR+(all:product+OR+all:formula)))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>861457</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2303.10223v1</id>
+    <title>Hessenberg-Toeplitz Matrix Determinants with Schroder and Fine Number Entries</title>
+    <updated>2023-03-17T19:36:02Z</updated>
+    <link href="https://arxiv.org/abs/2303.10223v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.10223v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we find determinant formulas of several Hessenberg-Toeplitz matrices whose nonzero entries are derived from the small and large Schroder and Fine number sequences. Algebraic proofs of these results can be given which make use of Trudi's formula and the generating function of the associated sequence of determinants. We also provide direct arguments of our results that utilize various counting techniques, among them sign-changing involutions, on combinatorial structures related to classes of lattice paths enumerated by the Schroder and Fine numbers. As a consequence of our results, we obtain some new formulas for the Schroder and Catalan numbers as well as for some additional sequences from the OEIS in terms of determinants of certain Hessenberg-Toeplitz matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-17T19:36:02Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Taras Goy</name>
+    </author>
+    <author>
+      <name>Mark Shattuck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1102.0453v2</id>
+    <title>A fast elementary algorithm for computing the determinant of toeplitz matrices</title>
+    <updated>2012-05-29T13:12:31Z</updated>
+    <link href="https://arxiv.org/abs/1102.0453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1102.0453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, a number of fast algorithms for computing the determinant of a Toeplitz matrix were developed. The fastest algorithm we know so far is of order $k^2\log{n}+k^3$, where $n$ is the number of rows of the Toeplitz matrix and $k$ is the bandwidth size. This is possible because such a determinant can be expressed as the determinant of certain parts of $n$-th power of a related $k \times k$ companion matrix. In this paper, we give a new elementary proof of this fact, and provide various examples. We give symbolic formulas for the determinants of Toeplitz matrices in terms of the eigenvalues of the corresponding companion matrices when $k$ is small.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-29T10:38:29Z</published>
+    <arxiv:comment>12 pages. The article is rewritten completely. There are major changes in the title, abstract and references. The results are generalized to any Toeplitz matrix, but the formulas for Pentadiagonal case are still included</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Zubeyir Cinkir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/9907165v1</id>
+    <title>A Fredholm determinant formula for Toeplitz determinants</title>
+    <updated>1999-07-25T05:15:50Z</updated>
+    <link href="https://arxiv.org/abs/math/9907165v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/9907165v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove a formula expressing a general n by n Toeplitz determinant as a Fredholm determinant of an operator 1-K acting on l_2({n,n+1,...}), where the kernel K admits an integral representation in terms of the symbol of the original Toeplitz matrix.
+  The proof is based on the results of one of the authors, see math.RT/9907127, and a formula due to Gessel which expands any Toeplitz determinant into a series of Schur functions.
+  We also consider 3 examples where the kernel involves the Gauss hypergeometric function and its degenerations.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-07-25T05:15:50Z</published>
+    <arxiv:primary_category term="math.CA"/>
+    <author>
+      <name>Alexei Borodin</name>
+    </author>
+    <author>
+      <name>Andrei Okounkov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.12572v2</id>
+    <title>A determinantal expression and a recursive relation of the Delannoy numbers</title>
+    <updated>2020-06-28T22:52:25Z</updated>
+    <link href="https://arxiv.org/abs/2003.12572v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.12572v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the paper, by a general and fundamental, but non-extensively circulated, formula for derivatives of a ratio of two differentiable functions and by a recursive relation of the Hessenberg determinant, the author finds a new determinantal expression and a new recursive relation of the Delannoy numbers. Consequently, the author derives a recursive relation for computing central Delannoy numbers in terms of related Delannoy numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-27T13:00:51Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Acta Universitatis Sapientiae Mathematica vol. 13, no. 2, 442--449 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Feng Qi</name>
+    </author>
+    <arxiv:doi>10.2478/ausm-2021-0027</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2478/ausm-2021-0027" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.10609v2</id>
+    <title>On products and partial isometry of Toeplitz operators with operator-valued symbols</title>
+    <updated>2025-06-03T11:25:00Z</updated>
+    <link href="https://arxiv.org/abs/2407.10609v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.10609v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We solve the following problems associated with Toeplitz operators $T_Φ$ on Hilbert space-valued Hardy spaces $H_{\mathcal{E}}^2(\mathbb{D}^n)$ over the unit polydisc $\mathbb{D}^n$. $(I)$ Given operator-valued bounded analytic functions $Γ, Ψ$ on $\mathbb{D}^n$, we completely characterize when the product $M_ΓM_Ψ^*$ becomes a Toeplitz operator by identifying tractable conditions on the functions. Furthermore, these conditions can be used to explicitly write the product into a sum of simple Toeplitz operators. $(II)$ We prove that partially isometric Toeplitz operators admit the following factorization: \[ T_Φ = M_Γ M_Ψ^*, \] where, $Γ, Ψ$ are operator-valued inner functions on $\mathbb{D}^n$. A few of the immediate consequences are: $(a)$ every partially isometric Toeplitz operator has a partially isometric symbol almost everywhere on $\mathbb{T}^n$ (distinguished boundary of $\mathbb{D}^n$), $(b)$ any partially isometric analytic Toeplitz operator is of the form $M_{ΓV^*}$, where $Γ$ is an operator-valued inner function and $V$ is an constant isometry. In connection with the result $(ii)$, we establish and use a crucial phenomenon: the range of partially isometric Toeplitz operators is always a Beurling-type invariant subspace of $H_{\mathcal{E}}^2(\mathbb{D}^n)$. Our results are new even in the case of Hardy spaces over the unit disc and extend the work of Brown--Douglas, Deepak--Pradhan--Sarkar on scalar-valued spaces.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-15T10:44:35Z</published>
+    <arxiv:comment>Significant revision with new results added in Sections 3 and 5. A new section has been added on abstract Toeplitz operators</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Srijan Sarkar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.12345v1</id>
+    <title>On the product formula for Toeplitz and related operators</title>
+    <updated>2022-05-24T19:49:46Z</updated>
+    <link href="https://arxiv.org/abs/2205.12345v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.12345v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note known formulas for the product of Toeplitz operators are revisited in the context of their applications to the study of Fredholmness, boundedness of Toeplitz products, and the Berezin-Toeplitz quantization. A few open problems are also mentioned.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-24T19:49:46Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Jani A. Virtanen</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-13851-5_26</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-13851-5_26" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.23733v2</id>
+    <title>Compact Toeplitz operators via the Berezin transform on radial weighted Bergman spaces</title>
+    <updated>2026-08-29T11:35:13Z</updated>
+    <link href="https://arxiv.org/abs/2608.23733v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.23733v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $ω$ be a radial $\widehat{\mathcal D}$-weight and $u$ be a bounded function on the unit disk $\mathbb D$. We prove that the Toeplitz operator \(T_{ω,u}\) is compact on \(A_ω^2\) if and only if its Berezin transform vanishes at the boundary. Our approach is based on a polynomial frame for $A_ω^2$ and a detailed localization analysis of the resulting infinite matrix representation of $T_{ω,u}$. Even in the unweighted Bergman space \(A^2\), our argument is new and does not rely on the classical translation operators.
+  We further show that this Axler--Zheng compactness characterization does not extend, in general, to products of Toeplitz operators on \(\widehat{\mathcal D}\)-weighted Bergman spaces, and hence to the corresponding Toeplitz algebra generated by bounded symbols. More precisely, we construct a radial log-subharmonic \(\widehat{\mathcal D}\)-weight \(ω\) and bounded symbols \(u,v\) such that the product \(T_{ω,v}T_{ω,u}\) is noncompact, whereas its Berezin transform vanishes at the boundary.</summary>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-24T18:20:54Z</published>
+    <arxiv:comment>45 pages. We have added a new example concerning a product of Toeplitz operators. Accordingly, we have revised the title and abstract</arxiv:comment>
+    <arxiv:primary_category term="math.CV"/>
+    <author>
+      <name>Yuerang Li</name>
+    </author>
+    <author>
+      <name>Zipeng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.06268v3</id>
+    <title>Unbounded Toeplitz Operators with Rational Symbols</title>
+    <updated>2021-10-21T15:48:20Z</updated>
+    <link href="https://arxiv.org/abs/2010.06268v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.06268v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unbounded (and bounded) Toeplitz operators (TO) with rational symbols are analysed in detail showing that they are densely defined closed and have finite dimensional kernels and deficiency spaces. The latter spaces as well as the domains, ranges, spectral and Fredholm points are determined. In particular, in the symmetric case, i.e., for a real rational symbol the deficiency spaces and indices are explicitly available.
+  The concluding section gives a brief overview on the research on unbounded TO in order to locate the present contribution. Regarding properties of unbounded TO in general, it furnishes some new results recalling the close relationship to Wiener-Hopf operators and, in case of semiboundedness, to singular operators of Hilbert transformation type. Specific symbols considered in the literature admit further analysis. Some conclusions are drawn for semibounded integrable and real square-integrable symbols. There is an approach to semibounded TO, which starts from closable semibounded forms related to a Toeplitz matrix. The Friedrichs extension of the TO associated with such a form is studied. Finally, analytic TO and Toeplitz-like operators are briefly examined, which in general differ from the TO treated here.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-13T10:24:42Z</published>
+    <arxiv:comment>Keywords: unbounded Toeplitz operator, rational symbol, Fredholm operator</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>Mathematics and Statistics 9(5): 853-858, 2021</arxiv:journal_ref>
+    <author>
+      <name>Domenico P. L. Castrigiano</name>
+    </author>
+    <arxiv:doi>10.13189/ms.2021.090525</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13189/ms.2021.090525" title="doi"/>
+  </entry>
+</feed>

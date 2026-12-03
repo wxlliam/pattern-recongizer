@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/v+kil9lNLpNqw6oxPCqlc9fouc4</id>
+  <title>arXiv Query: search_query=all:"ascent sequences" AND all:involutions AND all:avoiding&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:16:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ascent+sequences%22+AND+(all:involutions+AND+all:avoiding)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0806.0666v4</id>
+    <title>(2+2)-free posets, ascent sequences and pattern avoiding permutations</title>
+    <updated>2009-11-26T14:08:14Z</updated>
+    <link href="https://arxiv.org/abs/0806.0666v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0806.0666v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We present bijections between four classes of combinatorial objects. Two of them, the class of unlabeled (2+2)-free posets and a certain class of involutions (or chord diagrams), already appeared in the literature, but were apparently not known to be equinumerous. We present a direct bijection between them. The third class is a family of permutations defined in terms of a new type of pattern. An attractive property of these patterns is that, like classical patterns, they are closed under the action of $D_8$, the symmetry group of the square. The fourth class is formed by certain integer sequences, called ascent sequences, which have a simple recursive structure and are shown to encode (2+2)-free posets and permutations. Our bijections preserve numerous statistics.
+  We determine the generating function of these classes of objects, thus recovering a non-D-finite series obtained by Zagier for the class of chord diagrams. Finally, we characterize the ascent sequences that correspond to permutations avoiding the barred pattern $3{\bar 1}52{\bar 4}$ and use this to enumerate those permutations, thereby settling a conjecture of Pudwell.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-06-04T00:27:40Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Mireille Bousquet-Mélou</name>
+    </author>
+    <author>
+      <name>Anders Claesson</name>
+    </author>
+    <author>
+      <name>Mark Dukes</name>
+    </author>
+    <author>
+      <name>Sergey Kitaev</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2009.12.007</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2009.12.007" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1006.3013v1</id>
+    <title>Two New Interpretations of the Fishburn Numbers and their Refined Generating Functions</title>
+    <updated>2010-06-15T15:36:12Z</updated>
+    <link href="https://arxiv.org/abs/1006.3013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1006.3013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that two classes of combinatorial objects--inversion tables with no subsequence of decreasing consecutive numbers and matchings with no 2-nestings--are enumerated by the Fishburn numbers. In particular, we give a simple bijection between matchings with no 2-nestings and inversion tables with no subsequence of decreasing consecutive numbers. We then prove using the involution principle that inversion tables with no subsequence of decreasing consecutive numbers have the same generating function as the Fishburn numbers. The Fishburn numbers have previously been shown by Bousquet-Mélou, Claesson, Dukes and Kitaev to enumerate $\textbf{(2+2)}$-avoiding posets, matchings with no left- or right-nestings, permutations avoiding a particular pattern, and so-called ascent sequences, and by Dukes and Parviainen to enumerate upper triangular matrices with non-negative entries and no empty rows or columns. Claesson and Linusson conjectured they also enumerated matchings with no 2-nestings. Using these new interpretations of the Fishburn numbers and another version of the involution, we prove the conjectured equality (also proven using matrices by Jelínek and by Yan) of two refinements by Remmel and Kitaev of the Fishburn generating function. In an appendix, we state and prove another conjecture of Claesson and Linusson giving the distribution of left-nestings over the set of all matchings.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-06-15T15:36:12Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Paul Levande</name>
+    </author>
+  </entry>
+</feed>

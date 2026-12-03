@@ -1,0 +1,23 @@
+N=5 angles pi*(1,1,3)/N: primes tested 48, failures 0
+N=5 angles pi*(1,2,2)/N: primes tested 48, failures 0
+N=7 angles pi*(1,2,4)/N: primes tested 48, failures 0
+N=7 angles pi*(1,1,5)/N: primes tested 48, failures 0
+N=7 angles pi*(2,3,2)/N: primes tested 48, failures 0
+N=8 angles pi*(1,2,5)/N: primes tested 49, failures 0
+N=8 angles pi*(1,3,4)/N: primes tested 49, failures 0
+N=9 angles pi*(1,2,6)/N: primes tested 48, failures 0
+N=9 angles pi*(2,3,4)/N: primes tested 48, failures 0
+N=10 angles pi*(1,3,6)/N: primes tested 48, failures 0
+N=11 angles pi*(1,3,7)/N: primes tested 48, failures 0
+N=11 angles pi*(2,4,5)/N: primes tested 48, failures 0
+N=12 angles pi*(1,2,9)/N: primes tested 48, failures 0
+N=12 angles pi*(1,5,6)/N: primes tested 48, failures 0
+N=13 angles pi*(1,3,9)/N: primes tested 48, failures 0
+N=13 angles pi*(2,5,6)/N: primes tested 48, failures 0
+N=15 angles pi*(1,4,10)/N: primes tested 47, failures 0
+N=16 angles pi*(3,5,8)/N: primes tested 49, failures 0
+N=20 angles pi*(3,7,10)/N: primes tested 48, failures 0
+N=21 angles pi*(2,8,11)/N: primes tested 47, failures 0
+N=24 angles pi*(5,7,12)/N: primes tested 48, failures 0
+N=30 angles pi*(7,11,12)/N: primes tested 47, failures 0
+total 1056 bad []

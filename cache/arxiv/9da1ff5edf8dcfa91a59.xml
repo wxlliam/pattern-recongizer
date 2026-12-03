@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/wYmC2bdcqZczAx3dBz4YyERrHY4</id>
+  <title>arXiv Query: search_query=all:Mallows-Conway OR all:sequence OR all:Narayana OR all:substitution OR all:relative&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:13:48Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Mallows-Conway+OR+(all:sequence+OR+(all:Narayana+OR+(all:substitution+OR+all:relative)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>320779</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28691v2</id>
+    <title>Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels</title>
+    <updated>2026-11-13T11:22:48Z</updated>
+    <link href="https://arxiv.org/abs/2610.28691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study two $q$-deformations of the continuous interpolation between type $B$ and shifted type $A$ Narayana polynomials, both based on the continuous $q$-ultraspherical (Rogers) functional. For the affine-moment deformation, we establish coefficientwise Hankel total positivity via a continuant criterion and determine Hankel determinants and extremal coefficients of minors. The Askey--Wilson basis deformation yields a basic-hypergeometric Narayana kernel whose row polynomials have simple negative zeros, strict interlacing, and $γ$-positivity after palindromic normalization. A $q^2$-Askey--Wilson integral gives a continuous-parameter moment proof of the Krattenthaler--Wachs super $q$-Narayana expansion; an ordinary-power expansion recovers Pan's Touchard identity. For $0&lt;q&lt;1$ and $θ&gt;-1$, we establish total positivity of the kernel triangle and strict total positivity of its associated square, extending Wang--Yang's results simultaneously in $(θ,q)$. We also prove coefficientwise total nonnegativity through order two for endpoint triangles and give an exact triangular change of basis between the deformations. Finally, we identify Tevlin's dual super $q$-Narayana polynomials with a normalized kernel, derive the recurrence for their index-two $q$-$γ$ coefficients via Rogers-functional Pearson--Christoffel identities, and deduce total positivity of the dual triangles and strict total positivity of their squares.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T06:46:50Z</published>
+    <arxiv:comment>39 pages. Added a Rogers-functional derivation of Tevlin's recurrence, results on dual \(q\)-Narayana triangles, and further total-positivity consequences</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jiang Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.05745v1</id>
+    <title>Narayana Sequences for Cryptographic Applications</title>
+    <updated>2015-09-17T19:58:34Z</updated>
+    <link href="https://arxiv.org/abs/1509.05745v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.05745v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper investigates the randomness and cryptographic properties of the Narayana series modulo p, where p is a prime number. It is shown that the period of the Narayana series modulo p is either p*p+p+1 (or a divisor) or p*p-1 (or a divisor). It is shown that the sequence has very good autocorrelation and crosscorrelation properties which can be used in cryptographic and key generation applications.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-17T19:58:34Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Krishnamurthy Kirthi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2007.12797v2</id>
+    <title>Repdigits in Narayana's Cows Sequence and their Consequences</title>
+    <updated>2020-10-13T02:14:21Z</updated>
+    <link href="https://arxiv.org/abs/2007.12797v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2007.12797v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Narayana's cows sequence satisfies the third-order linear recurrence relation $N_n=N_{n-1}+N_{n-3}$ for $n \geq 3$ with initial conditions $N_0=0$ and $N_1=N_2=1$. In this paper, we study $b$-repdigits which are sums of two Narayana numbers. We explicitly determine these numbers for the bases $2\le b\leq100$ as an illustration. We also obtain results on the existence of Mersenne prime numbers, 10-repdigits, and numbers with distinct blocks of digits in the Narayana sequence. The proof of our main theorem uses lower bounds for linear forms in logarithms and a version of the Baker-Davenport reduction method in Diophantine approximation.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-07-24T22:58:21Z</published>
+    <arxiv:comment>Minor modifications, To appear in Journal of Integer Sequences</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jhon J. Bravo</name>
+    </author>
+    <author>
+      <name>Pranabesh Das</name>
+    </author>
+    <author>
+      <name>Sergio Guzmán</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.09174v1</id>
+    <title>Narayana Sequence and The Brocard-Ramanujan Equation</title>
+    <updated>2022-06-18T10:55:36Z</updated>
+    <link href="https://arxiv.org/abs/2206.09174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.09174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $\left\lbrace a_{n}\right\rbrace_{n\geq 0}$ be the Narayana Sequence defined by the recurence $a_{n}=a_{n-1}+a_{n-3}$ for all $n\geq 3$ with intital values $a_{0}=0$ and $a_{1}=a_{2}=1$. In This paper, we fully characterize the $3-$adic valuation of $a_{n}+1$ and $a_{n}-1$ and then we prove that there are no integer solutions $(u,m)$ to the Brocard-Ramanujan Equation $m!+1=u^2$ where $u$ is a Narayana number.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-18T10:55:36Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Mustafa Ismail</name>
+    </author>
+    <author>
+      <name>Salah Rihanaa</name>
+    </author>
+    <author>
+      <name>M. Anwar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.1203v3</id>
+    <title>A probabilistic interpretation of a sequence related to Narayana polynomials</title>
+    <updated>2012-03-20T16:22:36Z</updated>
+    <link href="https://arxiv.org/abs/1202.1203v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1202.1203v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A sequence of coefficients appearing in a recurrence for the Narayana polynomials is generalized. The coefficients are given a probabilistic interpretation in terms of beta distributed random variables. The recurrence established by M. Lasalle is then obtained from a classical convolution identity. Some arithmetical properties of the generalized coefficients are also established.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-06T17:01:36Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>T. Amdeberhan</name>
+    </author>
+    <author>
+      <name>V. H. Moll</name>
+    </author>
+    <author>
+      <name>C. Vignat</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.00926v1</id>
+    <title>Members of Narayana's cow sequence that are concatenations of two repdigits</title>
+    <updated>2022-10-03T13:35:27Z</updated>
+    <link href="https://arxiv.org/abs/2210.00926v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.00926v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $ (N_n)_{n\ge 0}$ be the Narayana's cow sequence defined by a third-order recurrence relation $ N_0=0,\ N_1= N_2=1 $, and $ N_{n+3}=N_{n+2}+N_n $ for all $ n\ge 0 $. In this paper, we determine all Narayana numbers that are concatenations of two repdigits. The proof of our main theorem uses lower bounds for linear forms in logarithms and a version of the Baker-Davenport reduction method in Diophantine approximation.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-03T13:35:27Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Mahadi Ddamulira</name>
+    </author>
+    <author>
+      <name>Paul Emong</name>
+    </author>
+    <author>
+      <name>Geoffrey Ismail Mirumbe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.7513v2</id>
+    <title>A formal approach for correct-by-construction system substitution</title>
+    <updated>2014-05-07T22:33:50Z</updated>
+    <link href="https://arxiv.org/abs/1404.7513v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.7513v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The substitution of a system with another one may occur in several situations like system adaptation, system failure management, system resilience, system reconfiguration, etc. It consists in replacing a running system by another one when given conditions hold. This contribution summarizes our proposal to define a formal setting for proving the correctness of system substitution. It relies on refinement and on the Event-B method.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-29T20:11:05Z</published>
+    <arxiv:comment>EDCC-2014, Student-Forum, System Substitution, state rRecovery, correct-bycorrection, Event-B, refinement</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Guillaume Babin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1606.06858v2</id>
+    <title>Cyclotomic Aperiodic Substitution Tilings</title>
+    <updated>2016-09-27T06:30:44Z</updated>
+    <link href="https://arxiv.org/abs/1606.06858v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1606.06858v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The class of Cyclotomic Aperiodic Substitution Tilings (CAST) is introduced. Its vertices are supported on the 2n-th cyclotomic field. It covers a wide range of known aperiodic substitution tilings of the plane with finite rotations. Substitution matrices and minimal inflation multipliers of CASTs are discussed as well as practical use cases to identify specimen with individual dihedral symmetry Dn or D2n, i.e. the tiling contains an infinite number of patches of any size with dihedral symmetry Dn or D2n only by iteration of substitution rules on a single tile.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-22T09:03:20Z</published>
+    <arxiv:comment>60 pages, 31 figures. Parts of Theorem 2.1 (primitive substitution matrices) and Theorem 2.2 (proof of aperiodicity) were revised. A reference to [Hib15] was added, due to a prior claim regarding the generalized Lancon-Billard tiling</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Symmetry 9, 19 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Stefan Pautze</name>
+    </author>
+    <arxiv:doi>10.3390/sym9020019</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3390/sym9020019" title="doi"/>
+  </entry>
+</feed>

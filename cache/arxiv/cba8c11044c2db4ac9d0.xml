@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/T/ssJ22NXaXieFLjyovRLWFqMi8</id>
+  <title>arXiv Query: search_query=all:determinant OR all:central OR all:Delannoy OR all:numbers OR all:Toeplitz&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:12:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:determinant+OR+(all:central+OR+(all:Delannoy+OR+(all:numbers+OR+all:Toeplitz)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>743638</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1102.0453v2</id>
+    <title>A fast elementary algorithm for computing the determinant of toeplitz matrices</title>
+    <updated>2012-05-29T13:12:31Z</updated>
+    <link href="https://arxiv.org/abs/1102.0453v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1102.0453v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, a number of fast algorithms for computing the determinant of a Toeplitz matrix were developed. The fastest algorithm we know so far is of order $k^2\log{n}+k^3$, where $n$ is the number of rows of the Toeplitz matrix and $k$ is the bandwidth size. This is possible because such a determinant can be expressed as the determinant of certain parts of $n$-th power of a related $k \times k$ companion matrix. In this paper, we give a new elementary proof of this fact, and provide various examples. We give symbolic formulas for the determinants of Toeplitz matrices in terms of the eigenvalues of the corresponding companion matrices when $k$ is small.</summary>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-29T10:38:29Z</published>
+    <arxiv:comment>12 pages. The article is rewritten completely. There are major changes in the title, abstract and references. The results are generalized to any Toeplitz matrix, but the formulas for Pentadiagonal case are still included</arxiv:comment>
+    <arxiv:primary_category term="math.NA"/>
+    <author>
+      <name>Zubeyir Cinkir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.12572v2</id>
+    <title>A determinantal expression and a recursive relation of the Delannoy numbers</title>
+    <updated>2020-06-28T22:52:25Z</updated>
+    <link href="https://arxiv.org/abs/2003.12572v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.12572v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the paper, by a general and fundamental, but non-extensively circulated, formula for derivatives of a ratio of two differentiable functions and by a recursive relation of the Hessenberg determinant, the author finds a new determinantal expression and a new recursive relation of the Delannoy numbers. Consequently, the author derives a recursive relation for computing central Delannoy numbers in terms of related Delannoy numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-27T13:00:51Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Acta Universitatis Sapientiae Mathematica vol. 13, no. 2, 442--449 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Feng Qi</name>
+    </author>
+    <arxiv:doi>10.2478/ausm-2021-0027</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2478/ausm-2021-0027" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2010.06268v3</id>
+    <title>Unbounded Toeplitz Operators with Rational Symbols</title>
+    <updated>2021-10-21T15:48:20Z</updated>
+    <link href="https://arxiv.org/abs/2010.06268v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.06268v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unbounded (and bounded) Toeplitz operators (TO) with rational symbols are analysed in detail showing that they are densely defined closed and have finite dimensional kernels and deficiency spaces. The latter spaces as well as the domains, ranges, spectral and Fredholm points are determined. In particular, in the symmetric case, i.e., for a real rational symbol the deficiency spaces and indices are explicitly available.
+  The concluding section gives a brief overview on the research on unbounded TO in order to locate the present contribution. Regarding properties of unbounded TO in general, it furnishes some new results recalling the close relationship to Wiener-Hopf operators and, in case of semiboundedness, to singular operators of Hilbert transformation type. Specific symbols considered in the literature admit further analysis. Some conclusions are drawn for semibounded integrable and real square-integrable symbols. There is an approach to semibounded TO, which starts from closable semibounded forms related to a Toeplitz matrix. The Friedrichs extension of the TO associated with such a form is studied. Finally, analytic TO and Toeplitz-like operators are briefly examined, which in general differ from the TO treated here.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-13T10:24:42Z</published>
+    <arxiv:comment>Keywords: unbounded Toeplitz operator, rational symbol, Fredholm operator</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>Mathematics and Statistics 9(5): 853-858, 2021</arxiv:journal_ref>
+    <author>
+      <name>Domenico P. L. Castrigiano</name>
+    </author>
+    <arxiv:doi>10.13189/ms.2021.090525</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.13189/ms.2021.090525" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.02267v1</id>
+    <title>Inversion of the Toeplitz-block Toeplitz matrices and the structure of the corresponding inverse matrices</title>
+    <updated>2017-04-07T15:39:32Z</updated>
+    <link href="https://arxiv.org/abs/1704.02267v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.02267v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The results on the inversion of convolution operators and Toeplitz matrices in the 1-D (one dimensional) case are classical and have numerous applications. We consider a 2-D case of Toeplitz-block Toeplitz matrices, describe a minimal information, which is necessary to recover the inverse matrices, and give a complete characterisation of the inverse matrices.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-07T15:39:32Z</published>
+    <arxiv:comment>The ideas and proofs given in this paper are easily modified for the case of convolution operators (see some results on the inversion of the 2-D convolution operators in arXiv:1701.08559, where we mostly omit the proofs). However, the results obtained for the Toeplitz-block Toeplitz matrices are more complete</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Transactions of the American Mathematical Society 372 (2019), pp. 5547--5570</arxiv:journal_ref>
+    <author>
+      <name>Alexander Sakhnovich</name>
+    </author>
+    <arxiv:doi>10.1090/tran/7770</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/tran/7770" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.10679v2</id>
+    <title>Automorphisms of $\mathcal{B}$-free and other Toeplitz shifts</title>
+    <updated>2022-12-14T10:28:50Z</updated>
+    <link href="https://arxiv.org/abs/2111.10679v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.10679v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present sufficient conditions for the triviality of the automorphism group of regular Toeplitz subshifts and give a broad class of examples from the class of $\mathcal{B}$-free subshifts satisfying them, extending [10]. On the other hand we provide an example of a $\mathcal{B}$-free Toeplitz subshift whose automorphism group has elements of arbitrarily large finite order, answering Question 11 in [13].</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-20T21:19:01Z</published>
+    <arxiv:comment>39 pages, We worked out how much of the approach to the centralizer for B-free systems carries over to general Toeplitz shifts. We introduced essential holes at level n in the construction of a Toeplitz sequence which allows us to state our previous results for general Toeplitz shifts, see Section 2. In Section 3 we apply these results to B-free Toeplitz shifts</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Aurelia Dymek</name>
+    </author>
+    <author>
+      <name>Stanisław Kasjan</name>
+    </author>
+    <author>
+      <name>Gerhard Keller</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0909.5512v2</id>
+    <title>Shifted Jacobi polynomials and Delannoy numbers</title>
+    <updated>2009-12-24T19:46:15Z</updated>
+    <link href="https://arxiv.org/abs/0909.5512v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0909.5512v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We express a weighted generalization of the Delannoy numbers in terms of shifted Jacobi polynomials. A specialization of our formulas extends a relation between the central Delannoy numbers and Legendre polynomials, observed over 50 years ago, to all Delannoy numbers and certain Jacobi polynomials. Another specialization provides a weighted lattice path enumeration model for shifted Jacobi polynomials, we use this to present a new combinatorial proof of the orthogonality of Jacobi polynomials with natural number parameters. The proof relates the orthogonality of these polynomials to the orthogonality of (generalized) Laguerre polynomials, as they arise in the theory of rook polynomials. We provide a combinatorial proof for the orthogonality of certain Romanovski-Jacobi polynomials with zero first parameter and negative integer second parameter, considered as an initial segment of the list of similarly transformed Jacobi polynomials with the same parameters. We observe that for an odd second parameter one more polynomial may be added to this finite orthogonal polynomial sequence than what was predicted by a classical result of Askey and Romanovski. The remaining transformed Jacobi polynomials in the sequence are either equal to the already listed Romanovski-Jacobi polynomials or monomial multiples of similarly transformed Jacobi polynomials with a positive second parameter. We provide expressions for an analogous weighted generalization of the Schröder numbers in terms of the Jacobi polynomials, and use this model, together with a result of Mansour and Sun, to express the Narayana polynomials in terms of shifted Jacobi polynomials.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-09-30T05:35:56Z</published>
+    <arxiv:comment>Substantial revisions</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Gábor Hetyei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0411128v1</id>
+    <title>Why Delannoy numbers?</title>
+    <updated>2004-11-06T07:40:07Z</updated>
+    <link href="https://arxiv.org/abs/math/0411128v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0411128v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  This article is not a research paper, but a little note on the history of combinatorics: We present here a tentative short biography of Henri Delannoy, and a survey of his most notable works. This answers to the question raised in the title, as these works are related to lattice paths enumeration, to the so-called Delannoy numbers, and were the first general way to solve Ballot-like problems. These numbers appear in probabilistic game theory, alignments of DNA sequences, tiling problems, temporal representation models, analysis of algorithms and combinatorial structures.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.HO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-11-06T07:40:07Z</published>
+    <arxiv:comment>Presented to the conference "Lattice Paths Combinatorics and Discrete Distributions" (Athens, June 5-7, 2002) and to appear in the Journal of Statistical Planning and Inferences</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Statistical Planning and Inference 135, 1 (11/2005) 40-54</arxiv:journal_ref>
+    <author>
+      <name>Cyril Banderier</name>
+      <arxiv:affiliation>LIPN</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sylviane Schwer</name>
+      <arxiv:affiliation>LIPN</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.jspi.2005.02.004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jspi.2005.02.004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.2894v3</id>
+    <title>New congruences for sums involving Apery numbers or central Delannoy numbers</title>
+    <updated>2012-05-25T15:46:18Z</updated>
+    <link href="https://arxiv.org/abs/1008.2894v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.2894v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Apéry numbers $A_n$ and central Delannoy numbers $D_n$ are defined by $$A_n=\sum_{k=0}^{n}{n+k\choose 2k}^2{2k\choose k}^2, \quad D_n=\sum_{k=0}^{n}{n+k\choose 2k}{2k\choose k}. $$ Motivated by some recent work of Z.-W. Sun, we prove the following congruences:
+\sum_{k=0}^{n-1}(2k+1)^{2r+1}A_k &amp;\equiv \sum_{k=0}^{n-1}\varepsilon^k (2k+1)^{2r+1}D_k \equiv 0\pmod n,
+where $n\geqslant 1$, $r\geqslant 0$, and $\varepsilon=\pm1$. For $r=1$, we further show that
+\sum_{k=0}^{n-1}(2k+1)^{3}A_k &amp;\equiv 0\pmod{n^3}, \quad
+\sum_{k=0}^{p-1}(2k+1)^{3}A_k &amp;\equiv p^3 \pmod{2p^6},
+where $p&gt;3$ is a prime. The following congruence
+\sum_{k=0}^{n-1} {n+k\choose k}^2{n-1\choose k}^2 \equiv 0 \pmod{n}
+plays an important role in our proof.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-17T13:41:05Z</published>
+    <arxiv:comment>14 pages, to appear in International Journal of Number Theory</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Victor J. W. Guo</name>
+    </author>
+    <author>
+      <name>Jiang Zeng</name>
+    </author>
+  </entry>
+</feed>

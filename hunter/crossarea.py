@@ -21,8 +21,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def load() -> dict[str, dict]:
     seqs: dict[str, dict] = {}
-    for p in sorted((ROOT / "areas").glob("*/sequences.jsonl")):
-        area = p.parent.name
+    files = sorted((ROOT / "areas").glob("*/sequences.jsonl")) + sorted((ROOT / "areas").glob("*/*/sequences.jsonl"))
+    for p in files:
+        area = p.relative_to(ROOT / "areas").parts[0]
         for line in p.read_text().splitlines():
             line = line.strip()
             if not line:

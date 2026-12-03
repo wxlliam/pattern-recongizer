@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Veo/WtbxTVEoGrQ2yiLCaqI3RuQ</id>
+  <title>arXiv Query: search_query=all:"sum of central trinomial coefficients" OR (all:trinomial AND all:"Lucas sequences" AND all:congruences)&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:13:24Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sum+of+central+trinomial+coefficients%22+OR+(all:trinomial+AND+(all:%22Lucas+sequences%22+AND+all:congruences))&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.13904v1</id>
+    <title>Generalized Wieferich primes and monogenic polynomials</title>
+    <updated>2026-09-12T12:21:13Z</updated>
+    <link href="https://arxiv.org/abs/2609.13904v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.13904v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $b, p\in {\mathbb Z}$ with $b\ge 2$ and $p\ge 3$ a prime. If $b^{p-1}\equiv 1 \pmod{p^2}$, then $p$ is called a {\em generalized Wieferich prime base $b$}, or more succinctly, a {\em base-$b$ Wieferich prime}. When $b=2$, $p$ is also known simply as a Wieferich prime. We say that a monic polynomial $f(x)\in {\mathbb Z}[x]$ is {\em monogenic} if $f(x)$ is irreducible over ${\mathbb Q}$ and $\{1,θ,θ^2,\ldots,θ^{°(f)-1}\}$ is a basis for the ring of integers of ${\mathbb Q}(θ)$, where $f(θ)=0$.
+  Recently, necessary and sufficient conditions for the monogenicity of the trinomials $x^{2n}+bx^n+b$ were given that included base-$b$ Wieferich prime congruences, and also congruences involving a certain Lucas sequence. In this article, we prove a similar result for a different class of trinomials that does not rely on any congruence condition involving a Lucas sequence. Furthermore, we extend this result to a related class of $N$-nomials, for any $N\ge 4$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-12T12:21:13Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Lenny Jones</name>
+    </author>
+  </entry>
+</feed>

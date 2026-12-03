@@ -46,6 +46,7 @@ def yield_table() -> list[dict]:
                      "known": sum(c.status == "known" for c in cs),
                      "other_dropped": sum(c.status in ("duplicate", "weak") for c in cs),
                      "survivors": surv, "cpu_hours": round(hours, 3),
+                     "cpu_source": "estimate" if t.get("estimated") else "measured",
                      "survivors_per_cpu_hour": round(surv / hours, 2) if hours > 0 else None})
     return rows
 

@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/oRb6xNkZfccDMuoFQlUoqnPw3DY</id>
+  <title>arXiv Query: search_query=all:domino OR all:tilings OR all:Aztec OR all:diamond OR all:symmetric OR all:Delannoy OR all:paths OR all:determinant OR all:Toeplitz&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:13:16Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:domino+OR+(all:tilings+OR+(all:Aztec+OR+(all:diamond+OR+(all:symmetric+OR+(all:Delannoy+OR+(all:paths+OR+(all:determinant+OR+all:Toeplitz)))))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>464584</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2404.09057v3</id>
+    <title>Off-diagonally symmetric domino tilings of the Aztec diamond of odd order</title>
+    <updated>2024-08-28T14:49:29Z</updated>
+    <link href="https://arxiv.org/abs/2404.09057v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.09057v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the enumeration of off-diagonally symmetric domino tilings of odd-order Aztec diamonds in two directions: (1) with one boundary defect, and (2) with maximally-many zeroes on the diagonal. In the first direction, we prove a symmetry property which states that the numbers of off-diagonally symmetric domino tilings of the Aztec diamond of order $2n-1$ are equal when the boundary defect is at the $k$th position and the $(2n-k)$th position on the boundary, respectively. This symmetry property proves a special case of a recent conjecture by Behrend, Fischer, and Koutschan.
+  In the second direction, a Pfaffian formula is obtained for the number of "nearly" off-diagonally symmetric domino tilings of odd-order Aztec diamonds, where the entries of the Pfaffian satisfy a simple recurrence relation. The numbers of domino tilings mentioned in the above two directions do not seem to have a simple product formula, but we show that these numbers satisfy simple matrix equations in which the entries of the matrix are given by Delannoy numbers. The proof of these results involves the method of non-intersecting lattice paths and a modification of Stembridge's Pfaffian formula for families of non-intersecting lattice paths. Finally, we propose conjectures concerning the log-concavity and asymptotic behavior of the number of off-diagonally symmetric domino tilings of odd-order Aztec diamonds.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-13T18:18:02Z</published>
+    <arxiv:comment>24 pages, 6 figures. Comments are very welcome</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Adv. in Appl. Math.161(2024), Paper No. 102759, 35 pp</arxiv:journal_ref>
+    <author>
+      <name>Yi-Lin Lee</name>
+    </author>
+    <arxiv:doi>10.1016/j.aam.2024.102759</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.aam.2024.102759" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.02750v2</id>
+    <title>Off-diagonally symmetric domino tilings of the Aztec diamond</title>
+    <updated>2023-09-30T13:37:52Z</updated>
+    <link href="https://arxiv.org/abs/2303.02750v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.02750v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a new symmetry class of domino tilings of the Aztec diamond, called the off-diagonal symmetry class, which is motivated by the off-diagonally symmetric alternating sign matrices introduced by Kuperberg in 2002. We use the method of non-intersecting lattice paths and a modification of Stembridge's Pfaffian formula for families of non-intersecting lattice paths to enumerate our new symmetry class. The number of off-diagonally symmetric domino tilings of the Aztec diamond can be expressed as a Pfaffian of a matrix whose entries satisfy a nice and simple recurrence relation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-05T19:03:10Z</published>
+    <arxiv:comment>24 pages, 9 figures, comments are welcome. To appear in the Electronic Journal of Combinatorics</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electron. J. Combin.30(2023), no.4, Paper No. 4.20, 30 pp</arxiv:journal_ref>
+    <author>
+      <name>Yi-Lin Lee</name>
+    </author>
+    <arxiv:doi>10.37236/11921</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.37236/11921" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.00194v1</id>
+    <title>Domino tilings of the expanded Aztec diamond</title>
+    <updated>2017-11-01T03:47:19Z</updated>
+    <link href="https://arxiv.org/abs/1711.00194v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.00194v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The expanded Aztec diamond is a generalized version of the Aztec diamond, with an arbitrary number of long columns and long rows in the middle. In this paper, we count the number of domino tilings of the expanded Aztec diamond. The exact number of domino tilings is given by recurrence relations of state matrices by virtue of the state matrix recursion algorithm, recently developed by the author to solve various two-dimensional regular lattice model enumeration problems.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-01T03:47:19Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Seungsang Oh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23324v1</id>
+    <title>Symmetric Domino Tilings of Aztec Diamonds</title>
+    <updated>2024-10-30T12:58:29Z</updated>
+    <link href="https://arxiv.org/abs/2410.23324v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23324v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we give inductive sum formulas to calculate the number of diagonally symmetric, and diagonally \&amp; anti-diagonally symmetric domino tilings of Aztec Diamonds. As a byproduct, we also find such a formula for the unrestricted case as well. Our proofs rely on a new technique for counting the number of perfect matchings of graphs, proposed by the authors recently.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T12:58:29Z</published>
+    <arxiv:comment>19 pages, 11 figures, 3 tables, comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Pravakar Paul</name>
+    </author>
+    <author>
+      <name>Manjil P. Saikia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1309.0268v1</id>
+    <title>Laurent biorthogonal polynomials, q-Narayana polynomials and domino tilings of the Aztec diamonds</title>
+    <updated>2013-09-01T21:45:06Z</updated>
+    <link href="https://arxiv.org/abs/1309.0268v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1309.0268v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A Töplitz determinant whose entries are described by a q-analogue of the Narayana polynomials is evaluated by means of Laurent biorthogonal polynomials which allow of a combinatorial interpretation in terms of Schröder paths. As an application, a new proof is given to the Aztec diamond theorem by Elkies, Kuperberg, Larsen and Propp concerning domino tilings of the Aztec diamonds. The proof is based on the correspondence with non-intersecting Schröder paths developed by Eu and Fu.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-09-01T21:45:06Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shuhei Kamioka</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0008243v1</id>
+    <title>Local statistics for random domino tilings of the Aztec diamond</title>
+    <updated>2000-08-31T20:57:21Z</updated>
+    <link href="https://arxiv.org/abs/math/0008243v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0008243v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove an asymptotic formula for the probability that, if one chooses a domino tiling of a large Aztec diamond at random according to the uniform distribution on such tilings, the tiling will contain a domino covering a given pair of adjacent lattice squares. This formula quantifies the effect of the diamond's boundary conditions on the behavior of typical tilings; in addition, it yields a new proof of the arctic circle theorem of Jockusch, Propp, and Shor. Our approach is to use the saddle point method to estimate certain weighted sums of squares of Krawtchouk polynomials (whose relevance to domino tilings is demonstrated elsewhere), and to combine these estimates with some exponential sum bounds to deduce our final result. This approach generalizes straightforwardly to the case in which the probability distribution on the set of tilings incorporates bias favoring horizontal over vertical tiles or vice versa. We also prove a fairly general large deviation estimate for domino tilings of simply-connected planar regions that implies that some of our results on Aztec diamonds apply to many other similar regions as well.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-08-31T20:57:21Z</published>
+    <arxiv:comment>42 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Duke Mathematical Journal 85 (1996), 117-166</arxiv:journal_ref>
+    <author>
+      <name>Henry Cohn</name>
+    </author>
+    <author>
+      <name>Noam Elkies</name>
+    </author>
+    <author>
+      <name>James Propp</name>
+    </author>
+    <arxiv:doi>10.1215/S0012-7094-96-08506-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1215/S0012-7094-96-08506-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.01250v2</id>
+    <title>Domino tilings of the Aztec diamond with doubly periodic weightings</title>
+    <updated>2020-01-12T14:40:43Z</updated>
+    <link href="https://arxiv.org/abs/1911.01250v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.01250v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we consider domino tilings of the Aztec diamond with doubly periodic weightings. In particular a family of models which, for any $ k \in \mathbb{N} $, includes models with $ k $ smooth regions is analyzed as the size of the Aztec diamond tends to infinity. We use a non-intersecting paths formulation and give a double integral formula for the correlation kernel of the Aztec diamond of finite size. By a classical steepest descent analysis of the correlation kernel we obtain the local behavior in the smooth and rough regions as the size of the Aztec diamond tends to infinity. From the mentioned limit the macroscopic picture such as the arctic curves and in particular the number of smooth regions is deduced. Moreover we compute the limit of the height function and as a consequence we confirm, in the setting of this paper, that the limit in the rough region fulfills the complex Burgers' equation, as stated by Kenyon and Okounkov.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-04T14:40:58Z</published>
+    <arxiv:comment>57 pages, 12 figures, typos corrected, minor clarifications in some of the arguments</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Tomas Berggren</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1212.5414v3</id>
+    <title>Asymptotic domino statistics in the Aztec diamond</title>
+    <updated>2015-05-28T07:14:55Z</updated>
+    <link href="https://arxiv.org/abs/1212.5414v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1212.5414v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study random domino tilings of the Aztec diamond with different weights for horizontal and vertical dominoes. A domino tiling of an Aztec diamond can also be described by a particle system which is a determinantal process. We give a relation between the correlation kernel for this process and the inverse Kasteleyn matrix of the Aztec diamond. This gives a formula for the inverse Kasteleyn matrix which generalizes a result of Helfgott. As an application, we investigate the asymptotics of the process formed by the southern dominoes close to the frozen boundary. We find that at the northern boundary, the southern domino process converges to a thinned Airy point process. At the southern boundary, the process of holes of the southern domino process converges to a multiple point process that we call the thickened Airy point process. We also study the convergence of the domino process in the unfrozen region to the limiting Gibbs measure.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-12-21T12:26:46Z</published>
+    <arxiv:comment>Published at http://dx.doi.org/10.1214/14-AAP1021 in the Annals of Applied Probability (http://www.imstat.org/aap/) by the Institute of Mathematical Statistics (http://www.imstat.org)</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <arxiv:journal_ref>Annals of Applied Probability 2015, Vol. 25, No. 3, 1232-1278</arxiv:journal_ref>
+    <author>
+      <name>Sunil Chhita</name>
+    </author>
+    <author>
+      <name>Kurt Johansson</name>
+    </author>
+    <author>
+      <name>Benjamin Young</name>
+    </author>
+    <arxiv:doi>10.1214/14-AAP1021</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1214/14-AAP1021" title="doi"/>
+  </entry>
+</feed>

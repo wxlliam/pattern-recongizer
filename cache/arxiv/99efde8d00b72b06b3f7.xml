@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/lH3ANi/0hY5/U9v3z8yEaTOcnsM</id>
+  <title>arXiv Query: search_query=au:"Sun Zhi-Wei" AND all:"Lucas quotients"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:12:48Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:%22Sun+Zhi-Wei%22+AND+all:%22Lucas+quotients%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0909.5648v12</id>
+    <title>Binomial coefficients, Catalan numbers and Lucas quotients</title>
+    <updated>2016-02-15T16:20:00Z</updated>
+    <link href="https://arxiv.org/abs/0909.5648v12" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0909.5648v12" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p$ be an odd prime and let $a,m$ be integers with $a&gt;0$ and $m \not\equiv0\pmod p$. In this paper we determine $\sum_{k=0}^{p^a-1}\binom{2k}{k+d}/m^k$ mod $p^2$ for $d=0,1$; for example, $$\sum_{k=0}^{p^a-1}\frac{\binom{2k}k}{m^k}\equiv\left(\frac{m^2-4m}{p^a}\right)+\left(\frac{m^2-4m}{p^{a-1}}\right)u_{p-(\frac{m^2-4m}{p})}\pmod{p^2},$$ where $(-)$ is the Jacobi symbol, and $\{u_n\}_{n\geqslant0}$ is the Lucas sequence given by $u_0=0$, $u_1=1$ and $u_{n+1}=(m-2)u_n-u_{n-1}$ for $n=1,2,3,\ldots$. As an application, we determine $\sum_{0&lt;k&lt;p^a,\, k\equiv r\pmod{p-1}}C_k$ modulo $p^2$ for any integer $r$, where $C_k$ denotes the Catalan number $\binom{2k}k/(k+1)$. We also pose some related conjectures.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-09-30T19:57:32Z</published>
+    <arxiv:comment>24 pages. Correct few typos</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Sci. China Math. 53(2010), no.9, 2473-2488</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+    <arxiv:doi>10.1007/s11425-010-3151-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11425-010-3151-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0911.3060v9</id>
+    <title>Fibonacci numbers modulo cubes of primes</title>
+    <updated>2013-10-31T15:21:29Z</updated>
+    <link href="https://arxiv.org/abs/0911.3060v9" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0911.3060v9" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p$ be an odd prime. It is well known that $F_{p-(\frac p5)}\equiv 0\pmod{p}$, where $\{F_n\}_{n\ge0}$ is the Fibonacci sequence and $(-)$ is the Jacobi symbol. In this paper we show that if $p\not=5$ then we may determine $F_{p-(\frac p5)}$ mod $p^3$ in the following way: $$\sum_{k=0}^{(p-1)/2}\frac{\binom{2k}k}{(-16)^k}\equiv\left(\frac{p}5\right)\left(1+\frac{F_{p-(\frac {p}5)}}2\right)\pmod{p^3}.$$ We also use Lucas quotients to determine $\sum_{k=0}^{(p-1)/2}\binom{2k}k/m^k$ modulo $p^2$ for any integer $m\not\equiv0\pmod{p}$; in particular, we obtain $$\sum_{k=0}^{(p-1)/2}\frac{\binom{2k}k}{16^k}\equiv\left(\frac3{p}\right)\pmod{p^2}.$$ In addition, we pose three conjectures for further research.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-11-16T19:06:17Z</published>
+    <arxiv:comment>21 pages. Final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Taiwanese J. Math. 17(2013), 1523-1543</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+</feed>
