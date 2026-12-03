@@ -6,3 +6,9 @@ ok to n=100000  a(n)=58580  mismatches=0  max index read=58578
 ok to n=1000000  a(n)=585788  mismatches=0  max index read=585786
 ok to n=10000000  a(n)=5857866  mismatches=0  max index read=5857864
 ok to n=100000000  a(n)=58578644  mismatches=0  max index read=58578644
+ok to n=1000000000  a(n)=585786438  mismatches=0  max index read=585786436
+DONE N=1000000000 mismatches=0 max index read=585786436 (table M=620001000)
+
+real	0m15.901s
+user	0m5.075s
+sys	0m1.173s

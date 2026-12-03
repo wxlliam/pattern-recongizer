@@ -3,10 +3,10 @@
 // Two simulators, written from the rule in two unrelated ways, run side by
 // side and must agree on every T(n) and on rows 0..32:
 //
-//   A (primary)  two bit-planes packed 64 cells per machine word; the rule is
-//                expressed as boolean algebra on the planes (no table, no sums).
-//   B (referee)  one byte per cell, a sliding window sum, and the table
-//                f = 0,1,2,1,0,1,2 exactly as given in the statement.
+//	A (primary)  two bit-planes packed 64 cells per machine word; the rule is
+//	             expressed as boolean algebra on the planes (no table, no sums).
+//	B (referee)  one byte per cell, a sliding window sum, and the table
+//	             f = 0,1,2,1,0,1,2 exactly as given in the statement.
 //
 // Output: exactly one JSON object on stdout. Any internal disagreement is
 // reported on stderr with exit status 1 and nothing on stdout.
@@ -29,9 +29,11 @@ const rowsLen = 33  // rows 0..32 are printed
 //
 // Plane a has a 1 where the cell is 1, plane b has a 1 where the cell is 2
 // (never both). For a cell with neighbourhood (l, c, r):
-//     s = (a_l + a_c + a_r) + 2*(b_l + b_c + b_r)
-//     bit 0 of s = a_l ^ a_c ^ a_r
-//     bit 1 of s = majority(a_l, a_c, a_r) ^ b_l ^ b_c ^ b_r
+//
+//	s = (a_l + a_c + a_r) + 2*(b_l + b_c + b_r)
+//	bit 0 of s = a_l ^ a_c ^ a_r
+//	bit 1 of s = majority(a_l, a_c, a_r) ^ b_l ^ b_c ^ b_r
+//
 // The table 0,1,2,1,0,1,2 only depends on s mod 4:  0->0, 1->1, 2->2, 3->1,
 // so   new a = bit0,   new b = bit1 AND NOT bit0.
 // ---------------------------------------------------------------------------

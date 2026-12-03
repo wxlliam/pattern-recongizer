@@ -1,0 +1,19 @@
+a(0..12) = [1, -1, -1, 17, -65, 49, 881, -5489, 12223, 42785, -479951, 1746271, 440881]
+mod 16 Thue-Morse law, n<=2000: violations = [] (count 0)
+mod 32: first violations [3, 5, 6, 7, 10, 12, 14, 15, 19, 20, 24, 25]  count 1028
+mod 64: first violations [3, 5, 6, 7, 9, 10, 11, 12, 14, 15, 18, 19]  count 1520
+a(n)*tm(n) mod 32 distribution: [(1, 973), (17, 1028)]
+a(n)*tm(n) mod 64 distribution: [(1, 481), (17, 507), (33, 492), (49, 521)]
+a(2n)==a(n) mod 16: first fails [] ; a(2n+1)==-a(n) mod 16: first fails []
+a(2n)==a(n) mod 32: first fails [] ; a(2n+1)==-a(n) mod 32: first fails [1, 2, 5, 6, 9, 10, 13, 14]
+a(2n)==a(n) mod 64: first fails [3, 7, 11, 15, 19, 23, 27, 31] ; a(2n+1)==-a(n) mod 64: first fails [1, 2, 3, 4, 5, 6, 9, 10]
+a(2n)==a(n) mod 128: first fails [2, 3, 6, 7, 10, 11, 14, 15] ; a(2n+1)==-a(n) mod 128: first fails [1, 2, 3, 4, 5, 6, 7, 8]
+order 2 degree 2: none
+order 2 degree 3: none
+order 3 degree 2: none
+recurrence order 3 degree 3: nullspace dim 1
+  p_0(n) coefficients (n^0..n^3): [-225, -550, -425, -100]
+  p_1(n) coefficients (n^0..n^3): [375, 678, 399, 76]
+  p_2(n) coefficients (n^0..n^3): [165, 254, 125, 20]
+  p_3(n) coefficients (n^0..n^3): [45, 66, 29, 4]
+  verified on all n <= 1997 : True

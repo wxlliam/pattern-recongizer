@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/VgrIlbYA10LXx5dxrZOB3I1Mncw</id>
+  <title>arXiv Query: search_query=ti:"cyclic permutations" AND ti:patterns&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-03T05:24:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22cyclic+permutations%22+AND+ti:patterns&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2107.12353v2</id>
+    <title>Vincular Pattern Avoidance on Cyclic Permutations</title>
+    <updated>2022-01-13T04:42:19Z</updated>
+    <link href="https://arxiv.org/abs/2107.12353v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.12353v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pattern avoidance for permutations has been extensively studied, and has been generalized to vincular patterns, where certain elements can be required to be adjacent. In addition, cyclic permutations, i.e., permutations written in a circle rather than a line, have been frequently studied, including in the context of pattern avoidance. We investigate vincular pattern avoidance on cyclic permutations. In particular, we enumerate many avoidance classes of sets of vincular patterns of length 3, including a complete enumeration for all single patterns of length 3. Further, several of the avoidance classes corresponding to a single vincular pattern of length 4 are enumerated by the Catalan numbers. We then study more generally whether sets of vincular patterns of an arbitrary length $k$ can be avoided for arbitrarily long cyclic permutations, in particular investigating the boundary cases of minimal unavoidable sets and maximal avoidable sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-26T17:46:39Z</published>
+    <arxiv:comment>To appear in Enumerative Combinatorics and Applications. 32 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Enumer. Comb. Appl. 2(4):PP3 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Rupert Li</name>
+    </author>
+    <arxiv:doi>10.54550/ECA2022V2S4PP3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.54550/ECA2022V2S4PP3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.15000v1</id>
+    <title>Pattern-restricted cyclic permutations with a pattern-restricted cycle form</title>
+    <updated>2024-08-27T12:32:57Z</updated>
+    <link href="https://arxiv.org/abs/2408.15000v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.15000v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider cyclic permutations that avoid the monotone decreasing permutation $k(k-1)\ldots 21$, whose cycle also demonstrates some pattern avoidance. If the cycle is written in standard form with 1 appearing at the beginning of the cycle and the standard form avoids a pattern of length 3, we find answers in terms of continued fraction generating functions. We also consider the case that every cyclic rotation of the cycle form of the permutation avoids a pattern of length 4 and enumerate two such cases.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-27T12:32:57Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Ethan Borsh</name>
+    </author>
+    <author>
+      <name>Jensen Bridges</name>
+    </author>
+    <author>
+      <name>Christina Graves</name>
+    </author>
+    <author>
+      <name>Millie Jeske</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.06269v1</id>
+    <title>On a question about pattern avoidance of cyclic permutations</title>
+    <updated>2026-03-06T13:31:52Z</updated>
+    <link href="https://arxiv.org/abs/2603.06269v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.06269v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Archer et al.\ studied cyclic permutations that avoid the decreasing pattern $δ_k=k(k-1)\cdots21$ in one-line notation and avoid another pattern $τ$ of length $4$ in all their cycle forms. There are three cases in total to consider, namely, $τ=1324, 1342$ and $1432$. They determined two of them, leaving the case $τ=1432$ as an open question. In this paper, we resolve this case by deriving explicit formulas based on an analysis of the structure of cycle forms and an application of Dilworth's theorem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-06T13:31:52Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Zuo-Ru Zhang</name>
+    </author>
+    <author>
+      <name>Hongkuan Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1805.05196v5</id>
+    <title>Cyclic permutations avoiding pairs of patterns of length three</title>
+    <updated>2019-11-13T19:58:03Z</updated>
+    <link href="https://arxiv.org/abs/1805.05196v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1805.05196v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We complete the enumeration of cyclic permutations avoiding two patterns of length three each by providing explicit formulas for all but one of the pairs for which no such formulas were known. The pair $(123,231)$ proves to be the most difficult of these pairs. We also prove a lower bound for the growth rate of the number of cyclic permutations that avoid a single pattern $q$, where $q$ is an element of a certain infinite family of patterns.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-14T14:35:04Z</published>
+    <arxiv:comment>15 pages, two figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, Vol. 21 no. 2, Permutation Patters 2018, Permutation Patterns (November 26, 2019) dmtcs:5014</arxiv:journal_ref>
+    <author>
+      <name>Miklos Bona</name>
+    </author>
+    <author>
+      <name>Michael Cory</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-21-2-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-21-2-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.02045v1</id>
+    <title>On two conjectures about pattern avoidance of cyclic permutations</title>
+    <updated>2025-05-04T09:51:37Z</updated>
+    <link href="https://arxiv.org/abs/2505.02045v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.02045v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $π$ be a cyclic permutation that can be expressed in its one-line form as $π= π_1π_2 \cdot\cdot\cdot π_n$ and in its standard cycle form as $π= (c_1,c_2, ..., c_n)$ where $c_1=1$. Archer et al. introduced the notion of pattern avoidance of one-line and the standard cycle form for a cyclic permutation $π$, defined as both $π_1π_2 \cdot\cdot\cdot π_n$ and its standard cycle form $c_1c_2\cdot\cdot\cdot c_{n}$ avoiding a given pattern. Let $\mathcal{A}_n(σ_1,...,σ_k; τ)$ denote the set of cyclic permutations in the symmetric group $S_n$ that avoid each pattern of $\{σ_1,...,σ_k\}$ in their one-line forms and avoid $τ$ in their standard cycle forms. In this paper, we obtain some results about the cyclic permutations avoiding patterns in both one-line and cycle forms. In particular, we resolve two conjectures of Archer et al.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-04T09:51:37Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Junyao Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.05145v2</id>
+    <title>Cyclic permutations avoiding patterns in both one-line and cycle forms</title>
+    <updated>2024-09-02T16:55:39Z</updated>
+    <link href="https://arxiv.org/abs/2312.05145v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.05145v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $σ$ and $τ$ be patterns of length three; that is $σ, τ\in \{123,132,213,231,312,321\}$. In this paper, we enumerate the set of cyclic permutations in $\mathcal{S}_n$ that avoid $σ$ in their one-line notation and another pattern $τ$ in their cycle notation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-08T16:28:09Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Ethan Borsh</name>
+    </author>
+    <author>
+      <name>Jensen Bridges</name>
+    </author>
+    <author>
+      <name>Christina Graves</name>
+    </author>
+    <author>
+      <name>Millie Jeske</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,57 @@
+[
+{
+"p": 2,
+"name": "B[1,0,0,0,0;1]/psum",
+"value": 0
+},
+{
+"p": 2,
+"name": "B[0,1,0,0,0;2]/binom",
+"value": 1
+},
+{
+"p": 2,
+"name": "B[0,0,0,0,1;1]/altpsum",
+"value": 1
+},
+{
+"p": 2,
+"name": "B[0,0,0,0,1;-1]/altpsum",
+"value": 1
+},
+{
+"p": 3,
+"name": "B[1,0,0,0,0;1]/base",
+"value": 0
+},
+{
+"p": 3,
+"name": "B[0,1,0,0,0;3]/invbinom",
+"value": 1
+},
+{
+"p": 3,
+"name": "T1^1/altpsum",
+"value": 0
+},
+{
+"p": 5,
+"name": "B[1,0,0,0,0;1]/base",
+"value": 0
+},
+{
+"p": 5,
+"name": "T3^5a/psum",
+"value": 1
+},
+{
+"p": 7,
+"name": "B[1,0,0,0,0;1]/base",
+"value": 0
+},
+{
+"p": 7,
+"name": "T1^1/altpsum",
+"value": 0
+}
+]

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/U59wphw/kw1fGs8pFBtYFFJNypE</id>
+  <title>arXiv Query: search_query=all:"vincular patterns" AND all:"cycle structure"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-03T05:24:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22vincular+patterns%22+AND+all:%22cycle+structure%22&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29392v1</id>
+    <title>Arrow-Wilf equivalences and enumerative results for short arrow patterns</title>
+    <updated>2026-09-24T11:20:22Z</updated>
+    <link href="https://arxiv.org/abs/2609.29392v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29392v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns, introduced by Berman and Tenner, provide a unified framework for studying permutation classes where both one-line and cycle structure constraints are present. In this paper, we continue the systematic study of arrow pattern avoidance initiated by Archer and Laudone. We establish several structural results, including a key lemma that translates arrow patterns into vincular patterns under certain conditions, and derive a series of arrow-Wilf equivalences arising from reversal, complementation, and insertion operations. We also resolve the two cases $(12;3\to 3)$ and $(21;3\to 3)$ left open by Archer and Laudone, and enumerate the arrow patterns of the form $(ν; b\to c)$ of size $3$ with $ν\in \{31, 23, 32\}$ and $b,c\in [3]$, providing explicit formulas connecting the results to Bell numbers, Bessel numbers, Catalan numbers, and derangement numbers. Together with earlier work of Archer and Laudone, this leaves only $(32;1\to 3)$ unresolved for $|ν|\le 2$, which we pose as an open problem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:20:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+    <author>
+      <name>Xinyang Yu</name>
+    </author>
+  </entry>
+</feed>

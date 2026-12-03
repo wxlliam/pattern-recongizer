@@ -38,3 +38,5 @@
 {"strategy": "S5-congruences", "label": "trinomial partial-sum scans (integer box 806 + rational 40825 pairs; re-run of the rational scan)", "wall_s": 0.61, "cpu_s": 0.6, "raw_hypotheses": 41631, "ts": "2026-12-03T05:01:16Z"}
 {"strategy": "S5-congruences", "label": "explore b=0 companion law", "wall_s": 0.63, "cpu_s": 0.61, "raw_hypotheses": 16, "ts": "2026-12-03T05:01:26Z"}
 {"strategy": "S5-congruences", "label": "wave2 zoo: seqgen residues mod 2^64,3^39,5^27,7^22 to n=2047", "wall_s": 186.19, "cpu_s": 125.23, "raw_hypotheses": 0, "ts": "2026-12-03T05:23:43Z"}
+{"strategy": "S5-congruences", "label": "wave2 residue detector: digit-statistic keys, n<600 discovery, holdout to 2047", "wall_s": 12.12, "cpu_s": 4.05, "raw_hypotheses": 203361, "ts": "2026-12-03T05:24:06Z"}
+{"strategy": "S5-congruences", "label": "wave2 valuation detector: sparse digit-feature fits, n<600 discovery, holdout to 2047", "wall_s": 52.9, "cpu_s": 20.77, "raw_hypotheses": 134714768, "ts": "2026-12-03T05:24:46Z"}

@@ -1,6 +1,6 @@
 /* seqgen: residues of binomial-sum and triangle-power-sum sequences modulo 2^64, 3^39, 5^27, 7^22.
  *
- *   seqgen SPECFILE N OUTFILE
+ *   seqgen SPECFILE N OUTFILE [PRIMEMASK]     (PRIMEMASK bit i selects modulus i of 2,3,5,7; default 15)
  *
  * SPECFILE lines:
  *   S x wa wb e0 e1 e2 e3 e4 e5 e6 e7     a(n) = sum_{k=0}^n x^(wa*n + wb*k) * prod_t F_t(n,k)^(e_t)
@@ -106,7 +106,13 @@ int main(int argc, char **argv) {
     u64 *F[NT]; for (int t = 0; t < NT; t++) F[t] = malloc(8 * (W + 2));
     int RW = 2 * N + 8;
     u64 *r0 = malloc(8 * RW), *r1 = malloc(8 * RW), *r2 = malloc(8 * RW), *sm = malloc(8 * (RW + N + 8));
+    int mask = argc > 4 ? atoi(argv[4]) : 15;
+    int used[NT] = {0};
+    for (int s = 0; s < S; s++) if (sp[s].kind == 0) for (int t = 0; t < NT; t++) if (sp[s].e[t]) used[t] = 1;
+    if (used[3]) used[2] = 1;
+    if (used[5]) used[2] = 1;
     for (int pi = 0; pi < 4; pi++) {
+        if (!((mask >> pi) & 1)) continue;
         setup(primes[pi], ks[pi], 3 * N + 8);
         memset(res, 0, 8 * W * S * 5);
         for (int i = 0; i < RW + N + 8; i++) sm[i] = tom(i);
@@ -121,14 +127,19 @@ int main(int argc, char **argv) {
         /* ---- shape sums */
         for (int n = 0; n <= N; n++) {
             for (int k = 0; k <= n; k++) {
-                F[0][k] = binom(n, k); F[1][k] = binom(n + k, k); F[2][k] = binom(2 * k, k);
-                F[4][k] = binom(n, 2 * k); F[5][k] = sub(F[2][k], binom(2 * k, k + 1)); F[6][k] = binom(n + k, 2 * k);
-                if (3 * k <= n) {
+                if (used[0]) F[0][k] = binom(n, k);
+                if (used[1]) F[1][k] = binom(n + k, k);
+                if (used[2]) F[2][k] = binom(2 * k, k);
+                if (used[4]) F[4][k] = binom(n, 2 * k);
+                if (used[5]) F[5][k] = sub(F[2][k], binom(2 * k, k + 1));
+                if (used[6]) F[6][k] = binom(n + k, 2 * k);
+                if (!used[7]) F[7][k] = 0;
+                else if (3 * k <= n) {
                     int ex = E[n] - E[n - 3 * k] - 3 * E[k];
                     F[7][k] = ex >= K ? 0 : mul(mul(mul(U[n], IU[n - 3 * k]), mul(mul(IU[k], IU[k]), IU[k])), PP[ex]);
                 } else F[7][k] = 0;
             }
-            for (int k = 0; k <= n; k++) F[3][k] = F[2][n - k];
+            if (used[3]) for (int k = 0; k <= n; k++) F[3][k] = F[2][n - k];
             for (int s = 0; s < S; s++) if (sp[s].kind == 0) {
                 Spec *q = &sp[s]; u64 acc = 0; const u64 *xt = xp[q->tid];
                 for (int k = 0; k <= n; k++) {

@@ -94,7 +94,7 @@ def binpath(N, tag="zoo"):
     return DATA / f"{tag}_{N}.bin"
 
 
-def run(N, tag="zoo", sp=None):
+def run(N, tag="zoo", sp=None, mask=15):
     sp = sp or specs()
     DATA.mkdir(exist_ok=True)
     exe = DATA / "seqgen"
@@ -102,14 +102,15 @@ def run(N, tag="zoo", sp=None):
         subprocess.check_call(["gcc", "-O2", "-march=native", "-o", str(exe), str(HERE / "seqgen.c")])
     specfile = DATA / f"{tag}_{N}.spec"
     specfile.write_text("\n".join(s for _, _, s in sp) + "\n")
-    subprocess.check_call([str(exe), str(specfile), str(N), str(binpath(N, tag))])
+    subprocess.check_call([str(exe), str(specfile), str(N), str(binpath(N, tag)), str(mask)])
 
 
-def load(N, tag="zoo", nbase=None):
+def load(N, tag="zoo", nbase=None, mask=15):
     nbase = nbase or len(specs())
     raw = np.fromfile(binpath(N, tag), dtype=np.uint64)
-    raw = raw.reshape(4, nbase, 5, N + 1)
-    return {p: raw[i] for i, p in enumerate(PRIMES)}
+    ps = [p for i, p in enumerate(PRIMES) if (mask >> i) & 1]
+    raw = raw.reshape(len(ps), nbase, 5, N + 1)
+    return {p: raw[i] for i, p in enumerate(ps)}
 
 
 # ---------------------------------------------------------------- slow exact reference (independent of seqgen.c)
