@@ -27,3 +27,5 @@ scratch/
 /areas/recurrences/data/nested_out.txt
 /areas/patterns/census_pf
 /debunk/fliptree/check
+/debunk/autocorr/sim
+/debunk/graycode/sim
