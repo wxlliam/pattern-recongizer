@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Nq7D4PFFer/SIXRK4PSLdvTz9tg</id>
+  <title>arXiv Query: search_query=all:"generalized central trinomial coefficients"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:12:12Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22generalized+central+trinomial+coefficients%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>16</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2303.06922v2</id>
+    <title>Analytic aspects of generalized central trinomial coefficients</title>
+    <updated>2023-05-16T07:47:20Z</updated>
+    <link href="https://arxiv.org/abs/2303.06922v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.06922v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The divisibility and congruence of usual and generalized central trinomial coefficients have been extensively investigated. The present paper is devoted to analytic properties of these numbers. We show that usual central trinomial polynomials $T_n(x)$ have only real roots, and roots of $T_n(x)$ interlace those of $T_{n+1}(x)$, as well as those of $T_{n+2}(x)$, which gives an affirmative answer to a open question of Fisk. We establish necessary and sufficient conditions such that the generalized central trinomial coefficients $T_n(b,c)$ form a log-convex sequence or a Stieltjes moment sequence.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-13T08:39:45Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Huyile Liang</name>
+    </author>
+    <author>
+      <name>Yaling Wang</name>
+    </author>
+    <author>
+      <name>Yi Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.06850v3</id>
+    <title>Some parametric congruences involving generalized central trinomial coefficients</title>
+    <updated>2022-08-18T09:37:25Z</updated>
+    <link href="https://arxiv.org/abs/1910.06850v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.06850v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{Z}$, the $n$th generalized central trinomial coefficient $T_n(b,c)$ is the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$. In particular, $T_n=T_n(1,1)$ is the central trinomial coefficient. In this paper, we mainly establish some parametric congruences involving generalized central trinomial coefficients. As consequences, we prove that for any prime $p&gt;3$ $$ \sum_{k=0}^{p-1}\frac{\binom{2k}{k}}{12^k}T_k\equiv\left(\frac{p}{3}\right)\frac{3^{p-1}+3}{4}\pmod{p^2} $$ and $$ \sum_{k=0}^{p-1}\frac{T_kH_k}{3^k}\equiv\frac{3+\left(\frac{p}{3}\right)}{2}-p\left(1+\left(\frac{p}{3}\right)\right)\pmod{p^2}, $$ where $(-)$ denotes the Legendre symbol and $H_k:=\sum_{j=1}^k1/j$ denotes the $k$th harmonic number. These confirm two conjectural congruences of the second author.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-15T15:10:36Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.3887v13</id>
+    <title>Congruences involving generalized central trinomial coefficients</title>
+    <updated>2014-06-17T14:52:55Z</updated>
+    <link href="https://arxiv.org/abs/1008.3887v13" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.3887v13" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For integers $b$ and $c$ the generalized central trinomial coefficient $T_n(b,c)$ denotes the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$. Those $T_n=T_n(1,1)\ (n=0,1,2,\ldots)$ are the usual central trinomial coefficients, and $T_n(3,2)$ coincides with the Delannoy number $D_n=\sum_{k=0}^n\binom nk\binom{n+k}k$ in combinatorics. We investigate congruences involving generalized central trinomial coefficients systematically. Here are some typical results: For each $n=1,2,3,\ldots$ we have $$\sum_{k=0}^{n-1}(2k+1)T_k(b,c)^2(b^2-4c)^{n-1-k}\equiv0\pmod{n^2}$$ and in particular $n^2\mid\sum_{k=0}^{n-1}(2k+1)D_k^2$; if $p$ is an odd prime then $$\sum_{k=0}^{p-1}T_k^2\equiv\left(\frac{-1}p\right)\ \pmod{p}\ \ \ {\rm and}\ \ \ \sum_{k=0}^{p-1}D_k^2\equiv\left(\frac 2p\right)\ \pmod{p},$$ where $(-)$ denotes the Legendre symbol. We also raise several conjectures some of which involve parameters in the representations of primes by certain binary quadratic forms.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-23T19:07:36Z</published>
+    <arxiv:comment>34 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Sci. China Math. 57(2014), 1375-1400</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.08300v2</id>
+    <title>Congruences concerning generalized central trinomial coefficients via the constant term method</title>
+    <updated>2026-07-19T09:23:20Z</updated>
+    <link href="https://arxiv.org/abs/2607.08300v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.08300v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{C}$, the $n$-th generalized central trinomial coefficient is defined as the constant term in the Laurent expansion of $(b+x+cx^{-1})^n$. In this paper, utilizing the constant term method and generating functions, we prove several congruences concerning generalized central trinomial coefficients. First, we establish a parametric congruence modulo $p^2$, from which several conjectural congruences of Z.-W. Sun follow as special cases. We also prove a Catalan-type congruence modulo $p^2$ and a congruence involving $\binom{3k}{k}T_{3k}(6,1)$ modulo $p$, thereby confirming another two conjectural congruences of Z.-W. Sun.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-09T09:42:06Z</published>
+    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+    <author>
+      <name>Xia-Han Cui</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2012.04523v1</id>
+    <title>Congruences concerning generalized central trinomial coefficients</title>
+    <updated>2020-12-08T16:11:47Z</updated>
+    <link href="https://arxiv.org/abs/2012.04523v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2012.04523v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any $n\in\mathbb{N}=\{0,1,2,\ldots\}$ and $b,c\in\mathbb{Z}$, the generalized central trinomial coefficient $T_n(b,c)$ denotes the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$. Let $p$ be an odd prime. In this paper, we determine the summation $\sum_{k=0}^{p-1}T_k(b,c)^2/m^k$ modulo $p^2$ for integers $m$ with certain restrictions. As applications, we confirm some conjectural congruences of Sun [Sci. China Math. 57 (2014), 1375--1400].</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-12-08T16:11:47Z</published>
+    <arxiv:comment>13 pages. This is a preliminary manuscript</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jia-Yu Chen</name>
+    </author>
+    <author>
+      <name>Chen Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.31423v2</id>
+    <title>A parametric Catalan-type congruence for generalized central trinomial coefficients</title>
+    <updated>2026-09-30T02:21:29Z</updated>
+    <link href="https://arxiv.org/abs/2609.31423v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.31423v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p&gt;3$ be a prime, and let $b,c$ be integers with $p\nmid b+2c$. We obtain an explicit congruence modulo $p^2$ for the sum of $\binom{2k}{k}T_{2k}(b,c^2)/(4^k(k+1)(b+2c)^{2k})$ from $k=0$ to $(p-1)/2$, where $T_n(b,c)$ denotes the generalized central trinomial coefficient. This gives a parametric formula for the sum considered in a question of Wang and Cui. The proof uses a constant term representation and a logarithmic generating function to reduce the sum to two coefficients of an algebraic generating function. A differential identity and a coefficientwise polynomial congruence then yield the desired evaluation. The formula also applies when $p$ divides $b$ or $b-2c$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T15:44:42Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yuqi Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.24148v1</id>
+    <title>Some Congruences Involving Fourth Powers of Generalized Central Trinomial Coefficients</title>
+    <updated>2025-12-30T11:24:24Z</updated>
+    <link href="https://arxiv.org/abs/2512.24148v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.24148v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $ p \ge 5 $ be a prime and let $ b, c \in \mathbb{Z} $. Denote by $ T_k(b,c) $ the generalized central trinomial coefficient, i.e., the coefficient of $ x^k $ in $ (x^2 + bx + c)^k $. In this paper, we establish congruences modulo $ p^3 $ and $ p^4 $ for sums of the form $$ \sum_{k=0}^{p-1} (2k+1)^{2a+1}\,\varepsilon^{k}\,\frac{T_k(b,c)^4}{d^{2k}}, $$ where $ a \in \left\lbrace 0,1\right\rbrace $, $ \varepsilon \in \{1,-1\} $, and $ d = b^2 - 4c $ satisfies $ p \nmid d $. In particular, for the special case $ b = c = 1 $, we show that \begin{align*} \sum_{k=0}^{p-1}\left( 2k+1\right) ^{3} \frac{T_{k}^4}{9^k}\equiv -\frac{3p}{4}+\frac{3p^2}{4}\left( \frac{q_p(3)}{4}-1\right) \pmod{p^3}, \end{align*} where $T_k$ is the central trinomial coefficient and $q_p(a)$ is the Fermat quotient.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-30T11:24:24Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yassine Otmani</name>
+    </author>
+    <author>
+      <name>Hacene Belbachir</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0606670v2</id>
+    <title>On a conjecture of Deutsch, Sagan, and Wilson</title>
+    <updated>2006-10-26T14:53:48Z</updated>
+    <link href="https://arxiv.org/abs/math/0606670v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0606670v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove a recent conjecture due to Deutsch, Sagan, and Wilson stating that the finite sequence obtained from the first p central trinomial coefficients modulo p by replacing nonzero terms by 1's is palindromic, for any prime number p &gt; 3.
+  Addendum: the result was proved before almost in the same way by Tony D. Noe:
+  On the Divisibility of Generalized Central Trinomial Coefficients,
+  Journal of Integer Sequences, Vol. 9 (2006), Article 06.2.7 http://www.cs.uwaterloo.ca/journals/JIS/VOL9/Noe/noe35.html</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-06-27T08:56:00Z</published>
+    <arxiv:comment>This conjecture of Deutsch, Sagan, and Wilson has been already proved in Tony D. Noe, On the Divisibility of Generalized Central Trinomial Coefficients, Journal of Integer Sequences, Vol. 9 (2006), Article 06.2.7 http://www.cs.uwaterloo.ca/journals/JIS/VOL9/Noe/noe35.html</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jean-Paul Allouche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1006.2776v12</id>
+    <title>On Apery numbers and generalized central trinomial coefficients</title>
+    <updated>2011-06-22T15:59:33Z</updated>
+    <link href="https://arxiv.org/abs/1006.2776v12" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1006.2776v12" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We decide to combine this preprint with two other ones (arXiv:1101.1946 and arXiv:1008.3887). The results on Apery numbers and polynomials will be added to the new version of arxiv:1101.1946, and those results on generalized trinomial coefficients will be added to the new version of arxiv:1008.3887</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-06-14T17:24:29Z</published>
+    <arxiv:comment>Withdraw this preprint since the results will be added to arxiv:1101.1946 and arxiv 1008.3887</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.14623v1</id>
+    <title>On new divisibility properties of generalized central trinomial coefficients and Legendre polynomials</title>
+    <updated>2023-11-24T17:37:33Z</updated>
+    <link href="https://arxiv.org/abs/2311.14623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.14623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new formula for the highest power of $a+b$ that divides the sum $B(n,m,a,b)=\sum_{k=0}^{n}\binom{n}{k}^m a^{n-k}b^k$ for the case $m=2$. By using this formula, we give complete 3-adic valuation for central Dellanoy numbers. Also, we find the highest power of an odd integer $x$ that divides Legendre's polynomial $P_{n}(x)$. By using the same idea, generalized trinomial coefficients and generalized Motzkin numbers are treated. As a result, we give complete 3-adic valuation for little Schröder numbers and restricted hexagonal numbers. By using new class of binomial sums, we examine divisibility of $B(n,m, a,b)$ by powers of $a+b$ for $m &gt;2$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-24T17:37:33Z</published>
+    <arxiv:comment>29 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jovan Mikić</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1101.0600v25</id>
+    <title>On sums related to central binomial and trinomial coefficients</title>
+    <updated>2014-10-22T15:07:42Z</updated>
+    <link href="https://arxiv.org/abs/1101.0600v25" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.0600v25" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A generalized central trinomial coefficient $T_n(b,c)$ is the coefficient of $x^n$ in the expansion of $(x^2+bx+c)^n$ with $b,c\in\mathbb Z$. In this paper we investigate congruences and series for sums of terms related to central binomial coefficients and generalized central trinomial coefficients. The paper contains many conjectures on congruences related to representations of primes by certain binary quadratic forms, and 62 proposed new series for $1/π$ motivated by congruences and related dualities.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-03T20:56:03Z</published>
+    <arxiv:comment>54 pages, final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>In: M. B. Nathanson (ed.), Combinatorial and Additive Number Theory: CANT 2011 and 2012, in: Springer Proc. in Math. &amp; Stat., Vol. 101, Springer, New York, 2014, pp. 257-312</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.00149v1</id>
+    <title>Uniform Recurrence in the Motzkin Numbers and Related Sequences mod $p$</title>
+    <updated>2024-02-29T22:00:10Z</updated>
+    <link href="https://arxiv.org/abs/2403.00149v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.00149v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Many famous integer sequences including the Catalan numbers and the Motzkin numbers can be expressed in the form $ConstantTermOf\left[P(x)^nQ(x)\right]$ for Laurent polynomials $Q$, and symmetric Laurent trinomials $P$. In this paper we characterize the primes for which sequences of this form are uniformly recurrent modulo $p$. For all other primes, we show that $0$ has density $1$. This will be accomplished by showing that the study of these sequences mod $p$ can be reduced to the study of the generalized central trinomial coefficients, which are well-behaved mod $p$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-29T22:00:10Z</published>
+    <arxiv:comment>10 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Nadav Kohen</name>
+    </author>
+  </entry>
+</feed>

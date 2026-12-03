@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/89+PhwZJ8B1mY101P7dhKvTr3Lk</id>
+  <title>arXiv Query: search_query=all:"cellular automata" AND all:odometer AND all:Coven&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:10:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22cellular+automata%22+AND+(all:odometer+AND+all:Coven)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0908.0477v1</id>
+    <title>Embedding odometers in cellular automata</title>
+    <updated>2009-08-04T15:48:08Z</updated>
+    <link href="https://arxiv.org/abs/0908.0477v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0908.0477v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider the problem of embedding odometers in one-dimensional cellular automata. We show that (1) every odometer can be be embedded in a gliders with reflecting walls cellular automaton, which one depending on the odometer, and (2) an odometer can be embedded in a cellular automaton, which is a group endomorphism on an n-letter group, and where n depends on the odometer, if and only if the odometer is "finitary."</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-08-04T15:48:08Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Ethan M. Coven</name>
+    </author>
+    <author>
+      <name>Reem Yassawi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0511030v1</id>
+    <title>Prevalence of Odometers in Cellular Automata</title>
+    <updated>2005-11-01T21:46:07Z</updated>
+    <link href="https://arxiv.org/abs/math/0511030v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0511030v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We consider a left permutive cellular automaton Phi, with no memory and positive anticipation, defined on the space of all doubly infinite sequences with entries from a finite alphabet. For each such automaton that is not one-to-one, there is a dense set of points X (which is large in another sense too) such that the Phi-orbit closure of each x in X is topologically conjugate to an odometer (the ``+1'' map on a projective limit of finite cyclic groups). We identify this odometer in several cases.</summary>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-11-01T21:46:07Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DS"/>
+    <author>
+      <name>Ethan M. Coven</name>
+      <arxiv:affiliation>Department of Mathematics, Wesleyan University, Middletown CT</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marcus Pivato</name>
+      <arxiv:affiliation>Department of Mathematics, Trent University, Peterborough ON, Canada</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Reem Yassawi</name>
+      <arxiv:affiliation>Department of Mathematics, Trent University, Peterborough ON, Canada</arxiv:affiliation>
+    </author>
+    <author>
+      <name> .</name>
+      <arxiv:affiliation>Department of Mathematics, Trent University, Peterborough ON, Canada</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

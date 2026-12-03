@@ -1,0 +1,15 @@
+Q: all:"Coven" AND all:"cellular automata" AND all:aperiodic | qid: c47baaef422f
+Q: all:"Coven cellular automata" | qid: c249c445dd6a
+Q: all:"block maps" AND all:Coven AND all:entropy | qid: cd03bbb70209
+Q: all:"cellular automata" AND all:autocorrelation AND all:"periodic points" AND all:word | qid: 904a93e5153b
+Q: all:"cellular automaton" AND all:"autocorrelation" AND all:pattern AND all:flip | qid: 9858f6ac5250
+Q: all:"prevalence of odometers" | qid: 62f7cc0ad634
+    math/0511030v1 | Prevalence of Odometers in Cellular Automata | ['Ethan M. Coven', 'Marcus Pivato', 'Reem Yassawi', ' .']
+Q: all:"cellular automata" AND all:odometer AND all:Coven | qid: a978fd6ac34a
+    0908.0477v1 | Embedding odometers in cellular automata | ['Ethan M. Coven', 'Reem Yassawi']
+    math/0511030v1 | Prevalence of Odometers in Cellular Automata | ['Ethan M. Coven', 'Marcus Pivato', 'Reem Yassawi', ' .']
+Q: all:"Guibas" AND all:"Odlyzko" AND all:"cellular automata" | qid: 862f63b24e31
+Q: all:"toggle" AND all:"cellular automaton" AND all:"cycle lengths" AND all:ring | qid: 2fdcdfcc59cb
+Q: all:"periodic points" AND all:"cellular automata" AND all:"correlation polynomial" | qid: 50fb7ea58536
+Q: all:"autocorrelation" AND all:"binary word" AND all:"functional graph" | qid: 4cf208a3c9b6
+Q: all:"almost equicontinuous" AND all:"cellular automata" AND all:Coven | qid: 74dccfd7b3be

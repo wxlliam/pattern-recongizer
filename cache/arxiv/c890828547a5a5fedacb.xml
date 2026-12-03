@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jGL9WJ6jvU8LjieBxkDoqdLhNUs</id>
+  <title>arXiv Query: search_query=all:Stockhofe AND all:partitions&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:11:28Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Stockhofe+AND+all:partitions&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1611.04915v3</id>
+    <title>Dark-bright soliton interactions beyond the integrable limit</title>
+    <updated>2016-12-14T00:03:17Z</updated>
+    <link href="https://arxiv.org/abs/1611.04915v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.04915v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we present a systematic theoretical analysis regarding dark-bright solitons and their interactions, motivated by recent advances in atomic two-component repulsively interacting Bose-Einstein condensates. In particular, we study analytically via a two-soliton ansatz adopted within a variational formulation the interaction between two dark-bright solitons in a homogeneous environment beyond the integrable regime, by considering general inter/intra-atomic interaction coefficients. We retrieve the possibility of a fixed point in the case where the bright solitons are out of phase. As the inter-component interaction is increased, we also identify an exponential instability of the two-soliton state, associated with a subcritical pitchfork bifurcation. The latter gives rise to an asymmetric partition of the bright soliton mass and dynamically leads to spontaneous splitting of the bound pair. In the case of the in-phase bright solitons, we explain via parsing the analytical approximations and monitoring the direct dynamics why no such pair is identified, despite its prediction by the variational analysis.</summary>
+    <category term="cond-mat.quant-gas" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.PS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-15T16:13:04Z</published>
+    <arxiv:comment>12 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.quant-gas"/>
+    <arxiv:journal_ref>Phys. Rev. A 95, 013621 (2017)</arxiv:journal_ref>
+    <author>
+      <name>G. C. Katsimiga</name>
+    </author>
+    <author>
+      <name>J. Stockhofe</name>
+    </author>
+    <author>
+      <name>P. G. Kevrekidis</name>
+    </author>
+    <author>
+      <name>P. Schmelcher</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.95.013621</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.95.013621" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.03437v1</id>
+    <title>$k$-Pairing: A Generalization of the Partition Pairing Theorems</title>
+    <updated>2026-10-02T15:17:13Z</updated>
+    <link href="https://arxiv.org/abs/2610.03437v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.03437v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We extend the partition pairing theory of Andrews and Dastidar by replacing pairs with groups of $k$ equal parts. Two weight-preserving bijections give combinatorial interpretations of the joint pairing index--width distribution and the negative-rank enumerations. The first combines conjugation with the Stockhofe--Keith correspondence and sends the $k$-pairing index and width to the number of parts and the largest part, respectively. Consequently, their joint distribution is independent of $k$ and is given by a Gaussian polynomial. We also obtain finite refinements that record the residual statistics. The second bijection sends simply $k$-paired partitions of negative $k$-pairing rank to $k$-regular partitions with marked internal gaps. In a fixed nonzero residue class, sign cancellation leaves rectangular partitions, while gap markings correspond to overlining choices with the smallest part not overlined. This gives direct combinatorial explanations of the divisor counts and the factor $1/2$ in the overpartition enumeration, extending the odd-divisor and odd-overpartition results of Andrews and Dastidar. Finally, motivated by the diagonal pairing of Andrews and Dastidar, we extend the construction to ordered tuples of $k$ Young diagrams. Applying the two-wing transfer operation to pairs of component diagrams defines an equivalence relation on these tuples. We show that two tuples are equivalent if and only if they have the same cell-multiplicity function, and that every equivalence class contains a unique representative whose component diagrams are nested. We also determine the cardinalities of the equivalence classes and identify the nested representatives with plane partitions of rectangular shape.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-02T15:17:13Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Xiaorui Niu</name>
+    </author>
+    <author>
+      <name>Diane Y. H. Shi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.16215v2</id>
+    <title>An Overpartition Companion of Andrews and Keith's 2-colored $q$-series Identity</title>
+    <updated>2024-11-05T01:08:13Z</updated>
+    <link href="https://arxiv.org/abs/2404.16215v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.16215v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Andrews and Keith recently produced a general Schmidt type partition theorem using a novel interpretation of Stockhofe's bijection, which they used to find new $q$-series identities. This includes an identity for a trivariate 2-colored partition generating function. In this paper, their Schmidt type theorem is further generalized akin to how Franklin classically extended Glaisher's theorem. As a consequence, we obtain a companion to Andrews and Keith's 2-colored identity for overpartitions. These identities appear to be special cases of a much more general result.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-24T21:29:35Z</published>
+    <arxiv:comment>9 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Hunter Waldron</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Mp+wxZQMFZ8lQ0CcZnlVBNMdg4k</id>
+  <title>arXiv Query: search_query=all:"grounded partitions"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:11:56Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22grounded+partitions%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2508.02664v3</id>
+    <title>$A_1^{(1)}$-Grounded partitions at levels $1$ and $2$, Part I: bijections</title>
+    <updated>2026-06-29T08:04:53Z</updated>
+    <link href="https://arxiv.org/abs/2508.02664v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.02664v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Grounded partitions, introduced by Dousse and Konan, are coloured partitions satisfying difference conditions encoded by a matrix. For suitable choices of this matrix, their generating functions are known to coincide with characters of affine Lie algebras. In this paper, we study, from a combinatorial point of view, the grounded partitions introduced by Dousse, Hardiman and Konan and related to the Lie algebra $A_1^{(1)}$. Using the connection with characters, they showed that the generating function for these grounded partitions is an infinite product. We give direct combinatorial proofs of the corresponding product formulas. In particular, we construct two explicit bijections from grounded partitions to odd overpartitions, and to partitions in which the even parts are distinct.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-04T17:52:36Z</published>
+    <arxiv:comment>This is the first part of a revised version of the previous manuscript</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Benedek Dombos</name>
+    </author>
+    <author>
+      <name>Jihyeug Jang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.17443v1</id>
+    <title>$A_1^{(1)}$-Grounded partitions at levels $1$ and $2$, Part II: affine crystal structure</title>
+    <updated>2026-11-12T19:14:18Z</updated>
+    <link href="https://arxiv.org/abs/2611.17443v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.17443v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Grounded partitions are coloured partitions with difference conditions, introduced by Dousse and Konan, that are in bijection with the paths of the Kyoto path model of Kang, Kashiwara, Misra, Miwa, Nakashima and Nakayashiki. We describe the affine crystal structure on the grounded partitions arising from the level $1$ and level $2$ perfect crystals of type $A_1^{(1)}$. At level $1$, grounded partitions are naturally identified with $2$-restricted partitions, and the affine crystal structure is given by Kleshchev's modular branching rule for symmetric groups in characteristic $2$. At level $2$, we give explicit bracketing rules which make grounded partitions into affine crystal graphs of highest weights $2Λ_0$, $Λ_0+Λ_1$, and $2Λ_1$. We prove this by constructing explicit graph isomorphisms with the asymptotic model of Ariki and Mathas, whose vertices are Kleshchev multipartitions arising from Ariki-Koike algebras. Finally, we erase the $0$-arrows, which leaves the crystal graphs of the restrictions to the Levi subalgebra, and decompose them into finite strings. This decomposition gives new $q$-series identities at levels $1$ and $2$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-12T19:14:18Z</published>
+    <arxiv:comment>This is the second part of a revised version of the previous manuscript: arXiv:2508.02664</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Benedek Dombos</name>
+    </author>
+    <author>
+      <name>Jihyeug Jang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.21879v5</id>
+    <title>A New Grounded Partition Identity of Type $D_4^{(3)}$</title>
+    <updated>2026-04-30T19:11:03Z</updated>
+    <link href="https://arxiv.org/abs/2410.21879v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.21879v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we prove a new Rogers-Ramanujan-type identity, involving grounded partitions, by computing a character of the affine Kac-Moody algebra $D_4^{(3)}$ in two different ways. The product side is derived using Lepowsky's product formula, while the sum side is obtained using perfect crystals with a technique of Dousse and Konan.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-29T09:14:20Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>SIGMA 22 (2026), 042, 17 pages</arxiv:journal_ref>
+    <author>
+      <name>Benedek Dombos</name>
+    </author>
+    <arxiv:doi>10.3842/SIGMA.2026.042</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3842/SIGMA.2026.042" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.04983v1</id>
+    <title>Multi-grounded partitions and character formulas</title>
+    <updated>2021-03-08T18:59:27Z</updated>
+    <link href="https://arxiv.org/abs/2103.04983v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.04983v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a new generalisation of partitions, multi-grounded partitions, related to ground state paths indexed by dominant weights of Lie algebras. We use these to express characters of irreducible highest weight modules of Kac-Moody algebras of affine type as generating functions for multi-grounded partitions. This generalises the approach of our previous paper, where only irreducible highest weight modules with constant ground state paths were considered, to all ground state paths. As an application, we compute the characters of the level $1$ modules of the affine Lie algebras $A_{2n}^{(2)}(n\geq 2)$, $D_{n+1}^{(2)}(n\geq 2)$, $A_{2n-1}^{(1)}(n\geq 3)$, $B_{n}^{(1)}(n\geq 3)$, and $D_{n}^{(1)}(n\geq 4)$.</summary>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-08T18:59:27Z</published>
+    <arxiv:comment>26 pages</arxiv:comment>
+    <arxiv:primary_category term="math.QA"/>
+    <author>
+      <name>Jehanne Dousse</name>
+    </author>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.13189v4</id>
+    <title>Generalisations of Capparelli's and Primc's identities, II: perfect $A_{n-1}^{(1)}$ crystals and explicit character formulas</title>
+    <updated>2020-07-09T16:39:15Z</updated>
+    <link href="https://arxiv.org/abs/1911.13189v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.13189v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the first paper of this series, we gave infinite families of coloured partition identities which generalise Primc's and Capparelli's classical identities.
+  In this second paper, we study the representation theoretic consequences of our combinatorial results. First, we show that the difference conditions we defined in our $n^2$-coloured generalisation of Primc's identity, which have a very simple expression, are actually the energy function with values in $\{0,1,2\}$ for the perfect crystal of the tensor product of the vector representation and its dual in $A_{n-1}^{(1)}$.
+  Then we introduce a new type of partitions, grounded partitions, which allows us to retrieve connections between character formulas and partition generating functions without having to perform a specialisation.
+  Finally, using the formulas for the generating functions of our generalised partitions, we recover the Kac-Peterson character formula for the characters of all the irreducible highest weight $A_{n-1}^{(1)}$-modules of level $1$, and give a new character formula as a sum of infinite products with obviously positive coefficients in the generators $e^{- α_i} \ (i \in \{0, \dots , n-1\}),$ where the $α_i$'s are the simple roots.</summary>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-29T16:53:16Z</published>
+    <arxiv:comment>31 pages, v3: added connection with the Kac-Peterson character formula, added references, improved readability. v4: modifications due to a corrected mistake in the first paper of this series arXiv:1911.13191</arxiv:comment>
+    <arxiv:primary_category term="math.QA"/>
+    <author>
+      <name>Jehanne Dousse</name>
+    </author>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.10279v2</id>
+    <title>Partition identities from higher level crystals of $A_1^{(1)}$</title>
+    <updated>2025-03-11T09:58:23Z</updated>
+    <link href="https://arxiv.org/abs/2111.10279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.10279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study perfect crystals for the standard modules of the affine Lie algebra $A_1^{(1)}$ at all levels using the theory of multi-grounded partitions. We prove a family of partition identities which are reminiscent of the Andrews-Gordon identities and companions to the Meurman-Primc identities, but with simple difference conditions involving absolute values.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.QA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-19T15:37:42Z</published>
+    <arxiv:comment>15 pages, 2 figures; v2: multiple minor changes suggested during the refereeing process</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Proc. Amer. Math. Soc. 153 (2025), 1363-1382</arxiv:journal_ref>
+    <author>
+      <name>Jehanne Dousse</name>
+    </author>
+    <author>
+      <name>Leonard Hardiman</name>
+    </author>
+    <author>
+      <name>Isaac Konan</name>
+    </author>
+    <arxiv:doi>10.1090/proc/16417</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1090/proc/16417" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/0412327v3</id>
+    <title>Five-Dimensional Supersymmetric Yang-Mills Theories and Random Plane Partitions</title>
+    <updated>2005-05-09T07:46:28Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/0412327v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/0412327v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Five-dimensional $\mathcal{N}=1$ supersymmetric Yang-Mills theories are investigated from the viewpoint of random plane partitions. It is shown that random plane partitions are factorizable as q-deformed random partitions so that they admit the interpretations as five-dimensional Yang-Mills and as topological string amplitudes. In particular, they lead to the exact partition functions of five-dimensional $\mathcal{N}=1$ supersymmetric Yang-Mills with the Chern-Simons terms. We further show that some specific partitions, which we call the ground partitions, describe the perturbative regime of the gauge theories. We also argue their role in string theory. The gauge instantons give the deformation of the ground partition.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-12-30T14:12:17Z</published>
+    <arxiv:comment>33 pages, 9 figures, typos corrected</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 0503 (2005) 056</arxiv:journal_ref>
+    <author>
+      <name>Takashi Maeda</name>
+    </author>
+    <author>
+      <name>Toshio Nakatsu</name>
+    </author>
+    <author>
+      <name>Kanehisa Takasaki</name>
+    </author>
+    <author>
+      <name>Takeshi Tamakoshi</name>
+    </author>
+    <arxiv:doi>10.1088/1126-6708/2005/03/056</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1126-6708/2005/03/056" title="doi"/>
+  </entry>
+</feed>

@@ -1,0 +1,32 @@
+## all:"flat partitions" AND all:residue b3aa929e8e62 None
+## all:"Euler's partition theorem for all moduli" bb2f45c5fec9 None
+    1608.03635v2 2016 Euler's partition theorem for all moduli and new companions to Rogers-Ramanujan-Andrews-Gordon identities | XinHua Xiong, William J. Keith
+    1607.07583v2 2016 Euler's partition theorem for all moduli and new companions to Rogers-Ramanujan-Andrews-Gordon identities | Xinhua Xiong, William J. Keith
+## all:"m-flat" AND all:partitions b29828605962 None
+## all:Stockhofe AND all:partitions 5e22ed0bd4e8 None
+    1611.04915v3 2016 Dark-bright soliton interactions beyond the integrable limit | G. C. Katsimiga, J. Stockhofe, P. G. Kevrekidis
+    2610.03437v1 2026 $k$-Pairing: A Generalization of the Partition Pairing Theorems | Xiaorui Niu, Diane Y. H. Shi
+    2404.16215v2 2024 An Overpartition Companion of Andrews and Keith's 2-colored $q$-series Identity | Hunter Waldron
+## all:"parts separated by parity" 3c161d7b1ecc None
+    1803.02573v3 2018 A note on Andrews' partitions with parts separated by parity | Kathrin Bringmann, Chris Jennings-Shaffer
+    1803.01406v2 2018 On Andrews' partitions with parts separated by parity | Abdulaziz M. Alanazi, Darlison Nyirenda
+    2406.00139v1 2024 Combinatorial proofs of inequalities involving the number of partitions with parts separated by parity | Cristina Ballantine, Amanda Welch
+    2610.18319v1 2026 Untrodden pathways in the study of partitions with parts separated by parity | Nargish Punia, Rahul Kumar
+    2306.13309v1 2023 Partitions with parts separated by parity: conjugation, congruences and the mock theta functions | Shishuo Fu, Dazhao Tang
+    2507.16769v1 2025 Overpartitions with parts separated by parity | Kathrin Bringmann, Catherine Cossaboom, William Craig
+    2412.16941v2 2024 Overpartitions with separated overlined parts and non-overlined parts | Y. H. Chen, Thomas Y. He, Y. Hu
+    2611.38934v1 2026 Inequalities and Parity Biases involving Partitions with Parts Separated by Parity | Abdulaziz M. Alanazi, Gitartha Kalita, Pankaj Jyoti Mahanta
+## all:partitions AND all:"different residue classes" AND all:"differ by at least" 13037a10fe89 None
+## all:"gap conditions" AND all:partitions AND all:residue AND all:"major index" b7504a7213f9 None
+## all:"partition identity" AND all:"major index" AND all:"difference conditions" AND all:modulo 03040e902461 None
+## all:"weighted words" AND all:"degree one" 70a472c521e0 None
+    2002.00300v2 2020 Weighted words at degree two, II: flat partitions, regular partitions, and application to level one perfect cr | Isaac Konan
+## all:"grounded partitions" af3f672bbcdb None
+    2508.02664v3 2025 $A_1^{(1)}$-Grounded partitions at levels $1$ and $2$, Part I: bijections | Benedek Dombos, Jihyeug Jang
+    2611.17443v1 2026 $A_1^{(1)}$-Grounded partitions at levels $1$ and $2$, Part II: affine crystal structure | Benedek Dombos, Jihyeug Jang
+    2410.21879v5 2024 A New Grounded Partition Identity of Type $D_4^{(3)}$ | Benedek Dombos
+    2103.04983v1 2021 Multi-grounded partitions and character formulas | Jehanne Dousse, Isaac Konan
+    1911.13189v4 2019 Generalisations of Capparelli's and Primc's identities, II: perfect $A_{n-1}^{(1)}$ crystals and explicit char | Jehanne Dousse, Isaac Konan
+    2111.10279v2 2021 Partition identities from higher level crystals of $A_1^{(1)}$ | Jehanne Dousse, Leonard Hardiman, Isaac Konan
+    hep-th/0412327v3 2004 Five-Dimensional Supersymmetric Yang-Mills Theories and Random Plane Partitions | Takashi Maeda, Toshio Nakatsu, Kanehisa Takasaki
+## all:partitions AND all:"consecutive parts" AND all:"residue classes" AND all:identity 3160de8e07c4 None

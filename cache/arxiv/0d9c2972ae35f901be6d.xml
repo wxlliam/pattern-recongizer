@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/AK628ogFZYBaQtnBXzc+XtAu+wM</id>
+  <title>arXiv Query: search_query=all:"parts separated by parity"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:11:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22parts+separated+by+parity%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>12</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1803.02573v3</id>
+    <title>A note on Andrews' partitions with parts separated by parity</title>
+    <updated>2019-03-18T13:12:47Z</updated>
+    <link href="https://arxiv.org/abs/1803.02573v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.02573v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we give three identities for partitions with parts separated by parity, which were recently introduced by Andrews.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-07T09:44:57Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Kathrin Bringmann</name>
+    </author>
+    <author>
+      <name>Chris Jennings-Shaffer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.01406v2</id>
+    <title>On Andrews' partitions with parts separated by parity</title>
+    <updated>2021-08-30T05:01:47Z</updated>
+    <link href="https://arxiv.org/abs/1803.01406v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.01406v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present a generalization of one of the theorems in [G. E. Andrews, Partitions with parts separated by parity, \textit{Annals of Combinatorics} \textbf{23}(2019), 241 - 248], and give its bijective proof. Further variations of related partition functions are studied resulting in a number of interesting identities.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-04T19:08:50Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Abdulaziz M. Alanazi</name>
+    </author>
+    <author>
+      <name>Darlison Nyirenda</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.00139v1</id>
+    <title>Combinatorial proofs of inequalities involving the number of partitions with parts separated by parity</title>
+    <updated>2024-05-31T19:03:44Z</updated>
+    <link href="https://arxiv.org/abs/2406.00139v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.00139v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the number of various partitions of $n$ with parts separated by parity and prove combinatorially several inequalities between these numbers. For example, we show that for $n\geq 5$ we have $p_{od}^{eu}(n)&lt;p_{ed}^{ou}(n)$, where $p_{od}^{eu}(n)$ is the number of partitions of $n$ with odd parts distinct and even parts unrestricted and all odd parts less than all even parts and $p_{ed}^{ou}(n)$ is the number of partitions of $n$ with even parts distinct and odd parts unrestricted and all even parts less than all odd parts. We also prove a conjectural inequality of Fu and Tang involving partitions with parts separated by parity with restrictions on the multiplicity of parts.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-31T19:03:44Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Cristina Ballantine</name>
+    </author>
+    <author>
+      <name>Amanda Welch</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.18319v1</id>
+    <title>Untrodden pathways in the study of partitions with parts separated by parity</title>
+    <updated>2026-10-13T13:00:13Z</updated>
+    <link href="https://arxiv.org/abs/2610.18319v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.18319v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study a partition function with parts separated by parity from a family of partition functions introduced by Andrews in 2019. We first show that its generating function admit representation in terms of mock modular forms of weight $3/2$. We then initiate a study of smallest-part partition function analogues of partitions with parts separated by parity, which, to the best of our knowledge, has not previously been investigated in the literature. We show that the generating functions of these smallest-part partition functions are likewise expressible in terms of mock modular forms, mock Maass theta functions and Zagier's $q$-series $H(q)$, which he describes as a ``half-derivative of the Dedekind eta-function". Our study also leads to new combinatorial interpretations of the coefficients of the aforementioned mock modular form, function $σ^*(q)$, and mock theta functions $ψ(q)$ and $A(q)$ in terms of odd Ferrers graphs. Moreover, we provide a quantum $q$-series identity involving Ramanujan's famous $σ(q)$ function. We also derive the leading asymptotic term of one of these partition functions, whose generating function we first express in terms of $σ^*(q)$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-13T13:00:13Z</published>
+    <arxiv:comment>Submitted for publication</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Nargish Punia</name>
+    </author>
+    <author>
+      <name>Rahul Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.13309v1</id>
+    <title>Partitions with parts separated by parity: conjugation, congruences and the mock theta functions</title>
+    <updated>2023-06-23T06:01:12Z</updated>
+    <link href="https://arxiv.org/abs/2306.13309v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.13309v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Noting a curious link between Andrews' even-odd crank and the Stanley rank, we adopt a combinatorial approach building on the map of conjugation and continue the study of integer partitions with parts separated by parity. Our motivation is twofold. First off, we derive results for certain restricted partitions with even parts below odd parts. These include a Franklin-type involution proving a parametrized identity that generalizes Andrews' bivariate generating function, and two families of Andrews--Beck type congruences. Secondly, we introduce several new subsets of partitions that are stable (i.e., invariant under conjugation) and explore their connections with three third order mock theta functions $ω(q)$, $ν(q)$, and $ψ^{(3)}(q)$, introduced by Ramanujan and Watson.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-23T06:01:12Z</published>
+    <arxiv:comment>20 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Proceedings of the Royal Society of Edinburgh: Section A Mathematics 155 (2025) 954-974</arxiv:journal_ref>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+    <author>
+      <name>Dazhao Tang</name>
+    </author>
+    <arxiv:doi>10.1017/prm.2023.119</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/prm.2023.119" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.16769v1</id>
+    <title>Overpartitions with parts separated by parity</title>
+    <updated>2025-07-22T17:15:39Z</updated>
+    <link href="https://arxiv.org/abs/2507.16769v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.16769v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we generalize Andrews' partitions separated by parity to overpartitions in two ways. We investigate the generating functions for 16 overpartition families whose parts are separated by parity, and we prove various $q$-series identities for these functions. These identities include relations to modular forms, $q$-hypergeometric series, and mock modular forms.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-22T17:15:39Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Kathrin Bringmann</name>
+    </author>
+    <author>
+      <name>Catherine Cossaboom</name>
+    </author>
+    <author>
+      <name>William Craig</name>
+    </author>
+    <arxiv:doi>10.4153/S0008439525101616</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4153/S0008439525101616" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.16941v2</id>
+    <title>Overpartitions with separated overlined parts and non-overlined parts</title>
+    <updated>2025-06-02T14:34:33Z</updated>
+    <link href="https://arxiv.org/abs/2412.16941v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.16941v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Andrews considered the partitions with parts separated by parity, in which parts of a given parity are all smaller than those of the other parity. Inspired from the partitions with parts separated by parity, we investigate the overpartitions with separated overlined parts and non-overlined parts, in which the sizes of overlined parts (resp. non-overlined parts) are greater than or equal to those of non-overlined parts (resp. overlined parts).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-22T09:18:36Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Y. H. Chen</name>
+    </author>
+    <author>
+      <name>Thomas Y. He</name>
+    </author>
+    <author>
+      <name>Y. Hu</name>
+    </author>
+    <author>
+      <name>Y. X. Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.38934v1</id>
+    <title>Inequalities and Parity Biases involving Partitions with Parts Separated by Parity</title>
+    <updated>2026-11-28T16:01:53Z</updated>
+    <link href="https://arxiv.org/abs/2611.38934v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.38934v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study inequalities between the eight classical families of integer partitions whose parts are separated by parity in the sense of Andrews. We establish several new comparisons among the counting functions $p_{yx}^{wz}(n)$ and among their non-unitary analogues $q_{yx}^{wz}(n)$, in which parts equal to $1$ are forbidden. All of our proofs are combinatorial. In particular, we show that $q_{od}^{eu}(n)\le q_{eu}^{od}(n)$ for every $n\ge1$, and we determine all cases of equality in both of the conventions used in the literature for partitions whose parts all have the same parity. We also study a parity bias between $q_{od}^{eu}(n)$ and $q_{ed}^{ou}(n)$ in the convention of Ballantine and Welch: in that convention we prove combinatorially that $q_{ed}^{ou}(n)&gt;q_{od}^{eu}(n)$ for all odd $n&gt;7$, and we conjecture that the reverse inequality holds for all even $n&gt;6$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-28T16:01:53Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Abdulaziz M. Alanazi</name>
+    </author>
+    <author>
+      <name>Gitartha Kalita</name>
+    </author>
+    <author>
+      <name>Pankaj Jyoti Mahanta</name>
+    </author>
+    <author>
+      <name>Manjil P. Saikia</name>
+    </author>
+  </entry>
+</feed>

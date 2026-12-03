@@ -18,3 +18,6 @@ r=20 N=60000000 complete-through M=56626750 depth=151 : b-mismatches=0 (first -1
 r=25 N=60000000 complete-through M=58922916 depth=176 : b-mismatches=0 (first -1); g-recurrence failures for n>=4: 24 (last at n=27; claim says none for n>=28)
 r=32 N=60000000 complete-through M=56695320 depth=208 : b-mismatches=0 (first -1); g-recurrence failures for n>=4: 31 (last at n=34; claim says none for n>=35)
 r=50 N=60000000 complete-through M=57565265 depth=285 : b-mismatches=0 (first -1); g-recurrence failures for n>=4: 49 (last at n=52; claim says none for n>=53)
+r=100 N=60000000 complete-through M=59688640 depth=473 : b-mismatches=0 (first -1); g-recurrence failures for n>=4: 99 (last at n=102; claim says none for n>=103)
+r=257 N=60000000 complete-through M=59459551 depth=952 : b-mismatches=0 (first -1); g-recurrence failures for n>=4: 256 (last at n=259; claim says none for n>=260)
+done

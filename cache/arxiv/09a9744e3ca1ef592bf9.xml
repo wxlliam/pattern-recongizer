@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5wp66T7mc/Cx9w0jSb8ongUQysY</id>
+  <title>arXiv Query: search_query=all:"toggle" AND all:"cellular automaton" AND all:"cycle lengths" AND all:ring&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:10:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22toggle%22+AND+(all:%22cellular+automaton%22+AND+(all:%22cycle+lengths%22+AND+all:ring))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

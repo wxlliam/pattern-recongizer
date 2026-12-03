@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/QK53RGkpk0fpiDkAakkg15IHqOY</id>
+  <title>arXiv Query: search_query=all:Toeplitz OR all:plus OR all:Hankel OR all:determinant OR all:Legendre OR all:polynomials OR all:entries&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:12:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Toeplitz+OR+(all:plus+OR+(all:Hankel+OR+(all:determinant+OR+(all:Legendre+OR+(all:polynomials+OR+all:entries)))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>410160</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.16613v1</id>
+    <title>Determinant formulas for finite Toeplitz plus Hankel matrices with rational symbols</title>
+    <updated>2025-06-19T21:22:46Z</updated>
+    <link href="https://arxiv.org/abs/2506.16613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.16613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1975 K. Michael Day produced an exact formula for the determinants of finite Toeplitz matrices whose symbols are rational. The answer is a sum that involves powers of the roots of the numerator of the symbol and whose coefficients depend on both the roots of the numerator and denominator. In this paper we prove an analogue of Day's formula for determinants of finite Toeplitz plus Hankel matrices with rational symbols. The key to the proof is an exact formula for the finite determinants that involves a Fredholm determinant that can be explicitly computed. We apply the formula to find information about the limiting eigenvalues of the finite Toeplitz plus Hankel matrices.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-19T21:22:46Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle Basor</name>
+    </author>
+    <author>
+      <name>Kent E. Morrison</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.03479v2</id>
+    <title>Convergence of high dimensional Toeplitz and related matrices with correlated inputs</title>
+    <updated>2024-10-19T11:32:05Z</updated>
+    <link href="https://arxiv.org/abs/2310.03479v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.03479v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the joint convergence of independent random Toeplitz matrices with complex input entries that have a pair-correlation structure, along with deterministic Toeplitz matrices and the backward identity permutation matrix. Further, we study the joint convergence of independent generalized Toeplitz matrices along with other related matrices. The limits depend only on the correlation structure but are universal otherwise, in that they do not depend on the underlying distributions of the entries. In particular, these results provide the joint convergence of asymmetric Hankel matrices. Earlier results in the literature on the joint convergence of random symmetric Toeplitz and symmetric Hankel matrices with real entries follow as special cases.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-05T11:46:28Z</published>
+    <arxiv:comment>42 pages, Keywords: Correlated Toeplitz and Hankel matrices, permutation matrix, tracial convergence, empirical and limiting spectral distribution</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Kartick Adhikari</name>
+    </author>
+    <author>
+      <name>Arup Bose</name>
+    </author>
+    <author>
+      <name>Shambhu Nath Maurya</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.10942v2</id>
+    <title>Lecture notes on Legendre polynomials: their origin and main properties</title>
+    <updated>2025-03-03T20:22:32Z</updated>
+    <link href="https://arxiv.org/abs/2210.10942v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.10942v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is well-known that separation of variables in 2nd order partial differential equations (PDEs) for physical problems with spherical symmetry usually leads to Cauchy's differential equation for the radial coordinate and Legendre's differential equation for the polar angle $θ$. For eigenvalues of the form $\,n\,(n+1)$, $n \ge 0\,$ being an integer, Legendre's equation admits certain polynomials $P_n(\cosθ)$ as solutions, which form a complete set of continuous orthogonal functions for all $θ\in [0,π]$. This allows us to take the polynomials $P_n(x)$, where $x = \cosθ$, as a basis for the Fourier-Legendre series expansion of any function $f(x)$ continuous by parts over $\,x \in [-1,1]$. These lecture notes correspond to the end of my course on Mathematical Methods for Physics, when I did derive the differential equations and solutions for physical problems with spherical symmetry. For those interested in Number Theory, I have included an application of shifted Legendre polynomials in \emph{irrationality proofs}, following a method introduced by Beukers to show that $ζ{(2)}$ and $ζ{(3)}$ are irrational numbers.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-20T00:49:25Z</published>
+    <arxiv:comment>In this first revision I've implemented a few corrections in the text. This paper has been adopted in some courses on Legendre polynomials and their physical applications. It may also be useful for those interested in shifted Legendre polynomials and their application on irrationality proofs</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>F. M. S. Lima</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.23747v3</id>
+    <title>Generalization of Toeplitz + Hankel operators in the polydisc</title>
+    <updated>2026-10-04T17:44:25Z</updated>
+    <link href="https://arxiv.org/abs/2606.23747v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.23747v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we obtain a complete classification of Toeplitz + Hankel operators on the vector-valued Hardy space $H^2_{\mathcal{E}}(\mathbb{D}^n)$ over the polydisc $\mathbb{D}^n$ in $\mathbb{C}^n$ for $n\geq 1$. We also characterize the paired operators on $L^2(\mathbb{T}^n)$. Furthermore, we give a complete characterization for the class of essentially Toeplitz + essentially Hankel operators on the vector-valued Hardy space $H^2_{\mathcal{E}}(\mathbb{D})$ for finite-dimensional Hilbert space $\mathcal{E}$.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-21T20:15:24Z</published>
+    <arxiv:comment>Pages 23. Title revised. Sections 2 and 3 revised to introduce a new notion of Hankel-type operators on the polydisc</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Kritika Babbar</name>
+    </author>
+    <author>
+      <name>Mo Javed</name>
+    </author>
+    <author>
+      <name>Amit Maji</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1101.2605v1</id>
+    <title>Riordan arrays and the LDU decomposition of symmetric Toeplitz plus Hankel matrices</title>
+    <updated>2011-01-13T16:28:06Z</updated>
+    <link href="https://arxiv.org/abs/1101.2605v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.2605v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We examine a result of Basor and Ehrhardt concerning Hankel and Toeplitz plus Hankel matrices, within the context of the Riordan group of lower-triangular matrices. This allows us to determine the LDU decomposition of certain symmetric Toeplitz plus Hankel matrices. We also determine the generating functions and Hankel transforms of associated sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-13T16:28:06Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Paul Barry</name>
+    </author>
+    <author>
+      <name>Aoife Hennessy</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.09115v1</id>
+    <title>Invertibility Issues for Toeplitz plus Hankel Operators and Their Close Relatives</title>
+    <updated>2020-03-20T05:50:30Z</updated>
+    <link href="https://arxiv.org/abs/2003.09115v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.09115v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The paper describes various approaches to the invertibility of Toeplitz plus Hankel operators in Hardy and $l^p$-spaces, integral and difference Wiener-Hopf plus Hankel operators and generalized Toeplitz plus Hankel operators. Special attention is paid to a newly developed method, which allows to establish necessary, sufficient and also necessary and sufficient conditions of invertibility, one-sided and generalized invertibility for wide classes of operators and derive efficient formulas for the corresponding inverses. The work also contains a number of problems whose solution would be of interest in both theoretical and applied contexts.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-20T05:50:30Z</published>
+    <arxiv:comment>53 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Victor Didenko</name>
+    </author>
+    <author>
+      <name>Bernd Silbermann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0905.0443v3</id>
+    <title>Asymptotics of Toeplitz, Hankel, and Toeplitz+Hankel determinants with Fisher-Hartwig singularities</title>
+    <updated>2011-10-18T19:01:55Z</updated>
+    <link href="https://arxiv.org/abs/0905.0443v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0905.0443v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the asymptotics in n for n-dimensional Toeplitz determinants whose symbols possess Fisher-Hartwig singularities on a smooth background. We prove the general non-degenerate asymptotic behavior as conjectured by Basor and Tracy. We also obtain asymptotics of Hankel determinants on a finite interval as well as determinants of Toeplitz+Hankel type. Our analysis is based on a study of the related system of orthogonal polynomials on the unit circle using the Riemann-Hilbert approach.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-05-04T18:06:12Z</published>
+    <arxiv:comment>43 pages, 3 figures, extended introduction</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <arxiv:journal_ref>Ann. of Math. 174 (2011), 1243-1299</arxiv:journal_ref>
+    <author>
+      <name>P. Deift</name>
+    </author>
+    <author>
+      <name>A. Its</name>
+    </author>
+    <author>
+      <name>I. Krasovsky</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1309.7574v2</id>
+    <title>Structure of Kernels and Cokernels of Toeplitz plus Hankel Operators</title>
+    <updated>2014-02-06T03:36:34Z</updated>
+    <link href="https://arxiv.org/abs/1309.7574v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1309.7574v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Toeplitz plus Hankel operators $T(a)+H(b)$, $a,b\in L^\infty$ acting on the classical Hardy spaces $H^p, 1&lt;p&lt;\infty$, are studied. If the generating functions $a$ and $b$ satisfy the so-called matching condition $a(t) a(1/t)=b(t) b(1/t)$, an effective description of the structure of the kernel and cokernel of the corresponding operator is given. The results depend on the behaviour of two auxiliary scalar Toeplitz operators, and if the generating functions $a$ and $b$ are piecewise continuous, more detailed results are obtained.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-09-29T11:08:39Z</published>
+    <arxiv:comment>37 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Victor D. Didenko</name>
+    </author>
+    <author>
+      <name>Bernd Silbermann</name>
+    </author>
+  </entry>
+</feed>

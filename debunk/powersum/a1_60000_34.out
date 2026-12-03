@@ -1,0 +1,96 @@
+odd r=1 holds at n=0 (v=0)
+odd r=3 holds at n=0 (v=0)
+odd r=5 holds at n=0 (v=0)
+odd r=7 holds at n=0 (v=0)
+odd r=9 holds at n=0 (v=0)
+odd r=1 holds at n=1 (v=1)
+odd r=3 holds at n=1 (v=1)
+odd r=5 holds at n=1 (v=1)
+odd r=7 holds at n=1 (v=1)
+odd r=9 holds at n=1 (v=1)
+odd r=3 holds at n=2 (v=1)
+odd r=5 holds at n=2 (v=1)
+odd r=7 holds at n=2 (v=1)
+odd r=9 holds at n=2 (v=1)
+odd r=3 holds at n=4 (v=1)
+odd r=5 holds at n=4 (v=1)
+odd r=7 holds at n=4 (v=1)
+odd r=9 holds at n=4 (v=1)
+odd r=3 holds at n=5 (v=2)
+odd r=5 holds at n=5 (v=2)
+odd r=7 holds at n=5 (v=2)
+odd r=9 holds at n=5 (v=2)
+odd r=3 holds at n=8 (v=1)
+odd r=5 holds at n=8 (v=1)
+odd r=7 holds at n=8 (v=1)
+odd r=9 holds at n=8 (v=1)
+odd r=3 holds at n=9 (v=2)
+odd r=5 holds at n=9 (v=2)
+odd r=7 holds at n=9 (v=2)
+odd r=9 holds at n=9 (v=2)
+odd r=3 holds at n=10 (v=2)
+odd r=5 holds at n=10 (v=2)
+odd r=7 holds at n=10 (v=2)
+odd r=9 holds at n=10 (v=2)
+odd r=3 holds at n=16 (v=1)
+odd r=5 holds at n=16 (v=1)
+odd r=7 holds at n=16 (v=1)
+odd r=9 holds at n=16 (v=1)
+odd r=3 holds at n=17 (v=2)
+odd r=5 holds at n=17 (v=2)
+odd r=7 holds at n=17 (v=2)
+odd r=9 holds at n=17 (v=2)
+odd r=3 holds at n=18 (v=2)
+odd r=5 holds at n=18 (v=2)
+odd r=7 holds at n=18 (v=2)
+odd r=9 holds at n=18 (v=2)
+odd r=3 holds at n=20 (v=2)
+odd r=5 holds at n=20 (v=2)
+odd r=7 holds at n=20 (v=2)
+odd r=9 holds at n=20 (v=2)
+odd r=3 holds at n=21 (v=3)
+odd r=5 holds at n=21 (v=3)
+odd r=7 holds at n=21 (v=3)
+odd r=9 holds at n=21 (v=3)
+odd r=3 holds at n=32 (v=1)
+odd r=5 holds at n=32 (v=1)
+odd r=7 holds at n=32 (v=1)
+odd r=9 holds at n=32 (v=1)
+odd r=3 holds at n=33 (v=2)
+odd r=5 holds at n=33 (v=2)
+odd r=7 holds at n=33 (v=2)
+odd r=9 holds at n=33 (v=2)
+odd r=3 holds at n=34 (v=2)
+odd r=5 holds at n=34 (v=2)
+odd r=7 holds at n=34 (v=2)
+odd r=9 holds at n=34 (v=2)
+odd r=3 holds at n=36 (v=2)
+odd r=5 holds at n=36 (v=2)
+odd r=7 holds at n=36 (v=2)
+odd r=9 holds at n=36 (v=2)
+odd r=3 holds at n=37 (v=3)
+odd r=5 holds at n=37 (v=3)
+odd r=7 holds at n=37 (v=3)
+odd r=9 holds at n=37 (v=3)
+odd r=3 holds at n=40 (v=2)
+odd r=5 holds at n=40 (v=2)
+odd r=7 holds at n=40 (v=2)
+odd r=9 holds at n=40 (v=2)
+N=60000 R=34 bad_even=0
+odd r=1: #n in [0,60000] with v=s: 2
+odd r=3: #n in [0,60000] with v=s: 2584
+odd r=5: #n in [0,60000] with v=s: 2584
+odd r=7: #n in [0,60000] with v=s: 2584
+odd r=9: #n in [0,60000] with v=s: 2584
+odd r=11: #n in [0,60000] with v=s: 2584
+odd r=13: #n in [0,60000] with v=s: 2584
+odd r=15: #n in [0,60000] with v=s: 2584
+odd r=17: #n in [0,60000] with v=s: 2584
+odd r=19: #n in [0,60000] with v=s: 2584
+odd r=21: #n in [0,60000] with v=s: 2584
+odd r=23: #n in [0,60000] with v=s: 2584
+odd r=25: #n in [0,60000] with v=s: 2584
+odd r=27: #n in [0,60000] with v=s: 2584
+odd r=29: #n in [0,60000] with v=s: 2584
+odd r=31: #n in [0,60000] with v=s: 2584
+odd r=33: #n in [0,60000] with v=s: 2584
