@@ -1,0 +1,5 @@
+  angle family pi/7: u=1, v=4cos^2(k pi/N): (prime, root) cases tested 768, first failure at p = None
+  angle family pi/7: CONTROL u=1, v=4cos^2+1: (prime, root) cases tested 767, first failure at p = 13
+  angle family pi/7: u=sin^2(B)/sin^2(C), v=sin^2(A)/sin^2(C), angles from the conjugates: (prime, root) cases tested 768, first failure at p = None
+  angle family pi/9: u=1, v=4cos^2(k pi/N): (prime, root) cases tested 777, first failure at p = None
+  angle family pi/9: CONTROL u=1, v=4cos^2+1: (prime, root) cases tested 776, first failure at p = 17

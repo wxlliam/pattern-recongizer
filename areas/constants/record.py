@@ -85,7 +85,7 @@ add(kind="structure", statement="Among square roots of the non-square numbers up
 
 # ------------------------------------------------------------------ Pierce squares
 add(kind="structure", statement="Take 3, then keep squaring and subtracting one: 3, 8, 63, 3968, ...  The alternating sum 1/3 - 1/8 + 1/63 - ... has a Pierce expansion made only of perfect squares: 4, 9, 16, 441, 246016, ...",
-    formal="c >= 3 integer, x_0 = c, x_{n+1} = x_n^2 - 1, S = sum_{n>=0} (-1)^n/x_n.  Pierce digits (x = 1/p1 - 1/(p1p2) + ..., p = floor(1/x), x -> 1 - px): c+1, c^2, (c+1)(c-1)^2, then (x_{k-1}/x_{k-3})^2 for k >= 4, where x_{n+2}/x_n = x_n(x_n^2-2).",
+    formal="c >= 3 integer, x_0 = c, x_{n+1} = x_n^2 - 1, S = sum_{n>=0} (-1)^n/x_n.  Pierce digits (x = 1/p1 - 1/(p1p2) + ..., p = floor(1/x), x -> 1 - px): c+1, c^2, (c+1)(c-1)^2, then (x_2/x_0)^2, (x_3/x_1)^2, ...: the k-th digit (k = 1 first) is (x_{k-2}/x_{k-4})^2 for k >= 4, where x_{n+2}/x_n = x_n(x_n^2-2).  All digits are perfect squares exactly when c+1 is a square (c = 3, 8, 15, ...).",
     source="detector all_perfect_powers on Pierce digits of zoo constant QS-[3,0,-1]", discovery_range="c = 3, 8 digits (2000-bit bracket)",
     truth="Proven", truth_detail="areas/constants/proofs/S7-0008.md (telescoping: 1/(x_n x_{n+1})^2 = 1/x_{n+1}^2 - 1/x_{n+1} + 1/x_n^2).  Tested for c = 3..12: 17-18 certified digits each (1,600,000-bit brackets).",
     novelty="Not found by us", novelty_detail="OEIS local: 4,9,16,441,246016,... ; 21,496,249921,... ; 5,16,45,3136,...: no hits. arXiv 'Pierce expansion'+quadratic, 'Pierce expansions': nothing matching. Same genre as Shallit, 'Some predictable Pierce expansions' (Fibonacci Quart. 1984) and Sondow 2009.14644.",
@@ -255,7 +255,7 @@ add(kind="closed_form", statement="If each numerator of a continued fraction is 
     novelty="Known", novelty_detail="Equivalence transformations of continued fractions (Perron; Jones & Thron ch. 2).",
     status="lemma", drop_reason="equivalence transformation of a periodic continued fraction", surplus_bits=round(205 * 3.32 - 27 - 15, 1), hypotheses_tried=1008 * 37, script=PY + "pcf.py verify")
 add(kind="constant", statement="Continued fractions with denominators n + const (or 2n + const) and a constant numerator give ratios of Bessel functions or tanh values.",
-    formal="a = n + a0, b = c (c = 1, 2, 3): Moebius transforms of sqrt(c) I_1(2 sqrt c)/I_0(2 sqrt c); a = 2n+1 or 2n+3, b = c: sqrt(c) tanh(sqrt c) (c = 1: (e^2+1)/(e^2-1)); a = 2n+2, 2n+4, b = 1: I_1(1)/I_0(1); a = n + a0, b = 2n + odd: also Moebius transforms of I_1(1)/I_0(1). 29 instances in data/pcf_verified.json.",
+    formal="a = n + a0, b = c (c = 1, 2, 3): Moebius transforms of sqrt(c) I_1(2 sqrt c)/I_0(2 sqrt c); a = 2n+1 or 2n+3, b = c: sqrt(c) tanh(sqrt c) (c = 1: (e^2+1)/(e^2-1)); a = 2n+2, 2n+4, b = 1: I_1(1)/I_0(1); a = n + a0, b = 2n + odd: also Moebius transforms of I_1(1)/I_0(1). 27 instances in data/pcf_verified.json.",
     source="pcf.py explore", discovery_range="70 digits",
     truth="Numerical", truth_detail=f"{mind} digits (exact convergent brackets vs arb balls) for each instance",
     novelty="Known", novelty_detail="Lambert 1761 (tanh), Euler; Bessel-ratio continued fraction I_{v+1}(z)/I_v(z) (Perron; Gauss's 0F1 fraction); Kummer relations 1F1(a;2a;z) for the b = 2n+odd cases.",
