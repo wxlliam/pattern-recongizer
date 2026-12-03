@@ -64,7 +64,7 @@ def main():
     qlog = [json.loads(l) for l in (ROOT / "ledger" / "queries.jsonl").read_text().splitlines() if '"S3-' in l]
     summary = []
     with budget("S3-patterns", "census of pattern classes: record candidates") as b:
-        b["raw_hypotheses"] = 4274 + 844 + 1020 * 30
+        import os; b["raw_hypotheses"] = int(os.environ.get("S3_RAW", 4274 + 844 + 1020 * 30))  # set S3_RAW for later batches so the main census is not counted again
         for c in CD.C[skip:]:
             qids = []
             bits = 0.0
