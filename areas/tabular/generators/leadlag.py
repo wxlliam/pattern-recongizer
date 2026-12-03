@@ -108,13 +108,13 @@ class LeadLag(Hyp):
                    for i in range(5)]
             return {"points": pts, "period": sd.period()}
         return {"type": "line", "xlabel": f"change in {self.x} (bin mean)",
-                "ylabel": f"mean change in {self.y}, {self.k} steps later",
+                "ylabel": f"mean change in {self.y}, {self.k} step{'s' if self.k > 1 else ''} later",
                 "discovery": panel(sd_d), "holdout": panel(sd_h)}
 
 
 def generate(table, P) -> GenOut:
     s = table.series
-    if s is None:
+    if s is None or table.sorted_by is not None:      # rows not in time order: "k steps later" means nothing
         return GenOut([])
     cols = [c for c in s.columns if table.prof[c].kind == "numeric"][:P.max_series]
     hyps = []

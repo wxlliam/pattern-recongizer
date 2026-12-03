@@ -6,6 +6,7 @@ outcomes; it only describes the data.
 """
 from __future__ import annotations
 
+import csv
 import itertools
 import json
 import re
@@ -50,14 +51,8 @@ def list_files(path: Path) -> list[Path]:
 def load_file(path: Path) -> list[tuple[str, pd.DataFrame]]:
     suf = path.suffix.lower()
     if suf in (".csv", ".tsv", ".txt"):
-        sep = "\t" if suf == ".tsv" else ","
-        try:
-            df = pd.read_csv(path, sep=sep)
-        except UnicodeDecodeError:
-            df = pd.read_csv(path, sep=sep, encoding="latin-1")
-        if df.shape[1] == 1 and suf != ".tsv":
-            df = pd.read_csv(path, sep=None, engine="python")
-        return [(path.stem, df)]
+        df = read_delimited(path)
+        return [] if df is None else [(path.stem, df)]
     if suf in (".xlsx", ".xlsm"):
         sheets = pd.read_excel(path, sheet_name=None)
         return [(f"{path.stem}[{s}]", d) for s, d in sheets.items() if len(d)]
@@ -72,6 +67,52 @@ def load_file(path: Path) -> list[tuple[str, pd.DataFrame]]:
     raise ValueError(f"unsupported file type: {path}")
 
 
+def read_delimited(path: Path) -> pd.DataFrame | None:
+    """Read a CSV/TSV export the way people actually get them from banks and shops.
+
+    The delimiter is chosen from , ; tab | by which one gives the most lines a consistent number of
+    fields; title lines above the header (account name, export date) are skipped; lines with a
+    different number of fields (a totals line, a footer) are skipped and counted in a note.
+    Returns None for a file that is not a table (a README, an empty file)."""
+    raw = path.read_bytes()
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("latin-1")
+    lines = [l for l in text.splitlines() if l.strip()]
+    if len(lines) < 2:
+        return None
+    seps = ["\t"] if path.suffix.lower() == ".tsv" else [",", ";", "\t", "|"]
+    best = None
+    sample = lines[:400]
+    for sep in seps:
+        counts = np.array([len(r) for r in csv.reader(sample, delimiter=sep)])
+        vals, cn = np.unique(counts, return_counts=True)
+        m = int(vals[np.argmax(cn)])
+        share = float((counts == m).mean())
+        if m >= 2 and (best is None or (share, m) > (best[1], best[2])):
+            best = (sep, share, m, counts)
+    if best is None or best[1] < 0.5:
+        return None
+    sep, _, m, counts = best
+    first = int(np.flatnonzero(counts == m)[0])
+    body = lines[first:]
+    rows = list(csv.reader(body, delimiter=sep))
+    good = [r for r in rows if len(r) == m]
+    bad = len(rows) - len(good)
+    if len(good) < 2:
+        return None
+    header = [h.strip() for h in good[0]]
+    df = pd.DataFrame(good[1:], columns=header).replace({"": np.nan})
+    notes = []
+    if first:
+        notes.append(f"{first} line(s) above the column headers were skipped (a title or account details)")
+    if bad:
+        notes.append(f"{bad} line(s) with a different number of fields were skipped (totals or footer lines?)")
+    df.attrs["notes"] = notes
+    return df
+
+
 # ---------------------------------------------------------------- cleaning
 
 def _loose_numeric(s: pd.Series) -> pd.Series | None:
@@ -80,8 +121,14 @@ def _loose_numeric(s: pd.Series) -> pd.Series | None:
     nn = nn[nn != ""]
     if len(nn) == 0:
         return None
-    t = s.astype(str).str.strip()
-    neg = t.str.match(r"^\(.*\)$")
+    t = s.astype(str).str.strip().str.replace("\u2212", "-", regex=False)
+    # bank conventions: (45.00), 45.00-, 45.00 DR are debits; 45.00 CR is a credit
+    neg = t.str.match(r"^\(.*\)$") | t.str.match(r"^[^-]*\d-$") | t.str.match(r"(?i)^.*\d\s*DR$")
+    t = t.str.replace(r"(?i)\s*(DR|CR)$", "", regex=True).str.replace(r"^([^-]*\d)-$", r"\1", regex=True)
+    nn2 = t[s.notna()]
+    # decimal comma (1.234,56 or 12,5): every value with a separator ends in ',d' or ',dd', none in '.d' or '.dd'
+    if nn2.str.contains(r",\d{1,2}\)?$").mean() > 0.5 and not nn2.str.contains(r"\.\d{1,2}\)?$").any():
+        t = t.str.replace(".", "", regex=False).str.replace(",", ".", regex=False)
     t = t.str.replace(r"[()$€£,%\s]", "", regex=True)
     out = pd.to_numeric(t.where(s.notna()), errors="coerce")
     out = out.where(~neg, -out)
@@ -274,11 +321,14 @@ def _tol(v: np.ndarray) -> float:
         return 1e-9
     if np.all(np.abs(v * 100 - np.round(v * 100)) < 1e-6):
         return 0.0051
+    for d in range(3, 7):          # a column rounded to d decimals (shares, rates): half a unit of the last digit
+        if np.all(np.abs(v * 10 ** d - np.round(v * 10 ** d)) < 1e-6):
+            return 0.51 * 10.0 ** -d
     return 1e-6 * max(float(np.abs(v).max()), 1.0)
 
 
 def scan_relations(df: pd.DataFrame, cols: list[str], max_parts: int = 3, sample: int = 120):
-    """Look for columns that equal a sum of 1..3 other columns, or a product of two.
+    """Look for columns that equal a sum of 1..3 other columns, a product of two, or a ratio of two.
 
     Returns (relations, tried).  A relation is a dict with target, parts, op, rate (share
     of non-trivial rows that match).  `tried` counts every combination examined, including
@@ -301,6 +351,9 @@ def scan_relations(df: pd.DataFrame, cols: list[str], max_parts: int = 3, sample
     pr = list(itertools.combinations(range(nc), 2))
     combos += pr
     ops += ["product"] * len(pr)
+    rt = list(itertools.permutations(range(nc), 2))      # a share or rate: target = a / b
+    combos += rt
+    ops += ["ratio"] * len(rt)
     idx = [np.array([c[j] if j < len(c) else -1 for c in combos]) for j in range(3)]
     S = np.zeros((len(sel), len(combos)))
     for j in range(3):
@@ -310,7 +363,11 @@ def scan_relations(df: pd.DataFrame, cols: list[str], max_parts: int = 3, sample
     prodmask = np.array([o == "product" for o in ops])
     if prodmask.any():
         S[:, prodmask] = X[:, idx[0][prodmask]] * X[:, idx[1][prodmask]]
-    sizes = np.array([len(c) for c in combos], float)
+    ratiomask = np.array([o == "ratio" for o in ops])
+    if ratiomask.any():
+        with np.errstate(divide="ignore", invalid="ignore"):
+            S[:, ratiomask] = X[:, idx[0][ratiomask]] / X[:, idx[1][ratiomask]]
+    sizes = np.array([1 if o == "ratio" else len(c) for c, o in zip(combos, ops)], float)
     member = np.zeros((len(combos), nc), bool)
     for ci, c in enumerate(combos):
         member[ci, list(c)] = True
@@ -327,14 +384,17 @@ def scan_relations(df: pd.DataFrame, cols: list[str], max_parts: int = 3, sample
         for ci in np.flatnonzero(legal & (rate >= 0.8) & (nz.sum(0) >= 10)):
             c, op = combos[ci], ops[ci]
             parts = [cols[j] for j in c]
-            Sf = sum(arr[p] for p in parts) if op == "sum" else arr[parts[0]] * arr[parts[1]]
-            okf = np.abs(Sf - T) <= tol * len(parts)
+            with np.errstate(divide="ignore", invalid="ignore"):
+                Sf = (sum(arr[p] for p in parts) if op == "sum" else arr[parts[0]] * arr[parts[1]] if op == "product"
+                      else arr[parts[0]] / arr[parts[1]])
+            k = 1 if op == "ratio" else len(parts)
+            okf = np.abs(Sf - T) <= tol * k
             nzf = ((T != 0) | (Sf != 0)) & np.isfinite(T) & np.isfinite(Sf)
             if nzf.sum() < 10:
                 continue
             r = float(okf[nzf].mean())
             if r >= 0.9:
-                rels.append(dict(target=t, parts=parts, op=op, rate=r, tol=tol * len(parts)))
+                rels.append(dict(target=t, parts=parts, op=op, rate=r, tol=tol * k))
     best: dict[str, dict] = {}
     for r in rels:
         cur = best.get(r["target"])
@@ -368,6 +428,8 @@ class Table:
     series_w: pd.DataFrame | None = None          # series with each column's own AR(p) past removed (lead-lag ranks)
     series_level: list = field(default_factory=list)  # columns used as levels, not differenced
     panel_key: str | None = None                  # entity column of a long-format panel
+    sorted_by: str | None = None                  # no time column and rows sorted by this column
+    period_cols: list = field(default_factory=list)   # monthly figures repeated on every row of the month
     panel_codes: np.ndarray | None = None
     cut: tuple | None = None                      # (main_cut_pos, series_cut_pos)
 
@@ -397,6 +459,8 @@ class Table:
         df = self.df
         self.num = {}
         for c in self.target_cols():
+            if c in self.period_cols:
+                continue
             self.num[c] = df[c].to_numpy(float)
         # binary string columns become rate targets
         for c, p in self.prof.items():
@@ -421,7 +485,7 @@ class Table:
 
     def _prepare_series(self, P):
         df = self.df
-        cols = [c for c, p in self.prof.items() if p.kind == "numeric"]
+        cols = [c for c, p in self.prof.items() if p.kind == "numeric" and c not in self.period_cols]
         self.series, self.series_feat, self.series_price, self.series_time = None, {}, {}, None
         self.series_w, self.series_level = None, []
         if len(cols) < 2:
@@ -486,12 +550,13 @@ class Table:
             df[c] = df[c].to_numpy()[rng.permutation(len(df))]
         t = Table(self.name, df, self.prof, self.time_col, [], [], 0, list(self.notes), scrambled=True)
         t.panel_key, t.panel_codes = self.panel_key, self.panel_codes
+        t.sorted_by, t.period_cols = self.sorted_by, list(self.period_cols)
         t.prepare(P)
         return t
 
 
 def build_table(name: str, raw: pd.DataFrame, P) -> Table:
-    notes = []
+    notes = list(raw.attrs.get("notes", []))
     df = clean_frame(raw, notes)
     df["__row"] = np.arange(1, len(df) + 1)
     prof = profile_columns(df.drop(columns="__row"))
@@ -510,6 +575,19 @@ def build_table(name: str, raw: pd.DataFrame, P) -> Table:
         df["__ooo"] = (t < prevmax).to_numpy()
         df = df.sort_values(tc, kind="mergesort").reset_index(drop=True)
     tab = Table(name, df, prof, tc, notes=notes)
+    if tc is None:
+        sb = sorted_by(df, prof)
+        if sb is not None:
+            tab.sorted_by = sb
+            notes.append(f"no date column and the rows are sorted by {sb}: row order is not time order, so level "
+                         "shifts and lead-lag were not searched; the first 60% / last 40% split is a split by "
+                         f"{sb}, not by time")
+    else:
+        tab.period_cols = period_aggregates(df, prof, tc)
+        for c in tab.period_cols:
+            notes.append(f"{c} has one value per calendar month, repeated on every row of the month (a monthly figure, "
+                         "possibly computed from the whole month including later rows): it was not used as a "
+                         "predictor, a target or in lead-lag")
     pk = panel_key(df, prof, tc)
     if pk is not None:
         tab.panel_key = pk
@@ -523,6 +601,43 @@ def build_table(name: str, raw: pd.DataFrame, P) -> Table:
     tab.monotone = monotone_pairs(df, nums)
     tab.prepare(P)
     return tab
+
+
+def sorted_by(df, prof, share: float = 0.98) -> str | None:
+    """A non-date column the file is sorted by (numeric, or text in alphabetical order), or None."""
+    for c, p in prof.items():
+        if p.kind in ("constant", "date") or p.n_unique < 3:
+            continue
+        s = df[c].dropna()
+        if len(s) < 30:
+            continue
+        if p.kind in ("numeric", "identifier") and pd.api.types.is_numeric_dtype(s):
+            d = np.diff(s.to_numpy(float))
+            up, down = (d >= 0).mean(), (d <= 0).mean()
+            if p.kind == "identifier" and up >= share:
+                continue                                  # increasing row ids: the file's own order, no harm
+        else:
+            v = s.astype(str).to_numpy()
+            up, down = (v[1:] >= v[:-1]).mean(), (v[1:] <= v[:-1]).mean()
+        if max(up, down) >= share:
+            return c
+    return None
+
+
+def period_aggregates(df, prof, tc) -> list[str]:
+    """Numeric columns that are constant within each calendar month (a monthly total or count repeated on rows)."""
+    mon = df[tc].dt.to_period("M")
+    nm = mon.nunique()
+    if nm < 3 or len(df) < 3 * nm:
+        return []
+    out = []
+    for c, p in prof.items():
+        if p.kind != "numeric":
+            continue
+        g = df.groupby(mon)[c].nunique(dropna=True)
+        if (g <= 1).mean() >= 0.95 and df[c].nunique() > 1:
+            out.append(c)
+    return out
 
 
 def panel_key(df, prof, tc) -> str | None:
@@ -568,15 +683,30 @@ def long_to_wide(tab: Table, P) -> Table | None:
     return build_table(f"{tab.name}::wide({px} by {sym})", w.reset_index(), P)
 
 
-def load_tables(path: str | Path, P) -> list[Table]:
+def load_tables(path: str | Path, P, skipped: list | None = None) -> list[Table]:
+    """Every table in a file or folder.  A file that cannot be read is skipped with its reason in
+    `skipped` (one unreadable file must not stop the run on the others)."""
     out = []
+    skipped = [] if skipped is None else skipped
     for f in list_files(Path(path)):
-        for name, raw in load_file(f):
+        try:
+            loaded = load_file(f)
+        except Exception as e:   # noqa: BLE001  (any unreadable file: say so, carry on)
+            skipped.append((str(f), f"{type(e).__name__}: {str(e)[:200]}"))
+            continue
+        if not loaded:
+            skipped.append((str(f), "not a table (empty, or no consistent columns)"))
+        for name, raw in loaded:
             if len(raw) < 30:
+                skipped.append((f"{f} ({name})", f"only {len(raw)} rows; at least 30 are needed"))
                 continue
-            tab = build_table(name, raw, P)
+            try:
+                tab = build_table(name, raw, P)
+                w = long_to_wide(tab, P)
+            except Exception as e:   # noqa: BLE001
+                skipped.append((f"{f} ({name})", f"could not be prepared: {type(e).__name__}: {str(e)[:200]}"))
+                continue
             out.append(tab)
-            w = long_to_wide(tab, P)
             if w is not None:
                 out.append(w)
     return out

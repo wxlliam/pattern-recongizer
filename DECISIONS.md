@@ -60,3 +60,9 @@ Reason: the user asked for it. No result in the paper depends on which model ran
 One small round (40 parameter sets, about 54 core-minutes) matched the frozen La Jolla table on 12 easy instances, fell short on 28 and improved none. Plain annealing is already 1 to 3 blocks behind the best-known sizes at a few thousand t-subsets, and those entries come from thirty years of dedicated heuristics and algebraic constructions.
 
 Reason: the scoping round existed to find out cheaply whether the table has reachable slack; it does not, at this budget. The code, checker and results stay in `areas/coverings/`. No second math target is started without the user's say, because the user asked to limit compute. The downloaded table (8 MB) is not tracked; `areas/coverings/fetch.py` fetches it again.
+
+## 26. Round 2: the data tool was attacked before any real file was read
+
+A second agent ran 600 synthetic runs in 20 families shaped like real exports (heavy-tailed returns, bank transactions, drifting product mix, long-format panels, leaked future columns, wrongly parsed dates). Before fixes, six families produced false survivors in 25 to 30 of 30 runs; after eight method fixes, each with a regression test, all 20 families gave zero. Known gaps left open: no detector for recurring payments (small monthly groups are never found), mechanical but inexact relations (revenue against quantity) are reported as unexplained, and row order is treated as time when there is no date column.
+
+Reason: the author's own calibration used Gaussian noise and random walks only, which is not what financial exports look like. Scripts are in `debunk/tabular/`.

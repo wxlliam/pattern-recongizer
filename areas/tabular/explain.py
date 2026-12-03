@@ -23,7 +23,7 @@ COPY_R = 0.9    # a lead-lag rank correlation this strong on both periods means 
 
 
 def size_column(table) -> str | None:
-    nums = [c for c, p in table.prof.items() if p.kind == "numeric"]
+    nums = [c for c, p in table.prof.items() if p.kind == "numeric" and c in table.num]
     hinted = [c for c in nums if SIZE_HINT.search(c)]
     if hinted:
         return hinted[0]
@@ -49,7 +49,8 @@ def related_sets(table, hyps) -> list:
     """Column groups tied together by an exact rule (sum, product, running balance) or a monotone function."""
     sets = [set(p) for p in table.monotone]
     for h in hyps:
-        if h.kind == "rule" and h.family in ("total = sum of parts", "total = product of parts", "running balance"):
+        if h.kind == "rule" and h.family in ("total = sum of parts", "total = product of parts",
+                                           "share = ratio of columns", "running balance"):
             sets.append(set(h.columns))
     # join groups that share a column: two running totals of the same amount (month-to-date and
     # cumulative) are tied to each other through it, though no single rule names both

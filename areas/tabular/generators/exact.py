@@ -9,6 +9,7 @@ from __future__ import annotations
 import math
 
 import numpy as np
+from scipy.stats import binom
 
 from ..hypotheses import GenOut, Hyp, Result
 from ..stats import lag1
@@ -22,8 +23,9 @@ class Rule(Hyp):
 
     def __init__(self, family: str, columns: tuple, text: str, ok: np.ndarray, applicable: np.ndarray,
                  bits_per_row: float, invariant: bool = False, formal: str = "", wrong: list | None = None,
-                 explain_cols: tuple = ()):
+                 explain_cols: tuple = (), rate: float | None = None):
         self.family = family
+        self.rate = rate          # share of rows needed for the rule to hold (None: params.rule_rate)
         self.columns = columns
         self.text = text
         self.ok = ok
@@ -64,13 +66,14 @@ class Rule(Hyp):
         return self._count(sd_h)
 
     def held(self, rd, P):
-        return rd is not None and rd.n >= P.min_rule_rows and rd.effect >= P.rule_rate
+        return rd is not None and rd.n >= P.min_rule_rows and rd.effect >= (self.rate or P.rule_rate)
 
     def replicates(self, rd, rh, P):
         if rh.n < P.min_rule_rows:
             return False, f"only {rh.n} rows in the holdout can test the rule", False
-        if rh.effect < P.rule_rate:
-            return False, f"rule matches {rh.effect:.1%} of holdout rows (needs {P.rule_rate:.0%})", True
+        need = self.rate or P.rule_rate
+        if rh.effect < need:
+            return False, f"rule matches {rh.effect:.1%} of holdout rows (needs {need:.0%})", True
         return True, "", True
 
     def statement(self, rd, rh=None, P=None):
@@ -129,10 +132,16 @@ def _sumrule(table, r) -> Rule:
         sym = " + ".join(r["parts"])
         fam = "total = sum of parts"
         text = f"{r['target']} equals {sym}"
-    else:
+    elif r["op"] == "product":
         S = df[r["parts"][0]].to_numpy(float) * df[r["parts"][1]].to_numpy(float)
         sym = " x ".join(r["parts"])
         fam = "total = product of parts"
+        text = f"{r['target']} equals {sym}"
+    else:
+        with np.errstate(divide="ignore", invalid="ignore"):
+            S = df[r["parts"][0]].to_numpy(float) / df[r["parts"][1]].to_numpy(float)
+        sym = " / ".join(r["parts"])
+        fam = "share = ratio of columns"
         text = f"{r['target']} equals {sym}"
     app = ((T != 0) | (S != 0)) & np.isfinite(T) & np.isfinite(S)
     ok = np.abs(S - T) <= r["tol"]
@@ -222,33 +231,40 @@ def _sign_rules(table, P):
         for name, ok, word in (("non-negative", x >= 0, "never negative"), ("non-positive", x <= 0, "never positive")):
             tried += 1
             rate = ok[fin].mean()
-            if rate >= P.rule_rate:
+            if rate >= P.sign_rate:
                 colrule[(c, name)] = True
                 if rate == 1.0:
                     continue
-                out.append(Rule("sign convention", (c,), f"{c} should be {word}", ok, fin, 1.0, invariant=True,
+                out.append(Rule("sign convention", (c,), f"{c} should be {word}", ok, fin, 1.0, invariant=True, rate=P.sign_rate,
                                 formal=f"{c} {'>=' if name == 'non-negative' else '<='} 0",
                                 wrong=["Credits, refunds and corrections legitimately flip the sign."]))
-    for c in table.cat_cols():
-        if table.prof[c].small_int:
-            continue
-        vc = df[c].value_counts()
-        for lvl, cnt in vc.items():
-            if cnt < 2 * P.min_group:
-                continue
-            m = (df[c] == lvl).to_numpy()
-            for v in cols:
-                x = df[v].to_numpy(float)
-                fin = np.isfinite(x) & m
-                for name, ok, word in (("non-negative", x >= 0, "positive"), ("non-positive", x <= 0, "negative")):
-                    tried += 1
-                    if (v, name) in colrule or fin.sum() < 2 * P.min_group:
+    groups = [(c, lvl) for c in table.cat_cols() if not table.prof[c].small_int
+              for lvl, cnt in df[c].value_counts().items() if cnt >= 2 * P.min_group]
+    n_group_tests = max(2 * len(cols) * len(groups), 1)
+    for c, lvl in groups:
+        m = (df[c] == lvl).to_numpy()
+        for v in cols:
+            x = df[v].to_numpy(float)
+            fin = np.isfinite(x) & m
+            fin_all = np.isfinite(x)
+            for name, ok, word in (("non-negative", x >= 0, "positive"), ("non-positive", x <= 0, "negative")):
+                tried += 1
+                if (v, name) in colrule or fin.sum() < 2 * P.min_group:
+                    continue
+                if ok[fin].mean() >= P.sign_rate:
+                    # the group must be clearly cleaner than the column as a whole; if 3% of all amounts are
+                    # refunds, a merchant with 1 refund in 300 rows is just a lucky draw, not a convention
+                    q = 1.0 - float(ok[fin_all].mean())
+                    nb = int((fin & ~ok).sum())
+                    if binom.cdf(nb, int(fin.sum()), q) > P.disc_p / n_group_tests:
                         continue
-                    if ok[fin].mean() >= P.rule_rate:
-                        out.append(Rule("sign convention", (c, v), f"when {c} is {lvl!r}, {v} should be {word}", ok, fin, 1.0,
-                                        formal=f"{v} {'>=' if name == 'non-negative' else '<='} 0 where {c} = {lvl!r}",
-                                        wrong=["A transaction type label may be applied loosely; the amount's sign may be the truth."],
-                                        explain_cols=(c, v)))
+                    out.append(Rule("sign convention", (c, v), f"when {c} is {lvl!r}, {v} should be {word}", ok, fin, 1.0,
+                                    rate=P.sign_rate,
+                                    formal=(f"{v} {'>=' if name == 'non-negative' else '<='} 0 where {c} = {lvl!r}; the group's "
+                                            "other-sign count must be improbably low given the column's overall rate "
+                                            "(binomial, p below disc_p / number of group tests)"),
+                                    wrong=["A transaction type label may be applied loosely; the amount's sign may be the truth."],
+                                    explain_cols=(c, v)))
     return out, tried
 
 

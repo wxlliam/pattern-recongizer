@@ -18,6 +18,8 @@ class Params:
     seed: int = 0
     outlier_k: float = 8.0         # robust sigmas for an "unusual value"
     rule_rate: float = 0.90        # an exact rule "holds" if it matches at least this share of rows
+    sign_rate: float = 0.99        # a sign convention needs 99%: a column with 1 row in 30 of the other sign
+                                   # is a mix of debits and credits (refunds, salary), not a broken convention
     min_rule_rows: int = 20
     max_series: int = 40           # cap on series entering the lead-lag pair search
     max_threshold_cols: int = 25   # cap on numeric columns used as threshold features

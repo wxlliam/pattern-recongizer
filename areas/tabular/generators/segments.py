@@ -21,7 +21,7 @@ def generate(table, P) -> GenOut:
                 if tgt == col or tgt.startswith(f"is:{col}="):
                     continue
                 hyps.append(GroupDiff("segment", tgt, ("cat", col, lvl)))
-    num_feats = [c for c, p in table.prof.items() if p.kind == "numeric"][:P.max_threshold_cols]
+    num_feats = [c for c, p in table.prof.items() if p.kind == "numeric" and c not in table.period_cols][:P.max_threshold_cols]
     for col in num_feats:
         for q in QUANTILES:
             for tgt in targets:

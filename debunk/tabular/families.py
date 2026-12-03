@@ -192,6 +192,29 @@ def kpi_daily(seed):
                                      "avg_order_value": aov.round(2), "conversion_pct": (100 * orders / visits).round(3)})}
 
 
+def growth(seed):
+    """Daily revenue with exponential growth and nothing else (no seasonality, no weekday effect)."""
+    r = np.random.default_rng(seed)
+    n = int(r.integers(700, 1500))
+    g = r.uniform(0.3, 1.2) / 365
+    rev = 1000 * np.exp(g * np.arange(n) + 0.3 * r.standard_normal(n))
+    return {"growth.csv": pd.DataFrame({"date": pd.date_range("2020-03-01", periods=n).strftime("%Y-%m-%d"),
+                                        "revenue": rev.round(2), "orders": r.poisson(rev / 50),
+                                        "returns": r.poisson(3, n)})}
+
+
+def ramp(seed):
+    """A business launch: logistic ramp of daily orders, then a plateau; no calendar effect."""
+    r = np.random.default_rng(seed)
+    n = 1100
+    t = np.arange(n)
+    level = 200 / (1 + np.exp(-(t - r.uniform(150, 400)) / 60))
+    orders = r.poisson(level + 5)
+    return {"ramp.csv": pd.DataFrame({"date": pd.date_range("2021-01-01", periods=n).strftime("%Y-%m-%d"),
+                                      "orders": orders, "basket": np.exp(r.normal(3.5, 0.4, n)).round(2),
+                                      "staff": r.integers(3, 9, n)})}
+
+
 # ------------------------------------------------------------------ 4. structural traps
 
 def sorted_by_amount(seed):
@@ -327,6 +350,8 @@ FAMILIES = {
     "bank": (bank, allowed_bank),
     "sales": (sales, allowed_sales),
     "kpi": (kpi_daily, same_day_allowed),
+    "growth": (growth, same_day_allowed),
+    "ramp": (ramp, none_allowed),
     "sorted": (sorted_by_amount, allowed_sorted),
     "nodate": (no_date, none_allowed),
     "daymonth": (daymonth, none_allowed),

@@ -209,7 +209,8 @@ def generate(table, P) -> GenOut:
         p = table.prof.get(c)
         if p is None or p.kind != "numeric":
             continue
-        hyps.append(Regime(c, P.regime_grid))
+        if table.sorted_by is None:                    # a "shift at row r" in a value-sorted file is the sort itself
+            hyps.append(Regime(c, P.regime_grid))
         a = table.num[c]
         a = a[np.isfinite(a)]
         skewed = len(a) > 10 and a.min() > 0 and _skew(a) > 1.0

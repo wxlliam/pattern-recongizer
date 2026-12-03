@@ -343,3 +343,139 @@ def test_surplus_bits_matches_hunter_arithmetic():
     # hunter: info_bits(terms) - 8*params - log2(N); feed it one "term" worth exactly ev bits
     term = int(round(2 ** ev)) - 2
     assert abs(surplus_bits(p, N, fitted_params=2) - hunter_bits([term], 2, N)) < 1e-6
+
+
+# ------------------------------------------------------------------ regressions from the adversarial audit
+# (realistic financial / business shapes that used to produce false survivors, crashes or silent misreads)
+
+def correlated_stationary(seed, n=900):
+    """Daily KPIs or exported daily returns: correlated on the same day, no lead at all."""
+    r = np.random.default_rng(seed)
+    f = r.standard_normal(n)
+    cols = {"date": dates(n)}
+    for j, nm in enumerate(("visits", "orders", "ret_x", "ret_y")):
+        cols[nm] = 0.8 * f + 0.6 * r.standard_normal(n)
+    return pd.DataFrame(cols)
+
+
+def test_same_day_correlation_is_not_reported_as_a_lead():
+    # differencing stationary columns used to manufacture "X leads Y" with correlation -corr/2
+    for seed in range(4):
+        rr, tab = hunt(correlated_stationary(seed))
+        assert not survivors(rr, "lead-lag"), [c.statement for c in survivors(rr, "lead-lag")]
+        assert "visits" in tab.series_level
+
+
+def test_long_format_random_walks_give_no_segment_patterns():
+    r = np.random.default_rng(1)
+    n, d = 700, dates(700)
+    df = pd.concat([pd.DataFrame({"date": d, "ticker": f"T{j}", "close": 100 * np.exp(np.cumsum(0.015 * r.standard_normal(n)))})
+                    for j in range(6)]).sort_values(["date", "ticker"])
+    tab = build_table("panel", df, Params(scramble_k=0))
+    assert tab.panel_key == "ticker"
+    rr = run_tables([tab], Params(scramble_k=0))
+    assert not [c for c in survivors(rr) if c.kind == "pattern"], [c.statement for c in survivors(rr)]
+
+
+def test_day_month_order_decided_once_per_column():
+    from areas.tabular.ingest import clean_frame
+    notes = []
+    s = pd.date_range("2022-01-01", periods=60).strftime("%d/%m/%Y")
+    out = clean_frame(pd.DataFrame({"date": s, "x": range(60)}), notes)
+    assert out["date"].is_monotonic_increasing and out["date"].iloc[4] == pd.Timestamp("2022-01-05")
+    amb = pd.date_range("2022-01-01", periods=12, freq="MS").strftime("%d/%m/%Y")   # every day is 01
+    out2 = clean_frame(pd.DataFrame({"date": amb, "x": range(12)}), notes)
+    assert out2["date"].is_monotonic_increasing and notes   # ambiguous: chosen by date order, and said so
+    iso = clean_frame(pd.DataFrame({"date": ["2021-05-03", "2021-03-13"], "x": [1, 2]}))
+    assert iso["date"].iloc[0] == pd.Timestamp("2021-05-03")
+
+
+def test_stale_print_is_labelled_a_delayed_copy():
+    r = np.random.default_rng(3)
+    n = 900
+    pa = 100 * np.exp(np.cumsum(0.01 * r.standard_normal(n)))
+    pb = np.concatenate([[pa[0]], pa[:-1]]) * np.exp(0.002 * r.standard_normal(n))
+    rr, _ = hunt(pd.DataFrame({"date": dates(n), "px_a": pa, "px_b": pb}))
+    ll = [c for c in rr.main.records if c.family == "lead-lag" and c.columns == ["px_a", "px_b"] and c.status != "refuted"]
+    assert ll and ll[0].status == "explained" and "delayed copy" in ll[0].obviousness_detail
+    assert not survivors(rr, "lead-lag")
+
+
+def test_value_sorted_table_without_dates_has_no_order_patterns():
+    r = np.random.default_rng(4)
+    amt = np.exp(r.normal(4, 1, 1200))
+    df = pd.DataFrame({"amount": amt, "fee": 0.02 * amt + r.exponential(1, 1200), "score": r.standard_normal(1200)})
+    tab = build_table("s", df.sort_values("amount"), Params(scramble_k=0))
+    assert tab.sorted_by == "amount" and any("sorted by amount" in n for n in tab.notes)
+    rr = run_tables([tab], Params(scramble_k=0))
+    assert not [c for c in rr.main.records if c.family in ("lead-lag", "regime")]
+
+
+def test_month_totals_and_shares_are_not_patterns():
+    r = np.random.default_rng(5)
+    n = 2500
+    d = pd.Timestamp("2022-01-01") + pd.to_timedelta(np.sort(r.random(n)) * 800, unit="D")
+    df = pd.DataFrame({"date": d, "amount": np.exp(r.normal(4, 0.8, n)).round(2)})
+    mk = d.to_period("M")
+    df["month_total"] = df.groupby(mk)["amount"].transform("sum").round(2)
+    df["share"] = (df["amount"] / df["month_total"]).round(5)
+    df["cum"] = df["amount"].cumsum().round(2)
+    df["mtd"] = df.groupby(mk)["amount"].cumsum().round(2)
+    rr, tab = hunt(df)
+    assert "month_total" in tab.period_cols and "month_total" not in tab.num
+    assert any(x["op"] == "ratio" and x["target"] == "share" for x in tab.rel_candidates)
+    assert not [c for c in survivors(rr) if c.kind == "pattern"], [c.statement for c in survivors(rr)]
+
+
+def test_messy_exports_are_read_not_crashed(tmp_path):
+    r = np.random.default_rng(6)
+    n = 120
+    d = pd.date_range("2023-01-01", periods=n).strftime("%d/%m/%Y")
+    amt = np.exp(r.normal(6, 1, n))
+    euro = pd.DataFrame({"Datum": d, "Betrag": [f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") for x in amt]})
+    (tmp_path / "euro.csv").write_text(euro.to_csv(sep=";", index=False))
+    plain = pd.DataFrame({"Date": d, "Amount": amt.round(2)})
+    (tmp_path / "preamble.csv").write_text("Account ****1234\nExported 2024-01-05\n" + plain.to_csv(index=False) + ",,TOTAL,1\n")
+    drcr = pd.DataFrame({"Date": d, "Amount": [f"{x:.2f} {'DR' if i % 2 else 'CR'}" for i, x in enumerate(amt)]})
+    (tmp_path / "drcr.csv").write_text(drcr.to_csv(index=False))
+    (tmp_path / "README.txt").write_text("my exports, please keep private\nsecond line, with, commas\n")
+    (tmp_path / "empty.csv").write_text("")
+    skipped = []
+    tabs = {t.name: t for t in load_tables(tmp_path, Params(scramble_k=0), skipped)}
+    assert set(tabs) == {"euro", "preamble", "drcr"}
+    assert np.allclose(tabs["euro"].df["Betrag"].to_numpy(), amt.round(2), atol=0.006)
+    assert tabs["preamble"].prof["Amount"].kind == "numeric" and any("above the column headers" in x for x in tabs["preamble"].notes)
+    a = tabs["drcr"].df["Amount"].to_numpy()
+    assert (a[1::2] < 0).all() and (a[0::2] > 0).all()
+    assert {Path(f).name for f, _ in skipped} == {"README.txt", "empty.csv"}
+
+
+def test_refunds_and_balances_are_not_sign_problems():
+    r = np.random.default_rng(7)
+    n = 3000
+    amt = -np.exp(r.normal(3, 1, n))
+    amt[r.random(n) < 0.03] *= -1                         # refunds at every merchant alike
+    df = pd.DataFrame({"date": pd.Timestamp("2022-01-01") + pd.to_timedelta(np.sort(r.random(n)) * 700, unit="D"),
+                       "merchant": r.choice([f"m{i}" for i in range(12)], n), "amount": amt.round(2)})
+    df["balance"] = (200 + df["amount"].cumsum()).round(2)
+    P = Params(scramble_k=2)
+    rr = run_tables([build_table("bank", df, P)], P)
+    assert not survivors(rr, "sign convention"), [c.statement for c in survivors(rr, "sign convention")]
+    assert rr.valid
+
+
+def test_report_figures_stack_and_keep_axis_signs(tmp_path):
+    # one SVG per period (stack on a 390 px phone instead of shrinking text to 6 px); the y-axis
+    # labels sit inside the viewBox so a minus sign is never clipped; data problems carry no
+    # "baselines tried" line (trend or seasonality say nothing about a broken total)
+    P = Params(scramble_k=0)
+    df, _ = broken_total(4)
+    rr = run_tables([build_table("inv", df, P), build_table("w", weekday_sales(1), P)], P)
+    from areas.tabular.ledger import write_all
+    from areas.tabular.report import write_report
+    write_all(tmp_path / "o", rr)
+    h = write_report(tmp_path / "o", rr).read_text()
+    assert 'class="panels"' in h and "grid-template-columns:repeat(auto-fit,minmax(260px" in h
+    assert h.count('<svg viewBox="-22 0') >= 4
+    prob = h[h.index("Data problems"):h.index("Surviving patterns")]
+    assert "baselines were tried" not in prob

@@ -42,6 +42,8 @@ p{margin:.6rem 0}
 .chip.held b{color:var(--good)} .chip.refuted b{color:var(--bad)} .chip.insample b{color:var(--warn)}
 figure{margin:1rem 0;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 10px 8px}
 figure svg{display:block;width:100%;height:auto}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+td:first-child{white-space:nowrap}
 figcaption{font-size:.8rem;color:var(--ink2);margin-top:.4rem;line-height:1.4}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{border-collapse:collapse;font-size:.82rem;width:100%;font-variant-numeric:tabular-nums}
@@ -81,12 +83,13 @@ def _f(v, n=3) -> str:
 # ---------------------------------------------------------------- figures (inline SVG, from evidence JSON)
 
 W, H = 600, 230
+SEP = "\x00"
 PW, PL, PT, PB = 270, 44, 28, 40
 
 
 def _panel_frame(x0, title, sub):
     return (f'<text x="{x0 + PL}" y="14" font-weight="600">{esc(title)}</text>'
-            f'<text class="t2" x="{x0 + PL}" y="26">{esc(sub)}</text>')
+            f'<text class="t2" x="{x0 + PL}" y="27">{esc(sub)}</text>')
 
 
 def _yaxis(x0, lo, hi):
@@ -102,7 +105,7 @@ def _yaxis(x0, lo, hi):
 def figure(ev: dict) -> str:
     typ = ev.get("type")
     d, h = ev.get("discovery", {}), ev.get("holdout", {})
-    parts = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Discovery and holdout side by side">']
+    parts = []
     pw = (W - 20) // 2
     if typ == "bars":
         vals = [b["hi"] for p in (d, h) for b in p.get("bars", [])] + [b["value"] for p in (d, h) for b in p.get("bars", [])]
@@ -111,7 +114,8 @@ def figure(ev: dict) -> str:
         lo = 0.0 if ev.get("fixed01") else min(0.0, min(lows))
         hi = hi if hi > lo else lo + 1
         for pi, (name, p) in enumerate((("Discovery (first 60%)", d), ("Holdout (last 40%)", h))):
-            x0 = pi * (pw + 20)
+            x0 = 0                     # each period is its own SVG, so the two stack on a phone
+            parts.append(SEP)
             parts.append(_panel_frame(x0, name, p.get("period", "")))
             parts.append(_yaxis(x0, lo, hi))
             bars = p.get("bars", [])
@@ -141,7 +145,8 @@ def figure(ev: dict) -> str:
         pad = (hi - lo) * 0.08
         lo, hi = lo - pad, hi + pad
         for pi, (name, p) in enumerate((("Discovery (first 60%)", d), ("Holdout (last 40%)", h))):
-            x0 = pi * (pw + 20)
+            x0 = 0                     # each period is its own SVG, so the two stack on a phone
+            parts.append(SEP)
             parts.append(_panel_frame(x0, name, p.get("period", "")))
             parts.append(_yaxis(x0, lo, hi))
             pts = p.get(key, [])
@@ -163,15 +168,22 @@ def figure(ev: dict) -> str:
                 mx = sx(p["mark"])
                 parts.append(f'<line class="mark" x1="{mx:.1f}" x2="{mx:.1f}" y1="{PT}" y2="{H - PB}"/>')
             parts.append(f'<text class="t2" x="{x0 + PL}" y="{H - 8}">{esc(ev.get("xlabel", "position in period (left = earlier)"))}</text>')
-    parts.append("</svg>")
     unit = ev.get("unit") or ev.get("ylabel", "")
-    return f'<figure>{"".join(parts)}<figcaption>{esc(unit)}. Left: the period the pattern was found in. Right: data it had never seen.</figcaption></figure>'
+    names = ("Discovery period", "Holdout period")
+    svgs = "".join(f'<svg viewBox="-22 0 {pw + 32} {H}" role="img" aria-label="{names[i]}">{chunk}</svg>'
+                   for i, chunk in enumerate("".join(parts).split(SEP)[1:]))
+    return (f'<figure><div class="panels">{svgs}</div><figcaption>{esc(unit)}. First panel: the period the pattern was '
+            'found in. Second panel: later data it had never seen.</figcaption></figure>')
 
 
 # ---------------------------------------------------------------- sections
 
 def chips(c: dict) -> str:
     t = {"Held out of sample": "held", "Refuted": "refuted", "In-sample only": "insample"}[c["truth"]]
+    if c["kind"] == "data_problem":     # baselines (trend, seasonality) say nothing about a broken total
+        return (f'<div class="labels"><span class="chip {t}">Truth: <b>{esc(c["truth"])}</b></span>'
+                f'<span class="chip">{_f(c["surplus_bits"], 3)} surplus bits</span></div>'
+                f'<p class="note" style="margin-top:0">{esc(c["truth_detail"])}</p>')
     return (f'<div class="labels"><span class="chip {t}">Truth: <b>{esc(c["truth"])}</b></span>'
             f'<span class="chip">Obviousness: <b>{esc(c["obviousness"])}</b></span>'
             f'<span class="chip">{_f(c["surplus_bits"], 3)} surplus bits</span></div>'
@@ -272,6 +284,9 @@ def build(out: Path, records: list[dict], counts: dict, params: dict, profile: d
     else:
         h.append("<p>Nothing held on the first period.</p>")
     notes = [f"{t}: {n}" for t, p in profile.items() for n in p.get("notes", [])]
+    sk = out / "skipped.json"
+    if sk.exists():
+        notes += [f"Not analysed: {x['file']}: {x['reason']}" for x in json.loads(sk.read_text())]
     h.append("<h2>Settings and checks</h2><div class=\"scroll\"><table><tbody>" + "".join(
         f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in params.items()) + "</tbody></table></div>")
     if notes:

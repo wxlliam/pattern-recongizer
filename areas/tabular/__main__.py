@@ -31,12 +31,17 @@ def main(argv=None) -> int:
                seed=a.seed, holdout_frac=a.holdout)
     out = check_out_dir(Path(a.out))
     t0 = time.time()
-    tables = load_tables(a.path, P)
+    skipped = []
+    tables = load_tables(a.path, P, skipped)
+    for f, why in skipped:
+        print(f"skipped {f}: {why}")
     if not tables:
         print("no usable tables found (need CSV, XLSX or JSON with at least 30 rows)")
         return 2
     rr = run_tables(tables, P)
     counts = write_all(out, rr)
+    import json
+    (out / "skipped.json").write_text(json.dumps([{"file": f, "reason": w} for f, w in skipped], indent=1))
     write_report(out, rr)
     c = counts
     print(f"tables: {len(tables)}   hypotheses tried: {c['tried']}   held on discovery: {c['held_on_discovery']}")
