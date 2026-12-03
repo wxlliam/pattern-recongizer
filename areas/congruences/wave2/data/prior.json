@@ -1,0 +1,723 @@
+{
+ "S5-0046": [
+  {
+   "kind": "oeis-local",
+   "label": "a(n)=sum_k C(n,k)^2 C(n,2k)^2",
+   "qid": "c4b7f1fe0967",
+   "hits": [],
+   "terms": [
+    1,
+    1,
+    5,
+    82,
+    613,
+    5001,
+    59126,
+    621860,
+    6355301,
+    71753365,
+    813911005,
+    9131430650
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "a(n)=sum_k (-1)^k C(n,k) C(n,2k)^2",
+   "qid": "287b7e463a3e",
+   "hits": [],
+   "terms": [
+    1,
+    1,
+    -1,
+    -26,
+    -137,
+    -249,
+    2006,
+    20924,
+    87095,
+    -22625,
+    -2902751,
+    -20333686
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "a(n)=sum_k C(n+k,k)^2 C(n,2k)^2",
+   "qid": "1a36f9e1dd66",
+   "hits": [],
+   "terms": [
+    1,
+    1,
+    10,
+    145,
+    1126,
+    14626,
+    194482,
+    2321425,
+    31575430,
+    431074126,
+    5837618260,
+    81978370354
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "a(n)=sum_k C(n,2k)^4",
+   "qid": "525598c10ef2",
+   "hits": [],
+   "terms": [
+    1,
+    1,
+    2,
+    82,
+    1298,
+    10626,
+    101252,
+    1697508,
+    25239314,
+    303520690,
+    3897821252,
+    58167917028
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "valuation e11(n), n>=1",
+   "qid": "51eeaea97b00",
+   "hits": [
+    [
+     "A014081",
+     "a(n) is the number of occurrences of '11' in the binary expansion of n.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "valuation e10(n), n>=1",
+   "qid": "f23745bf0368",
+   "hits": [
+    [
+     "A033264",
+     "Number of blocks of {1,0} in the binary expansion of n.",
+     "as given"
+    ],
+    [
+     "A087116",
+     "Number of maximal groups of consecutive zeros in binary representation of n.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"2-adic valuation\" AND all:\"binomial sums\"",
+   "qid": "09e8986c11b5",
+   "err": null,
+   "hits": [
+    [
+     "1912.06919v3",
+     "Sandpile Groups of Cayley Graphs of $\\mathbb{F}_2^r$",
+     "2019"
+    ]
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Rudin-Shapiro\" AND all:\"binomial coefficients\" AND all:valuation",
+   "qid": "770ec1575e0e",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"sums of powers of binomial coefficients\" AND all:\"2-adic\"",
+   "qid": "e946dcaa8ed2",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"number of odd\" AND all:\"binomial coefficients\" AND all:\"2-adic valuation\" AND all:sum",
+   "qid": "7f4a0287fdcb",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "oeis-search",
+   "q": "2-adic valuation sum binomial(n,k)^2*binomial(n,2k)^2",
+   "qid": "e1ea5de20ce8",
+   "n": 0,
+   "hits": []
+  }
+ ],
+ "S5-0048": [
+  {
+   "kind": "oeis-local",
+   "label": "sum_k Eulerian(n,k)^2, n>=1",
+   "qid": "bc0b2b84d785",
+   "hits": [
+    [
+     "A168562",
+     "Sum of squares of Eulerian numbers in row n of triangle A008292 with a(0)=1.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    1,
+    2,
+    18,
+    244,
+    5710,
+    188908,
+    8702820,
+    524888040,
+    40393084950,
+    3853034107900,
+    446671026849916,
+    61824801560228056
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "sum_k Narayana(n,k)^2, n>=1",
+   "qid": "63f82dedb536",
+   "hits": [
+    [
+     "A319743",
+     "Row sums of A174158.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    1,
+    2,
+    11,
+    74,
+    602,
+    5452,
+    53559,
+    558602,
+    6106034,
+    69298580,
+    811086718,
+    9740402476
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "sum_k Eulerian(n,k)^4, n>=1",
+   "qid": "4fb69c19118e",
+   "hits": [],
+   "terms": [
+    1,
+    2,
+    258,
+    29284,
+    19888690,
+    16657451236,
+    38095814161860,
+    119705615636305608,
+    716442406433450786898,
+    5982241549305959665501828,
+    79166474977034536684116065476
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "valuation s2(n-1), n>=1",
+   "qid": "0e806d4a91f5",
+   "hits": [
+    [
+     "A000120",
+     "Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).",
+     "as given"
+    ],
+    [
+     "A048881",
+     "a(n) = A000120(n+1) - 1 = wt(n+1) - 1.",
+     "as given"
+    ],
+    [
+     "A105061",
+     "Triangle read by rows, based on the morphism f: 1->2, 2->3, 3->4, 4->5, 5->{5,5,9,6}, 6->7, 7->8, 8->9, 9->10, 10->{10,10,4,1}. First row is 1. If current row is a,b,c,..., then the next row is a,b,c,...,f(a),f(b),f(c),...",
+     "drop first 1"
+    ],
+    [
+     "A105062",
+     "Triangle read by rows, based on the morphism f: 1->2, 2->3, 3->4, 4->5, 5->6, 6->{6,6,10,7}, 7->8, 8->9, 9->10, 10->11, 11->12, 12->{12,12,5,1}. First row is 1. If current row is a,b,c,..., then the next row is a,b,c,...,f(a),f(b),f(c),...",
+     "drop first 1"
+    ],
+    [
+     "A105164",
+     "Triangle read by rows, based on the morphism f: 1->2, 2->3, 3->4, 4->5, 5->{5,9,7,6}, 6->7, 7->8, 8->9, 9->10, 10->{10,4,2,1}. First row is 1. If current row is a,b,c,..., then the next row is a,b,c,...,f(a),f(b),f(c),...",
+     "drop first 1"
+    ],
+    [
+     "A106487",
+     "Number of leaves in combinatorial game trees.",
+     "drop first 1"
+    ]
+   ],
+   "terms": [
+    0,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    3,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Eulerian numbers\" AND all:\"2-adic\"",
+   "qid": "25c18a3a18dc",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Narayana numbers\" AND all:\"2-adic valuation\"",
+   "qid": "da51dd814bbb",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Eulerian numbers\" AND all:\"sum of squares\" AND all:divisibility",
+   "qid": "2585c5700784",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "oeis-search",
+   "q": "sum of squares of Eulerian numbers",
+   "qid": "7de271f3d146",
+   "n": 10,
+   "hits": [
+    [
+     "A168562",
+     "Sum of squares of Eulerian numbers in row n of triangle A008292 with a(0)=1."
+    ],
+    [
+     "A257493",
+     "Number A(n,k) of n X n nonnegative integer matrices with all row and column sums equal to "
+    ],
+    [
+     "A027537",
+     "Square of the lower triangular normalized Eulerian number matrix."
+    ],
+    [
+     "A177823",
+     "Triangle of Eulerian numbers squared: A008292(n,m)^2 read by rows."
+    ],
+    [
+     "A000522",
+     "Total number of ordered k-tuples (k=0..n) of distinct elements from an n-element set: a(n)"
+    ],
+    [
+     "A000295",
+     "Eulerian numbers (Euler's triangle: column k=2 of A008292, column k=1 of A173018)."
+    ]
+   ]
+  },
+  {
+   "kind": "oeis-search",
+   "q": "sum of squares of Narayana numbers",
+   "qid": "67a41c96f861",
+   "n": 10,
+   "hits": [
+    [
+     "A001844",
+     "Centered square numbers: a(n) = 2*n*(n+1)+1. Sums of two consecutive squares. Also, consid"
+    ],
+    [
+     "A145904",
+     "Square array read by antidiagonals: Hilbert transform of the Narayana numbers A001263."
+    ],
+    [
+     "A001263",
+     "Triangle of Narayana numbers T(n,k) = C(n-1,k-1)*C(n,k-1)/k with 1 <= k <= n, read by rows"
+    ],
+    [
+     "A145596",
+     "Triangular array of generalized Narayana numbers: T(n, k) = 2*binomial(n + 1, k + 1)*binom"
+    ],
+    [
+     "A076708",
+     "Numbers k such that triangular numbers T(k) and T(k+1) sum to another triangular number (t"
+    ],
+    [
+     "A354668",
+     "Triangle read by rows: T(n,k) is the number of tilings of an (n+2*k) X 1 board using k (1,"
+    ]
+   ]
+  }
+ ],
+ "S5-0049": [
+  {
+   "kind": "oeis-local",
+   "label": "sum_k D(n-k,k)^2",
+   "qid": "0e72488a910a",
+   "hits": [
+    [
+     "A026933",
+     "Self-convolution of array T given by A008288.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    1,
+    2,
+    11,
+    52,
+    269,
+    1414,
+    7575,
+    41064,
+    224665,
+    1237898,
+    6859555,
+    38187164
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "sum_k D(n-k,k)^3",
+   "qid": "66eecc6a5a9c",
+   "hits": [],
+   "terms": [
+    1,
+    2,
+    29,
+    252,
+    2885,
+    32710,
+    390553,
+    4751736,
+    58963945,
+    741703370,
+    9436809845,
+    121171116276
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Delannoy numbers\" AND all:\"2-adic\"",
+   "qid": "de2eb689d307",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Delannoy numbers\" AND all:\"power sums\" AND all:congruence",
+   "qid": "ccbcf6213eee",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Delannoy\" AND all:\"valuation\" AND all:\"Pell\"",
+   "qid": "30f56f26b50d",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "oeis-search",
+   "q": "sum of squares of Delannoy numbers antidiagonal",
+   "qid": "d9929d33cbe6",
+   "n": 10,
+   "hits": [
+    [
+     "A008288",
+     "Square array of Delannoy numbers D(i,j) (i >= 0, j >= 0) read by antidiagonals."
+    ],
+    [
+     "A266213",
+     "Square array A(n,r), the number of neighbors at a sharp Manhattan distance r in a finite n"
+    ],
+    [
+     "A211312",
+     "Square array of Delannoy numbers D(i,j) mod 3 (i >= 0, j >= 0) read by antidiagonals."
+    ],
+    [
+     "A361745",
+     "Square array of circular Delannoy numbers A(i,j) (i >= 0, j >= 0) read by antidiagonals."
+    ],
+    [
+     "A399337",
+     "The binomial matrix of the central Delannoy numbers, square array read by ascending antidi"
+    ],
+    [
+     "A026729",
+     "Square array of binomial coefficients T(n,k) = binomial(n,k), n >= 0, k >= 0, read by down"
+    ]
+   ]
+  }
+ ],
+ "S5-0050": [
+  {
+   "kind": "oeis-local",
+   "label": "v_5(Franel(n))",
+   "qid": "a1a0296f04c5",
+   "hits": [],
+   "terms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "v_7(Franel(n))",
+   "qid": "bd3d3e445ce0",
+   "hits": [],
+   "terms": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "number of digits 2 in base 5",
+   "qid": "a1a0296f04c5",
+   "hits": [],
+   "terms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "v_3(sum_k C(n,k)^6)",
+   "qid": "0be60c24f077",
+   "hits": [
+    [
+     "A081603",
+     "Number of 2's in ternary representation of n.",
+     "as given"
+    ]
+   ],
+   "terms": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Apery-like numbers\" AND all:\"p-adic valuation\"",
+   "qid": "2c7ebd833207",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:Delaygue AND all:\"Arithmetic properties of Apery-like numbers\"",
+   "qid": "ab7a2a6a21c5",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Lucas congruences\" AND all:\"Apery\" AND all:\"modulo p^2\"",
+   "qid": "c39b21c51289",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Franel numbers\" AND all:\"p-adic valuation\"",
+   "qid": "43f4aed938ea",
+   "err": null,
+   "hits": [
+    [
+     "1310.4131v2",
+     "Arithmetic properties of Ap\u00e9ry-like numbers",
+     "2013"
+    ]
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Dwork congruences\" AND all:\"Apery\" AND all:valuation",
+   "qid": "ddb1f24d0d22",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "oeis-search",
+   "q": "5-adic valuation of Franel numbers",
+   "qid": "ac4c2ca756c6",
+   "n": 0,
+   "hits": []
+  }
+ ],
+ "S5-0051": [
+  {
+   "kind": "oeis-local",
+   "label": "sum_{k<=n} (-1)^k A005259(k)",
+   "qid": "cd5295ecee40",
+   "hits": [],
+   "terms": [
+    1,
+    -4,
+    69,
+    -1376,
+    31625,
+    -787380,
+    20673445,
+    -563633920,
+    15804278505,
+    -452886570500,
+    13204549832573,
+    -390471533955552
+   ]
+  },
+  {
+   "kind": "oeis-local",
+   "label": "v_2 of alternating partial sums of Apery numbers",
+   "qid": "f1b58ecf296b",
+   "hits": [],
+   "terms": [
+    0,
+    2,
+    0,
+    5,
+    0,
+    2,
+    0,
+    8,
+    0,
+    2,
+    0,
+    5
+   ]
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Apery numbers\" AND all:\"2-adic\" AND all:sum",
+   "qid": "1eb8776d34d9",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Apery numbers\" AND all:\"alternating sum\" AND all:congruence",
+   "qid": "0e9fc6efe313",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "arxiv",
+   "q": "all:\"Apery numbers\" AND all:\"partial sums\" AND all:\"powers of 2\"",
+   "qid": "7005d196ee2c",
+   "err": null,
+   "hits": []
+  },
+  {
+   "kind": "oeis-search",
+   "q": "alternating sum of Apery numbers",
+   "qid": "a68b91f703b3",
+   "n": 10,
+   "hits": [
+    [
+     "A002117",
+     "Ap\u00e9ry's number or Ap\u00e9ry's constant zeta(3). Decimal expansion of zeta(3) = Sum_{m >= 1} 1/"
+    ],
+    [
+     "A143415",
+     "Another sequence of Apery-like numbers for the constant 1/e: a(n) = 1/(n+1)!*Sum_{k = 0..n"
+    ],
+    [
+     "A005259",
+     "Apery (Ap\u00e9ry) numbers: Sum_{k=0..n} (binomial(n,k)*binomial(n+k,k))^2."
+    ],
+    [
+     "A005258",
+     "Ap\u00e9ry numbers: a(n) = Sum_{k=0..n} binomial(n,k)^2 * binomial(n+k,k)."
+    ],
+    [
+     "A290575",
+     "Ap\u00e9ry-like numbers Sum_{k=0..n} (C(n,k) * C(2*k,n))^2."
+    ],
+    [
+     "A143583",
+     "Ap\u00e9ry-like numbers: a(n) = (1/C(2n,n))*Sum_{k=0..n} C(2k,k)*C(4k,2k)*C(2n-2k,n-k)*C(4n-4k,"
+    ]
+   ]
+  }
+ ]
+}

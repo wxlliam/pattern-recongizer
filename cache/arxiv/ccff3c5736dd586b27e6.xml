@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DvGEaltRRQcN0vzPbvRq6cQG57U</id>
+  <title>arXiv Query: search_query=all:"fundamental transformation" AND all:involutions AND all:"cycle structure"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:36:54Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22fundamental+transformation%22+AND+(all:involutions+AND+all:%22cycle+structure%22)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

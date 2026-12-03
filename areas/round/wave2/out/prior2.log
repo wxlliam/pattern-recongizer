@@ -17,3 +17,9 @@ arXiv S2-w2-del3 all:"Delannoy numbers" AND all:determinant AND all:"alternating
 arXiv S2-w2-del3 all:"Schroder paths" AND all:"Toeplitz" -> [] None
 arXiv S2-w2-schr all:"Schroder numbers" AND all:"Hankel" AND all:"Toeplitz" AND all:determinant -> [] None
 arXiv S2-w2-onesided all:"Toeplitz" AND all:"Hankel" AND all:"determinant" AND all:"triangular" AND all:"binomial" -> [] None
+arXiv S2-w2-onesided all:"Basor" AND all:"Ehrhardt" AND all:"Toeplitz+Hankel" AND all:"determinant computations" -> [('0804.3073v1', 'Determinant computations for some classes of Toeplitz-Hankel matrices')] None
+arXiv S2-w2-trinomial all:"trinomial coefficients" AND all:determinant AND all:"product formula" -> [] None
+arXiv S2-w2-trinomial all:determinant AND all:"central trinomial" AND all:"closed form" -> [] None
+A007341 ['square'] Number of spanning trees in n X n grid.
+A059490 [] Expansion of generating function A_{QT}^(1)(4n;2).
+A059488 [] Expansion of generating function A_{UU}^(2)(4n;2,1,1).

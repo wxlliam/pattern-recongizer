@@ -1,0 +1,58 @@
+{
+ "verdict": "SOUND",
+ "gaps": [
+  {
+   "id": "W1",
+   "line": 8,
+   "severity": "wording",
+   "still_true": true,
+   "issue": "Setting restricts configurations to finite support, but tau_p v and c(v) have background 2; F must be read as defined on all of {0,1,2}^Z.",
+   "fix": "one-sentence rewording, given in audit.md"
+  },
+  {
+   "id": "T1",
+   "line": "33-35",
+   "severity": "terse but correct",
+   "still_true": true,
+   "issue": "(F5) stated without proof and 'distance' undefined; true and sharp with gap = min supp(b) - max supp(a) >= 2t+1.",
+   "fix": "proof supplied in audit.md"
+  },
+  {
+   "id": "T2",
+   "line": "48-49",
+   "severity": "terse but correct",
+   "still_true": true,
+   "issue": "Iteration / several walls relies on unstated facts: parity pattern evolves autonomously; tau_p tau_q = complement on (p,q]; equals complement on (p,q) when cell q is 1.",
+   "fix": "expansion supplied in audit.md"
+  },
+  {
+   "id": "T3",
+   "line": "51-58",
+   "severity": "terse but correct",
+   "still_true": true,
+   "issue": "Corollary 2's proof checks Lemma 1's hypothesis for F^t(v) rather than F^t(v'), and the corollary does not state that the wall keeps value 1 for t <= d-1 although L98, L108, L123, L136 use it.",
+   "fix": "strengthened statement and full proof supplied in audit.md"
+  },
+  {
+   "id": "T4",
+   "line": "134-136",
+   "severity": "terse but correct",
+   "still_true": true,
+   "issue": "'Corollary 2 and (*) give' hides the composition of two complements and the fact that the closed-end cells -2H and 3H are 1.",
+   "fix": "expansion supplied in audit.md"
+  },
+  {
+   "id": "T5",
+   "line": "154-160",
+   "severity": "terse but correct",
+   "still_true": true,
+   "issue": "Junction of the two mirrored halves of X_(2N-1) and windows sticking out of the support not spelled out.",
+   "fix": "expansion supplied in audit.md"
+  }
+ ],
+ "logical_gaps_found": 0,
+ "false_statements_found": 0,
+ "checked_to": "all intermediate statements and structural identities for k <= 12 (times n <= 8192), every m in range, full configurations compared; S(k), Z(k) for k <= 13; T(n) = 2G(n)+1 for all n <= 65536; Lemma 1 exhaustive on 3^7 windows; Corollary 2 exhaustive on all seed sets inside {0..10}; 45 checks, 0 failures",
+ "script": "debunk/graycode/audit/audit_checks.py 12 16",
+ "log": "debunk/graycode/audit/checks_K12.log"
+}

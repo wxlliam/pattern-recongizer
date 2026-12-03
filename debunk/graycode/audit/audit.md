@@ -42,13 +42,13 @@ f(2a + X_{n-1}(0)) = f(2a+1) = 1 by induction, a = X_{n-1}(1) in {0,1,2}.
 **L33-35 (F5).** T1: stated without proof, and "distance" is not defined (gap between
 the two intervals, i.e. min supp(b) - max supp(a)). With that reading it is true and
 the threshold 2t+1 is exactly sharp (at gap 2t the two supports touch/overlap in every
-random test). Used three times (L86, L100, L125/L138), each time with gap 2H and
+random test). Used at L86, L100, L125 and L138, each time with gap 2H and
 t <= H-1, i.e. 2t+1 <= 2H-1: inside the true range. L125 and L138 apply it to three
 groups, which is two applications. Proof supplied below.
 
 **L39-46 Lemma 1.** Correct and complete. Holds for arbitrary v: Z -> {0,1,2} (no finite
-support needed). The parity hypothesis is needed (without it the conclusion fails in
-8424 of the exhaustively enumerated cases).
+support needed). The parity hypothesis is needed: without it the centre sum is even, so
+F(v)_p = 1 fails (all 8424 such cases in the exhaustive enumeration).
 
 **L48-49 remark.** T2: correct, but it is carrying three unstated facts that the later
 steps rely on: (a) F^t(v') = F^t(v) mod 2 whenever v' = v mod 2 (from F1); (b) the taus
@@ -185,7 +185,7 @@ by T3 applied to the seed set S_5 (walls +-3H, d = H, m' <= d-1). Therefore
 X_{3H+m'} = tau_{-2H} tau_{2H} tau_{-3H} tau_{3H} F^{m'}(S_5): the complement on
 (-2H, 2H] composed with the complement on (-3H, 3H], i.e. the complement on
 (-3H, -2H] and (2H, 3H] (cells in (-2H, 2H] are complemented twice). By T3(i) applied
-to the seeds -2H, 2H, 3H of S_5 (each has d = H > m') these three cells are 1, so the
+to the seeds -2H and 3H of S_5 (each has d = H > m') these two cells are 1, so the
 closed ends can be dropped: complement on (-3H, -2H) and on (2H, 3H). This is L136.
 
 **T5 (L154-160), expansion.** Index a = X_{2N-1} from the left end: a_i is the cell
@@ -222,7 +222,7 @@ checks fail, so the checks are not vacuous.
 | F3 (symmetry, support, ends and centre = 1, T = 1+2h) | all n <= 8192 | holds |
 | F4 (X_n mod 2 = separate rule-150 run; A_(2^k)) | n <= 8192, k <= 13 | holds |
 | F5, arbitrary a, b with values 0..2, gap 2t+1 and 2t+2, t <= 9 | 4000 random pairs | holds; at gap 2t fails in 3584/3584 |
-| Lemma 1 | exhaustive: all 3^7 windows x 4 backgrounds x all wall positions, 11988 cases | holds; without the parity hypothesis fails in 8424 cases |
+| Lemma 1 | exhaustive: all 3^7 windows x 4 backgrounds x all wall positions, 11988 cases | holds; in the 8424 cases without the parity hypothesis F(v)_p = 1 fails |
 | Corollary 2, t <= d-1 | exhaustive: every seed set inside {0..10}, every wall, 4 flip patterns (45056 cases); plus 4000 random sets with gaps <= 40, random flips, half with arbitrary same-parity v' | holds |
 | S(k), Z(k) | k <= 13 | holds; among n <= 1024, X_n is 0/1-valued exactly for n = 2^k - 1 |
 | PL(k), P(k), R(k), pair seeds = 1, mirror symmetry | k <= 12, every m < N | holds |

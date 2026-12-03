@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/8VXSXE/tJVKv2SRgIwPT1fFkrE8</id>
+  <title>arXiv Query: search_query=all:"Basor" AND all:"Ehrhardt" AND all:"Toeplitz+Hankel" AND all:"determinant computations"&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T05:36:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Basor%22+AND+(all:%22Ehrhardt%22+AND+(all:%22Toeplitz%2BHankel%22+AND+all:%22determinant+computations%22))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0804.3073v1</id>
+    <title>Determinant computations for some classes of Toeplitz-Hankel matrices</title>
+    <updated>2008-04-18T17:21:45Z</updated>
+    <link href="https://arxiv.org/abs/0804.3073v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0804.3073v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of this paper is to compute the asymptotics of determinants of finite sections of operators that are trace class perturbations of Toeplitz operators. For example, we consider the asymptotics in the case where the matrices are of the form $ (a_{i-j} \pm a_{i+j+1-k})_{i,j=0... N-1} $ with $k$ is fixed. We will show that this example as well as some general classes of operators have expansions that are similar to those that appear in the Strong Szegö Limit Theorem. We also obtain exact identitities for some of the determinants that are analogous to the one derived independently by Geronimo and Case and by Borodin and Okounkov for finite Toeplitz matrices. These problems were motivated by considering certain statistical quantities that appear in random matrix theory.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-04-18T17:21:45Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+</feed>
