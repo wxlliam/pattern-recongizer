@@ -1,0 +1,420 @@
+distinct non-boring sequences: 4056
+sequences with an OEIS match: 202
+132,231|cyc [1, 1, 1, 2, 3, 5, 9, 16, 28, 51, 93, 170] +1 same
+       A000048 Number of n-bead necklaces with beads of 2 colors and primitive period n, when turning over is not a | drop first 0, OEIS offset 1, 12 terms
+       A006788 a(n) = floor(2^(n-1)/n). | drop first 0, OEIS offset 0, 12 terms
+       A056303 Number of primitive (period n) n-bead necklace structures using exactly two different colored beads. | drop first 1, OEIS offset 1, 11 terms
+231,321|cyc [1, 1, 1, 2, 4, 10, 26, 76, 232, 764, 2620, 9496] +0 same
+       A000085 Number of self-inverse permutations on n letters, also known as involutions; number of standard Youn | drop first 1, OEIS offset 0, 11 terms
+       A212916 Number of standard Young tableaux of n cells and height <= 10. | drop first 1, OEIS offset 0, 11 terms
+       A229053 Number of standard Young tableaux of n cells and height <= 11. | drop first 1, OEIS offset 0, 11 terms
+1-32,32-1|cyc [1, 1, 2, 3, 6, 9, 18, 30, 56, 99, 186, 335] +1 same
+       A001037 Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 co | drop first 1, OEIS offset 2, 11 terms
+       A059966 a(n) = (1/n) * Sum_{ d divides n } mu(n/d) * (2^d - 1). | drop first 0, OEIS offset 0, 12 terms
+       A060477 Number of orbits of length n in map whose periodic points are A000051. | drop first 1, OEIS offset 1, 11 terms
+2-3-4-1,3-2-1|cyc [1, 1, 2, 3, 6, 10, 19, 33, 61, 108, 197, 352] +0 same
+       A028495 Expansion of g.f. (1-x^2)/(1-x-2*x^2+x^3). | drop first 0, OEIS offset 0, 12 terms
+1-2-3|cyc [1, 1, 2, 4, 10, 24, 68, 188, 586, 1722, 5492, 16924] +0 same
+       A309504 Number of cyclic permutations of length n avoiding the pattern 123. | drop first 0, OEIS offset 1, 12 terms
+13-2|cyc [1, 1, 2, 4, 10, 24, 68, 182, 544, 1574, 4888, 14864] +0 same
+       A309505 Number of cyclic permutations of length n that avoid the pattern 132 (equivalently, 213). | drop first 0, OEIS offset 1, 12 terms
+2-31|cyc [1, 1, 1, 2, 5, 12, 30, 86, 253, 748, 2274, 7152] +0 same
+       A309506 Number of cyclic permutations of length n avoiding the pattern 231 (equivalently, 312). | drop first 0, OEIS offset 1, 12 terms
+3-2-1|cyc [1, 1, 2, 4, 10, 24, 66, 178, 512, 1486, 4446, 13468] +0 same
+       A309508 Number of cyclic permutations of length n avoiding the pattern 321. | drop first 0, OEIS offset 1, 12 terms
+1-23,2-13|cyc2 [0, 1, 2, 4, 8, 12, 24, 32, 64, 80, 160, 192] +0 same
+       A171647 a(1) = 1; for n > 1, a(n) = 2*a(n-1) if n is even, a(n) = ((n+1)/(n-1))*a(n-1) if n is odd. | drop first 1, OEIS offset 0, 11 terms
+2-3-4-1,3-2-1|cyc2 [0, 1, 2, 6, 12, 28, 56, 119, 236, 479, 940, 1859] +0 same
+       A384497 a(n) is the number of binary strings of length n which contain exactly one run of 1s of even length. | drop first 0, OEIS offset 1, 12 terms
+1-32,32-1|der [0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024] +0 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 1, OEIS offset 0, 11 terms
+       A008863 a(n) = Sum_{k=0..10} binomial(n,k). | drop first 1, OEIS offset 0, 11 terms
+       A011782 Coefficients of expansion of (1-x)/(1-2*x) in powers of x. | drop first 1, OEIS offset 1, 11 terms
+2-3-4-1,3-2-1|der [0, 1, 2, 5, 12, 29, 70, 169, 408, 985, 2378, 5741] +2 same
+       A000129 Pell numbers: a(0) = 0, a(1) = 1; for n > 1, a(n) = 2*a(n-1) + a(n-2). | drop first 0, OEIS offset 0, 12 terms
+       A048624 Essentially a duplicate of A000129. | drop first 2, OEIS offset 0, 10 terms
+       A069306 Number of 2 X n binary arrays with a path of adjacent 1's from upper left corner to anywhere in righ | drop first 3, OEIS offset 0, 9 terms
+2-1-4-3,3-2-1|der [0, 1, 2, 5, 12, 27, 58, 121, 248, 503, 1014, 2037] +0 same
+       A000325 a(n) = 2^n - n. | drop first 1, OEIS offset 1, 11 terms
+       A076878 a(n) = ceiling(n^(1/n))^n - n. | drop first 2, OEIS offset 1, 10 terms
+13-2|der [0, 1, 2, 6, 18, 57, 186, 622, 2120, 7338, 25724, 91144] +1 same
+       A000957 Fine's sequence (or Fine numbers): number of relations of valence >= 1 on an n-set; also number of o | drop first 0, OEIS offset 2, 12 terms
+       A104629 Expansion of (1-2*x-sqrt(1-4*x))/(x^2 * (1+2*x+sqrt(1-4*x))). | drop first 1, OEIS offset 0, 11 terms
+231,3-21|der [0, 1, 1, 3, 6, 15, 36, 91, 232, 603, 1585, 4213] +0 same
+       A005043 Riordan numbers: a(n) = (n-1)*(2*a(n-1) + 3*a(n-2))/(n+1). | drop first 0, OEIS offset 1, 12 terms
+       A342912 a(n) = [x^n] (1 - 2*x - sqrt((1 - 3*x)/(1 + x)))/(2*x^3). | drop first 1, OEIS offset 0, 11 terms
+2-31,4-1-3-2|der [0, 1, 1, 4, 7, 19, 40, 97, 217, 508, 1159, 2683] +0 same
+       A006130 a(n) = a(n-1) + 3*a(n-2) for n > 1, a(0) = a(1) = 1. | drop first 1, OEIS offset 0, 11 terms
+1-23,23-1|der [0, 1, 1, 4, 6, 15, 27, 58, 112, 229, 453, 912] +0 same
+       A034299 Alternating sum transform (PSumSIGN) of A000975. | drop first 1, OEIS offset 0, 11 terms
+1-32,2-13|der [0, 1, 2, 6, 10, 26, 42, 106, 170, 426, 682, 1706] +0 same
+       A061547 Number of 132 and 213-avoiding derangements of {1,2,...,n}. | drop first 0, OEIS offset 1, 12 terms
+1-32,3-4-2-1|der [0, 1, 2, 6, 16, 46, 132, 386, 1136, 3366, 10012, 29866] +0 same
+       A094039 Binomial transform of (Jacobsthal(n) + 2^n*Jacobsthal(-n))/2. | drop first 0, OEIS offset 0, 12 terms
+1-2-3,1-3-2,2-1-3|der [0, 1, 2, 4, 4, 9, 12, 25, 30, 64, 80, 169] +0 same
+       A114215 Number of derangements of [n] avoiding the patterns 123, 132 and 213. | drop first 0, OEIS offset 0, 13 terms
+13-2,4-3-2-1|der [0, 1, 2, 5, 12, 25, 46, 77, 120, 177, 250, 341] +0 same
+       A116731 Number of permutations of length n which avoid the patterns 321, 2143, 3124; or avoid the patterns 1 | drop first 1, OEIS offset 0, 11 terms
+1-2-4-3,3-2-1|der [0, 1, 2, 6, 14, 27, 46, 72, 106, 149, 202, 266] +0 same
+       A121968 a(n) = 2*a(n-1) - a(n-2) + n + 1. | drop first 1, OEIS offset 0, 11 terms
+3-21,3-4-2-1|der [0, 1, 2, 6, 19, 66, 244, 946, 3801, 15697, 66234, 284339] +0 same
+       A190737 Diagonal sums of the Riordan matrix A104259. | drop first 1, OEIS offset 0, 11 terms
+1-3-4-2,3-2-1|der [0, 1, 2, 6, 14, 30, 59, 110, 197, 343, 585, 983] +0 same
+       A192966 Coefficient of x in the reduction by x^2 -> x+1 of the polynomial p(n,x) defined at Comments. | drop first 0, OEIS offset 0, 12 terms
+1-23,2-13|der [0, 1, 2, 4, 10, 16, 42, 64, 170, 256, 682, 1024] +0 same
+       A238720 Number of nX2 0..2 arrays with no element equal to the sum modulo 3 of elements to its left or eleme | drop first 2, OEIS offset 0, 10 terms
+2-31|der [0, 1, 1, 4, 10, 31, 94, 303, 986, 3284, 11099, 38024] +0 same
+       A258041 Number of 312-avoiding derangements of {1,2,...,n}. | drop first 0, OEIS offset 1, 12 terms
+1-2-3|der [0, 1, 2, 7, 20, 66, 218, 725, 2538, 8646, 31118, 108430] +0 same
+       A318232 Number of 123-avoiding derangements of {1,2,...n}. | drop first 0, OEIS offset 0, 12 terms
+1-23,2-13|even [1, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024] +3 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 1, OEIS offset 0, 11 terms
+       A008863 a(n) = Sum_{k=0..10} binomial(n,k). | drop first 1, OEIS offset 0, 11 terms
+       A011782 Coefficients of expansion of (1-x)/(1-2*x) in powers of x. | drop first 0, OEIS offset 0, 12 terms
+123,132|even [1, 1, 2, 5, 13, 38, 116, 382, 1310, 4748, 17848, 70076] +1 same
+       A001475 a(n) = a(n-1) + n * a(n-2), where a(1) = 1, a(2) = 2. | drop first 1, OEIS offset 0, 11 terms
+13-2|even [1, 1, 3, 7, 22, 66, 217, 715, 2438, 8398, 29414, 104006] +3 same
+       A007595 a(n) = C_n / 2 if n is even or ( C_n + C_((n-1)/2) ) / 2 if n is odd, where C = Catalan numbers (A00 | drop first 0, OEIS offset 0, 12 terms
+1-32,32-1|even [1, 1, 3, 4, 10, 16, 36, 64, 136, 256, 528, 1024] +0 same
+       A051437 Number of undirected walks of length n+1 on an oriented triangle, visiting n+2 vertices, with n "cor | drop first 1, OEIS offset 0, 11 terms
+2-3-4-1,3-2-1|even [1, 1, 3, 7, 18, 46, 119, 309, 805, 2101, 5490, 14356] +1 same
+       A059512 For n>=2, the number of (s(0), s(1), ..., s(n-1)) such that 0 < s(i) < 5 and |s(i) - s(i-1)| <= 1 fo | drop first 0, OEIS offset 1, 12 terms
+1-2-3|even [1, 1, 2, 7, 22, 66, 212, 715, 2438, 8398, 29372, 104006] +3 same
+       A071684 Number of plane trees with n edges and having an odd number of leaves. | drop first 0, OEIS offset 0, 12 terms
+2-31,4-1-3-2|even [1, 1, 2, 6, 17, 45, 117, 305, 798, 2090, 5473, 14329] +1 same
+       A109961 Expansion of (1-x)^3/(1-4x+5x^2-4x^3+x^4). | drop first 0, OEIS offset 0, 12 terms
+1-32,3-4-2-1|even [1, 1, 3, 7, 21, 61, 183, 547, 1641, 4921, 14763, 44287] +1 same
+       A122983 a(n) = (2 + (-1)^n + 3^n)/4. | drop first 0, OEIS offset 0, 12 terms
+13-2,4-2-3-1|even [1, 1, 3, 7, 17, 41, 97, 225, 513, 1153, 2561, 5633] +0 same
+       A131056 A007318 * A131055. | drop first 1, OEIS offset 0, 11 terms
+1-32,32-1|fix1 [1, 0, 1, 2, 4, 8, 16, 32, 64, 128, 256, 512] +0 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 2, OEIS offset 0, 10 terms
+       A008862 a(n) = Sum_{k=0..9} binomial(n,k). | drop first 2, OEIS offset 0, 10 terms
+       A008863 a(n) = Sum_{k=0..10} binomial(n,k). | drop first 2, OEIS offset 0, 10 terms
+2-31,3-21|fix1 [1, 0, 2, 2, 5, 8, 15, 26, 46, 80, 139, 240] +0 same
+       A006367 Number of binary vectors of length n+1 beginning with 0 and containing just 1 singleton. | drop first 0, OEIS offset 0, 12 terms
+1-23,2-13|fix1 [1, 0, 2, 2, 6, 10, 22, 42, 86, 170, 342, 682] +1 same
+       A014113 a(n) = a(n-1) + 2*a(n-2) with a(0)=0, a(1)=2. | drop first 1, OEIS offset 0, 11 terms
+       A078008 Expansion of (1 - x)/((1 + x)*(1 - 2*x)). | drop first 0, OEIS offset 0, 12 terms
+       A174626 Antidiagonal of sequence: q=5; t(n,m) = Sum((2*cos(i*Pi/q))^m*cos[(m - 2*n)*i*Pi/q), {i, 0, q - 1}]/ | drop first 0, OEIS offset 45, 10 terms
+13-2,4-3-2-1|fix1 [1, 0, 2, 4, 8, 16, 30, 52, 84, 128, 186, 260] +0 same
+       A046127 a(0) = 0; for n>0, a(n) = maximal number of regions into which space can be divided by n spheres. | drop first 1, OEIS offset 0, 11 terms
+1-23,23-1|fix1 [1, 0, 3, 2, 9, 12, 31, 54, 117, 224, 459, 906] +0 same
+       A053088 a(n) = 3*a(n-2) + 2*a(n-3) for n > 2, a(0)=1, a(1)=0, a(2)=3. | drop first 0, OEIS offset 0, 12 terms
+13-2|fix1 [1, 0, 2, 4, 13, 40, 130, 432, 1466, 5056, 17672, 62460] +1 same
+       A065601 Number of Dyck paths of length 2n with exactly 1 hill. | drop first 0, OEIS offset 1, 12 terms
+2-1-4-3,3-2-1|fix1 [1, 0, 2, 4, 10, 24, 54, 116, 242, 496, 1006, 2028] +0 same
+       A132732 Row sums of triangle A132731. | drop first 2, OEIS offset 1, 10 terms
+       A132824 Row sums of triangle A132823. | drop first 2, OEIS offset 2, 10 terms
+1-32,3-4-2-1|fix1 [1, 0, 2, 4, 14, 40, 122, 364, 1094, 3280, 9842, 29524] +0 same
+       A152011 a(0) = 1 and a(n) = (3^n - (-1)^n)/2 for n >= 1. | drop first 2, OEIS offset 1, 10 terms
+231,3-21|fix1 [1, 0, 2, 2, 7, 14, 37, 90, 233, 602, 1586, 4212] +0 same
+       A187306 Alternating sum of Motzkin numbers A001006. | drop first 0, OEIS offset 0, 12 terms
+1-3-2-4,3-2-1|fix1 [1, 0, 2, 4, 7, 12, 20, 32, 49, 72, 102, 140] +0 same
+       A188554 Number of 3 X n binary arrays without the pattern 0 1 diagonally, vertically, antidiagonally or hori | drop first 3, OEIS offset 1, 9 terms
+13-2,4-2-3-1|fix1 [1, 0, 2, 4, 12, 28, 68, 156, 356, 796, 1764, 3868] +0 same
+       A275434 Sum of the degrees of asymmetry of all compositions of n. | drop first 1, OEIS offset 2, 11 terms
+1-2-4-3,3-2-1|fix1 [1, 0, 2, 4, 9, 18, 32, 52, 79, 114, 158, 212] +0 same
+       A349417 a(n) is the Wiener index of a sling on n+1 vertices. | drop first 2, OEIS offset 1, 10 terms
+1-32,32-1|fix2 [0, 1, 0, 1, 2, 4, 8, 16, 32, 64, 128, 256] +0 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 3, OEIS offset 0, 9 terms
+       A008861 a(n) = Sum_{k=0..8} binomial(n,k). | drop first 3, OEIS offset 0, 9 terms
+       A008862 a(n) = Sum_{k=0..9} binomial(n,k). | drop first 3, OEIS offset 0, 9 terms
+132,231|fix2 [0, 1, 0, 2, 2, 6, 10, 22, 42, 86, 170, 342] +0 same
+       A014113 a(n) = a(n-1) + 2*a(n-2) with a(0)=0, a(1)=2. | drop first 2, OEIS offset 0, 10 terms
+       A078008 Expansion of (1 - x)/((1 + x)*(1 - 2*x)). | drop first 1, OEIS offset 0, 11 terms
+       A174626 Antidiagonal of sequence: q=5; t(n,m) = Sum((2*cos(i*Pi/q))^m*cos[(m - 2*n)*i*Pi/q), {i, 0, q - 1}]/ | drop first 1, OEIS offset 45, 10 terms
+2-31,3-21|fix2 [0, 1, 0, 3, 3, 9, 15, 31, 57, 108, 199, 366] +0 same
+       A105423 Number of compositions of n+2 having exactly two parts equal to 1. | drop first 1, OEIS offset 0, 11 terms
+1-32,2-13|fix2 [0, 1, 0, 1, 0, 4, 0, 16, 0, 64, 0, 256] +0 same
+       A123641 Triangular array related to sequence A123640 with row sum A001045. | drop first 2, OEIS offset 45, 10 terms
+       A130125 Triangle defined by A128174 * A130123, read by rows. | drop first 3, OEIS offset 36, 9 terms
+       A134317 Triangle, A128174 * A134309 as infinite lower triangular matrices. | drop first 2, OEIS offset 45, 10 terms
+13-2,4-2-3-1|fix2 [0, 1, 0, 2, 4, 12, 28, 68, 156, 356, 796, 1764] +0 same
+       A275434 Sum of the degrees of asymmetry of all compositions of n. | drop first 2, OEIS offset 2, 10 terms
+13-2|fix2 [0, 1, 0, 3, 6, 21, 66, 220, 744, 2562, 8942, 31569] +1 same
+       A294527 Number of Dyck paths of length 2n with exactly 2 hills. | drop first 0, OEIS offset 1, 12 terms
+1-2-4-3,3-2-1|fix2 [0, 1, 0, 2, 4, 9, 18, 32, 52, 79, 114, 158] +0 same
+       A349417 a(n) is the Wiener index of a sling on n+1 vertices. | drop first 3, OEIS offset 1, 9 terms
+3-4-1-2|fpfinv [0, 1, 0, 2, 0, 5, 0, 14, 0, 42, 0, 132] +11 same
+       A097331 Expansion of 1 + 2x/(1 + sqrt(1 - 4x^2)). | drop first 0, OEIS offset 2, 12 terms
+       A126120 Catalan numbers (A000108) interpolated with 0's. | drop first 0, OEIS offset 1, 12 terms
+1-2-3,1-4-3-2|fpfinv [0, 1, 0, 3, 0, 8, 0, 21, 0, 55, 0, 144] +1 same
+       A128618 Triangle read by rows: A128174 * A127647 as infinite lower triangular matrices. | drop first 0, OEIS offset 66, 12 terms
+       A147600 Expansion of 1/(1 - 3*x^2 + x^4). | drop first 1, OEIS offset 0, 11 terms
+1-2-3|fpfinv [0, 1, 0, 3, 0, 10, 0, 35, 0, 126, 0, 462] +1 same
+       A138364 The number of Motzkin n-paths with exactly one flat step. | drop first 0, OEIS offset 0, 12 terms
+1-2-3,1-3-2,2-1-3|inv [1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144] +2 same
+       A000044 Dying rabbits: a(0) = 1; for 1 <= n <= 12, a(n) = Fibonacci(n); for n >= 13, a(n) = a(n-1) + a(n-2)  | drop first 0, OEIS offset 2, 11 terms
+       A000045 Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1. | drop first 0, OEIS offset 2, 11 terms
+       A020695 Pisot sequence E(2,3). | drop first 1, OEIS offset 0, 10 terms
+1-4-3-2,23-1|inv [1, 2, 4, 7, 12, 20, 33, 54, 88, 143] +2 same
+       A000071 a(n) = Fibonacci(n) - 1. | drop first 0, OEIS offset 2, 10 terms
+       A020732 Pisot sequence T(4,7). | drop first 2, OEIS offset 0, 8 terms
+       A115346 Triangle read by rows: T(n,k) = Fibonacci(k+2) - 1. | drop first 0, OEIS offset 56, 10 terms
+23-1,4-3-2-1|inv [1, 2, 4, 7, 13, 24, 44, 81, 149, 274] +1 same
+       A000073 Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n >= 3 with a(0) = a(1) = 0 and a(2) = 1. | drop first 0, OEIS offset 3, 10 terms
+       A282718 Satisfies the tribonacci recurrence: a(n) = a(n-1) + a(n-2) + a(n-3). | drop first 2, OEIS offset 3, 8 terms
+       A305442 Number of subsets of {1, 2, ..., n} such that the sum of the reciprocals is strictly less than 1. | drop first 0, OEIS offset 1, 10 terms
+23-1|inv [1, 2, 4, 8, 16, 32, 64, 128, 256, 512] +31 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 0, OEIS offset 0, 10 terms
+       A008862 a(n) = Sum_{k=0..9} binomial(n,k). | drop first 0, OEIS offset 0, 10 terms
+       A008863 a(n) = Sum_{k=0..10} binomial(n,k). | drop first 0, OEIS offset 0, 10 terms
+1-2-3|inv [1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796] +5 same
+       A000108 Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!). | drop first 0, OEIS offset 1, 10 terms
+       A120588 G.f. is 1 + x*c(x), where c(x) is the g.f. of the Catalan numbers (A000108). | drop first 0, OEIS offset 2, 10 terms
+       A230585 First terms of first rows of zigzag matrices as defined in A088961. | drop first 2, OEIS offset 1, 8 terms
+13-2,2-3-4-1|inv [1, 2, 5, 12, 27, 58, 121, 248, 503, 1014] +3 same
+       A000325 a(n) = 2^n - n. | drop first 0, OEIS offset 1, 10 terms
+       A076878 a(n) = ceiling(n^(1/n))^n - n. | drop first 1, OEIS offset 1, 9 terms
+1-2-3,1-4-3-2|inv [1, 2, 5, 13, 34, 89, 233, 610, 1597, 4181] +12 same
+       A001519 a(n) = 3*a(n-1) - a(n-2) for n >= 2, with a(0) = a(1) = 1. | drop first 0, OEIS offset 1, 10 terms
+       A011783 Duplicate of A001519. | drop first 0, OEIS offset 1, 10 terms
+       A048575 Pisot sequences L(2,5), E(2,5). | drop first 1, OEIS offset 0, 9 terms
+1-23,213|inv [1, 2, 4, 8, 17, 37, 82, 185, 423, 978] +2 same
+       A004148 Generalized Catalan numbers: a(n+1) = a(n) + Sum_{k=1..n-1} a(k)*a(n-1-k). | drop first 0, OEIS offset 2, 10 terms
+       A025241 Essentially same as A004148. | drop first 0, OEIS offset 3, 10 terms
+       A203019 Number of elevated peakless Motzkin paths. | drop first 0, OEIS offset 4, 10 terms
+13-2,4-2-3-1|inv [1, 2, 5, 13, 33, 81, 193, 449, 1025, 2305] +0 same
+       A005183 a(n) = n*2^(n-1) + 1. | drop first 0, OEIS offset 0, 10 terms
+1-2-3-4|inv [1, 2, 6, 23, 103, 513, 2761, 15767, 94359, 586590] +4 same
+       A005802 Number of permutations in S_n with longest increasing subsequence of length <= 3 (i.e., 1234-avoidin | drop first 0, OEIS offset 1, 10 terms
+1-3-4-2|inv [1, 2, 6, 22, 90, 394, 1806, 8558, 41586, 206098] +1 same
+       A006318 Large Schröder numbers (or large Schroeder numbers, or big Schroeder numbers). | drop first 0, OEIS offset 0, 10 terms
+       A025240 a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ...+ a(n-2)*a(2) for n >= 3. | drop first 1, OEIS offset 1, 9 terms
+       A155069 Expansion of (3 - x - sqrt(1 - 6*x + x^2))/2. | drop first 0, OEIS offset 1, 10 terms
+123,132|inv [1, 2, 4, 8, 18, 42, 102, 260, 684, 1860] +0 same
+       A024428 S(n,n) + S(n-1,n-2) + S(n-2,n-4) + ... + S(n-k+1,n-2k+2), where k = [ (n+1)/2 ] and S(i,j) are Stirl | drop first 0, OEIS offset 1, 10 terms
+1-23,2-1-4-3|inv [1, 2, 5, 13, 35, 97, 275, 794, 2327, 6905] +1 same
+       A025242 Generalized Catalan numbers A(x)^2 -(1+x)^2*A(x) +x*(2+x+x^2) =0. | drop first 0, OEIS offset 2, 10 terms
+       A082582 Expansion of (1 + x^2 - sqrt( 1 - 4*x + 2*x^2 + x^4)) / (2*x) in powers of x. | drop first 0, OEIS offset 2, 10 terms
+       A086581 Number of Dyck paths of semilength n with no DDUU. | drop first 0, OEIS offset 1, 10 terms
+1-23,2-4-1-3|inv [1, 2, 5, 12, 29, 72, 182, 466, 1207, 3158] +3 same
+       A025273 a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ...+ a(n-1)*a(1) for n >= 5, starting 1,0,1,1. | drop first 0, OEIS offset 3, 10 terms
+       A217333 G.f.: exp( Sum_{n>=1} x^n/n * Sum_{k=0..n} binomial(n,k)^2 * x^k/(1-x)^k ). | drop first 0, OEIS offset 1, 10 terms
+       A307788 Number of valid hook configurations of permutations of [n] that avoid the patterns 231 and 321. | drop first 0, OEIS offset 2, 10 terms
+1-32,3-4-2-1|inv [1, 2, 5, 12, 26, 51, 92, 155, 247, 376] +1 same
+       A027927 Number of plane regions after drawing (in general position) a convex n-gon and all its diagonals. | drop first 0, OEIS offset 0, 10 terms
+2-4-3-1|inv [1, 2, 6, 22, 88, 366, 1552, 6652, 28696, 124310] +0 same
+       A032351 Number of permutations of length n which avoid the patterns 2143, 1324 (smooth permutations); or avo | drop first 0, OEIS offset 1, 10 terms
+1-2-3,2-4-1-3|inv [1, 2, 5, 12, 28, 65, 151, 351, 816, 1897] +5 same
+       A034943 Binomial transform of Padovan sequence A000931. | drop first 0, OEIS offset 2, 10 terms
+       A181984 INVERT transform of A028310. | drop first 0, OEIS offset 0, 10 terms
+1-3-2-4|inv [1, 2, 6, 23, 103, 513, 2762, 15793, 94776, 591950] +0 same
+       A061552 Number of 1324-avoiding permutations of length n. | drop first 0, OEIS offset 1, 10 terms
+2-4-1-3,231|inv [1, 2, 4, 10, 29, 92, 310, 1088, 3931, 14518] +1 same
+       A086631 Antidiagonal sums of square table A086629. | drop first 0, OEIS offset 0, 10 terms
+1-2-3,3-4-1-2|inv [1, 2, 5, 13, 33, 80, 185, 411, 885, 1862] +1 same
+       A088921 The number of 321- and 2143-avoiding permutations of length n. | drop first 0, OEIS offset 0, 10 terms
+1-23|inv [1, 2, 5, 14, 43, 143, 510, 1936, 7775, 32869] +1 same
+       A098569 Row sums of the triangle of triangular binomial coefficients given by A098568. | drop first 0, OEIS offset 0, 10 terms
+1-2-4-3,3-2-1|inv [1, 2, 5, 13, 30, 61, 112, 190, 303, 460] +0 same
+       A116699 Number of permutations of length n which avoid the patterns 123 and 4312. | drop first 0, OEIS offset 0, 10 terms
+13-2,4-3-2-1|inv [1, 2, 5, 13, 31, 66, 127, 225, 373, 586] +0 same
+       A116701 Number of permutations of length n that avoid the patterns 132, 4321. | drop first 0, OEIS offset 1, 10 terms
+1-4-3-2,2-13|inv [1, 2, 5, 13, 33, 82, 202, 497, 1224, 3017] +0 same
+       A116703 Number of permutations of length n which avoid the patterns 231, 4123. | drop first 0, OEIS offset 0, 10 terms
+1-2-3,2-4-3-1|inv [1, 2, 5, 12, 24, 45, 83, 154, 290, 555] +0 same
+       A116713 Number of permutations of length n which avoid the patterns 123, 2431, 4132. | drop first 0, OEIS offset 0, 10 terms
+2-3-4-1,3-2-1|inv [1, 2, 5, 12, 26, 58, 131, 295, 662, 1487] +0 same
+       A116716 Number of permutations of length n which avoid the patterns 321, 2341, 4123. | drop first 0, OEIS offset 0, 10 terms
+1-4-2-3,3-21|inv [1, 2, 5, 12, 26, 52, 98, 177, 310, 531] +1 same
+       A116717 Number of permutations of length n which avoid the patterns 231, 1423, 3214. | drop first 0, OEIS offset 0, 10 terms
+1-3-4-2,3-2-1|inv [1, 2, 5, 12, 25, 48, 87, 152, 259, 434] +0 same
+       A116730 Number of permutations of length n which avoid the patterns 321, 1342, 1423. | drop first 0, OEIS offset 0, 10 terms
+13-2,3-4-2-1|inv [1, 2, 5, 12, 25, 46, 77, 120, 177, 250] +0 same
+       A116731 Number of permutations of length n which avoid the patterns 321, 2143, 3124; or avoid the patterns 1 | drop first 0, OEIS offset 0, 10 terms
+3-4-2-1|inv [1, 2, 6, 22, 87, 354, 1459, 6056, 25252, 105632] +0 same
+       A164651 Number of permutations of length n that avoid both 1243 and 2134. | drop first 0, OEIS offset 1, 10 terms
+2-3-4-1|inv [1, 2, 6, 22, 87, 348, 1374, 5335, 20462, 77988] +0 same
+       A165531 Number of permutations of length n which avoid the patterns 4123 and 2341. | drop first 0, OEIS offset 1, 10 terms
+1-2-3,4-2-3-1|inv [1, 2, 5, 13, 32, 72, 148, 281, 499, 838] +3 same
+       A179257 Number of permutations of length n which avoid the patterns 321 and 1324. | drop first 0, OEIS offset 1, 10 terms
+3-21|inv [1, 2, 5, 14, 43, 143, 509, 1921, 7631, 31725] +0 same
+       A249562 Number of length n permutations avoiding (123,{2},{}) and (123,{},{1}). | drop first 0, OEIS offset 1, 10 terms
+123,321|inv [1, 2, 4, 6, 12, 28, 76, 240, 852, 3392] +0 same
+       A332345 a(n) is the number of totally alternating permutations of 1,2,...,n. | drop first 0, OEIS offset 1, 10 terms
+123,23-1|invol [1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233] +19 same
+       A000045 Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1. | drop first 0, OEIS offset 2, 12 terms
+       A020695 Pisot sequence E(2,3). | drop first 1, OEIS offset 0, 11 terms
+       A020701 Pisot sequences E(3,5), P(3,5). | drop first 2, OEIS offset 0, 10 terms
+1-4-3-2,23-1|invol [1, 2, 4, 7, 12, 20, 33, 54, 88, 143, 232, 376] +2 same
+       A000071 a(n) = Fibonacci(n) - 1. | drop first 0, OEIS offset 2, 12 terms
+       A020732 Pisot sequence T(4,7). | drop first 2, OEIS offset 0, 10 terms
+       A115346 Triangle read by rows: T(n,k) = Fibonacci(k+2) - 1. | drop first 0, OEIS offset 67, 11 terms
+23-1,4-3-2-1|invol [1, 2, 4, 7, 13, 24, 44, 81, 149, 274, 504, 927] +1 same
+       A000073 Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n >= 3 with a(0) = a(1) = 0 and a(2) = 1. | drop first 0, OEIS offset 3, 12 terms
+       A282718 Satisfies the tribonacci recurrence: a(n) = a(n-1) + a(n-2) + a(n-3). | drop first 2, OEIS offset 3, 10 terms
+23-1|invol [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048] +36 same
+       A000079 Powers of 2: a(n) = 2^n. | drop first 0, OEIS offset 0, 12 terms
+       A011782 Coefficients of expansion of (1-x)/(1-2*x) in powers of x. | drop first 0, OEIS offset 1, 12 terms
+       A020707 Pisot sequences E(4,8), L(4,8), P(4,8), T(4,8). | drop first 2, OEIS offset 0, 10 terms
+1-2-3-4|invol [1, 2, 4, 9, 21, 51, 127, 323, 835, 2188, 5798, 15511] +10 same
+       A001006 Motzkin numbers: number of ways of drawing any number of nonintersecting chords joining n (labeled)  | drop first 0, OEIS offset 1, 12 terms
+       A086246 Expansion of (1 + x - sqrt(1 - 2*x - 3*x^2)) / 2 in powers of x. | drop first 0, OEIS offset 3, 12 terms
+       A094288 Number of (s(0), s(1), ..., s(n)) such that 0 < s(i) < 8 and |s(i) - s(i-1)| <= 1 for i = 1,2,...,n, | drop first 0, OEIS offset 1, 12 terms
+1-2-3|invol [1, 2, 3, 6, 10, 20, 35, 70, 126, 252, 462, 924] +5 same
+       A001405 a(n) = binomial(n, floor(n/2)). | drop first 0, OEIS offset 1, 12 terms
+       A056202 Central binomial coefficient A001405(n) divided by its characteristic cube divisor A056201(n). | drop first 0, OEIS offset 0, 12 terms
+       A210736 Expansion of (1 + sqrt( (1 + 2*x) / (1 - 2*x))) / 2 in powers of x. | drop first 0, OEIS offset 2, 12 terms
+1-3-4-2,32-1|invol [1, 2, 3, 6, 10, 17, 28, 46, 75, 122, 198, 321] +1 same
+       A001610 a(n) = a(n-1) + a(n-2) + 1, with a(0) = 0 and a(1) = 2. | drop first 1, OEIS offset 1, 11 terms
+       A324015 Number of nonempty subsets of {1, ..., n} containing no two cyclically successive elements. | drop first 0, OEIS offset 1, 12 terms
+1-4-3-2,123|invol [1, 2, 3, 6, 11, 22, 43, 87, 176, 362, 748, 1560] +3 same
+       A026418 Number of ordered trees with n edges and having no branches of length 1. | drop first 0, OEIS offset 3, 12 terms
+2-4-1-3,3-2-1|invol [1, 2, 3, 6, 10, 19, 33, 61, 108, 197, 352, 638] +2 same
+       A028495 Expansion of g.f. (1-x^2)/(1-x-2*x^2+x^3). | drop first 0, OEIS offset 1, 12 terms
+1-3-4-2,3-2-1|invol [1, 2, 3, 6, 9, 16, 25, 42, 67, 110, 177, 288] +0 same
+       A062114 a(n) = 2*Fibonacci(n) - (1 - (-1)^n)/2. | drop first 0, OEIS offset 1, 12 terms
+2-3-4-1,32-1|invol [1, 2, 3, 6, 11, 20, 36, 65, 118, 214, 388, 703] +1 same
+       A079976 Expansion of g.f. 1/(1-x-x^2-x^4-x^5). | drop first 0, OEIS offset 1, 12 terms
+1-23,213|invol [1, 2, 2, 4, 5, 9, 12, 21, 29, 50, 71, 121] +2 same
+       A088518 Symmetric secondary structures of RNA molecules with n nucleotides. | drop first 0, OEIS offset 2, 12 terms
+3-21,4-3-2-1|invol [1, 2, 3, 6, 11, 23, 47, 102, 221, 493, 1105, 2516] +0 same
+       A090344 Number of Motzkin paths of length n with no level steps at odd level. | drop first 0, OEIS offset 1, 12 terms
+1-2-3-4,123|invol [1, 2, 3, 7, 15, 36, 85, 209, 517, 1303, 3312, 8510] +1 same
+       A114584 Number of Motzkin paths of length n having no UHD's (U=(1,1), H=(1,0), D=(1,-1)). | drop first 0, OEIS offset 1, 12 terms
+2-4-1-3|invol [1, 2, 4, 10, 24, 64, 166, 456, 1234, 3454, 9600, 27246] +0 same
+       A121704 Number of separable involutions. | drop first 0, OEIS offset 0, 12 terms
+123,132|invol [1, 2, 2, 4, 6, 10, 16, 28, 46, 82, 142, 256] +0 same
+       A158422 a[n] = number of bit strings of length n which have exactly as many substrings 000 as substrings 111 | drop first 2, OEIS offset 1, 10 terms
+1-4-2-3,3-21|invol [1, 2, 3, 6, 10, 18, 30, 51, 84, 139, 227, 371] +1 same
+       A215006 a(0)=0, a(n+1) is the least k>a(n) such that k+a(n)+n+1 is a Fibonacci number. | drop first 0, OEIS offset 1, 12 terms
+2-4-3-1|invol [1, 2, 4, 10, 24, 62, 154, 396, 992, 2536, 6376, 16238] +0 same
+       A230551 Number of involutions avoiding the pattern 2431. | drop first 0, OEIS offset 0, 12 terms
+2-3-4-1|invol [1, 2, 4, 10, 25, 66, 170, 441, 1124, 2870, 7273, 18477] +0 same
+       A230552 Number of involutions avoiding the pattern 2341. | drop first 0, OEIS offset 0, 12 terms
+1-3-4-2|invol [1, 2, 4, 10, 24, 62, 156, 406, 1040, 2714, 7012, 18322] +0 same
+       A230553 Number of involutions avoiding the pattern 1342. | drop first 0, OEIS offset 1, 12 terms
+1-3-2-4|invol [1, 2, 4, 9, 21, 51, 126, 321, 820, 2160, 5654, 15272] +0 same
+       A230554 Number of involutions avoiding the pattern 1324. | drop first 0, OEIS offset 1, 12 terms
+3-4-2-1|invol [1, 2, 4, 10, 25, 66, 173, 460, 1218, 3240, 8602, 22878] +0 same
+       A230555 Number of involutions avoiding 3421. | drop first 0, OEIS offset 1, 12 terms
+1-23,2-1-4-3|invol [1, 2, 3, 5, 9, 15, 27, 46, 83, 143, 259, 450] +1 same
+       A273905 Number of symmetric bargraphs having semiperimeter n (n>=2). | drop first 0, OEIS offset 0, 12 terms
+2-3-1,3-1-2,3-2-1|issq [1, 1, 1, 2, 4, 7, 11, 17, 27, 44, 72, 117] +1 same
+       A005252 a(n) = Sum_{k=0..floor(n/4)} binomial(n-2k,2k). | drop first 0, OEIS offset 1, 13 terms
+       A401689 G.f. A(x) satisfies A(x) = A(x^4/(1 - x)^2) / (1 - x), with A(0) = 1. | drop first 0, OEIS offset 1, 13 terms
+3-2-1,3-4-1-2|ord3 [1, 1, 3, 5, 7, 13, 23, 37, 63, 109, 183, 309] +0 same
+       A003229 a(n) = a(n-1) + 2*a(n-3) with a(0)=a(1)=1, a(2)=3. | drop first 0, OEIS offset 0, 12 terms
+       A077949 Expansion of 1/(1-x-2*x^3). | drop first 0, OEIS offset 1, 12 terms
+2-31,321|ord3 [1, 1, 2, 4, 6, 9, 15, 25, 40, 64, 104, 169] +0 same
+       A006498 a(n) = a(n-1) + a(n-3) + a(n-4), a(0) = a(1) = a(2) = 1, a(3) = 2. | drop first 0, OEIS offset 1, 12 terms
+       A074677 a(n) = Sum_{i = 0..floor(n/2)} (-1)^(i + floor(n/2)) F(2*i + e), where F = A000045 (Fibonacci number | drop first 0, OEIS offset 2, 12 terms
+3-21,3-4-1-2|ord3 [1, 1, 3, 6, 10, 19, 37, 69, 129, 244, 460, 865] +0 same
+       A183324 Number of nX3 binary arrays with each 1 adjacent to exactly two other 1s. | drop first 1, OEIS offset 0, 11 terms
+2-31,4-1-3-2|ord3 [1, 1, 2, 4, 6, 10, 18, 30, 50, 86, 146, 246] +0 same
+       A203175 Number of nX2 0..2 arrays with every 1 immediately preceded by 0 to the left or above, no 0 immediat | drop first 0, OEIS offset 0, 12 terms
+2-31|ord3 [1, 1, 2, 5, 9, 16, 32, 61, 114, 219, 418, 792] +0 same
+       A309331 Expansion of (x+x^3+x^5)/(1-x-3*x^3-x^5). | drop first 0, OEIS offset 1, 12 terms
+13-2|ord3 [1, 1, 3, 5, 7, 17, 31, 49, 107, 201, 339, 699] +0 same
+       A370686 a(n) is the number of 132-avoiding permutations p so that p^3 is the identity permutation. | drop first 0, OEIS offset 1, 12 terms
+2-31,3-21|ord4 [1, 2, 3, 6, 10, 18, 31, 55, 96, 169, 296, 520] +1 same
+       A060945 Number of compositions (ordered partitions) of n into 1's, 2's and 4's. | drop first 0, OEIS offset 1, 12 terms
+       A181532 a(0) = 0, a(1) = 1, a(2) = 1, a(3) = 2; a(n) = a(n-1) + a(n-2) + a(n-4). | drop first 0, OEIS offset 2, 12 terms
+2-31,4-3-1-2|ord4 [1, 2, 4, 9, 21, 49, 113, 258, 586, 1329, 3015, 6845] +0 same
+       A101891 a(n) = Sum_{k=0..floor(n/2)} binomial(n,2*k)*Fibonacci(k+1). | drop first 0, OEIS offset 1, 12 terms
+2-31,4-3-2-1|sq [1, 2, 4, 8, 15, 29, 56, 108, 208, 401] +0 same
+       A000078 Tetranacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) + a(n-4) for n >= 4 with a(0) = a(1) = a(2) = 0  | drop first 0, OEIS offset 4, 10 terms
+1-4-3-2,2-31|sq [1, 2, 4, 8, 14, 24, 40, 66, 108, 176] +0 same
+       A019274 Number of recursive calls needed to compute the n-th Fibonacci number F(n), starting with F(1) = F(2 | drop first 1, OEIS offset 2, 9 terms
+       A222037 Number of binary arrays indicating the locations of trailing edge maxima of a random length-n 0..2 a | drop first 1, OEIS offset 0, 9 terms
+23-1,4-3-1-2|sq [1, 2, 4, 9, 18, 37, 76, 157, 323, 665] +0 same
+       A052932 Expansion of (1-x)/(1 - 2*x - x^4 + x^5). | drop first 0, OEIS offset 1, 10 terms
+3-2-1,3-4-1-2|sq [1, 2, 5, 9, 18, 37, 73, 146, 293, 585] +1 same
+       A077947 Expansion of 1/(1 - x - x^2 - 2*x^3). | drop first 0, OEIS offset 1, 10 terms
+1-3-4-2,31-2|sq [1, 2, 4, 9, 18, 37, 74, 149, 298, 597] +0 same
+       A081253 Numbers k such that A081252(m)/m^2 has a local minimum for m = k. | drop first 1, OEIS offset 0, 9 terms
+13-2,3-4-2-1|sq [1, 2, 5, 12, 23, 38, 57, 80, 107, 138] +0 same
+       A096376 a(n) = n + (n-1)^2 + (n+1)^2. | drop first 1, OEIS offset 0, 9 terms
+       A116735 Number of permutations of length n which avoid the patterns 231, 1234, 4312; or avoid the patterns 3 | drop first 0, OEIS offset 0, 10 terms
+1-3-4-2,3-2-1|sq [1, 2, 5, 10, 19, 34, 59, 100, 167, 276] +0 same
+       A104161 G.f.: x*(1 - x + x^2)/((1-x)^2 * (1 - x - x^2)). | drop first 0, OEIS offset 1, 10 terms
+2-31|sq [1, 2, 4, 9, 19, 41, 87, 186, 396, 845] +1 same
+       A122584 Expansion of x*(1+x)*(1-2*x)/(1 - 2*x - x^2 + 2*x^3 - x^4). | drop first 0, OEIS offset 3, 10 terms
+13-2|sq [1, 2, 5, 12, 24, 50, 101, 202, 398, 806] +0 same
+       A322779 132-avoiding permutations whose squares are also 132-avoiding. | drop first 0, OEIS offset 0, 10 terms
+3-2-1|sq [1, 2, 5, 12, 28, 70, 171, 428, 1062, 2664] +0 same
+       A326761 Number of 321-avoiding permutations of length n whose squares also avoid the pattern 321. | drop first 0, OEIS offset 0, 10 terms
+2-3-4-1,3-2-1|sq [1, 2, 5, 11, 23, 50, 109, 236, 511, 1108] +0 same
+       A381859 a(n) is the number of permutations that avoid 312 and 4321 and whose square avoids 321. | drop first 0, OEIS offset 1, 10 terms
+1-32,32-1|tot2cyc [0, 1, 1, 3, 5, 11, 21, 43, 85, 171, 341, 683] +2 same
+       A001045 Jacobsthal sequence (or Jacobsthal numbers): a(n) = a(n-1) + 2*a(n-2), with a(0) = 0, a(1) = 1; also | drop first 0, OEIS offset 0, 12 terms
+       A152046 a(n) = Product_{k=1..floor((n-1)/2)} (1 + 8*cos(k*Pi/n)^2) for n >= 0. | drop first 1, OEIS offset 1, 11 terms
+       A154917 Duplicate of A001045. | drop first 0, OEIS offset 0, 12 terms
+231,321|tot2cyc [0, 1, 2, 5, 13, 38, 116, 382, 1310, 4748, 17848, 70076] +0 same
+       A001475 a(n) = a(n-1) + n * a(n-2), where a(1) = 1, a(2) = 2. | drop first 1, OEIS offset 0, 11 terms
+132,231|tot2cyc [0, 1, 2, 4, 8, 17, 34, 68, 136, 273, 546, 1092] +0 same
+       A018299 Divisors of 136. | drop first 1, OEIS offset 0, 8 terms
+       A083593 Expansion of 1/((1-2*x)*(1-x^4)). | drop first 1, OEIS offset 0, 11 terms
+2-31,3-21|tot2cyc [0, 1, 2, 5, 12, 28, 64, 144, 320, 704, 1536, 3328] +1 same
+       A045623 Number of 1's in all compositions of n+1. | drop first 1, OEIS offset 0, 11 terms
+       A196410 a(n) = n*2^(n-5). | drop first 3, OEIS offset 0, 9 terms
+3-2-1,3-4-1-2|tot2cyc [0, 1, 2, 5, 14, 40, 114, 323, 910, 2551, 7120, 19796] +0 same
+       A059505 Transform of A059502 applied to sequence 2,3,4,... | drop first 2, OEIS offset 0, 10 terms
+1-23,2-13|tot2cyc [0, 1, 2, 6, 14, 34, 78, 178, 398, 882, 1934, 4210] +1 same
+       A059570 Number of fixed points in all 231-avoiding involutions in S_n. | drop first 1, OEIS offset 0, 11 terms
+2-31,3-21|totcyc [1, 3, 8, 20, 48, 112, 256, 576, 1280, 2816, 6144, 13312] +0 same
+       A001792 a(n) = (n+2)*2^(n-1). | drop first 0, OEIS offset 0, 12 terms
+       A049610 a(n) = Sum_{k=0..floor(n/2)} k*binomial(n,2*k) = floor(n*2^(n-3)). | drop first 0, OEIS offset 2, 12 terms
+2-3-1,3-1-2,3-2-1|totcyc [1, 3, 7, 15, 30, 58, 109, 201, 365, 655, 1164, 2052] +0 same
+       A023610 Convolution of Fibonacci numbers and {F(2), F(3), F(4), ...}. | drop first 0, OEIS offset 0, 13 terms
+2-31,3-12|totcyc [1, 3, 9, 23, 57, 135, 313, 711, 1593, 3527, 7737, 16839] +0 same
+       A045883 a(n) = ((3*n+1)*2^n - (-1)^n)/9. | drop first 0, OEIS offset 1, 12 terms
+3-2-1,3-4-1-2|totcyc [1, 3, 9, 27, 80, 234, 677, 1941, 5523, 15615, 43906, 122868] +0 same
+       A059502 a(n) = (3*n*F(2n-1) + (3-n)*F(2n))/5 where F() = Fibonacci numbers A000045. | drop first 0, OEIS offset 1, 12 terms
+1-3-2,2-3-1,3-1-2|totcyc [1, 3, 7, 12, 19, 27, 37, 48, 61, 75, 91, 108] +0 same
+       A077043 "Three-quarter squares": a(n) = n^2 - A002620(n). | drop first 0, OEIS offset 1, 13 terms
+13-2,32-1|totexc [0, 1, 4, 10, 20, 35, 56, 84, 120, 165, 220, 286] +0 same
+       A000292 Tetrahedral (or triangular pyramidal) numbers: a(n) = C(n+2,3) = n*(n+1)*(n+2)/6. | drop first 0, OEIS offset 0, 12 terms
+2-3-1,3-1-2,3-2-1|totexc [0, 1, 2, 5, 10, 20, 38, 71, 130, 235, 420, 744] +1 same
+       A001629 Self-convolution of Fibonacci numbers. | drop first 0, OEIS offset 1, 13 terms
+1-23,23-1|totexc [0, 1, 4, 12, 32, 80, 192, 448, 1024, 2304, 5120, 11264] +1 same
+       A001787 a(n) = n*2^(n-1). | drop first 0, OEIS offset 0, 12 terms
+       A097067 Expansion of g.f. (1-4*x+5*x^2)/(1-2*x)^2. | drop first 0, OEIS offset 1, 12 terms
+       A139756 Binomial transform of A004526. | drop first 0, OEIS offset 1, 12 terms
+2-31,3-21|totexc [0, 1, 3, 8, 20, 48, 112, 256, 576, 1280, 2816, 6144] +0 same
+       A001792 a(n) = (n+2)*2^(n-1). | drop first 1, OEIS offset 0, 11 terms
+       A049610 a(n) = Sum_{k=0..floor(n/2)} k*binomial(n,2*k) = floor(n*2^(n-3)). | drop first 0, OEIS offset 1, 12 terms
+2-4-1-3,3-2-1|totexc [0, 1, 5, 19, 65, 210, 654, 1985, 5911, 17345, 50305, 144516] +1 same
+       A001870 Expansion of (1-x)/(1 - 3*x + x^2)^2. | drop first 1, OEIS offset 0, 11 terms
+13-2|totexc [0, 1, 5, 21, 84, 330, 1287, 5005, 19448, 75582, 293930, 1144066] +1 same
+       A002054 Binomial coefficient C(2n+1, n-1). | drop first 1, OEIS offset 0, 11 terms
+231,3-21|totexc [0, 1, 3, 10, 30, 90, 266, 784, 2304, 6765, 19855, 58278] +0 same
+       A014531 Form array in which n-th row is obtained by expanding (1+x+x^2)^n and taking the 2nd column from the | drop first 1, OEIS offset 0, 11 terms
+132,231|totexc [0, 1, 3, 9, 23, 57, 135, 313, 711, 1593, 3527, 7737] +2 same
+       A045883 a(n) = ((3*n+1)*2^n - (-1)^n)/9. | drop first 0, OEIS offset 0, 12 terms
+2-31,4-1-3-2|totexc [0, 1, 4, 15, 50, 160, 494, 1491, 4420, 12925, 37380, 107136] +0 same
+       A372015 Product of Fibonacci and self-convolution of Fibonacci numbers: a(n) = A000045(n+1)*A001629(n+1). | drop first 0, OEIS offset 0, 12 terms
+2-3-4-1,3-2-1|totexc [0, 1, 5, 18, 59, 185, 564, 1685, 4957, 14406, 41455, 118321] +0 same
+       A377866 Number of subwords of the form DUUD or DDUUD in nondecreasing Dyck paths of length 2n. | drop first 0, OEIS offset 2, 12 terms
+13-2,32-1|totfix [1, 2, 4, 8, 15, 26, 42, 64, 93, 130, 176, 232] +0 same
+       A000125 Cake numbers: maximal number of pieces resulting from n planar cuts through a cube (or cake): C(n+1, | drop first 0, OEIS offset 0, 12 terms
+       A318111 Number of maximal 1-intersecting families of 2-sets of [n] = {1,2,...,n}. | drop first 3, OEIS offset 3, 9 terms
+132,231|totfix [1, 2, 5, 10, 21, 42, 85, 170, 341, 682, 1365, 2730] +0 same
+       A000975 a(2n) = 2*a(2n-1), a(2n+1) = 2*a(2n)+1 (also a(n) is the n-th number without consecutive equal binar | drop first 0, OEIS offset 1, 12 terms
+       A279751 Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth | drop first 0, OEIS offset 0, 12 terms
+       A280148 Decimal representation of the x-axis, from the origin to the right edge, of the n-th stage of growth | drop first 0, OEIS offset 0, 12 terms
+2-3-1,3-1-2,3-2-1|totfix [1, 2, 5, 10, 20, 38, 71, 130, 235, 420, 744, 1308] +0 same
+       A001629 Self-convolution of Fibonacci numbers. | drop first 0, OEIS offset 2, 13 terms
+231,3-21|totfix [1, 2, 5, 12, 30, 76, 196, 512, 1353, 3610, 9713, 26324] +0 same
+       A002026 Generalized ballot numbers (first differences of Motzkin numbers). | drop first 0, OEIS offset 1, 12 terms
+       A105695 Expansion of (1-x)*c(x/(1+x)), where c(x) is the g.f. of the Catalan numbers (A000108). | drop first 0, OEIS offset 3, 12 terms
+       A244884 Expansion of (-2 +x^2 +x -x*sqrt(1-2*x-3*x^2))/(-1 +x -sqrt(1-2*x-3*x^2)). | drop first 0, OEIS offset 2, 12 terms
+1-23,23-1|totfix [1, 2, 3, 6, 11, 22, 43, 86, 171, 342, 683, 1366] +1 same
+       A005578 a(2*n) = 2*a(2*n-1), a(2*n+1) = 2*a(2*n)-1. | drop first 0, OEIS offset 1, 12 terms
+       A247968 a(n) = least k such that (k!*e^k)/(sqrt(2*Pi)*k^(k+1/2)) - 1 < 1/2^n. | drop first 0, OEIS offset 2, 12 terms
+       A322051 a(n) is the number of initial terms in the row of length 2^n of A322050 that agree with the limiting | drop first 3, OEIS offset 4, 9 terms
+2-31,3-21|totfix [1, 2, 5, 12, 28, 64, 144, 320, 704, 1536, 3328, 7168] +0 same
+       A045623 Number of 1's in all compositions of n+1. | drop first 0, OEIS offset 0, 12 terms
+       A196410 a(n) = n*2^(n-5). | drop first 2, OEIS offset 0, 10 terms
+2-3-4-1,3-2-1|totfix [1, 2, 5, 14, 40, 114, 323, 910, 2551, 7120, 19796, 54852] +2 same
+       A059505 Transform of A059502 applied to sequence 2,3,4,... | drop first 1, OEIS offset 0, 11 terms
+2-31,3-12|totfix [1, 2, 6, 14, 34, 78, 178, 398, 882, 1934, 4210, 9102] +0 same
+       A059570 Number of fixed points in all 231-avoiding involutions in S_n. | drop first 0, OEIS offset 0, 12 terms
+1-32,2-13|totfix [1, 2, 4, 6, 12, 18, 40, 62, 148, 234, 576, 918] +0 same
+       A068018 Number of fixed points in all 132- and 213-avoiding permutations of {1,2,...,n} (these are permutati | drop first 0, OEIS offset 1, 12 terms
+1-2-4-3,23-1|totfix [1, 2, 6, 16, 46, 132, 386, 1136, 3366, 10012, 29866, 89256] +0 same
+       A094039 Binomial transform of (Jacobsthal(n) + 2^n*Jacobsthal(-n))/2. | drop first 0, OEIS offset 1, 12 terms
+1-3-2-4,3-2-1|totfix [1, 2, 5, 12, 26, 52, 98, 176, 303, 502, 803, 1244] +0 same
+       A221948 Expansion of (x-5*x^2+11*x^3-12*x^4+7*x^5-2*x^6+x^7) / (1-6*x+15*x^2-20*x^3+15*x^4-6*x^5+x^6). | drop first 0, OEIS offset 2, 12 terms

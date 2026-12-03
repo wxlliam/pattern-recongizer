@@ -1,0 +1,5 @@
+modulus 16: R = P^8; R^2 == R(x^2,y^2) mod 16: OK;  nonzero coefficients of R mod 16: 169
+orbit size (twisted states): 33   BFS complete: True
+constant terms over the orbit: [(1, 33)]
+PROOF A (all orbit states have CT == 1 mod 16): PASS
+max support radius over orbit: 7

@@ -27,8 +27,8 @@ func bigPow(p, k int) *big.Int {
 // p-adic integers, keeping x modulo p^k. Each division by n costs v_p(n)
 // digits. Returns the first n <= limit at which the right-hand side is not
 // divisible by p^{v_p(n)} (x(n) is then not p-integral), or notFound.
-// residues[n] (for n <= len(residues)-1) receives x(n) mod p^{k_n} together
-// with k_n, for the exact cross-check.
+// record, if not nil, is called with x(n) mod p^k and the current k after
+// every step, for the exact cross-check on small n.
 func goebelPrime(p, start, power, limit int, record func(n int, x *big.Int, k int)) int {
 	// total precision loss up to limit is v_p(limit!)
 	loss := 0

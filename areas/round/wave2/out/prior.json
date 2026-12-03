@@ -1,0 +1,147 @@
+{
+ "X  |det[D|i-j| - D(i+j+2)]|/4^n": {
+  "local": [],
+  "local_qid": "753ffa709fd2",
+  "web": [],
+  "web_qid": "a7340cc1c8a8",
+  "web_err": null
+ },
+ "C  odd part of det[P|i-j|(0)+P(i+j)(0)]": {
+  "local": [],
+  "local_qid": "8ae8253e6a22",
+  "web": [],
+  "web_qid": "532c91cdae3a",
+  "web_err": null
+ },
+ "E  odd part of FH +H1": {
+  "local": [],
+  "local_qid": "39ac34ad908c",
+  "web": [],
+  "web_qid": "b58b08aec279",
+  "web_err": null
+ },
+ "s  sqrt|W_(2m+1)|/2^(2m+1)": {
+  "local": [],
+  "local_qid": "9dce80432d7b",
+  "web": [],
+  "web_qid": "fac4038ae39e",
+  "web_err": null
+ },
+ "s' sqrt of Schroeder +H0 /4": {
+  "local": [],
+  "local_qid": "19227c292a2b",
+  "web": [],
+  "web_qid": "78edd37fc2ba",
+  "web_err": null
+ },
+ "B  odd part A059488": {
+  "local": [],
+  "local_qid": "63ba3b8d79af",
+  "web": [],
+  "web_qid": "60a22d561810",
+  "web_err": null
+ },
+ "Xratio numerators": {
+  "local": [],
+  "local_qid": "351e49ce1021",
+  "web": [],
+  "web_qid": "44df2b99c2d5",
+  "web_err": null
+ },
+ "kw:Toeplitz Hankel determinant Schroeder numbers": {
+  "web": [
+   [
+    "A000045",
+    "Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1."
+   ],
+   [
+    "A000108",
+    "Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!)."
+   ],
+   [
+    "A001006",
+    "Motzkin numbers: number of ways of drawing any number of nonintersecting chords "
+   ]
+  ],
+  "web_qid": "d5733072f4ab"
+ },
+ "kw:Toeplitz Hankel determinant Legendre polynomials": {
+  "web": [
+   [
+    "A000045",
+    "Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1."
+   ],
+   [
+    "A000108",
+    "Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1)!)."
+   ],
+   [
+    "A000142",
+    "Factorial numbers: n! = 1*2*3*4*...*n (order of symmetric group S_n, number of p"
+   ]
+  ],
+  "web_qid": "57c04f1124d5"
+ },
+ "kw:Delannoy Toeplitz determinant": {
+  "web": [
+   [
+    "A001006",
+    "Motzkin numbers: number of ways of drawing any number of nonintersecting chords "
+   ],
+   [
+    "A000073",
+    "Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n >= 3 with a(0) = a(1) "
+   ]
+  ],
+  "web_qid": "f82df89dcebf"
+ },
+ "kw:2-enumeration alternating sign matrices Jacobi Hankel determinant": {
+  "web": [
+   [
+    "A004148",
+    "Generalized Catalan numbers: a(n+1) = a(n) + Sum_{k=1..n-1} a(k)*a(n-1-k)."
+   ]
+  ],
+  "web_qid": "c7afb96db03a"
+ },
+ "arxiv:all:\"Toeplitz\" AND all:\"Hankel\" AND all:\"Schroder numbers\"": {
+  "qid": "b410c92428cf",
+  "hits": [],
+  "err": null
+ },
+ "arxiv:all:\"Toeplitz+Hankel\" AND all:\"Fisher-Hartwig\" AND all:\"exact\"": {
+  "qid": "503eebd8f0ea",
+  "hits": [],
+  "err": null
+ },
+ "arxiv:all:\"Toeplitz plus Hankel\" AND all:\"Jacobi\" AND all:determinant": {
+  "qid": "3b6b1b4057d5",
+  "hits": [
+   [
+    "0905.2620v1",
+    "Painlev\u00e9 V and time dependent Jacobi polynomials"
+   ]
+  ],
+  "err": null
+ },
+ "arxiv:all:\"Hankel determinant\" AND all:\"Delannoy\" AND all:\"Schroder\"": {
+  "qid": "d4519e288d2b",
+  "hits": [],
+  "err": null
+ },
+ "arxiv:all:\"Toeplitz\" AND all:\"Legendre polynomials\" AND all:determinant AND all:\"product formula\"": {
+  "qid": "7c96224c411c",
+  "hits": [],
+  "err": null
+ },
+ "arxiv:all:\"2-enumeration\" AND all:\"alternating sign matrices\" AND all:\"Hankel\"": {
+  "qid": "1213c87afc85",
+  "hits": [],
+  "err": null
+ },
+ "arxiv:all:\"Toeplitz minus Hankel\" AND all:determinant AND all:\"nonintersecting\"": {
+  "qid": "7e986c435537",
+  "hits": [],
+  "err": null
+ }
+}

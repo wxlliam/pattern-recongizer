@@ -64,6 +64,15 @@ def main() -> int:
             bad += 1
         else:
             print(f"claim {cl['n']:02d}: two implementations agree on {count} values  ({cl['title']})")
+    # the graveyard (refuted guesses shown in the paper) is compared the same way
+    p, q = ROOT / "evidence" / "graveyard.json", ROOT / "evidence" / "graveyard.independent.json"
+    if p.exists() and q.exists():
+        d = diff(norm(json.loads(p.read_text())["data"]), norm(json.loads(q.read_text())["data"]))
+        print("graveyard: MISMATCH  " + d if d else "graveyard: two implementations agree on all twelve refuted guesses")
+        bad += bool(d)
+    else:
+        print("graveyard: MISSING evidence file")
+        bad += 1
     return 1 if bad else 0
 
 

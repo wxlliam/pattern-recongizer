@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/BkAzouvWtEr5nKhysCq4j9bKvls</id>
+  <title>arXiv Query: search_query=all:"Toeplitz plus Hankel" AND all:"Jacobi" AND all:determinant&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:27:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Toeplitz+plus+Hankel%22+AND+(all:%22Jacobi%22+AND+all:determinant)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0905.2620v1</id>
+    <title>Painlevé V and time dependent Jacobi polynomials</title>
+    <updated>2009-05-15T20:54:32Z</updated>
+    <link href="https://arxiv.org/abs/0905.2620v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0905.2620v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we study the simplest deformation on a sequence of orthogonal polynomials, namely, replacing the original (or reference) weight $w_0(x)$ defined on an interval by $w_0(x)e^{-tx}.$ It is a well-known fact that under such a deformation the recurrence coefficients denoted as $α_n$ and $β_n$ evolve in $t$ according to the Toda equations, giving rise to the time dependent orthogonal polynomials, using Sogo's terminology. The resulting "time-dependent" Jacobi polynomials satisfy a linear second order ode. We will show that the coefficients of this ode are intimately related to a particular Painlevé V. In addition, we show that the coefficient of $z^{n-1}$ of the monic orthogonal polynomials associated with the "time-dependent" Jacobi weight, satisfies, up to a translation in $t,$ the Jimbo-Miwa $σ$-form of the same $P_{V};$ while a recurrence coefficient $α_n(t),$ is up to a translation in $t$ and a linear fractional transformation $P_{V}(α^2/2,-β^2/2, 2n+1+α+β,-1/2).$ These results are found from combining a pair of non-linear difference equations and a pair of Toda equations. This will in turn allow us to show that a certain Fredholm determinant related to a class of Toeplitz plus Hankel operators has a connection to a Painlevé equation.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-05-15T20:54:32Z</published>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Estelle Basor</name>
+    </author>
+    <author>
+      <name>Yang Chen</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8113/43/1/015204</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8113/43/1/015204" title="doi"/>
+  </entry>
+</feed>

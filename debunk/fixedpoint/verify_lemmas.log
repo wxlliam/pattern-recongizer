@@ -1,0 +1,27 @@
+n= 1 |C|=1 fixed=1 |B|=1 indec=1 S=0 T=0 |W|=1 W_S=0
+n= 2 |C|=2 fixed=2 |B|=1 indec=1 S=1 T=0 |W|=2 W_S=1
+n= 3 |C|=4 fixed=4 |B|=2 indec=2 S=1 T=1 |W|=4 W_S=1
+n= 4 |C|=9 fixed=9 |B|=6 indec=4 S=1 T=3 |W|=9 W_S=2
+n= 5 |C|=23 fixed=23 |B|=17 indec=9 S=2 T=7 |W|=23 W_S=6
+n= 6 |C|=63 fixed=63 |B|=46 indec=23 S=6 T=17 |W|=63 W_S=17
+n= 7 |C|=178 fixed=178 |B|=128 indec=63 S=17 T=46 |W|=178 W_S=46
+n= 8 |C|=514 fixed=514 |B|=372 indec=178 S=46 T=132 |W|=514 W_S=128
+n= 9 |C|=1515 fixed=1515 |B|=1109 indec=514 S=128 T=386 |W|=1515 W_S=372
+n=10 |C|=4545 fixed=4545 |B|=3349 indec=1515 S=372 T=1143 |W|=4545 W_S=1109
+n=11 |C|=13827 fixed=13827 |B|=10221 indec=4545 S=1109 T=3436 |W|=13827 W_S=3349
+OK   Lemma 1  F = x C B
+OK   Lemma 2  C = 1 + A B
+OK            B = 1 + (x+T) B
+OK   Lemma 3  A = x W
+OK   Lemma 5  x W_S = S (x+T)
+OK            S = x^2 + S (x+T)
+OK            S = x^2 B
+OK   Lemma 6  T = x (S+T) + T (x+T)
+OK            T = x (S+T) B
+OK   Theorem  A = x C
+OK   Claim    F = C - 1
+all lemma checks passed for n <= 11
+
+real	0m11.792s
+user	0m3.920s
+sys	0m0.012s

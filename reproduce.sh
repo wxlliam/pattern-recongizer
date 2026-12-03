@@ -11,12 +11,12 @@ fi
 echo "== calibration suite =="
 $PY -m pytest tests -q
 echo "== primary evidence (Python) =="
-for f in verify/claim_*.py; do
+for f in verify/claim_*.py verify/graveyard.py; do
   [ -e "$f" ] || continue
   echo "-- $f"; $PY "$f"
 done
 echo "== independent evidence (Go, no shared code) =="
-for d in independent/claim_*/; do
+for d in independent/claim_*/ independent/graveyard/; do
   [ -d "$d" ] || continue
   n=$(basename "$d"); echo "-- $d"
   (cd "$d" && go run . > "../../evidence/${n}.independent.json")
