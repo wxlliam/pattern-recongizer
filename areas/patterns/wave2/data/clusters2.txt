@@ -18,6 +18,10 @@
    tail [2687392, 19138819, 138586108]
       totexc   shift 0  1-2-4-3
       totaexc  shift 0  1-2-4-3
+## window n=4..9: [35, 209, 1300, 8384, 55840, 382440]  aligned terms 9  holds
+   tail [2684116, 19248226, 140696567]
+      totexc   shift 0  4-2-3-1
+      totaexc  shift 0  4-2-3-1
 ## window n=4..9: [35, 209, 1301, 8388, 55800, 381076]  aligned terms 9  holds
    tail [2661818, 18954212, 137237296]
       totexc   shift 0  1-4-3-2
@@ -26,6 +30,10 @@
    tail [2634791, 18792830, 136250804]
       totexc   shift 0  2-1-4-3
       totaexc  shift 0  2-1-4-3
+## window n=4..9: [34, 201, 1244, 8005, 53204, 363290]  aligned terms 9  holds
+   tail [2537795, 18075743, 130918726]
+      totexc   shift 0  4-3-2-1
+      totaexc  shift 0  4-3-2-1
 ## window n=4..9: [34, 200, 1232, 7898, 52342, 356613]  aligned terms 9  holds
    tail [2486839, 17688413, 127971044]
       totexc   shift 0  3-4-1-2
@@ -42,14 +50,94 @@
    tail [1386139, 9491282, 66069006]
       totexc   shift 0  321,4-3-2-1
       totaexc  shift 0  321,4-3-2-1
+## window n=4..9: [35, 191, 1054, 5835, 32704, 184936]  aligned terms 9  holds
+   tail [1054920, 6058372, 35002052]
+      totexc   shift 0  1-2-3-4,1-3-2-4
+      totaexc  shift 0  1-2-3-4,1-3-2-4
+## window n=4..9: [35, 188, 1046, 5684, 31559, 173824]  aligned terms 9  holds
+   tail [969902, 5394744, 30261612]
+      totexc   shift 0  1-2-3-4,1-2-4-3
+      totaexc  shift 0  1-2-3-4,1-2-4-3
+## window n=4..9: [34, 188, 1033, 5682, 31373, 173809]  aligned terms 9  holds
+   tail [966872, 5395269, 30206867]
+      totexc   shift 0  1-2-4-3,1-3-2-4
+      totaexc  shift 0  1-2-4-3,1-3-2-4
+## window n=4..9: [33, 179, 980, 5439, 30560, 173440]  aligned terms 9  holds
+   tail [992384, 5716218, 33108342]
+      totexc   shift 0  4-2-3-1,4-3-2-1
+      totaexc  shift 0  4-2-3-1,4-3-2-1
+## window n=4..9: [32, 175, 964, 5358, 30055, 170120]  aligned terms 9  holds
+   tail [970721, 5580462, 32293003]
+      totexc   shift 0  2-1-4-3,2-4-1-3
+      totaexc  shift 0  2-1-4-3,2-4-1-3
+## window n=4..9: [33, 182, 998, 5500, 30405, 168818]  aligned terms 9  holds
+   tail [940542, 5258232, 29480298]
+      totexc   shift 0  1-2-4-3,2-1-4-3
+      totaexc  shift 0  1-2-4-3,2-1-4-3
+## window n=4..9: [33, 181, 990, 5448, 30098, 167124]  aligned terms 9  holds
+   tail [931309, 5209149, 29218432]
+      totexc   shift 0  1-3-4-2,1-4-2-3
+      totaexc  shift 0  1-3-4-2,1-4-2-3
+## window n=4..9: [32, 171, 928, 5107, 28456, 160298]  aligned terms 9  holds
+   tail [911673, 5228595, 30207746]
+      totexc   shift 0  2-4-1-3,3-4-1-2
+      totaexc  shift 0  2-4-1-3,3-4-1-2
+## window n=4..9: [32, 173, 943, 5180, 28630, 159050]  aligned terms 9  holds
+   tail [887375, 4968451, 27904398]
+      totexc   shift 0  2-4-1-3,3-1-4-2
+      totaexc  shift 0  2-4-1-3,3-1-4-2
+## window n=4..9: [34, 182, 976, 5228, 28189, 152870]  aligned terms 9  holds
+   tail [834227, 4576368, 25227591]
+      totexc   shift 0  1-2-4-3,1-4-3-2
+      totaexc  shift 0  1-2-4-3,1-4-3-2
+## window n=4..9: [33, 179, 961, 5147, 27570, 148108]  aligned terms 9  holds
+   tail [798059, 4314313, 23388006]
+      totexc   shift 0  1-4-3-2,2-1-4-3
+      totaexc  shift 0  1-4-3-2,2-1-4-3
+## window n=4..9: [34, 185, 990, 5238, 27528, 143878]  aligned terms 9  holds
+   tail [749194, 3888229, 20131333]
+      totexc   shift 0  1-3-2-4,1-4-3-2
+      totaexc  shift 0  1-3-2-4,1-4-3-2
+## window n=4..9: [33, 180, 939, 4820, 24089, 119116]  aligned terms 9  holds
+   tail [579253, 2798226, 13364851]
+      totexc   shift 0  1-3-2-4,2-1-4-3
+      totaexc  shift 0  1-3-2-4,2-1-4-3
+## window n=4..9: [33, 178, 927, 4736, 23691, 116968]  aligned terms 9  holds
+   tail [569899, 2752123, 13171692]
+      totexc   shift 0  1-3-2-4,2-4-1-3
+      totaexc  shift 0  1-3-2-4,2-4-1-3
+## window n=4..9: [33, 177, 930, 4763, 23736, 115238]  aligned terms 9  holds
+   tail [546488, 2539063, 11591556]
+      totexc   shift 0  1-4-3-2,4-3-2-1
+      totaexc  shift 0  1-4-3-2,4-3-2-1
+## window n=4..9: [33, 175, 906, 4596, 22934, 112898]  aligned terms 9  holds
+   tail [549603, 2650730, 12684494]
+      totexc   shift 0  2-4-3-1,4-1-3-2
+      totaexc  shift 0  2-4-3-1,4-1-3-2
+## window n=4..9: [33, 175, 904, 4579, 22817, 112214]  aligned terms 9  holds
+   tail [545862, 2631322, 12586779]
+      totexc   shift 0  2-4-1-3,4-2-3-1
+      totaexc  shift 0  2-4-1-3,4-2-3-1
+## window n=4..9: [33, 174, 895, 4515, 22425, 109979]  aligned terms 9  holds
+   tail [533757, 2567887, 12262697]
+      totexc   shift 0  3-4-1-2,4-2-3-1
+      totaexc  shift 0  3-4-1-2,4-2-3-1
 ## window n=4..9: [26, 127, 649, 3460, 19178, 109663]  aligned terms 9  holds
    tail [643693, 3864803, 23662904]
       totexc   shift 0  1-3-2-4,123
       totaexc  shift 0  1-3-2-4,123
+## window n=4..9: [34, 180, 938, 4594, 22481, 105853]  aligned terms 9  holds
+   tail [500891, 2308541, 10707083]
+      totexc   shift 0  1-2-4-3,2-1-3-4
+      totaexc  shift 0  1-2-4-3,2-1-3-4
 ## window n=4..9: [24, 118, 610, 3283, 18312, 105204]  aligned terms 9  holds
    tail [619949, 3733879, 22922134]
       totexc   shift 0  321,4-2-3-1
       totaexc  shift 0  321,4-2-3-1
+## window n=4..9: [33, 176, 901, 4487, 21764, 104056]  aligned terms 9  holds
+   tail [489504, 2283769, 10540025]
+      totexc   shift 0  1-3-4-2,3-1-2-4
+      totaexc  shift 0  1-3-4-2,3-1-2-4
 ## window n=4..9: [23, 111, 583, 3179, 17842, 102797]  aligned terms 9  holds
    tail [606452, 3650324, 22352211]
       totexc   shift 0  2-1-4-3,321
@@ -62,18 +150,66 @@
    tail [570756, 3312836, 19485246]
       totexc   shift 0  123,2-4-1-3
       totaexc  shift 0  123,2-4-1-3
+## window n=4..9: [33, 173, 877, 4321, 20856, 99086]  aligned terms 9  holds
+   tail [465099, 2162094, 9971844]
+      totexc   shift 0  2-4-3-1,4-2-1-3
+      totaexc  shift 0  2-4-3-1,4-2-1-3
 ## window n=4..9: [23, 111, 571, 3057, 16853, 95053]  aligned terms 9  holds
    tail [545976, 3183504, 18793781]
       totexc   shift 0  3-1-4-2,321
       totaexc  shift 0  3-1-4-2,321
+## window n=4..9: [34, 179, 907, 4402, 20716, 94842]  aligned terms 9  holds
+   tail [425210, 1873364, 8141632]
+      totexc   shift 0  1-4-3-2,4-2-3-1
+      totaexc  shift 0  1-4-3-2,4-2-3-1
 ## window n=4..9: [18, 77, 381, 2146, 13527, 93810]  aligned terms 9  holds
    tail [712168, 5878680, 52425801]
       totexc   shift 0  132,213
       totaexc  shift 0  132,213
+## window n=4..9: [35, 183, 907, 4334, 20143, 91751]  aligned terms 9  holds
+   tail [411598, 1823721, 8004156]
+      totexc   shift 0  1-2-3-4,1-4-3-2
+      totaexc  shift 0  1-2-3-4,1-4-3-2
+## window n=4..9: [34, 178, 910, 4298, 20340, 91478]  aligned terms 9  holds
+   tail [415388, 1819916, 8063040]
+      totexc   shift 0  1-2-3-4,2-1-4-3
+      totaexc  shift 0  1-2-3-4,2-1-4-3
 ## window n=4..9: [14, 65, 344, 2006, 12893, 90563]  aligned terms 9  holds
    tail [693943, 5762967, 51605458]
       totexc   shift 0  231,312
       totaexc  shift 0  231,312
+## window n=4..9: [32, 163, 808, 3924, 18759, 88566]  aligned terms 9  holds
+   tail [413931, 1918449, 8828959]
+      totexc   shift 0  3-4-2-1,4-3-1-2
+      totaexc  shift 0  3-4-2-1,4-3-1-2
+## window n=4..9: [34, 179, 897, 4236, 19184, 83884]  aligned terms 9  holds
+   tail [359645, 1517769, 6362579]
+      totexc   shift 0  1-4-3-2,3-2-1-4
+      totaexc  shift 0  1-4-3-2,3-2-1-4
+## window n=4..9: [34, 178, 885, 4144, 18809, 82916]  aligned terms 9  holds
+   tail [360735, 1544120, 6564333]
+      totexc   shift 0  1-2-4-3,3-2-1-4
+      totaexc  shift 0  1-2-4-3,3-2-1-4
+## window n=4..9: [33, 169, 828, 3924, 18158, 82510]  aligned terms 9  holds
+   tail [369671, 1637625, 7187871]
+      totexc   shift 0  1-4-3-2,3-4-1-2
+      totaexc  shift 0  1-4-3-2,3-4-1-2
+## window n=4..9: [34, 176, 880, 4088, 18434, 79811]  aligned terms 9  holds
+   tail [339910, 1414803, 5838678]
+      totexc   shift 0  1-2-3-4,2-4-1-3
+      totaexc  shift 0  1-2-3-4,2-4-1-3
+## window n=4..9: [32, 168, 829, 3908, 17586, 76866]  aligned terms 9  holds
+   tail [328509, 1387196, 5805871]
+      totexc   shift 0  2-3-4-1,4-1-2-3
+      totaexc  shift 0  2-3-4-1,4-1-2-3
+## window n=4..9: [32, 164, 800, 3758, 17138, 76380]  aligned terms 9  holds
+   tail [334552, 1446396, 6191222]
+      totexc   shift 0  2-1-4-3,3-4-1-2
+      totaexc  shift 0  2-1-4-3,3-4-1-2
+## window n=4..9: [32, 161, 778, 3651, 16764, 75701]  aligned terms 9  holds
+   tail [337390, 1487911, 6505056]
+      totexc   shift 0  3-4-1-2,4-3-2-1
+      totaexc  shift 0  3-4-1-2,4-3-2-1
 ## window n=4..9: [24, 112, 551, 2742, 14107, 73796]  aligned terms 9  holds
    tail [394782, 2149663, 11925532]
       totexc   shift 0  1-3-2-4,321
@@ -82,14 +218,38 @@
    tail [389851, 2116837, 11724390]
       totexc   shift 0  123,4-2-3-1
       totaexc  shift 0  123,4-2-3-1
+## window n=4..9: [34, 181, 888, 4075, 17606, 72696]  aligned terms 9  holds
+   tail [289651, 1124081, 4276968]
+      totexc   shift 0  1-3-2-4,4-2-3-1
+      totaexc  shift 0  1-3-2-4,4-2-3-1
 ## window n=4..9: [25, 117, 567, 2776, 14069, 72452]  aligned terms 9  holds
    tail [381279, 2036659, 11041637]
       totexc   shift 0  123,2-1-4-3
       totaexc  shift 0  123,2-1-4-3
+## window n=4..9: [32, 163, 788, 3635, 16153, 69771]  aligned terms 9  holds
+   tail [295020, 1227602, 5045773]
+      totexc   shift 0  2-4-1-3,4-3-2-1
+      totaexc  shift 0  2-4-1-3,4-3-2-1
+## window n=4..9: [33, 169, 822, 3770, 16426, 68497]  aligned terms 9  holds
+   tail [275404, 1073998, 4081892]
+      totexc   shift 0  1-2-4-3,3-4-1-2
+      totaexc  shift 0  1-2-4-3,3-4-1-2
+## window n=4..9: [33, 173, 842, 3828, 16396, 66950]  aligned terms 9  holds
+   tail [262870, 999553, 3700316]
+      totexc   shift 0  2-1-4-3,4-2-3-1
+      totaexc  shift 0  2-1-4-3,4-2-3-1
 ## window n=4..9: [25, 115, 550, 2671, 13226, 66353]  aligned terms 9  holds
    tail [337148, 1729615, 8946484]
       totexc   shift 0  123,3-1-4-2
       totaexc  shift 0  123,3-1-4-2
+## window n=4..9: [33, 172, 831, 3773, 16140, 65927]  aligned terms 9  holds
+   tail [258954, 985344, 3650160]
+      totexc   shift 0  1-3-2-4,3-4-1-2
+      totaexc  shift 0  1-3-2-4,3-4-1-2
+## window n=4..9: [34, 178, 868, 3920, 16540, 65536]  aligned terms 9  holds
+   tail [245677, 876553, 2995478]
+      totexc   shift 0  1-2-4-3,4-2-3-1
+      totaexc  shift 0  1-2-4-3,4-2-3-1
 ## window n=4..9: [16, 65, 309, 1647, 9752, 63745]  aligned terms 9  holds
    tail [456017, 3545599, 29779608]
       totexc   shift 0  123,321
@@ -119,11 +279,27 @@
       all      shift 2  1-32,2-3-1-4
       all      shift 2  1-32,2-3-4-1
       all      shift 2  1-32,4-1-2-3
+## window n=4..9: [34, 174, 847, 3761, 15410, 58557]  aligned terms 9  holds
+   tail [208547, 703016, 2263274]
+      totexc   shift 0  1-2-3-4,3-4-1-2
+      totaexc  shift 0  1-2-3-4,3-4-1-2
 ## window n=4..9: [323, 910, 2551, 7120, 19796, 54852]  aligned terms 6  holds
    tail []
       totfix   shift 3  2-3-4-1,3-2-1
       totfix   shift 3  2-4-1-3,3-2-1
       totfix   shift 3  3-2-1,3-4-1-2
+## window n=4..9: [32, 165, 794, 3514, 14332, 54300]  aligned terms 9  holds
+   tail [192995, 649800, 2091050]
+      totexc   shift 0  2-1-4-3,4-3-2-1
+      totaexc  shift 0  2-1-4-3,4-3-2-1
+## window n=4..9: [35, 183, 883, 3870, 15276, 54231]  aligned terms 9  holds
+   tail [174068, 509284, 1372466]
+      totexc   shift 0  1-2-3-4,4-2-3-1
+      totaexc  shift 0  1-2-3-4,4-2-3-1
+## window n=4..9: [33, 173, 837, 3680, 14592, 52080]  aligned terms 9  holds
+   tail [168050, 494265, 1337918]
+      totexc   shift 0  1-3-2-4,4-3-2-1
+      totaexc  shift 0  1-3-2-4,4-3-2-1
 ## window n=4..9: [12, 52, 257, 1381, 7885, 47181]  aligned terms 9  holds
    tail [293297, 1881647, 12396354]
       even     shift 0  1-2-4-3
@@ -140,6 +316,16 @@
    tail [206098]
       inv      shift 0  1-3-4-2
       inv      shift 0  2-4-1-3
+      all      shift 0  1-2-3-4,1-2-4-3
+      all      shift 0  1-2-4-3,1-3-2-4
+      all      shift 0  1-2-4-3,1-3-4-2
+      all      shift 0  1-2-4-3,2-1-4-3
+      all      shift 0  1-3-2-4,1-3-4-2
+      all      shift 0  1-3-4-2,1-4-2-3
+      all      shift 0  1-3-4-2,1-4-3-2
+      all      shift 0  1-3-4-2,2-3-4-1
+      all      shift 0  1-3-4-2,3-1-4-2
+      all      shift 0  2-4-1-3,3-1-4-2
 ## window n=4..9: [25, 110, 479, 2078, 9269, 41327]  aligned terms 9  holds
    tail [189425, 867810, 4067871]
       totexc   shift 0  1-2-3-4,321
@@ -152,6 +338,10 @@
    tail [287448, 2623944, 26124864]
       der      shift 0  321
       fix1     shift 0  321
+## window n=4..9: [33, 170, 791, 3190, 11121, 33997]  aligned terms 9  holds
+   tail [92804, 230217, 526737]
+      totexc   shift 0  1-2-4-3,4-3-2-1
+      totaexc  shift 0  1-2-4-3,4-3-2-1
 ## window n=4..9: [23, 95, 382, 1628, 7079, 32114]  aligned terms 9  holds
    tail [149953, 726004, 3625306]
       totexc   shift 0  1-23,12-3
@@ -164,10 +354,52 @@
    tail [142861, 693369, 3475949]
       totexc   shift 0  3-21,32-1
       totaexc  shift 0  3-21,32-1
+## window n=4..9: [22, 88, 366, 1552, 6652, 28696]  aligned terms 7  holds
+   tail [124310]
+      inv      shift 0  2-4-3-1
+      all      shift 0  1-3-2-4,2-1-4-3
+      all      shift 0  1-3-2-4,2-4-1-3
+      all      shift 0  1-3-4-2,2-3-1-4
+      all      shift 0  1-3-4-2,2-4-3-1
+      all      shift 0  1-3-4-2,3-2-4-1
+## window n=4..9: [22, 87, 354, 1459, 6056, 25252]  aligned terms 7  holds
+   tail [105632]
+      inv      shift 0  3-4-2-1
+      all      shift 0  1-2-4-3,2-1-3-4
+      all      shift 0  1-3-4-2,3-1-2-4
+## window n=4..9: [21, 79, 311, 1265, 5275, 22431]  aligned terms 7  holds
+   tail [96900]
+      inv      shift 0  2-1-4-3,2-4-1-3
+      inv      shift 0  2-4-1-3,3-4-1-2
+## window n=4..9: [21, 79, 310, 1251, 5151, 21536]  aligned terms 7  holds
+   tail [91137]
+      inv      shift 0  1-2-3-4,1-3-4-2
+      inv      shift 0  1-2-4-3,1-3-4-2
+      inv      shift 0  1-3-2-4,1-3-4-2
+## window n=4..9: [11, 45, 197, 903, 4279, 20793]  aligned terms 9  holds
+   tail [103049, 518859, 2646723]
+      even     shift 0  1-2-3-4,1-2-4-3
+      even     shift 0  1-2-4-3,1-3-4-2
+      even     shift 0  1-2-4-3,2-1-4-3
+      even     shift 0  1-3-2-4,1-3-4-2
+      even     shift 0  1-3-4-2,1-4-3-2
+      even     shift 0  1-3-4-2,2-3-4-1
+      even     shift 0  1-3-4-2,3-1-4-2
+      even     shift 0  1-4-3-2,2-4-3-1
+      even     shift 0  2-3-4-1,2-4-3-1
+      even     shift 0  2-4-1-3,2-4-3-1
+      even     shift 0  2-4-3-1,3-4-2-1
+      even     shift 0  2-4-3-1,4-2-3-1
+      even     shift 0  3-4-1-2,3-4-2-1
+      even     shift 0  3-4-2-1,4-3-2-1
 ## window n=4..9: [23, 93, 354, 1382, 5291, 20547]  aligned terms 9  holds
    tail [79118, 307409, 1189286]
       totexc   shift 0  1-2-3
       totaexc  shift 0  1-2-3
+## window n=4..9: [22, 87, 348, 1374, 5335, 20462]  aligned terms 7  holds
+   tail [77988]
+      inv      shift 0  2-3-4-1
+      all      shift 0  1-4-3-2,3-2-1-4
 ## window n=4..9: [15, 54, 215, 920, 4150, 19505]  aligned terms 7  holds
    tail [94780]
       inv      shift 0  1-2-4-3,123
@@ -178,11 +410,34 @@
       totaexc  shift 0  13-2
       totexc   shift 0  3-2-1
       totaexc  shift 0  3-2-1
+## window n=4..9: [21, 78, 298, 1157, 4539, 17936]  aligned terms 7  holds
+   tail [71251]
+      inv      shift 0  2-4-3-1,4-2-3-1
+      inv      shift 0  3-4-2-1,4-2-3-1
+      inv      shift 0  3-4-2-1,4-3-2-1
+## window n=4..9: [21, 77, 290, 1118, 4398, 17595]  aligned terms 7  holds
+   tail [71385]
+      inv      shift 0  1-2-4-3,2-3-1-4
+      inv      shift 0  1-3-4-2,2-1-4-3
+      inv      shift 0  1-4-3-2,2-4-1-3
+## window n=4..9: [21, 77, 287, 1079, 4082, 15522]  aligned terms 7  holds
+   tail [59280]
+      inv      shift 0  1-3-2-4,2-4-1-3
+      inv      shift 0  2-4-1-3,4-2-3-1
+## window n=4..9: [10, 43, 183, 776, 3327, 14347]  aligned terms 9  SPLIT
+   tail [62155, 270028, 1175416]
+      even     shift 0  1-3-4-2,3-2-4-1
+   tail [62155, 270012, 1175416]
+      even     shift 0  1-3-4-2,4-1-3-2
 ## window n=4..9: [15, 51, 190, 759, 3203, 14130]  aligned terms 9  SPLIT
    tail [64666, 305255, 1479718]
       all      shift 0  1-23,1-3-2-4
    tail [64666, 305250, 1479628]
       totfix   shift 0  3-21,4-2-3-1
+## window n=4..9: [20, 70, 254, 948, 3618, 14058]  aligned terms 7  holds
+   tail [55432]
+      inv      shift 0  1-3-4-2,2-4-1-3
+      inv      shift 0  1-3-4-2,3-1-4-2
 ## window n=4..9: [14, 46, 169, 674, 2867, 12837]  aligned terms 7  holds
    tail [59927]
       inv      shift 0  1-3-2-4,123
@@ -191,11 +446,21 @@
    tail [59858]
       inv      shift 0  123,3-4-1-2
       inv      shift 0  2-1-4-3,321
+## window n=4..9: [20, 69, 243, 869, 3145, 11491]  aligned terms 7  holds
+   tail [42312]
+      inv      shift 0  2-4-1-3,2-4-3-1
+      inv      shift 0  2-4-1-3,3-2-4-1
 ## window n=4..9: [4, 14, 58, 288, 1669, 11042]  aligned terms 9  SPLIT
    tail [82206, 679742, 6183925]
       cyc      shift 0  123
    tail [82202, 679742, 6183925]
       cyc      shift 0  321
+## window n=4..9: [11, 43, 171, 683, 2731, 10923]  aligned terms 9  holds
+   tail [43691, 174763, 699051]
+      even     shift 0  1-2-3-4,1-4-3-2
+      even     shift 0  1-4-3-2,3-4-1-2
+      even     shift 0  2-1-4-3,2-3-4-1
+      even     shift 0  2-3-4-1,4-3-2-1
 ## window n=4..9: [15, 50, 180, 682, 2683, 10852]  aligned terms 7  holds
    tail [44846]
       inv      shift 0  1-3-4-2,123
@@ -204,14 +469,35 @@
    tail [36293, 121176, 400429]
       totexc   shift 0  1-2-4-3,23-1
       totaexc  shift 0  2-3-4-1,3-12
+## window n=4..9: [20, 67, 225, 764, 2631, 9181]  aligned terms 7  holds
+   tail [32402]
+      inv      shift 0  2-4-3-1,3-4-2-1
+      inv      shift 0  2-4-3-1,4-3-1-2
 ## window n=4..9: [11, 32, 123, 425, 2051, 9162]  aligned terms 9  holds
    tail [49387, 247797, 1529822]
       ord4     shift 0  123
       ord4     shift 0  321
+## window n=4..9: [11, 43, 168, 645, 2436, 9085]  aligned terms 9  SPLIT
+   tail [33617, 123895, 455559]
+      even     shift 0  1-3-4-2,3-2-1-4
+   tail [33617, 123891, 455559]
+      even     shift 0  2-3-4-1,4-1-3-2
 ## window n=4..9: [15, 50, 175, 630, 2308, 8556]  aligned terms 7  holds
    tail [31995]
       inv      shift 0  2-4-3-1,321
       inv      shift 0  3-2-4-1,321
+## window n=4..9: [20, 66, 219, 734, 2489, 8542]  aligned terms 7  holds
+   tail [29655]
+      inv      shift 0  1-3-4-2,2-4-3-1
+      inv      shift 0  1-3-4-2,4-1-3-2
+## window n=4..9: [20, 67, 223, 742, 2484, 8399]  aligned terms 7  holds
+   tail [28731]
+      inv      shift 0  1-3-4-2,2-3-4-1
+      inv      shift 0  1-3-4-2,4-1-2-3
+## window n=4..9: [21, 73, 243, 785, 2504, 7968]  aligned terms 7  holds
+   tail [25389]
+      inv      shift 0  1-2-3-4,2-4-1-3
+      inv      shift 0  2-4-1-3,4-3-2-1
 ## window n=4..9: [14, 46, 161, 582, 2139, 7948]  aligned terms 7  holds
    tail [29768]
       inv      shift 0  132,2-4-3-1
@@ -220,6 +506,12 @@
    tail [32869]
       inv      shift 0  1-23
       inv      shift 0  1-32
+## window n=4..9: [20, 66, 215, 702, 2319, 7772]  aligned terms 7  holds
+   tail [26415]
+      inv      shift 0  1-3-4-2,2-3-1-4
+      inv      shift 0  1-3-4-2,3-1-2-4
+      inv      shift 0  2-4-3-1,3-2-4-1
+      inv      shift 0  2-4-3-1,4-2-1-3
 ## window n=4..9: [14, 43, 143, 510, 1935, 7753]  aligned terms 7  holds
    tail [32581]
       inv      shift 0  1-2-3-4,1-23
@@ -229,6 +521,10 @@
       inv      shift 0  1-2-4-3,1-23
       inv      shift 0  1-2-4-3,1-32
       inv      shift 0  1-23,1-3-2-4
+## window n=4..9: [34, 175, 787, 2713, 6244, 6910]  aligned terms 9  holds
+   tail [0, 0, 0]
+      totexc   shift 0  1-2-3-4,4-3-2-1
+      totaexc  shift 0  1-2-3-4,4-3-2-1
 ## window n=4..9: [21, 78, 237, 773, 2241, 6903]  aligned terms 9  holds
    tail [19550, 58270, 162666]
       totexc   shift 0  1-2-3,2-1-4-3
@@ -350,6 +646,14 @@
       inv      shift 0  123,3-1-4-2
       inv      shift 0  2-4-1-3,321
       inv      shift 0  3-1-4-2,321
+## window n=4..9: [20, 63, 187, 543, 1579, 4623]  aligned terms 7  holds
+   tail [13588]
+      inv      shift 0  2-3-4-1,2-4-3-1
+      inv      shift 0  2-3-4-1,4-1-3-2
+## window n=4..9: [20, 60, 172, 492, 1420, 4116]  aligned terms 7  holds
+   tail [11932]
+      inv      shift 0  2-3-4-1,3-4-2-1
+      inv      shift 0  2-3-4-1,4-3-1-2
 ## window n=4..9: [20, 67, 204, 579, 1564, 4067]  aligned terms 9  holds
    tail [10268, 25315, 61212]
       totexc   shift 0  13-2,4-2-3-1
@@ -386,6 +690,10 @@
    tail [9669]
       inv      shift 0  1-2-3-4,1-32
       inv      shift 0  1-23,1-4-3-2
+## window n=4..9: [20, 62, 176, 467, 1183, 2907]  aligned terms 7  holds
+   tail [7006]
+      inv      shift 0  1-3-4-2,3-2-4-1
+      inv      shift 0  1-3-4-2,4-2-1-3
 ## window n=4..9: [10, 29, 88, 273, 871, 2856]  aligned terms 7  holds
    tail [9560]
       inv      shift 0  1-3-4-2,231
@@ -394,6 +702,10 @@
    tail [9326]
       inv      shift 0  1-3-4-2,213
       inv      shift 0  1-4-2-3,213
+## window n=4..9: [20, 61, 169, 440, 1101, 2682]  aligned terms 7  holds
+   tail [6407]
+      inv      shift 0  1-3-4-2,3-4-2-1
+      inv      shift 0  1-3-4-2,4-3-1-2
 ## window n=4..9: [10, 26, 76, 232, 764, 2620]  aligned terms 7  holds
    tail [9496]
       all      shift 0  123,132
@@ -475,6 +787,12 @@
       invol    shift 3  23-1,4-1-3-2
       invol    shift 3  23-1,4-2-3-1
       invol    shift 3  23-1,4-3-1-2
+      invol    shift 3  1-2-3-4,1-4-3-2
+      invol    shift 3  1-2-3-4,2-1-4-3
+      invol    shift 3  1-4-3-2,3-4-1-2
+      invol    shift 3  2-1-4-3,3-4-1-2
+      invol    shift 3  3-4-1-2,4-2-3-1
+      invol    shift 3  3-4-1-2,4-3-2-1
 ## window n=4..9: [10, 27, 77, 224, 658, 1940]  aligned terms 7  holds
    tail [5729]
       inv      shift 0  231,3-4-2-1
@@ -547,10 +865,18 @@
    tail [2816, 6144]
       totcyc   shift 0  2-31,3-21
       totexc   shift 1  2-31,3-21
+## window n=4..9: [10, 24, 64, 166, 456, 1234]  aligned terms 9  holds
+   tail [3454, 9600, 27246]
+      invol    shift 0  2-4-1-3
+      invol    shift 0  2-4-1-3,3-1-4-2
 ## window n=4..9: [13, 33, 83, 204, 502, 1231]  aligned terms 7  holds
    tail [3024]
       inv      shift 0  123,2-4-3-1
       inv      shift 0  123,3-2-4-1
+## window n=4..9: [10, 25, 66, 173, 460, 1218]  aligned terms 9  holds
+   tail [3240, 8602, 22878]
+      invol    shift 0  3-4-2-1
+      invol    shift 0  3-4-2-1,4-3-1-2
 ## window n=4..9: [12, 29, 72, 182, 466, 1207]  aligned terms 7  holds
    tail [3158]
       inv      shift 0  1-23,2-4-1-3
@@ -565,6 +891,10 @@
    tail [1923, 3079, 4730]
       totexc   shift 0  1-2-4-3,3-2-1
       totaexc  shift 0  1-2-4-3,3-2-1
+## window n=4..9: [10, 25, 66, 170, 441, 1124]  aligned terms 9  holds
+   tail [2870, 7273, 18477]
+      invol    shift 0  2-3-4-1
+      invol    shift 0  2-3-4-1,4-1-2-3
 ## window n=4..9: [13, 37, 85, 213, 469, 1109]  aligned terms 9  holds
    tail [2389, 5461, 11605]
       totexc   shift 0  1-23,2-13
@@ -577,6 +907,10 @@
    tail [2443, 5344, 11829]
       totexc   shift 0  1-32,2-13
       totaexc  shift 0  1-32,2-13
+## window n=4..9: [10, 24, 62, 156, 406, 1040]  aligned terms 9  holds
+   tail [2714, 7012, 18322]
+      invol    shift 0  1-3-4-2
+      invol    shift 0  1-3-4-2,1-4-2-3
 ## window n=4..9: [12, 32, 80, 192, 448, 1024]  aligned terms 9  holds
    tail [2304, 5120, 11264]
       totexc   shift 0  1-23,23-1
@@ -623,6 +957,16 @@
       invol    shift 2  23-1,4-2-3-1
       invol    shift 2  23-1,4-3-1-2
       cyc      shift 3  3-2-1,3-4-1-2
+      invol    shift 2  1-2-3-4,1-4-3-2
+      invol    shift 2  1-2-3-4,2-1-4-3
+      invol    shift 2  1-4-3-2,3-4-1-2
+      invol    shift 2  2-1-4-3,3-4-1-2
+      invol    shift 2  3-4-1-2,4-2-3-1
+      invol    shift 2  3-4-1-2,4-3-2-1
+## window n=4..9: [10, 24, 62, 154, 396, 992]  aligned terms 9  holds
+   tail [2536, 6376, 16238]
+      invol    shift 0  2-4-3-1
+      invol    shift 0  2-4-3-1,4-1-3-2
 ## window n=4..9: [4, 14, 33, 112, 275, 935]  aligned terms 8  holds
    tail [2324, 7980]
       fix1     shift 0  1-32,3-2-1-4
@@ -643,9 +987,11 @@
       invol    shift 0  1-4-3-2
       invol    shift 0  2-1-4-3
       invol    shift 0  3-4-1-2
+      invol    shift 0  4-3-2-1
       all      shift 0  1-23,213
       all      shift 0  123,13-2
       all      shift 0  123,2-31
+      invol    shift 0  2-4-1-3,3-4-1-2
 ## window n=4..9: [12, 28, 65, 151, 351, 816]  aligned terms 7  holds
    tail [1897]
       inv      shift 0  1-3-4-2,2-13
@@ -670,6 +1016,10 @@
    tail [2090, 5473, 14329]
       even     shift 0  2-31,4-1-3-2
       even     shift 0  2-31,4-3-2-1
+## window n=4..9: [10, 23, 57, 135, 331, 793]  aligned terms 9  holds
+   tail [1934, 4659, 11332]
+      invol    shift 0  2-4-1-3,2-4-3-1
+      invol    shift 0  2-4-1-3,3-2-4-1
 ## window n=4..9: [22, 43, 88, 179, 374, 781]  aligned terms 7  holds
    tail [1660]
       invol    shift 2  1-2-4-3,1-23
@@ -705,19 +1055,60 @@
    tail []
       fix1     shift 3  132,231
       fix1     shift 3  1-23,2-13
+## window n=4..9: [10, 23, 55, 126, 295, 679]  aligned terms 9  holds
+   tail [1584, 3663, 8534]
+      invol    shift 0  2-4-3-1,3-4-2-1
+      invol    shift 0  2-4-3-1,4-3-1-2
+## window n=4..9: [10, 22, 54, 122, 294, 674]  aligned terms 9  holds
+   tail [1608, 3718, 8820]
+      invol    shift 0  1-3-4-2,2-4-1-3
+      invol    shift 0  1-3-4-2,3-1-4-2
+## window n=4..9: [10, 24, 56, 128, 292, 668]  aligned terms 9  holds
+   tail [1532, 3516, 8068]
+      invol    shift 0  2-3-4-1,3-4-2-1
+      invol    shift 0  2-3-4-1,4-3-1-2
+## window n=4..9: [10, 23, 55, 125, 291, 665]  aligned terms 9  holds
+   tail [1540, 3538, 8175]
+      invol    shift 0  2-3-4-1,2-4-3-1
+      invol    shift 0  2-3-4-1,4-1-3-2
 ## window n=4..9: [33, 61, 108, 197, 352, 638]  aligned terms 6  holds
    tail []
       invol    shift 3  2-4-1-3,3-21
       invol    shift 3  3-1-4-2,3-21
       invol    shift 3  2-4-1-3,3-2-1
+## window n=4..9: [10, 22, 53, 118, 277, 624]  aligned terms 9  holds
+   tail [1449, 3290, 7599]
+      invol    shift 0  2-4-3-1,3-2-4-1
+      invol    shift 0  2-4-3-1,4-2-1-3
+## window n=4..9: [10, 23, 55, 124, 282, 619]  aligned terms 9  holds
+   tail [1363, 2935, 6331]
+      invol    shift 0  1-3-4-2,2-3-4-1
+      invol    shift 0  1-3-4-2,4-1-2-3
 ## window n=4..9: [12, 25, 53, 117, 263, 600]  aligned terms 7  holds
    tail [1387]
       inv      shift 0  1-23,2-4-3-1
       inv      shift 0  1-23,4-1-3-2
+## window n=4..9: [10, 23, 53, 118, 261, 570]  aligned terms 9  holds
+   tail [1237, 2666, 5717]
+      invol    shift 0  1-3-4-2,3-4-2-1
+      invol    shift 0  1-3-4-2,4-3-1-2
+## window n=4..9: [9, 20, 46, 105, 243, 560]  aligned terms 9  holds
+   tail [1299, 3006, 6980]
+      invol    shift 0  2-4-3-1,4-2-3-1
+      invol    shift 0  3-4-2-1,4-2-3-1
+      invol    shift 0  3-4-2-1,4-3-2-1
+## window n=4..9: [10, 22, 51, 110, 245, 522]  aligned terms 9  holds
+   tail [1135, 2396, 5128]
+      invol    shift 0  1-3-4-2,2-4-3-1
+      invol    shift 0  1-3-4-2,4-1-3-2
 ## window n=4..9: [7, 15, 36, 85, 209, 517]  aligned terms 9  holds
    tail [1303, 3312, 8510]
       invol    shift 0  1-2-3-4,123
       invol    shift 0  321,4-3-2-1
+## window n=4..9: [4, 10, 24, 66, 178, 512]  aligned terms 9  holds
+   tail [1486, 4446, 13468]
+      cyc      shift 0  3-2-1
+      cyc      shift 0  3-4-2-1,4-3-1-2
 ## window n=4..9: [16, 32, 64, 128, 256, 512]  aligned terms 6  holds
    tail []
       invol    shift 1  2-31
@@ -788,6 +1179,16 @@
       invol    shift 1  23-1,4-3-1-2
       inv      shift 1  23-1,4-3-1-2
       cyc      shift 2  3-2-1,3-4-1-2
+      invol    shift 1  1-2-3-4,1-4-3-2
+      invol    shift 1  1-2-3-4,2-1-4-3
+      invol    shift 1  1-4-3-2,3-4-1-2
+      invol    shift 1  2-1-4-3,3-4-1-2
+      invol    shift 1  3-4-1-2,4-2-3-1
+      invol    shift 1  3-4-1-2,4-3-2-1
+## window n=4..9: [9, 20, 45, 101, 227, 510]  aligned terms 9  holds
+   tail [1146, 2575, 5786]
+      invol    shift 0  1-3-4-2,3-4-1-2
+      invol    shift 0  2-4-3-1,3-4-1-2
 ## window n=4..9: [24, 44, 81, 149, 274, 504]  aligned terms 7  holds
    tail [927]
       invol    shift 2  2-31,4-3-2-1
@@ -817,6 +1218,19 @@
       fix1     shift 0  2-3-4-1,3-2-1
       fix1     shift 0  2-4-1-3,3-2-1
       fix1     shift 0  3-2-1,3-4-1-2
+## window n=4..9: [10, 22, 51, 106, 231, 466]  aligned terms 9  holds
+   tail [983, 1964, 4073]
+      invol    shift 0  1-3-4-2,2-3-1-4
+      invol    shift 0  1-3-4-2,3-1-2-4
+## window n=4..9: [10, 22, 50, 105, 225, 461]  aligned terms 9  holds
+   tail [958, 1940, 3965]
+      invol    shift 0  1-3-4-2,3-2-4-1
+      invol    shift 0  1-3-4-2,4-2-1-3
+## window n=4..9: [8, 18, 38, 88, 192, 450]  aligned terms 9  holds
+   tail [1002, 2364, 5336]
+      invol    shift 0  1-2-3-4,1-2-4-3
+      invol    shift 0  1-2-4-3,1-3-2-4
+      invol    shift 0  1-2-4-3,2-1-4-3
 ## window n=4..9: [8, 17, 38, 85, 193, 434]  aligned terms 9  holds
    tail [984, 2218, 5027]
       invol    shift 0  1-3-4-2,231
@@ -834,6 +1248,11 @@
    tail [945, 2153, 4914]
       invol    shift 0  231,3-4-2-1
       invol    shift 0  231,4-3-1-2
+## window n=4..9: [9, 19, 42, 89, 195, 414]  aligned terms 9  holds
+   tail [903, 1920, 4177]
+      invol    shift 0  1-2-3-4,1-3-4-2
+      invol    shift 0  1-2-4-3,1-3-4-2
+      invol    shift 0  1-3-2-4,1-3-4-2
 ## window n=4..9: [5, 12, 29, 70, 169, 408]  aligned terms 9  holds
    tail [985, 2378, 5741]
       der      shift 0  2-3-4-1,3-2-1
@@ -851,6 +1270,7 @@
    tail [845]
       sq       shift 0  2-31
       sq       shift 0  2-31,4-1-3-2
+      invol    shift 0  2-4-1-3,4-3-2-1
 ## window n=4..9: [12, 23, 52, 93, 210, 364]  aligned terms 9  holds
    tail [828, 1410, 3234]
       totexc   shift 0  123,3-2-1
@@ -884,6 +1304,10 @@
    tail [675]
       inv      shift 0  1-23,3-2-4-1
       inv      shift 0  1-23,4-2-1-3
+## window n=4..9: [9, 19, 40, 82, 170, 347]  aligned terms 9  holds
+   tail [723, 1484, 3113]
+      invol    shift 0  1-2-4-3,2-3-1-4
+      invol    shift 0  1-3-4-2,2-1-4-3
 ## window n=4..9: [7, 13, 30, 64, 148, 333]  aligned terms 9  holds
    tail [787, 1828, 4376]
       invol    shift 0  123,2-4-1-3
@@ -991,6 +1415,12 @@
       invol    shift 0  23-1,4-3-1-2
       inv      shift 0  23-1,4-3-1-2
       cyc      shift 1  3-2-1,3-4-1-2
+      invol    shift 0  1-2-3-4,1-4-3-2
+      invol    shift 0  1-2-3-4,2-1-4-3
+      invol    shift 0  1-4-3-2,3-4-1-2
+      invol    shift 0  2-1-4-3,3-4-1-2
+      invol    shift 0  3-4-1-2,4-2-3-1
+      invol    shift 0  3-4-1-2,4-3-2-1
 ## window n=4..9: [12, 26, 51, 92, 155, 247]  aligned terms 7  holds
    tail [376]
       inv      shift 0  1-32,3-4-2-1
@@ -1067,6 +1497,10 @@
    tail [435, 915, 1964]
       invol    shift 0  3-21,3-4-2-1
       invol    shift 0  3-21,4-3-1-2
+## window n=4..9: [8, 16, 31, 59, 110, 202]  aligned terms 9  holds
+   tail [366, 656, 1165]
+      invol    shift 0  1-2-4-3,3-4-1-2
+      invol    shift 0  1-3-2-4,3-4-1-2
 ## window n=4..9: [6, 11, 23, 46, 98, 201]  aligned terms 9  holds
    tail [429, 887, 1890]
       invol    shift 0  2-4-3-1,3-21
@@ -1241,6 +1675,10 @@
    tail []
       imb      shift 3  1-3-2-4,231
       imb      shift 3  132,4-2-3-1
+## window n=4..9: [1, 4, 1, 12, 38, 122]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-3-4,3-4-2-1
+      imb      shift 3  1-2-4-3,4-3-2-1
 ## window n=4..9: [3, 9, 19, 33, 59, 121]  aligned terms 9  holds
    tail [259, 529, 1035]
       issq     shift 0  2-31,3-12
@@ -1253,6 +1691,10 @@
    tail [214, 388, 703]
       invol    shift 0  2-3-4-1,3-21
       invol    shift 0  2-3-4-1,32-1
+## window n=4..9: [7, 9, 17, 33, 36, 118]  aligned terms 7  holds
+   tail [90]
+      imb      shift 2  1-2-3-4,3-4-1-2
+      imb      shift 2  2-1-4-3,4-3-2-1
 ## window n=4..9: [2, 1, 0, 17, 22, 115]  aligned terms 7  holds
    tail [123]
       imb      shift 2  1-23,4-1-2-3
@@ -1275,6 +1717,10 @@
       invol    shift 0  3-1-4-2,3-21
       cyc      shift 1  2-3-4-1,3-2-1
       invol    shift 0  2-4-1-3,3-2-1
+## window n=4..9: [3, 14, 26, 14, 32, 108]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-4-3,2-1-3-4
+      imb      shift 3  3-4-2-1,4-3-1-2
 ## window n=4..9: [2, 2, 19, 25, 24, 107]  aligned terms 6  holds
    tail []
       imb      shift 3  1-3-4-2,213
@@ -1428,6 +1874,10 @@
    tail [114, 158]
       fix1     shift 0  1-2-4-3,3-2-1
       fix2     shift 1  1-2-4-3,3-2-1
+## window n=4..9: [1, 2, 3, 14, 3, 79]  aligned terms 7  holds
+   tail [23]
+      imb      shift 2  1-3-2-4,2-4-3-1
+      imb      shift 2  1-3-4-2,4-2-3-1
 ## window n=4..9: [28, 36, 45, 55, 66, 78]  aligned terms 7  holds
    tail [91]
       totcyc   shift 3  1-2-3,2-3-1,3-1-2
@@ -1440,14 +1890,30 @@
    tail [17, 400, 166]
       imb      shift 0  1-4-3-2,213
       imb      shift 0  2-3-4-1,312
+## window n=4..9: [4, 12, 2, 24, 4, 76]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-3-4-2,3-4-1-2
+      imb      shift 3  2-1-4-3,2-4-3-1
 ## window n=4..9: [6, 10, 17, 28, 46, 75]  aligned terms 9  holds
    tail [122, 198, 321]
       invol    shift 0  1-3-4-2,32-1
       invol    shift 0  1-4-2-3,32-1
+## window n=4..9: [0, 5, 1, 21, 8, 75]  aligned terms 7  holds
+   tail [43]
+      imb      shift 2  1-2-3-4,2-3-4-1
+      imb      shift 2  1-4-3-2,4-3-2-1
 ## window n=4..9: [1, 5, 5, 17, 22, 74]  aligned terms 9  holds
    tail [107, 377, 601]
       imb      shift 0  1-23,231
       imb      shift 0  132,32-1
+## window n=4..9: [2, 0, 9, 11, 33, 73]  aligned terms 7  holds
+   tail [115]
+      imb      shift 2  1-3-4-2,4-1-2-3
+      imb      shift 2  1-4-3-2,3-2-4-1
+## window n=4..9: [2, 8, 8, 22, 28, 72]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-4-3,1-3-2-4
+      imb      shift 3  3-4-2-1,4-2-3-1
 ## window n=4..9: [4, 2, 5, 19, 4, 68]  aligned terms 7  holds
    tail [114]
       imb      shift 2  1-23,1-3-4-2
@@ -1480,10 +1946,18 @@
    tail [114, 180, 314]
       invol    shift 0  1-3-4-2,21-3
       invol    shift 0  1-32,2-3-1-4
+## window n=4..9: [2, 16, 2, 23, 25, 65]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-4-3,4-2-3-1
+      imb      shift 3  1-3-2-4,3-4-2-1
 ## window n=4..9: [2, 4, 8, 16, 32, 64]  aligned terms 8  holds
    tail [128, 256]
       fix1     shift 0  1-32,32-1
       fix2     shift 1  1-32,32-1
+## window n=4..9: [2, 4, 0, 22, 2, 64]  aligned terms 8  holds
+   tail [52, 206]
+      imb      shift 1  1-2-4-3,3-2-1-4
+      imb      shift 1  2-3-4-1,4-3-1-2
 ## window n=4..9: [12, 20, 29, 39, 50, 62]  aligned terms 7  holds
    tail [75]
       inv      shift 0  1-23,3-4-2-1
@@ -1492,6 +1966,14 @@
    tail [23, 174]
       imb      shift 1  1-2-4-3,3-21
       imb      shift 1  1-23,4-3-1-2
+## window n=4..9: [0, 6, 4, 20, 24, 62]  aligned terms 8  holds
+   tail [116, 180]
+      imb      shift 1  1-3-2-4,2-4-1-3
+      imb      shift 1  2-4-1-3,4-2-3-1
+## window n=4..9: [0, 12, 9, 22, 34, 62]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-3-4,1-3-4-2
+      imb      shift 3  2-4-3-1,4-3-2-1
 ## window n=4..9: [2, 3, 6, 21, 4, 61]  aligned terms 9  holds
    tail [44, 59, 234]
       imb      shift 0  1-3-4-2,3-12
@@ -1500,6 +1982,10 @@
    tail [12, 411, 29]
       imb      shift 0  1-4-2-3,312
       imb      shift 0  132,4-1-3-2
+## window n=4..9: [0, 0, 2, 5, 16, 60]  aligned terms 9  holds
+   tail [72, 493, 289]
+      imb      shift 0  1-2-3-4,4-2-3-1
+      imb      shift 0  1-3-2-4,4-3-2-1
 ## window n=4..9: [2, 7, 10, 6, 24, 58]  aligned terms 7  holds
    tail [56]
       imb      shift 2  1-32,2-3-1-4
@@ -1516,6 +2002,10 @@
    tail [40, 222]
       imb      shift 1  1-32,321
       imb      shift 1  123,23-1
+## window n=4..9: [2, 4, 6, 16, 30, 56]  aligned terms 8  holds
+   tail [126, 240]
+      imb      shift 1  1-4-3-2,2-4-1-3
+      imb      shift 1  2-3-4-1,2-4-1-3
 ## window n=4..9: [16, 22, 29, 37, 46, 56]  aligned terms 7  holds
    tail [67]
       all      shift 2  1-23,2-31
@@ -1585,6 +2075,10 @@
    tail [56, 159, 145]
       imb      shift 0  1-2-3,4-2-3-1
       imb      shift 0  1-3-2-4,3-2-1
+## window n=4..9: [1, 3, 2, 13, 10, 54]  aligned terms 8  holds
+   tail [54, 214]
+      imb      shift 1  1-3-2-4
+      imb      shift 1  4-2-3-1
 ## window n=4..9: [1, 3, 2, 15, 5, 53]  aligned terms 9  holds
    tail [36, 141, 115]
       imb      shift 0  1-2-3-4,2-31
@@ -1619,6 +2113,10 @@
    tail [7, 300, 67]
       imb      shift 0  132,2-1-4-3
       imb      shift 0  231,3-4-1-2
+## window n=4..9: [2, 4, 4, 6, 16, 52]  aligned terms 9  holds
+   tail [102, 228, 88]
+      imb      shift 0  1-3-4-2,1-4-2-3
+      imb      shift 0  2-4-3-1,3-2-4-1
 ## window n=4..9: [0, 4, 9, 2, 20, 52]  aligned terms 8  holds
    tail [26, 108]
       imb      shift 1  1-3-4-2,21-3
@@ -1692,6 +2190,14 @@
    tail [10, 247, 53]
       imb      shift 0  1-4-3-2,132
       imb      shift 0  2-3-4-1,231
+## window n=4..9: [2, 3, 4, 9, 20, 46]  aligned terms 9  holds
+   tail [82, 216, 379]
+      imb      shift 0  1-3-2-4,1-4-3-2
+      imb      shift 0  2-3-4-1,4-2-3-1
+## window n=4..9: [2, 1, 6, 4, 19, 46]  aligned terms 9  holds
+   tail [54, 251, 131]
+      imb      shift 0  1-4-3-2,3-2-1-4
+      imb      shift 0  2-3-4-1,4-1-2-3
 ## window n=4..9: [11, 16, 22, 29, 37, 46]  aligned terms 6  holds
    tail []
       all      shift 1  1-23,2-31
@@ -1782,10 +2288,26 @@
    tail [10]
       imb      shift 2  1-4-3-2,231
       imb      shift 2  132,2-3-4-1
+## window n=4..9: [1, 3, 7, 13, 33, 43]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-4-3,2-4-3-1
+      imb      shift 3  1-3-4-2,3-4-2-1
+## window n=4..9: [3, 2, 8, 6, 4, 43]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-2-4-3,3-4-1-2
+      imb      shift 3  2-1-4-3,3-4-2-1
 ## window n=4..9: [1, 5, 0, 16, 9, 42]  aligned terms 9  holds
    tail [47, 99, 189]
       imb      shift 0  1-4-3-2,2-13
       imb      shift 0  2-3-4-1,31-2
+## window n=4..9: [2, 3, 2, 14, 7, 42]  aligned terms 8  holds
+   tail [3, 149]
+      imb      shift 1  1-2-4-3,2-4-1-3
+      imb      shift 1  2-4-1-3,3-4-2-1
+## window n=4..9: [3, 6, 11, 6, 20, 42]  aligned terms 8  holds
+   tail [34, 328]
+      imb      shift 1  1-3-4-2,3-1-2-4
+      imb      shift 1  2-4-3-1,4-2-1-3
 ## window n=4..9: [2, 7, 1, 15, 21, 42]  aligned terms 7  holds
    tail [110]
       imb      shift 2  1-2-4-3,1-32
@@ -1814,6 +2336,14 @@
    tail []
       imb      shift 3  1-32,1-4-3-2
       imb      shift 3  2-3-4-1,23-1
+## window n=4..9: [4, 6, 22, 4, 100, 34]  aligned terms 6  holds
+   tail []
+      imb      shift 3  1-3-4-2,2-3-1-4
+      imb      shift 3  2-4-3-1,4-1-3-2
+## window n=4..9: [2, 0, 10, 2, 46, 32]  aligned terms 8  holds
+   tail [218, 262]
+      imb      shift 1  1-3-2-4,2-1-4-3
+      imb      shift 1  3-4-1-2,4-2-3-1
 ## window n=4..9: [7, 1, 22, 1, 56, 4]  aligned terms 6  holds
    tail []
       imb      shift 3  1-23,4-2-1-3

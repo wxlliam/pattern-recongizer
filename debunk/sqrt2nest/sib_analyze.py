@@ -17,7 +17,7 @@ def beatty_fit(b):
     # b[1..N] ints. minimise g(alpha)=max(b-alpha n)-min(b-alpha n); Beatty iff min g < 1.
     n0=min(100,len(b)//4)   # ignore a transient: 'eventually Beatty'
     n=np.arange(n0,len(b)); y=np.array(b[n0:],dtype=np.float64)
-    lo=(y[-1]-y[0]-2)/(n[-1]-1); hi=(y[-1]-y[0]+2)/(n[-1]-1)
+    lo=(y[-1]-y[0]-2)/(n[-1]-n[0]); hi=(y[-1]-y[0]+2)/(n[-1]-n[0])
     g=lambda al: (y-al*n).max()-(y-al*n).min()
     for _ in range(200):
         m1=lo+(hi-lo)/3; m2=hi-(hi-lo)/3

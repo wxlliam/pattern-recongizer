@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/v+DvGLkhsdNR/RwXWmoFI044upg</id>
+  <title>arXiv Query: search_query=au:"Zhicong Lin" AND all:"ascent sequences"&amp;id_list=&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-03T05:29:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:%22Zhicong+Lin%22+AND+all:%22ascent+sequences%22&amp;start=0&amp;max_results=20&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1909.07277v1</id>
+    <title>A new decomposition of ascent sequences and Euler--Stirling statistics</title>
+    <updated>2019-09-16T15:30:30Z</updated>
+    <link href="https://arxiv.org/abs/1909.07277v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.07277v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As shown by Bousquet-Mélou--Claesson--Dukes--Kitaev (2010), ascent sequences can be used to encode $({\bf2+2})$-free posets. It is known that ascent sequences are enumerated by the Fishburn numbers, which appear as the coefficients of the formal power series $$\sum_{m=1}^{\infty}\prod_{i=1}^m (1-(1-t)^i).$$ In this paper, we present a novel way to recursively decompose ascent sequences, which leads to: (i) a calculation of the Euler--Stirling distribution on ascent sequences, including the numbers of ascents ($\asc$), repeated entries $(\rep)$, zeros ($\zero$) and maximal entries ($\max$). In particular, this confirms and extends Dukes and Parviainen's conjecture on the equidistribution of $\zero$ and $\max$. (ii) a far-reaching generalization of the generating function formula for $(\asc,\zero)$ due to Jelínek. This is accomplished via a bijective proof of the quadruple equidistribution of $(\asc,\rep,\zero,\max)$ and $(\rep,\asc,\rmin,\zero)$, where $\rmin$ denotes the right-to-left minima statistic of ascent sequences. (iii) an extension of a conjecture posed by Levande, which asserts that the pair $(\asc,\zero)$ on ascent sequences has the same distribution as the pair $(\rep,\max)$ on $({\bf2-1})$-avoiding inversion sequences. This is achieved via a decomposition of $({\bf2-1})$-avoiding inversion sequences parallel to that of ascent sequences.
+  This work is motivated by a double Eulerian equidistribution of Foata (1977) and a tempting bi-symmetry conjecture, which asserts that the quadruples $(\asc,\rep,\zero,\max)$ and $(\rep,\asc,\max,\zero)$ are equidistributed on ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-16T15:30:30Z</published>
+    <arxiv:comment>25 pages, to appear in Journal of Combinatorial Theory, Series A</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+    <author>
+      <name>Emma Yu Jin</name>
+    </author>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <author>
+      <name>Sherry H. F. Yan</name>
+    </author>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.11813v1</id>
+    <title>On $\underline{12}0$-avoiding inversion and ascent sequences</title>
+    <updated>2020-03-26T09:38:15Z</updated>
+    <link href="https://arxiv.org/abs/2003.11813v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.11813v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Yan and the first named author investigated systematically the enumeration of inversion or ascent sequences avoiding vincular patterns of length $3$, where two of the three letters are required to be adjacent. They established many connections with familiar combinatorial families and proposed several interesting conjectures. The objective of this paper is to address two of their conjectures concerning the enumeration of $\underline{12}0$-avoiding inversion or ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-26T09:38:15Z</published>
+    <arxiv:comment>13 pp, comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.10526v2</id>
+    <title>A combinatorial bijection on $k$-noncrossing partitions</title>
+    <updated>2019-09-16T14:43:49Z</updated>
+    <link href="https://arxiv.org/abs/1905.10526v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.10526v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any integer $k\geq2$, we prove combinatorially the following Euler (binomial) transformation identity $$ \NC_{n+1}^{(k)}(t)=t\sum_{i=0}^n{n\choose i}\NW_{i}^{(k)}(t), $$ where $\NC_{m}^{(k)}(t)$ (resp.~$\NW_{m}^{(k)}(t)$) is the sum of weights, $t^\text{number of blocks}$, of partitions of $\{1,\ldots,m\}$ without $k$-crossings (resp.~enhanced $k$-crossings). The special $k=2$ and $t=1$ case, asserting the Euler transformation of Motzkin numbers are Catalan numbers, was discovered by Donaghey 1977. The result for $k=3$ and $t=1$, arising naturally in a recent study of pattern avoidance in ascent sequences and inversion sequences, was proved only analytically.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-25T05:50:29Z</published>
+    <arxiv:comment>20 pages, 20 figures, presented by Dongsu Kim in 2018 (January 10) JMM Special Session in honor of Dennis Stanton</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <author>
+      <name>Dongsu Kim</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nfZNm+5RGb7S6Ov/uhsMhEho/bg</id>
+  <title>arXiv Query: search_query=ti:"Congruences involving" AND au:Sun AND all:"g_n(x)"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:29:45Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Congruences+involving%22+AND+(au:Sun+AND+all:%22g_n(x)%22)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1407.0967v8</id>
+    <title>Congruences involving $g_n(x)=\sum_{k=0}^n\binom nk^2\binom{2k}kx^k$</title>
+    <updated>2016-07-19T15:51:14Z</updated>
+    <link href="https://arxiv.org/abs/1407.0967v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.0967v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Define $g_n(x)=\sum_{k=0}^n\binom nk^2\binom{2k}kx^k$ for $n=0,1,2,...$. Those numbers $g_n=g_n(1)$ are closely related to Apéry numbers and Franel numbers. In this paper we establish some fundamental congruences involving $g_n(x)$. For example, for any prime $p&gt;5$ we have $$\sum_{k=1}^{p-1}\frac{g_k(-1)}{k}\equiv 0\pmod{p^2}\quad{and}\quad\sum_{k=1}^{p-1}\frac{g_k(-1)}{k^2}\equiv 0\pmod p.$$ This is similar to Wolstenholme's classical congruences $$\sum_{k=1}^{p-1}\frac1k\equiv0\pmod{p^2}\quad{and}\quad\sum_{k=1}^{p-1}\frac{1}{k^2}\equiv0\pmod p$$ for any prime $p&gt;3$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-03T15:58:17Z</published>
+    <arxiv:comment>22 pages, final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Ramanujan J. 40(2016), no.3, 511-533</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.13192v1</id>
+    <title>Generalizations of the Christoffel-Darboux formula and congruences involving Apéry-like numbers</title>
+    <updated>2026-08-13T12:59:09Z</updated>
+    <link href="https://arxiv.org/abs/2608.13192v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.13192v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we first extend the Christoffel-Darboux formula for orthogonal polynomials to general three-term recurrence sequences, and then investigate the identities and congruences for $g_n(x)$ and $v_n(x)$ given by \begin{align*} &amp;g_0(x)=1,\ g_1(x)=\frac{x+1}2,\ (n+1)^2g_{n+1}(x)=\Big(2n(n+1)+\frac{x+1}2\Big)g_n(x)-n^2g_{n-1}(x)\ (n\ge 1), \\&amp;v_0(x)=1,\ v_1(x)=x,\ (n+1)^3v_{n+1}(x)=(2n+1)(n(n+1)+x)v_n(x)-n^3v_{n-1}(x)\ (n\ge 1).\end{align*}</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-13T12:59:09Z</published>
+    <arxiv:comment>39 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Zhi-Hong Sun</name>
+    </author>
+  </entry>
+</feed>

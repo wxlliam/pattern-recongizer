@@ -1,0 +1,19 @@
+S2-w2-atoms num cbin a0=1 +H0 | local: [] | web: [] None
+S2-w2-atoms num cbin a0=1 +H1 (J1) | local: [] | web: [] None
+S2-w2-atoms num cbin a0=1 -H1 (s') | local: [] | web: [] None
+S2-w2-atoms num cbin a0=1 -H2 (s) | local: [] | web: [] None
+S2-w2-del3 D a0=3 +H0 | local: [] | web: [] None
+S2-w2-del3 D a0=3 +H1 | local: [('A059488', 'Expansion of generating function A_{UU}^(2)(4n;2,1,1).')] | web: [('A059488', 'Expansion of generating function A_{UU}^(2)(4n;2,1,1).')] None
+S2-w2-del3 D a0=3 -H2 | local: [] | web: [] None
+S2-w2-del3 D a0=3 -H1 nonzero | local: [] | web: [] None
+S2-w2-schr R a0=0 +H1 | local: [] | web: [] None
+S2-w2-schr R a0=0 -H1 | local: [] | web: [] None
+S2-w2-schr R a0=0 +H0 nonzero | local: [] | web: [] None
+arXiv S2-w2-atoms all:"central binomial coefficients" AND all:"Toeplitz" AND all:determinant -> [] None
+arXiv S2-w2-atoms all:"associated Jacobi polynomials" AND all:"Hankel determinant" -> [] None
+arXiv S2-w2-atoms all:"Toeplitz+Hankel" AND all:determinant AND all:"binomial" -> [] None
+arXiv S2-w2-atoms all:"Toeplitz plus Hankel" AND all:"exact" AND all:"determinant" AND all:"Fisher-Hartwig" -> [('1010.5796v1', 'Universal parity effects in the entanglement entropy of XX chains with')] None
+arXiv S2-w2-del3 all:"Delannoy numbers" AND all:determinant AND all:"alternating sign matrices" -> [] None
+arXiv S2-w2-del3 all:"Schroder paths" AND all:"Toeplitz" -> [] None
+arXiv S2-w2-schr all:"Schroder numbers" AND all:"Hankel" AND all:"Toeplitz" AND all:determinant -> [] None
+arXiv S2-w2-onesided all:"Toeplitz" AND all:"Hankel" AND all:"determinant" AND all:"triangular" AND all:"binomial" -> [] None

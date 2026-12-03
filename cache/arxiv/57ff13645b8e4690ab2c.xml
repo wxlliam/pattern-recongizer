@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vuSWkR6vBoEz2FAXe183xSTFDGM</id>
+  <title>arXiv Query: search_query=all:"fundamental bijection" AND all:"pattern avoidance"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:35:06Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22fundamental+bijection%22+AND+all:%22pattern+avoidance%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2407.06338v1</id>
+    <title>Pattern avoidance and the fundamental bijection</title>
+    <updated>2024-07-08T19:10:37Z</updated>
+    <link href="https://arxiv.org/abs/2407.06338v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.06338v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The fundamental bijection is a bijection $θ:\mathcal{S}_n\to\mathcal{S}_n$ in which one uses the standard cycle form of one permutation to obtain another permutation in one-line form. In this paper, we enumerate the set of permutations $π\in \mathcal{S}_n$ that avoids a pattern $σ\in \mathcal{S}_3$, whose image $θ(π)$ also avoids $σ$. We additionally consider what happens under repeated iterations of $θ$; in particular, we enumerate permutations $π\in \mathcal{S}_n$ that have the property that $π$ and its first $k$ iterations under $θ$ all avoid a pattern $σ$. Finally, we consider permutations with the property that $π=θ^2(π)$ that avoid a given pattern $σ$, and end the paper with some directions for future study.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-08T19:10:37Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.4976v2</id>
+    <title>Permutation patterns and statistics</title>
+    <updated>2012-05-09T14:14:54Z</updated>
+    <link href="https://arxiv.org/abs/1109.4976v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.4976v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let S_n denote the symmetric group of all permutations of the set {1, 2, ...,n} and let S = \cup_{n\ge0} S_n. If Pi is a set of permutations, then we let Av_n(Pi) be the set of permutations in S_n which avoid every permutation of Pi in the sense of pattern avoidance. One of the celebrated notions in pattern theory is that of Wilf-equivalence, where Pi and Pi' are Wilf equivalent if #Av_n(Pi)=#Av_n(Pi') for all n\ge0. In a recent paper, Sagan and Savage proposed studying a q-analogue of this concept defined as follows. Suppose st:S-&gt;N is a permutation statistic where N represents the nonnegative integers. Consider the corresponding generating function, F_n^{st}(Pi;q) = sum_{sigma in Av_n(Pi)} q^{st sigma}, and call Pi,Pi' st-Wilf equivalent if F_n^{st}(Pi;q)=F_n^{st}(Pi';q) for all n\ge0. We present the first in-depth study of this concept for the inv and maj statistics. In particular, we determine all inv- and maj-Wilf equivalences for any Pi containd in S_3. This leads us to consider various q-analogues of the Catalan numbers, Fibonacci numbers, triangular numbers, and powers of two. Our proof techniques use lattice paths, integer partitions, and Foata's fundamental bijection. We also answer a question about Mahonian pairs raised in the Sagan-Savage article.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-23T00:25:00Z</published>
+    <arxiv:comment>28 pages, 5 figures, tightened up the exposition, noted that some of the conjectures have been proved</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Theodore Dokos</name>
+      <arxiv:affiliation>Ohio State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tim Dwyer</name>
+      <arxiv:affiliation>University of Florida</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bryan P. Johnson</name>
+      <arxiv:affiliation>Michigan State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+      <arxiv:affiliation>Michigan State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kimberly Selsor</name>
+      <arxiv:affiliation>University of South Carolina</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

@@ -21,13 +21,19 @@ def is_smooth(v, bound):
     if isinstance(v, Fraction): return v != 0 and smooth_rest(v.numerator, bound) == 1 and smooth_rest(v.denominator, bound) == 1
     return v != 0 and smooth_rest(v, bound) == 1
 
-def round_seq(vals, n0=1, slope=4, const=12, min_big=4, big=10 ** 6):
+import os
+SLOPE = int(os.environ.get("W2_SLOPE", "4"))
+def sb(n):
+    """smoothness bound used by the scans at matrix size n (W2_SLOPE*n + 12; scans were run with slope 4 and again with slope 8)."""
+    return SLOPE * n + 12
+
+def round_seq(vals, n0=1, slope=None, const=12, min_big=4, big=10 ** 6):
     """vals[k] is the value at n = n0+k.  True iff every nonzero value is (slope*n+const)-smooth and at least
     min_big values exceed `big` in absolute value (numerator or denominator)."""
     nb = 0
     for k, v in enumerate(vals):
         if v == 0: continue
-        if not is_smooth(v, slope * (n0 + k) + const): return False
+        if not is_smooth(v, (SLOPE if slope is None else slope) * (n0 + k) + const): return False
         if isinstance(v, Fraction):
             if max(abs(v.numerator), v.denominator) > big: nb += 1
         elif abs(v) > big: nb += 1

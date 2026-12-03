@@ -4,6 +4,8 @@ Pool: integer/rational sequences around the Delannoy/Schroeder algebraic functio
 Output out/scanB1.jsonl, out/scanB2.jsonl"""
 import sys, json, time
 from w2lib import *
+import os
+SUF = '' if os.environ.get('W2_SLOPE', '4') == '4' else '_s' + os.environ['W2_SLOPE']
 from pools import *
 import flint
 from hunter import budget
@@ -68,7 +70,7 @@ def scan(triples, out):
                     raw += 1; ok = True
                     for n in (5, 6, 7):
                         d = toF(thdet(pos, neg, hk, a0, h0, e, c, n))
-                        if d != 0 and not is_smooth(d, 4 * n + 12): ok = False; break
+                        if d != 0 and not is_smooth(d, sb(n)): ok = False; break
                     if not ok: continue
                     vals = [toF(thdet(pos, neg, hk, a0, h0, e, c, n)) for n in range(1, 11)]
                     if not round_seq(vals, min_big=3): continue
@@ -90,7 +92,7 @@ if __name__ == "__main__":
                         if q == p: continue
                         a, bq = P[p][0], P[q][0]
                         yield (f"{p} || {q}", P[p], P[q], P[p], [("p0", a, a), ("q0", bq, bq), ("p0+q0", a + bq, a + bq), ("p0+q0-1", a + bq - 1, a + bq - 1), ("0", fq(0), fq(0)), ("p0+1", a + 1, a + 1), ("p0-1", a - 1, a - 1), ("T:p0+q0-1,H:p0", a + bq - 1, a)])
-            raw, hits, distinct = scan(gen(), "out/scanB1.jsonl"); b["raw_hypotheses"] = raw
+            raw, hits, distinct = scan(gen(), "out/scanB1%s.jsonl" % SUF); b["raw_hypotheses"] = raw
     else:
         with budget("S2-round", "wave2 scanB2: symmetric Toeplitz(p) +- Hankel(h), h != p, a(0) variants, 8 types") as b:
             def gen():
@@ -100,5 +102,5 @@ if __name__ == "__main__":
                         if h == p: continue
                         a, bh = P[p][0], P[h][0]
                         yield (f"T:{p} H:{h}", P[p], P[p], P[h], [("p0,h0", a, bh), ("p0+1,h0", a + 1, bh), ("p0-1,h0", a - 1, bh), ("p0+2,h0", a + 2, bh), ("p0,h0+1", a, bh + 1), ("p0,h0-1", a, bh - 1), ("2p0-1,h0", 2 * a - 1, bh), ("2p0,h0", 2 * a, bh)])
-            raw, hits, distinct = scan(gen(), "out/scanB2.jsonl"); b["raw_hypotheses"] = raw
+            raw, hits, distinct = scan(gen(), "out/scanB2%s.jsonl" % SUF); b["raw_hypotheses"] = raw
     print(f"scanB{which}: pool {len(names)}, raw {raw}, hits {hits}, distinct {distinct}, {time.time()-t0:.0f}s")

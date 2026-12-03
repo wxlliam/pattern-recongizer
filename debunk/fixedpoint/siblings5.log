@@ -1,0 +1,51 @@
+12345 fails at n=5 (count 41, fixed 37)
+12354 fails at n=5 (count 41, fixed 39)
+12435 fails at n=5 (count 41, fixed 39)
+12453 fails at n=5 (count 41, fixed 40)
+12534 fails at n=5 (count 41, fixed 40)
+13245 fails at n=5 (count 41, fixed 39)
+13254 fails at n=7 (count 410, fixed 409)
+13425 fails at n=5 (count 41, fixed 40)
+13452 EQUAL n<=12
+13524 fails at n=7 (count 409, fixed 408)
+14235 fails at n=5 (count 41, fixed 40)
+14253 fails at n=6 (count 125, fixed 126)
+14523 fails at n=6 (count 125, fixed 126)
+15234 fails at n=6 (count 125, fixed 127)
+21345 fails at n=5 (count 41, fixed 39)
+21354 fails at n=6 (count 128, fixed 126)
+21435 fails at n=7 (count 410, fixed 409)
+21453 fails at n=5 (count 41, fixed 42)
+21534 fails at n=5 (count 41, fixed 42)
+23145 fails at n=5 (count 41, fixed 40)
+23154 fails at n=5 (count 41, fixed 42)
+23415 fails at n=6 (count 125, fixed 127)
+23451 fails at n=5 (count 41, fixed 42)
+23514 fails at n=5 (count 41, fixed 42)
+24135 fails at n=7 (count 409, fixed 408)
+24153 fails at n=5 (count 41, fixed 42)
+24513 fails at n=5 (count 41, fixed 42)
+25134 fails at n=5 (count 41, fixed 42)
+31245 fails at n=5 (count 41, fixed 40)
+31254 fails at n=5 (count 41, fixed 42)
+31425 fails at n=6 (count 125, fixed 126)
+31452 fails at n=5 (count 41, fixed 42)
+31524 fails at n=5 (count 41, fixed 42)
+34125 fails at n=6 (count 125, fixed 126)
+34152 fails at n=5 (count 41, fixed 42)
+34512 fails at n=5 (count 41, fixed 42)
+35124 fails at n=5 (count 41, fixed 42)
+41235 EQUAL n<=12
+41253 fails at n=5 (count 41, fixed 42)
+41523 fails at n=5 (count 41, fixed 42)
+45123 fails at n=5 (count 41, fixed 42)
+51234 fails at n=5 (count 41, fixed 42)
+134562 EQUAL n<=12
+412356 fails at n=6 (count 131, fixed 130)
+512346 EQUAL n<=12
+124563 fails at n=6 (count 131, fixed 130)
+equal: ['13452', '41235', '134562', '512346']
+
+real	0m10.540s
+user	0m3.630s
+sys	0m0.047s

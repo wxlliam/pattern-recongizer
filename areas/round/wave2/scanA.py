@@ -2,6 +2,8 @@
 Prescreen n = 5,6,7 (smoothness), then n = 1..12.  Output: out/scanA.jsonl"""
 import sys, json, time
 from w2lib import *
+import os
+SUF = '' if os.environ.get('W2_SLOPE', '4') == '4' else '_s' + os.environ['W2_SLOPE']
 from pools import *
 import flint
 from hunter import budget
@@ -31,7 +33,7 @@ def run(pool_items, a0_variants, out, Nfull=12, label=""):
                     ok = True; pre = {}
                     for n in (5, 6, 7):
                         d = toF(thdet(pos, neg, a0, e, c, n)); pre[n] = d
-                        if d != 0 and not is_smooth(d, 4 * n + 12): ok = False; break
+                        if d != 0 and not is_smooth(d, sb(n)): ok = False; break
                     if not ok: continue
                     vals = [toF(thdet(pos, neg, a0, e, c, n)) for n in range(1, Nfull + 1)]
                     if not round_seq(vals): continue
@@ -49,6 +51,6 @@ if __name__ == "__main__":
         def a0v(pos, neg):
             a = pos[0]
             return [("a0", a), ("a0+1", a + 1), ("a0-1", a - 1), ("a0+2", a + 2), ("a0-2", a - 2), ("0", fq(0)), ("2a0", 2 * a), ("a0/2", a / 2)]
-        raw, hits, distinct = run(items, a0v, "out/scanA.jsonl")
+        raw, hits, distinct = run(items, a0v, "out/scanA%s.jsonl" % SUF)
         b["raw_hypotheses"] = raw
     print(f"scanA: pool {len(P)}, raw {raw}, hits {hits}, distinct {distinct}, {time.time()-t0:.0f}s")

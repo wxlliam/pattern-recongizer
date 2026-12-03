@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/h6ZOPVTrPskw2GvrJ80yWukoUAc</id>
+  <title>arXiv Query: search_query=all:"Lucas congruences" AND all:"modular forms"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:30:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Lucas+congruences%22+AND+all:%22modular+forms%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2408.16616v2</id>
+    <title>Lucas congruences using modular forms</title>
+    <updated>2024-10-23T16:43:13Z</updated>
+    <link href="https://arxiv.org/abs/2408.16616v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.16616v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we prove that many Apéry-like sequences arising from modular forms satisfy the Lucas congruences modulo any prime. As an implication, we completely affirm four conjectural Lucas congruences that were recently posed by S. Cooper and reinterpret a number of known results.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-29T15:23:26Z</published>
+    <arxiv:comment>This revision addresses the comments and suggestions provided by the referee</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Frits Beukers</name>
+    </author>
+    <author>
+      <name>Wei-Lun Tsai</name>
+    </author>
+    <author>
+      <name>Dongxi Ye</name>
+    </author>
+  </entry>
+</feed>

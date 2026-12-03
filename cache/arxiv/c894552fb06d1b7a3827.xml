@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XmJjHZEZk3sjSHTYSpmhktrCp0A</id>
+  <title>arXiv Query: search_query=au:Straub AND all:"constant term" AND all:congruences&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:31:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Straub+AND+(all:%22constant+term%22+AND+all:congruences)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2301.12248v1</id>
+    <title>Gessel-Lucas congruences for sporadic sequences</title>
+    <updated>2023-01-28T16:51:06Z</updated>
+    <link href="https://arxiv.org/abs/2301.12248v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.12248v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For each of the $15$ known sporadic Apéry-like sequences, we prove congruences modulo $p^2$ that are natural extensions of the Lucas congruences modulo $p$. This extends a result of Gessel for the numbers used by Apéry in his proof of the irrationality of $ζ(3)$. Moreover, we show that each of these sequences satisfies two-term supercongruences modulo $p^{2r}$. Using special constant term representations recently discovered by Gorodetsky, we prove these supercongruences in the two cases that remained previously open.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-28T16:51:06Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.01174v1</id>
+    <title>Partial Lucas-type congruences</title>
+    <updated>2025-11-03T02:54:25Z</updated>
+    <link href="https://arxiv.org/abs/2511.01174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.01174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In their study of a binomial sum related to Wolstenholme's theorem, Chamberland and Dilcher prove that the corresponding sequence modulo primes $p$ satisfies congruences that are analogous to Lucas' theorem for the binomial coefficients with the notable twist that there is a restriction on the $p$-adic digits. We prove a general result that shows that similar partial Lucas congruences are satisfied by all sequences representable as the constant terms of the powers of a multivariate Laurent polynomial.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-03T02:54:25Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.08641v1</id>
+    <title>Generalized Lucas congruences and linear $p$-schemes</title>
+    <updated>2021-11-16T17:28:07Z</updated>
+    <link href="https://arxiv.org/abs/2111.08641v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.08641v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We observe that a sequence satisfies Lucas congruences modulo $p$ if and only if its values modulo $p$ can be described by a linear $p$-scheme, as introduced by Rowland and Zeilberger, with a single state. This simple observation suggests natural generalizations of the notion of Lucas congruences. To illustrate this point, we prove explicit generalized Lucas congruences for integer sequences that can be represented as the constant terms of $P(x,y)^n Q(x,y)$ where $P$ and $Q$ are certain Laurent polynomials.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-16T17:28:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Joel A. Henningsen</name>
+    </author>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.09902v1</id>
+    <title>On congruence schemes for constant terms and their applications</title>
+    <updated>2022-05-19T23:48:19Z</updated>
+    <link href="https://arxiv.org/abs/2205.09902v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.09902v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Rowland and Zeilberger devised an approach to algorithmically determine the modulo $p^r$ reductions of values of combinatorial sequences representable as constant terms (building on work of Rowland and Yassawi). The resulting $p$-schemes are systems of recurrences and, depending on their shape, are classified as automatic or linear. We revisit this approach, provide some additional details such as bounding the number of states, and suggest a third natural type of scheme that combines benefits of automatic and linear ones. We illustrate the utility of these "scaling" schemes by confirming and extending a conjecture of Rowland and Yassawi on Motzkin numbers.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-19T23:48:19Z</published>
+    <arxiv:comment>22 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+</feed>

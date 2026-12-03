@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3OeTHbhIJW27qti0vvoSgKmD9rE</id>
+  <title>arXiv Query: search_query=all:"permutations" AND all:"cycles" AND all:"pattern 2-13"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:35:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22permutations%22+AND+(all:%22cycles%22+AND+all:%22pattern+2-13%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0607793v1</id>
+    <title>Permutations, cycles, and the pattern 2-13</title>
+    <updated>2006-07-31T05:47:02Z</updated>
+    <link href="https://arxiv.org/abs/math/0607793v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0607793v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We count the number of occurrences of restricted patterns of length 3 in permutations with respect to length and the number of cycles. The main tool is a bijection between permutations in standard cycle form and weighted Motzkin paths.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-07-31T05:47:02Z</published>
+    <arxiv:comment>13 pages, 1 figure</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robert Parviainen</name>
+    </author>
+  </entry>
+</feed>

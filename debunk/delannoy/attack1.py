@@ -72,6 +72,7 @@ for n in range(1, N_EXACT + 1):
         f = F[kind][n]
         if f.denominator != 1 or f.numerator != d:
             bad.append((kind, n)); print('MISMATCH', kind, n, d, f)
+    if n % 20 == 0: print('exact through', n, 'mismatches', bad, flush=True)
     if n <= 5: print(n, [int(fmpz_mat(n, n, [entry(k, i, j) for i in range(n) for j in range(n)]).det()) for k in 'UVWX'])
 print('exact n<=%d done, mismatches: %s, %.1fs' % (N_EXACT, bad, time.time() - t0))
 # modular, three primes
@@ -86,4 +87,5 @@ for n in range(N_EXACT + 1, N_MOD + 1):
             fv = f.numerator % p * pow(f.denominator, -1, p) % p
             if d != fv:
                 bad.append((kind, n, p)); print('MISMATCH mod', kind, n, p)
+    if n % 20 == 0: print('modular through', n, 'mismatches', bad, flush=True)
 print('modular %d<n<=%d done, mismatches: %s, %.1fs' % (N_EXACT, N_MOD, bad, time.time() - t0))

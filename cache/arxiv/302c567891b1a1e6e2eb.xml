@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/silpw7kw/vpJnn9tsNK3SVCvr/g</id>
+  <title>arXiv Query: search_query=all:"Foata" AND all:"involutions" AND all:"cyclic permutations"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:35:14Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Foata%22+AND+(all:%22involutions%22+AND+all:%22cyclic+permutations%22)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2001.00654v2</id>
+    <title>Plethystic formulas for permutation enumeration</title>
+    <updated>2020-08-20T13:25:50Z</updated>
+    <link href="https://arxiv.org/abs/2001.00654v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.00654v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove several general formulas for the distributions of various permutation statistics over any set of permutations whose quasisymmetric generating function is a symmetric function. Our formulas involve certain kinds of plethystic substitutions on quasisymmetric generating functions, and the permutation statistics we consider include the descent number, peak number, left peak number, and the number of up-down runs. We apply these results to cyclic permutations, involutions, and derangements, and more generally, to derive formulas for counting all permutations by the above statistics jointly with the number of fixed points and jointly with cycle type. A number of known formulas are recovered as special cases of our results, including formulas of Désarménien-Foata, Gessel-Reutenauer, Stembridge, Fulman, Petersen, Diaconis-Fulman-Holmes, Zhuang, and Athanasiadis.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-02T22:33:28Z</published>
+    <arxiv:comment>50 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Adv. Math. 375: Article #107370, 55 pp., 2020</arxiv:journal_ref>
+    <author>
+      <name>Ira M. Gessel</name>
+    </author>
+    <author>
+      <name>Yan Zhuang</name>
+    </author>
+  </entry>
+</feed>

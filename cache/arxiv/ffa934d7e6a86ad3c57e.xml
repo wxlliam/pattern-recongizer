@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DDpqvFWtvM8Pd+r7SQMSzKIrYiI</id>
+  <title>arXiv Query: search_query=all:"Lucas congruences" AND all:"constant terms"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:30:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Lucas+congruences%22+AND+all:%22constant+terms%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2111.08641v1</id>
+    <title>Generalized Lucas congruences and linear $p$-schemes</title>
+    <updated>2021-11-16T17:28:07Z</updated>
+    <link href="https://arxiv.org/abs/2111.08641v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.08641v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We observe that a sequence satisfies Lucas congruences modulo $p$ if and only if its values modulo $p$ can be described by a linear $p$-scheme, as introduced by Rowland and Zeilberger, with a single state. This simple observation suggests natural generalizations of the notion of Lucas congruences. To illustrate this point, we prove explicit generalized Lucas congruences for integer sequences that can be represented as the constant terms of $P(x,y)^n Q(x,y)$ where $P$ and $Q$ are certain Laurent polynomials.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-16T17:28:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Joel A. Henningsen</name>
+    </author>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.12248v1</id>
+    <title>Gessel-Lucas congruences for sporadic sequences</title>
+    <updated>2023-01-28T16:51:06Z</updated>
+    <link href="https://arxiv.org/abs/2301.12248v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.12248v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For each of the $15$ known sporadic Apéry-like sequences, we prove congruences modulo $p^2$ that are natural extensions of the Lucas congruences modulo $p$. This extends a result of Gessel for the numbers used by Apéry in his proof of the irrationality of $ζ(3)$. Moreover, we show that each of these sequences satisfies two-term supercongruences modulo $p^{2r}$. Using special constant term representations recently discovered by Gorodetsky, we prove these supercongruences in the two cases that remained previously open.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-28T16:51:06Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.01174v1</id>
+    <title>Partial Lucas-type congruences</title>
+    <updated>2025-11-03T02:54:25Z</updated>
+    <link href="https://arxiv.org/abs/2511.01174v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.01174v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In their study of a binomial sum related to Wolstenholme's theorem, Chamberland and Dilcher prove that the corresponding sequence modulo primes $p$ satisfies congruences that are analogous to Lucas' theorem for the binomial coefficients with the notable twist that there is a restriction on the $p$-adic digits. We prove a general result that shows that similar partial Lucas congruences are satisfied by all sequences representable as the constant terms of the powers of a multivariate Laurent polynomial.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-03T02:54:25Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2102.11839v2</id>
+    <title>New representations for all sporadic Apéry-like sequences, with applications to congruences</title>
+    <updated>2025-01-05T10:43:03Z</updated>
+    <link href="https://arxiv.org/abs/2102.11839v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2102.11839v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We find new representations, in terms of constant terms of powers of Laurent polynomials, for all the 15 sporadic Ap{é}ry-like sequences discovered by Zagier, Almkvist-Zudilin and Cooper.
+  The new representations lead to binomial expressions for the sequences, which, as opposed to previous expressions, do not involve powers of 3 or 8. We use these to establish the supercongruence $B_{np^k} \equiv B_{np^{k-1}} \bmod p^{2k}$ for all primes $p \ge 3$ and integers $n,k \ge 1$, where $B_n$ is a sequence discovered by Zagier, known as Sequence $\mathbf{B}$.
+  Additionally, for 14 of the 15 sequences, the Newton polytopes of the Laurent polynomials contain the origin as their only interior integral point. This property allows us to prove that these sequences satisfy a strong form of the Lucas congruences, extending work of Malik and Straub. Moreover, we obtain lower bounds on the $p$-adic valuation of these sequences via recent work of Delaygue.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-02-23T18:14:26Z</published>
+    <arxiv:comment>20 pages, accepted version. This version includes a new section ('Legendrian and hypergeometric sequences') not included in v1</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Exp. Math. 32 (2023), no. 4, 641-656</arxiv:journal_ref>
+    <author>
+      <name>Ofir Gorodetsky</name>
+    </author>
+    <arxiv:doi>10.1080/10586458.2021.1982080</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10586458.2021.1982080" title="doi"/>
+  </entry>
+</feed>

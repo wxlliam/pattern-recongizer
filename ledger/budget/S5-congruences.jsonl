@@ -41,3 +41,5 @@
 {"strategy": "S5-congruences", "label": "wave2 residue detector: digit-statistic keys, n<600 discovery, holdout to 2047", "wall_s": 12.12, "cpu_s": 4.05, "raw_hypotheses": 203361, "ts": "2026-12-03T05:24:06Z"}
 {"strategy": "S5-congruences", "label": "wave2 valuation detector: sparse digit-feature fits, n<600 discovery, holdout to 2047", "wall_s": 52.9, "cpu_s": 20.77, "raw_hypotheses": 134714768, "ts": "2026-12-03T05:24:46Z"}
 {"strategy": "S5-congruences", "label": "wave2 valuation detector: sparse digit-feature fits, n<600 discovery, holdout to 2047", "wall_s": 43.74, "cpu_s": 19.88, "raw_hypotheses": 134714737, "ts": "2026-12-03T05:26:41Z"}
+{"strategy": "S5-congruences", "label": "wave2 censuses: odd-term law (p=2) and digit-additive valuation (p=3,5,7)", "wall_s": 63.86, "cpu_s": 22.16, "raw_hypotheses": 7435, "ts": "2026-12-03T05:30:24Z"}
+{"strategy": "S5-congruences", "label": "wave2 kill stage: seqgen to n=20000, 32 sequences mod 2^64", "wall_s": 134.5, "cpu_s": 45.08, "raw_hypotheses": 0, "ts": "2026-12-03T05:34:26Z"}

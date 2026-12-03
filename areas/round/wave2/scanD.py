@@ -3,6 +3,8 @@
 Output out/scanD.jsonl"""
 import json, time
 from w2lib import *
+import os
+SUF = '' if os.environ.get('W2_SLOPE', '4') == '4' else '_s' + os.environ['W2_SLOPE']
 from hunter import budget
 import flint
 def rows(b, d, M):
@@ -18,7 +20,7 @@ AB = [(1, 1), (1, 0), (2, 0), (2, 1), (1, 2), (2, 2), (0, 1), (0, 2)]
 G = [(1, -1), (-1, 1), (1, 1), (0, -1), (0, 1), (-1, 0), (1, 0), (0, -2), (1, -2), (2, -1), (-2, 1), (-1, 2), (0, 0), (-1, -1), (2, -2), (-2, 2)]
 if __name__ == "__main__":
     t0 = time.time(); raw = hits = 0; seen = {}
-    with budget("S2-round", "wave2 scanD: trinomial-coefficient determinants with index-tied power") as bud, open("out/scanD.jsonl", "w") as fo:
+    with budget("S2-round", "wave2 scanD: trinomial-coefficient determinants with index-tied power") as bud, open("out/scanD%s.jsonl" % SUF, "w") as fo:
         for (b, d) in BD:
             R = rows(b, d, 4 * 13 + 4)
             def tri(m, p):
@@ -33,7 +35,7 @@ if __name__ == "__main__":
                             ok = True
                             for n in (5, 6, 7):
                                 v = det(f, n)
-                                if v == 0 or not is_smooth(v, 4 * n + 12): ok = False; break
+                                if v == 0 or not is_smooth(v, sb(n)): ok = False; break
                             if not ok: continue
                             vals = detseq(f, 12)
                             if not round_seq(vals): continue

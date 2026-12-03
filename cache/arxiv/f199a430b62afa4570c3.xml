@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/NvZPqhNEkiY1H4aI4y3uelV5LcA</id>
+  <title>arXiv Query: search_query=all:"automatic congruences" AND all:diagonals&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:29:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22automatic+congruences%22+AND+all:diagonals&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1310.8635v2</id>
+    <title>Automatic congruences for diagonals of rational functions</title>
+    <updated>2014-04-23T14:05:53Z</updated>
+    <link href="https://arxiv.org/abs/1310.8635v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1310.8635v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we use the framework of automatic sequences to study combinatorial sequences modulo prime powers. Given a sequence whose generating function is the diagonal of a rational power series, we provide a method, based on work of Denef and Lipshitz, for computing a finite automaton for the sequence modulo $p^α$, for all but finitely many primes $p$. This method gives completely automatic proofs of known results, establishes a number of new theorems for well-known sequences, and allows us to resolve some conjectures regarding the Apéry numbers. We also give a second method, which applies to an algebraic sequence modulo $p^α$ for all primes $p$, but is significantly slower. Finally, we show that a broad range of multidimensional sequences possess Lucas products modulo $p$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-10-31T18:47:07Z</published>
+    <arxiv:comment>42 pages, many figures; final version (minor changes)</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Journal de Théorie des Nombres de Bordeaux 27 (2015) 245-288</arxiv:journal_ref>
+    <author>
+      <name>Eric Rowland</name>
+    </author>
+    <author>
+      <name>Reem Yassawi</name>
+    </author>
+    <arxiv:doi>10.5802/jtnb.901</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.5802/jtnb.901" title="doi"/>
+  </entry>
+</feed>

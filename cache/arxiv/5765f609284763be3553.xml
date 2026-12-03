@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ng6TPqxHKzXo59u4+SRmSDFgtTc</id>
+  <title>arXiv Query: search_query=all:"Generalized Lucas congruences" AND all:"p-schemes"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:30:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Generalized+Lucas+congruences%22+AND+all:%22p-schemes%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2111.08641v1</id>
+    <title>Generalized Lucas congruences and linear $p$-schemes</title>
+    <updated>2021-11-16T17:28:07Z</updated>
+    <link href="https://arxiv.org/abs/2111.08641v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.08641v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We observe that a sequence satisfies Lucas congruences modulo $p$ if and only if its values modulo $p$ can be described by a linear $p$-scheme, as introduced by Rowland and Zeilberger, with a single state. This simple observation suggests natural generalizations of the notion of Lucas congruences. To illustrate this point, we prove explicit generalized Lucas congruences for integer sequences that can be represented as the constant terms of $P(x,y)^n Q(x,y)$ where $P$ and $Q$ are certain Laurent polynomials.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-16T17:28:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Joel A. Henningsen</name>
+    </author>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+</feed>

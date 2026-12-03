@@ -65,7 +65,8 @@ of O(x) lies in that class, x is determined by the class ρ and by δ = indicato
 goes to a state with no occurrence. |W*| = r(2^M - 1), and this action does not depend on B.
 
 (c) Let Z = {x : O(x) empty} = Fix(G) and Y = the rest. For x in Y every element of C(x) reaches, in
-steps of r, an end e in O(x) with e+r not in O(x) (otherwise the whole class is in C ⊆ F and x in W*).
+steps of r inside C(x), an *end*: an element e of C with e+r not in C (otherwise the whole class is in
+C ⊆ F and x in W*). An end is in O (a non-occurrence in C needs its successor in C) and e+r is not in O.
 Ends survive by (2), so with (a): C(x) ⊆ C(x'). Conversely if u in F(x') \ C(x) and u+r in C(x) then u is
 not in F(x), a cell of [u, u+r-2] flipped, i.e. some s in O(x) ∩ [u+1, u+r-1], and u+r in F(x) with
 s < u+r < s+r contradicts (U). Hence C(x') = C(x), so G(Y) ⊆ Y.
@@ -84,8 +85,13 @@ avoiding B (Guibas-Odlyzko; depends on AC only).
 
 (f) Cycles in Y. On a chain with end e and elements e - ir (1 <= i <= m) and top cell e - mr - 1, (2)
 reads δ_i' = δ_i + δ_{i-1} with δ_0 = 1 (the top cell is δ_{m+1}), all other cells are frozen. So the
-period of x in Y is a function of the shape C(x) alone (it is 2^ceil(log2(m+2)) for the longest chain).
-It remains to see that #{x : C(x) = C_0} depends only on (r, n, C_0). C(x) = C_0 iff: B at every end,
+period of x in Y is a function of the shape C(x) alone: δ_i(t) = sum_j C(t,j) δ_{i-j}(0) mod 2, and since
+the functions t -> C(t,j) mod 2, j < 2^q, are a basis of the functions of period 2^q, every state of a chain
+with m non-end elements has exact period 2^ceil(log2(m+2)); the period of x is the maximum over its chains.
+It remains to see that #{x : C(x) = C_0} depends only on (r, n, C_0). (If two chain segments
+[top, end+r-1] of C_0 meet, or are adjacent with the second top at end+r, then (U) or the closure rule is
+violated and the count is 0 for every unbordered B; so assume the segments are separated by gaps of
+g >= 1 cells.) C(x) = C_0 iff: B at every end,
 form position at every other element (2^(#non-ends) choices of the last letters), no B at any
 t outside C_0, and u - r not in F(x) for each top u. By (U) every t outside C_0 whose window meets a
 chain segment is automatically not an occurrence, and u - r is automatically not a form position

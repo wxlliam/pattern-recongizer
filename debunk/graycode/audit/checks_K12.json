@@ -1,0 +1,258 @@
+{
+ "00 numpy simulator == reference dict simulator (300 random configs, bg in {0,2})": {
+  "ok": true,
+  "detail": ""
+ },
+ "F1 f(s) = s mod 2": {
+  "ok": true,
+  "detail": ""
+ },
+ "F2 f(6-s) = 2-f(s)": {
+  "ok": true,
+  "detail": ""
+ },
+ "remark f(s) = fold(s mod 4), fold 3->1": {
+  "ok": true,
+  "detail": ""
+ },
+ "G: prefix-xor implementation == literal bit definition (n < 4096)": {
+  "ok": true,
+  "detail": ""
+ },
+ "G(2^k+m) = 2^(k+1)-1-G(m), G(m) < 2^k (k<=14 exhaustive, k<=17 sampled)": {
+  "ok": true,
+  "detail": ""
+ },
+ "(R) alone determines T and gives 2G(n)+1 (n < 65536)": {
+  "ok": true,
+  "detail": ""
+ },
+ "CLAIM T(n) = 2G(n)+1 for all n <= 2^16": {
+  "ok": true,
+  "detail": ""
+ },
+ "F3 symmetric, support [-n,n], X_n(+-n)=1, X_n(0)=1 (all n <= 2^13, sampled beyond)": {
+  "ok": true,
+  "detail": ""
+ },
+ "F1/F4 X_n mod 2 == independent rule-150 run (n <= 2^13)": {
+  "ok": true,
+  "detail": ""
+ },
+ "F3 h(n) = sum_{j>0} X_n(j), T = 1+2h (n <= 2^13)": {
+  "ok": true,
+  "detail": ""
+ },
+ "F4 A_(2^k) = delta_-N + delta_0 + delta_N (k <= 13)": {
+  "ok": true,
+  "detail": ""
+ },
+ "by-product: #ones == A071053 (first 32 terms, typed from memory)": {
+  "ok": true,
+  "detail": ""
+ },
+ "S(k) for k <= 13": {
+  "ok": true,
+  "detail": ""
+ },
+ "Z(k) for k <= 13": {
+  "ok": true,
+  "detail": ""
+ },
+ "Lemma 1 exhaustive (all 3^7 windows x bg{0,2}^2 x all wall positions; 11988 cases)": {
+  "ok": true,
+  "detail": "without the parity hypothesis the conclusion fails in 8424 cases (hypothesis is needed)"
+ },
+ "Corollary 2 exhaustive: all seed sets in {0..10}, every wall p, 4 flip patterns (45056 cases), t <= d-1": {
+  "ok": true,
+  "detail": "identity breaks exactly at t = d in 16816 of 45012 cases with finite d (bound d-1 is not always tight)"
+ },
+ "Corollary 2 random (gaps <= 40, random flip subsets; half with arbitrary same-parity v'), 4000 cases": {
+  "ok": true,
+  "detail": ""
+ },
+ "F5 locality with gap D = 2t+1 and 2t+2 (4000 random pairs a,b, values 0..2)": {
+  "ok": true,
+  "detail": "at D = 2t the conclusion (incl. disjoint supports) fails in 3584/3584 cases (seed sets: 911/911) -> threshold sharp"
+ },
+ "levels k<=12: pair seeds stay 1 / mirror symmetry": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: PL(k)": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: P(k)": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: R(k)": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: F^t(E_M) = X_t + X_t(.-M), t<=H-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: F^H(E_M) explicit = tau tau S_4": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: F^(H+m')(E_M) = compl_(-H,3H) F^m'(S_4), all m'<=H-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: F^m'(S_4) = two disjoint shifted E_H orbits, supports as stated": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: counting formulas for I and O": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: A: P(k) region-by-region": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: (*) X_(N+m) = compl_(-N,N) F^m(W_0), all m<=N-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: F^m(W_0) = 3 disjoint X_m, m<=H-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: T(N+m) bookkeeping case m<=H-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: F^H(W_0) explicit = tau tau S_5": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: X_(3H+m') = compl on (-3H,-2H),(2H,3H) of F^m'(S_5), all m'<=H-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: F^m'(S_5) = E_H + X_m' + E_H disjoint": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: outer pair contributes 2H; T(3H+m') = T(m')+4H": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: B: F^(H+m')(W_0) = compl_(-3H,3H) F^m'(S_5) (intermediate two-stage identity)": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: walls: Lemma-1 hypothesis holds at every wall used (S_4, W_0, S_5) for t<=d-2, wall value 1 for t<=d-1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: C: X_(2N-1) in {0,1} (Z(k+1)) and = (110)* pattern, mirror, centre 1": {
+  "ok": true,
+  "detail": ""
+ },
+ "levels k<=12: C: no all-zero window meeting support; X_2N = S(k+1)": {
+  "ok": true,
+  "detail": ""
+ },
+ "boundary_probes": {
+  "pair at m=M": {
+   "seed values (2,2)": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "seed values (0,0)": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  "Step A wall identity at m'=H (one beyond claim)": {
+   "still holds": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "fails": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  },
+  "Step B (*) at m=N (one beyond claim)": {
+   "fails": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "still holds": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ },
+ "generality probe: PL (I=O for all m<M) holds for exactly the powers of two among M<=96": {
+  "ok": true,
+  "detail": "M with I=O: [1, 2, 4, 8, 16, 32, 64]"
+ },
+ "generality probe: P-type statement holds for M in": {
+  "ok": true,
+  "detail": "[1, 2, 4, 8, 16, 32, 64]"
+ },
+ "by-product: pair 1 2^(M-1) 1 has total 2M for times 0..M-1 exactly when M is a power of 2 (M<=96)": {
+  "ok": true,
+  "detail": "[1, 2, 4, 8, 16, 32, 64]"
+ },
+ "generality probe: 'both seeds of F^m(E_M) are 1 for m<M' holds for all M<=96": {
+  "ok": true,
+  "detail": ""
+ },
+ "by-product T(3*2^(k-1)+m') = 2^(k+1)+T(m') (k < 16)": {
+  "ok": true,
+  "detail": ""
+ },
+ "_meta": {
+  "K": 12,
+  "T_checked_to": 65536,
+  "seconds": 95.4,
+  "fails": [],
+  "X_in_01_n_le_1024": [
+   0,
+   1,
+   3,
+   7,
+   15,
+   31,
+   63,
+   127,
+   255,
+   511,
+   1023
+  ]
+ }
+}

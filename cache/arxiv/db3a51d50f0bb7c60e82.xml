@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9Dsy7yAc3DXGeIyaWqcffL2KyJQ</id>
+  <title>arXiv Query: search_query=all:"meta-automation" AND all:congruence&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:30:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22meta-automation%22+AND+all:congruence&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1311.4776v1</id>
+    <title>A Case Study in Meta-AUTOMATION: AUTOMATIC Generation of Congruence AUTOMATA For Combinatorial Sequences</title>
+    <updated>2013-11-19T15:17:37Z</updated>
+    <link href="https://arxiv.org/abs/1311.4776v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1311.4776v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This article is a sequel to a recent article by Eric Rowland and Reem Yassawi, presenting yet another approach to the fast determination of congruence properties of `famous' combinatorial sequences. The present approach can be taught to a computer, and our beloved servant, Shalosh B. Ekhad, was able to generate many new theorems, for famous sequences, of course, but also for many obscure ones!</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-11-19T15:17:37Z</published>
+    <arxiv:comment>17 pages, accompanied by Maple packages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Difference Equations and Applications 20 (2014) 973-988</arxiv:journal_ref>
+    <author>
+      <name>Eric Rowland</name>
+    </author>
+    <author>
+      <name>Doron Zeilberger</name>
+    </author>
+    <arxiv:doi>10.1080/10236198.2013.876422</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10236198.2013.876422" title="doi"/>
+  </entry>
+</feed>

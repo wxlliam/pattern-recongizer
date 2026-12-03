@@ -36,3 +36,11 @@
     + consecutive 3412: fails first at n=4 (count 13, fixed 14)   counts [1, 2, 5, 13, 36, 105, 318, 990, 3147]
     + consecutive 3421: fails first at n=4 (count 13, fixed 14)   counts [1, 2, 5, 13, 35, 96, 267, 750, 2123]
     + consecutive 4123: fails first at n=4 (count 13, fixed 14)   counts [1, 2, 5, 13, 37, 111, 346, 1109, 3631]
+    + consecutive 4213: fails first at n=5 (count 37, fixed 38)   counts [1, 2, 5, 13, 37, 111, 346, 1109, 3631]
+    + consecutive 4231: fails first at n=4 (count 13, fixed 12)   counts [1, 2, 5, 13, 36, 105, 317, 982, 3105]
+    + consecutive 4312: fails first at n=4 (count 13, fixed 14)   counts [1, 2, 5, 13, 36, 104, 310, 947, 2950]
+    + consecutive 4321: fails first at n=4 (count 13, fixed 14)   counts [1, 2, 5, 13, 36, 104, 309, 939, 2905]
+
+real	0m26.282s
+user	0m8.780s
+sys	0m0.055s

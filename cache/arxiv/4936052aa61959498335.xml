@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/hJpM+bKqLbK433dfD924qqHC2uc</id>
+  <title>arXiv Query: search_query=all:"Thue-Morse" AND all:"constant term"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:31:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Thue-Morse%22+AND+all:%22constant+term%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1409.8118v1</id>
+    <title>Some identities involving Prouhet-Thue-Morse sequence and its relatives</title>
+    <updated>2014-09-29T13:32:11Z</updated>
+    <link href="https://arxiv.org/abs/1409.8118v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.8118v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $s_{k}(n)$ denote the sum of digits of an integer $n$ in base $k$. Motivated by certain identities of Nieto, and Bateman and Bradley involving sums of the form $\sum_{i=0}^{2^{n}-1}(-1)^{s_{2}(i)}(x+i)^{m}$ for $m=n$ and $m=n+1$, we consider the sequence of polynomials \begin{equation*} f_{m,n}^{\mathbf u}(x)=\sum_{i=0}^{k^{n}-1}ζ_{k}^{s_{k}(i)}(x+{\mathbf u}(i))^{m}. \end{equation*} defined for sequences ${\bf u}(i)$ satisfying a certain recurrence relation.
+  We prove that computing these polynomials is essentially equivalent with computing their constant term and we find an explicit formula for this number. This allows us to prove several interesting identities involving sums of binary digits. We also prove some related results which are of independent interests and can be seen as further generalizations of certain sums involving Prouhet-Thue-Morse sequence.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-29T13:32:11Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jakub Byszewski</name>
+    </author>
+    <author>
+      <name>Maciej Ulas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.06297v4</id>
+    <title>Asymptotic monoids of words and logarithmic-prefix functionals for divergent arithmetic products</title>
+    <updated>2026-09-30T21:40:27Z</updated>
+    <link href="https://arxiv.org/abs/2608.06297v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.06297v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define a generalized monoid of words, an asymptotic quotient of moderate nets of finite words, to regularize divergent products of arithmetic origin. Divergent sequences are encoded as moderate nets over a finite alphabet, while prefix-dependent observables are evaluated along admissible asymptotic scales. We characterize the evaluation and renormalization schemes axiomatically. Once the asymptotic scale and class of admissible regular expansions are fixed, the constant-term prescription is uniquely determined. Thus the regularized value is canonical relative to the chosen scale and evaluation functional, without absolute uniqueness.
+  The regularizing functionals arise as expectations of logarithmic-prefix functionals under empirical distributions of sign oscillations. The alternating product of integers is regularized to $\sqrt{2/π}$, matching zeta regularization, while the alternating product of factorials yields $(2/π)^{1/4}$ and satisfies $\mathfrak{F}_{\mathrm{ren}}=\sqrt{P_{\mathrm{ren}}}$. Products governed by dyadic block signs acquire finite values through logarithmic-scale averaging in the corresponding dyadic quotient, invariant under dyadic equivalence.
+  For the Thue--Morse sequence, zeta regularization is well defined via meromorphic continuation of its Dirichlet series. A separate convergent functional associated with its logarithmic partial sums yields $\exp(\mathcal F)\approx0.9732$. We also study numerically a substitution-generated sign sequence with exact square-root growth on dyadic blocks and fractal log-periodic structure. Its Dirichlet series shows a candidate log-periodic pole structure, separating local scale constants from a candidate global regularized value. The choice of asymptotic scale is determined by the arithmetic structure of the sequence: logarithmic scales for ordinary alternating products and dyadic scales for block-automatic sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-06T17:19:07Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Alvarez Cruz</name>
+    </author>
+    <author>
+      <name>E. A. Alvarez Gutierrez</name>
+    </author>
+  </entry>
+</feed>

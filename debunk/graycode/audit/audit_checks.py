@@ -17,6 +17,9 @@ import numpy as np
 K = int(sys.argv[1]) if len(sys.argv) > 1 else 12
 TBIG = int(sys.argv[2]) if len(sys.argv) > 2 else 15   # T(n) = 2G(n)+1 checked for n <= 2^TBIG
 LUT = np.array([0, 1, 2, 1, 0, 1, 2], dtype=np.int8)
+import os
+if os.environ.get("AUDIT_MUTATE") == "rule":      # self-test of the checker: a wrong rule must be caught
+    LUT[4] = 2
 RES = {}          # name -> dict(ok=bool, detail=str)
 FAILS = []
 
@@ -386,6 +389,11 @@ def IO(lo, v, M):
     return I, Oleft, Oright
 
 
+def wall_hyp(v, lo, p):
+    """hypothesis of Lemma 1 at cell p"""
+    return bool(v[p - lo] == 1 and (int(v[p - 1 - lo]) - int(v[p + 1 - lo])) % 2 == 0)
+
+
 level = {}
 prev = None     # (H, lo, history, I list, O list) of level k-1
 names = ["pair seeds stay 1 / mirror symmetry", "PL(k)", "P(k)", "R(k)",
@@ -397,6 +405,8 @@ names = ["pair seeds stay 1 / mirror symmetry", "PL(k)", "P(k)", "R(k)",
          "B: T(N+m) bookkeeping case m<=H-1", "B: F^H(W_0) explicit = tau tau S_5",
          "B: X_(3H+m') = compl on (-3H,-2H),(2H,3H) of F^m'(S_5), all m'<=H-1",
          "B: F^m'(S_5) = E_H + X_m' + E_H disjoint", "B: outer pair contributes 2H; T(3H+m') = T(m')+4H",
+         "B: F^(H+m')(W_0) = compl_(-3H,3H) F^m'(S_5) (intermediate two-stage identity)",
+         "walls: Lemma-1 hypothesis holds at every wall used (S_4, W_0, S_5) for t<=d-2, wall value 1 for t<=d-1",
          "C: X_(2N-1) in {0,1} (Z(k+1)) and = (110)* pattern, mirror, centre 1",
          "C: no all-zero window meeting support; X_2N = S(k+1)"]
 agg = {nm: True for nm in names}
@@ -460,11 +470,16 @@ for k in range(0, K + 1):
         okA2 &= vv[H - WL] == 0 and vv[H - 1 - WL] == 1 and vv[H + 1 - WL] == 1
         agg[names[5]] &= okA2
         okA3 = okA4 = okA5 = True
+        okW = True
         s4 = S4
         for mp in range(0, H):
             if mp > 0:
                 s4 = step(s4)
             okA3 &= np.array_equal(emb(lo, hist[H + mp]), comp_open(s4, WL, -H, 3 * H))
+            if mp <= H - 2:
+                okW &= wall_hyp(s4, WL, -H) and wall_hyp(s4, WL, 3 * H)
+                # also for the flipped configuration actually evolving (the real F^(H+m')(E_M))
+                okW &= wall_hyp(emb(lo, hist[H + mp]), WL, -H) and wall_hyp(emb(lo, hist[H + mp]), WL, 3 * H)
             okA3 &= s4[3 * H - WL] == 1 and s4[-H - WL] == 1 and s4[0 - WL] == 1 and s4[2 * H - WL] == 1
             eh = histp[mp]
             L_ = emb(lop, eh, -H)
@@ -498,6 +513,8 @@ for k in range(0, K + 1):
         okB0 = np.array_equal(tau(tau(W0, WL, -N), WL, N), XN)
         w = W0
         okB1 = okB2 = okB3 = True
+        okB4b = True
+        s5b = seeds_array(WL, WH, [-3 * H, -2 * H, 0, 2 * H, 3 * H])
         wH = None
         for m in range(0, N):
             if m > 0:
@@ -514,6 +531,15 @@ for k in range(0, K + 1):
                 okB2 &= w[H - WL] == 0 and w[-H - WL] == 0 and w[H - 1 - WL] == 1 and w[H + 1 - WL] == 1
             if m == H:
                 wH = w
+            if m <= N - 2:
+                okW &= wall_hyp(w, WL, -N) and wall_hyp(w, WL, N)
+            if m >= H:
+                if m > H:
+                    s5b = step(s5b)
+                okB4b &= np.array_equal(w, comp_open(s5b, WL, -3 * H, 3 * H))
+                okB4b &= all(s5b[q - WL] == 1 for q in (-3 * H, -2 * H, 0, 2 * H, 3 * H))
+                if m - H <= H - 2:
+                    okW &= wall_hyp(s5b, WL, -3 * H) and wall_hyp(s5b, WL, 3 * H)
         agg[names[10]] &= okB0 and okB1
         agg[names[11]] &= okB2
         agg[names[12]] &= okB3
@@ -551,6 +577,8 @@ for k in range(0, K + 1):
         agg[names[14]] &= okB5
         agg[names[15]] &= okB6
         agg[names[16]] &= okB7
+        agg[names[17]] &= okB4b
+        agg[names[18]] &= okW
 
         # ---- Step C ----
         x = X[2 * N - 1]
@@ -566,7 +594,7 @@ for k in range(0, K + 1):
         wantp = np.zeros(4 * N + 1, dtype=np.int64)
         wantp[[0, 2 * N, 4 * N]] = 1
         okC1 &= np.array_equal(prod, wantp)
-        agg[names[17]] &= bool(okC1)
+        agg[names[19]] &= bool(okC1)
         xp = np.concatenate([np.zeros(3, dtype=np.int8), x, np.zeros(3, dtype=np.int8)])   # positions -(2N-1)-3 ..
         win = xp[:-2] + xp[1:-1] + xp[2:]          # window sums centred at positions -(2N-1)-2 .. (2N-1)+2
         centred = win[1:-1]                        # centres -(2N) .. 2N  (these windows meet the support)
@@ -576,7 +604,7 @@ for k in range(0, K + 1):
         want = np.full(4 * N + 1, 2, dtype=np.int8)
         want[[0, 2 * N, 4 * N]] = 1
         okC2 &= np.array_equal(X[2 * N], want)
-        agg[names[18]] &= bool(okC2)
+        agg[names[20]] &= bool(okC2)
 
     # trimmed history for the next level: window [-N, 2N] contains support for m <= N-1
     histt = [hv[-N - lo:2 * N - lo + 1] for hv in hist[:N]]
@@ -593,10 +621,14 @@ seen = {}
 for k, note in boundary_notes:
     key = note.split(":")[0]
     seen.setdefault(key, []).append((k, note.split(":", 1)[1].strip()))
+bp = {}
 for key, lst in seen.items():
-    vals = sorted(set(v for _, v in lst))
-    print("       %s -> %s  (k=%d..%d)" % (key, vals, lst[0][0], lst[-1][0]))
-RES["boundary_probes"] = {key: sorted(set(v for _, v in lst)) for key, lst in seen.items()}
+    byval = {}
+    for kk, v in lst:
+        byval.setdefault(v, []).append(kk)
+    bp[key] = byval
+    print("       %s -> %s" % (key, byval))
+RES["boundary_probes"] = bp
 
 # ----------------------------------------------------------------------------------
 # 7. is anything stated more generally than true?  spacings that are not powers of 2

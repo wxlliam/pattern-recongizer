@@ -2,6 +2,8 @@
  *
  *   seqgen SPECFILE N OUTFILE [PRIMEMASK]     (PRIMEMASK bit i selects modulus i of 2,3,5,7; default 15)
  *
+ *   seqgen SPECFILE NMAX - PRIMEMASK NLISTFILE    point mode: prints "p specindex n residue" for the listed n only
+ *                                                  (shape specs only, base variant), factorial tables up to 3*NMAX+8
  * SPECFILE lines:
  *   S x wa wb e0 e1 e2 e3 e4 e5 e6 e7     a(n) = sum_{k=0}^n x^(wa*n + wb*k) * prod_t F_t(n,k)^(e_t)
  *        (terms with negative exponent of x are 0)
@@ -99,8 +101,42 @@ int main(int argc, char **argv) {
         }
     }
     fclose(f);
-    FILE *out = fopen(argv[3], "wb");
     int primes[4] = {2, 3, 5, 7}, ks[4] = {64, 39, 27, 22};
+    if (argc > 5) {            /* ---------------- point mode */
+        int pmask = atoi(argv[4]); FILE *g = fopen(argv[5], "r"); int nl[4096], cnt = 0;
+        while (cnt < 4096 && fscanf(g, "%d", &nl[cnt]) == 1) cnt++;
+        fclose(g);
+        for (int pi = 0; pi < 4; pi++) {
+            if (!((pmask >> pi) & 1)) continue;
+            setup(primes[pi], ks[pi], 3 * N + 8);
+            for (int s = 0; s < S; s++) {
+                Spec *q = &sp[s]; if (q->kind) continue;
+                u64 xb = tomi(q->x);
+                for (int c = 0; c < cnt; c++) {
+                    int n = nl[c]; u64 acc = 0;
+                    for (int k = 0; k <= n; k++) {
+                        int ex = q->wa * n + q->wb * k; if (ex < 0) break;
+                        u64 t = ONE;
+                        for (int tt = 0; tt < NT && t; tt++) if (q->e[tt]) {
+                            u64 v;
+                            switch (tt) {
+                            case 0: v = binom(n, k); break; case 1: v = binom(n + k, k); break; case 2: v = binom(2 * k, k); break;
+                            case 3: v = binom(2 * n - 2 * k, n - k); break; case 4: v = binom(n, 2 * k); break;
+                            case 5: v = sub(binom(2 * k, k), binom(2 * k, k + 1)); break; case 6: v = binom(n + k, 2 * k); break;
+                            default: if (3 * k <= n) { int e3 = E[n] - E[n - 3 * k] - 3 * E[k];
+                                         v = e3 >= K ? 0 : mul(mul(mul(U[n], IU[n - 3 * k]), mul(mul(IU[k], IU[k]), IU[k])), PP[e3]); } else v = 0;
+                            }
+                            for (int i = 0; i < q->e[tt]; i++) t = mul(t, v);
+                        }
+                        if (t) acc = add(acc, mul(t, mpow(xb, (u64)ex)));
+                    }
+                    printf("%d %d %d %llu\n", primes[pi], s, n, (unsigned long long)fromm(acc));
+                }
+            }
+        }
+        return 0;
+    }
+    FILE *out = fopen(argv[3], "wb");
     size_t W = (size_t)N + 1;
     u64 *res = malloc(8 * W * S * 5);
     u64 *F[NT]; for (int t = 0; t < NT; t++) F[t] = malloc(8 * (W + 2));
