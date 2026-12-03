@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ucje6TM9UtQw26EgkDdtUJZhrEQ</id>
+  <title>arXiv Query: search_query=all:"Thue-Morse" AND all:congruence AND all:binomial&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:29:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Thue-Morse%22+AND+(all:congruence+AND+all:binomial)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1812.07330v1</id>
+    <title>Computing the $k$-binomial complexity of the Thue--Morse word</title>
+    <updated>2018-12-18T12:39:42Z</updated>
+    <link href="https://arxiv.org/abs/1812.07330v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.07330v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Two words are $k$-binomially equivalent whenever they share the same subwords, i.e., subsequences, of length at most $k$ with the same multiplicities. This is a refinement of both abelian equivalence and the Simon congruence. The $k$-binomial complexity of an infinite word $\mathbf{x}$ maps the integer $n$ to the number of classes in the quotient, by this $k$-binomial equivalence relation, of the set of factors of length $n$ occurring in $\mathbf{x}$. This complexity measure has not been investigated very much. In this paper, we characterize the $k$-binomial complexity of the Thue--Morse word. The result is striking, compared to more familiar complexity functions. Although the Thue--Morse word is aperiodic, its $k$-binomial complexity eventually takes only two values. In this paper, we first obtain general results about the number of occurrences of subwords appearing in iterates of the form $Ψ^\ell(w)$ for an arbitrary morphism $Ψ$. We also thoroughly describe the factors of the Thue--Morse word by introducing a relevant new equivalence relation.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-18T12:39:42Z</published>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Marie Lejeune</name>
+    </author>
+    <author>
+      <name>Julien Leroy</name>
+    </author>
+    <author>
+      <name>Michel Rigo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0407326v1</id>
+    <title>Congruences for Catalan and Motzkin numbers and related sequences</title>
+    <updated>2004-07-19T16:23:28Z</updated>
+    <link href="https://arxiv.org/abs/math/0407326v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0407326v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We prove various congruences for Catalan and Motzkin numbers as well as related sequences. The common thread is that all these sequences can be expressed in terms of binomial coefficients. Our techniques are combinatorial and algebraic: group actions, induction, and Lucas' congruence for binomial coefficients come into play. A number of our results settle conjectures of Benoit Cloitre and Reinhard Zumkeller. The Thue-Morse sequence appears in several contexts.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-07-19T16:23:28Z</published>
+    <arxiv:comment>22 pages, 2 figures, Latex, see related papers at http://www.math.msu.edu/~sagan</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Emeric Deutsch</name>
+      <arxiv:affiliation>Polytechnic U.</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bruce E. Sagan</name>
+      <arxiv:affiliation>Michigan State U.</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>
