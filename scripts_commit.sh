@@ -8,6 +8,9 @@ find areas debunk independent -type f -size +5000k 2>/dev/null | while read -r f
   git check-ignore -q "$f" || echo "/$f" >> .gitignore
 done
 git add -A
+if git diff --cached --name-only | grep -q "^data/private/"; then
+  echo "REFUSED: files under data/private/ are staged. Private data is never committed."; git reset -q; exit 1
+fi
 git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
 git commit -q -m "${1:-Work in progress}
 

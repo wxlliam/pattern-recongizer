@@ -1,3 +1,5 @@
+# PRIVATE: user data and everything derived from it. Never committed (the repository is public).
+/data/private/
 .venv/
 __pycache__/
 *.pyc
