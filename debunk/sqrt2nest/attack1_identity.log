@@ -8,3 +8,8 @@ ok to n=10000000  f(n)=5857866  failures=0
 ok to n=100000000  f(n)=58578644  failures=0
 ok to n=1000000000  f(n)=585786438  failures=0
 ok to n=10000000000  f(n)=5857864378  failures=0
+DONE N=30000000000 failures=0
+
+real	18m14.628s
+user	7m58.991s
+sys	0m1.453s

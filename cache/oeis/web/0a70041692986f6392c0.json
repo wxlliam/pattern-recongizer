@@ -1,0 +1,38 @@
+[
+	{
+		"number": 276864,
+		"data": "3,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3,4,3,3,4,3,4,3,3,4,3,4,3",
+		"name": "First differences of the Beatty sequence A001952 for 2 + sqrt(2).",
+		"comment": [
+			"Shifted by 1 (as one should) this is the unique fixed point of the morphism 3 -\u003e 34, 4 -\u003e 343. See A159684. - _Michel Dekking_, Aug 25 2019"
+		],
+		"link": [
+			"Andrew Howroyd, \u003ca href=\"/A276864/b276864.txt\"\u003eTable of n, a(n) for n = 1..1000\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = floor(n*r) - floor(n*r - r), where r = 2 + sqrt(2), n \u003e= 1.",
+			"a(n) = 2 + floor(n*sqrt(2)) - floor((n-1)*sqrt(2)). - _Andrew Howroyd_, Feb 15 2018"
+		],
+		"mathematica": [
+			"z = 500; r = 2+Sqrt[2]; b = Table[Floor[k*r], {k, 0, z}]; (* A001952 *)",
+			"Differences[b] (* A276864 *)"
+		],
+		"program": [
+			"(PARI) a(n) = 2 + sqrtint(2*n^2) - sqrtint(2*(n-1)^2) \\\\ _Andrew Howroyd_, Feb 15 2018",
+			"(Magma) [Floor(n*(2 + Sqrt(2))) - Floor((n-1)*(2 + Sqrt(2))): n in [1..100]]; // _G. C. Greubel_, Aug 16 2018"
+		],
+		"xref": [
+			"Cf. A001952, A006337, A276882."
+		],
+		"keyword": "nonn,easy",
+		"offset": "1,1",
+		"author": "_Clark Kimberling_, Sep 24 2016",
+		"ext": [
+			"Name corrected by _Michel Dekking_, Aug 25 2019"
+		],
+		"references": 5,
+		"revision": 31,
+		"time": "2022-09-08T08:46:17-04:00",
+		"created": "2016-09-24T10:40:03-04:00"
+	}
+]

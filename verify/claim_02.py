@@ -1,109 +1,102 @@
-"""Claim 2 (lemma): erase the parentheses of an involution; the word is a single n-cycle
-for exactly I(n-2) of the I(n) involutions.        .venv/bin/python verify/claim_02.py [N]
+"""Claim 2: four determinants built from central Delannoy numbers have product formulas.
+                                                   .venv/bin/python verify/claim_02.py [N]
 
-Every involution of {1..n} is written in cycle notation, each 2-cycle with its larger
-element first, cycles ordered by their smallest element.  Erasing the parentheses gives a
-word w_1 ... w_n, read as the permutation i -> w_i.  The script enumerates all involutions
-for n = 1..N and counts the words that are one cycle of length n.  It also records the
-length of the cycle through 1 (a refinement that is tested, not proved).
+D(k) = sum_j C(k,j) C(k+j,j) = 1, 3, 13, 63, 321, ...   For n x n matrices, indices 0..n-1:
+  a: det[D(|i-j|) - D(i+j+1)]     b: det[D(|i-j|) + D(i+j)]
+  c: det[D(|i-j|) + D(i+j+1)]     d: det[D(|i-j|) - D(i+j+2)]
+Exact integer determinants (FLINT) for n = 1..N are compared with the closed forms, and
+each determinant is factored by trial division to show that only small primes occur.
 Writes evidence/claim_02.json.
 """
 import json
 import sys
+from fractions import Fraction
+from math import comb
 from pathlib import Path
 
+from flint import fmpz_mat
 
-def words(n: int):
-    """All erased words, built by taking the smallest unused value m and either
-    writing m alone or writing 'x m' for some other unused x."""
-    out = []
-    used = [False] * (n + 2)
-    w = []
+M1, M2 = 1_000_000_007, 998_244_353
+FACTOR_N = 24                      # factorisations are recorded for n <= FACTOR_N
+PRIMES = [p for p in range(2, 400) if all(p % q for q in range(2, int(p ** 0.5) + 1))]
 
-    def rec():
-        m = 1
-        while m <= n and used[m]:
-            m += 1
-        if m > n:
-            out.append(tuple(w))
-            return
-        used[m] = True
-        w.append(m)
-        rec()
-        w.pop()
-        for x in range(m + 1, n + 1):
-            if not used[x]:
-                used[x] = True
-                w.append(x)
-                w.append(m)
-                rec()
-                w.pop()
-                w.pop()
-                used[x] = False
-        used[m] = False
 
-    rec()
+def delannoy(K: int) -> list[int]:
+    return [sum(comb(k, j) * comb(k + j, j) for j in range(k + 1)) for k in range(K + 1)]
+
+
+def dfact(m: int) -> int:           # double factorial, (-1)!! = 1
+    r = 1
+    while m > 1:
+        r *= m
+        m -= 2
+    return r
+
+
+def formulas(N: int) -> dict[str, list[int]]:
+    a, b = [], []
+    for n in range(1, N + 1):
+        v = Fraction((-1) ** n * 2 ** (2 * n - 1))
+        for k in range(1, n):
+            v *= Fraction(comb(4 * k, 2 * k), comb(2 * k, k))
+        a.append(v)
+        w = Fraction((-1) ** (n // 2) * 2)
+        for m in range(1, n):
+            w *= Fraction(4 * dfact(4 * m - 3), dfact(2 * m - 3) * dfact(2 * m - 1))
+        b.append(w)
+    S = [Fraction(2), Fraction(40)]
+    for m in range(N):
+        S.append(S[m + 1] ** 2 / S[m] * Fraction((8 * m + 7) * (8 * m + 9) * (8 * m + 11) * (8 * m + 13),
+                                                  (4 * m + 3) * (4 * m + 5) ** 2 * (4 * m + 7)))
+    c = [Fraction(0) if n % 2 == 0 else (-1) ** (n // 2) * S[n // 2] ** 2 for n in range(1, N + 1)]
+    X = [Fraction(-12), Fraction(240)]
+    for n in range(1, N):
+        e = 3 if n % 2 else 1
+        X.append(X[n] ** 2 / X[n - 1] * Fraction((4 * n + e) * (4 * n + e + 4), (2 * n + 1) * (2 * n + 3)))
+    out = {}
+    for name, vals in (("a", a), ("b", b), ("c", c), ("d", X[:N])):
+        assert all(v.denominator == 1 for v in vals), name
+        out[name] = [int(v) for v in vals]
     return out
 
 
-def cycle_len_of_1(w) -> int:
-    k, i = 1, w[0]
-    while i != 1:
-        i = w[i - 1]
-        k += 1
-    return k
+def factor(v: int):
+    v = abs(v)
+    if v == 0:
+        return [], True
+    f = []
+    for p in PRIMES:
+        e = 0
+        while v % p == 0:
+            v //= p
+            e += 1
+        if e:
+            f.append([p, e])
+    return f, v == 1
 
 
-def notation(w) -> str:
-    """Rebuild the cycle notation the word came from."""
-    s, i, seen = "", 0, set()
-    while i < len(w):
-        m = min(x for x in range(1, len(w) + 1) if x not in seen)
-        if w[i] == m:
-            s += f"({m})"
-            seen.add(m)
-            i += 1
-        else:
-            s += f"({w[i]} {w[i + 1]})"
-            seen.update(w[i:i + 2])
-            i += 2
-    return s
-
-
-def main(N: int = 14) -> None:
-    inv, cyc, by_pairs, len1 = [], [], [], []
-    examples = []
-    for n in range(1, N + 1):
-        ws = words(n)
-        hist = [0] * (n + 1)
-        pairs = [0] * (n // 2 + 1)
-        for w in ws:
-            l = cycle_len_of_1(w)
-            hist[l] += 1
-            if l == n:
-                fixed_blocks = sum(1 for i, x in enumerate(w) if x == min(w[i:]) and (i == 0 or w[i - 1] < x or True)) if False else 0
-                k = sum(1 for i in range(n - 1) if w[i] > w[i + 1])       # descents = number of 2-blocks
-                pairs[k] += 1
-        inv.append(len(ws))
-        cyc.append(hist[n])
-        by_pairs.append(pairs)
-        len1.append(hist[1:])
-        if n == 4:
-            examples = [{"word": "".join(map(str, w)), "cycles": notation(w), "single_cycle": cycle_len_of_1(w) == n}
-                        for w in sorted(ws)]
-    I = [1, 1]
-    for m in range(2, N + 1):
-        I.append(I[-1] + (m - 1) * I[-2])
-    target = [None] + [I[n - 2] for n in range(2, N + 1)]
-    mism = sum(1 for n in range(2, N + 1) if cyc[n - 1] != target[n - 1]) + sum(1 for n in range(1, N + 1) if inv[n - 1] != I[n])
-    data = {"N": N, "involutions": inv, "single_cycles": cyc, "by_pairs": by_pairs, "cycle_of_1": len1,
-            "mismatches": mism, "examples_n4": examples}
+def main(N: int = 40) -> None:
+    D = delannoy(2 * N + 2)
+    entry = {"a": lambda i, j: D[abs(i - j)] - D[i + j + 1], "b": lambda i, j: D[abs(i - j)] + D[i + j],
+             "c": lambda i, j: D[abs(i - j)] + D[i + j + 1], "d": lambda i, j: D[abs(i - j)] - D[i + j + 2]}
+    F = formulas(N)
+    fam, total_mism = {}, 0
+    for name, e in entry.items():
+        dets = [int(fmpz_mat(n, n, [e(i, j) for i in range(n) for j in range(n)]).det()) for n in range(1, N + 1)]
+        mism = sum(1 for x, y in zip(dets, F[name]) if x != y)
+        total_mism += mism
+        facs = [factor(v) for v in dets[:FACTOR_N]]
+        fam[name] = {"small": [str(v) for v in dets[:8]], "digits": [len(str(abs(v))) for v in dets],
+                     "mod1": [v % M1 for v in dets], "mod2": [v % M2 for v in dets], "mismatches": mism,
+                     "factors": [f for f, _ in facs], "smooth": all(ok for _, ok in facs)}
+        print(f"claim 2{name}: n = 1..{N}: {mism} mismatches; first values {dets[:5]}; "
+              f"largest prime factor at n = {FACTOR_N}: {facs[-1][0][-1][0] if facs[-1][0] else 0}; |det| has {fam[name]['digits'][-1]} digits at n = {N}")
+    data = {"N": N, "factor_N": FACTOR_N, "families": fam}
     out = Path(__file__).resolve().parent.parent / "evidence" / "claim_02.json"
     out.write_text(json.dumps({"claim": 2, "data": data}, sort_keys=True) + "\n")
-    print(f"claim 2: n = 1..{N}: single cycles {cyc}; {mism} mismatches with I(n-2)")
-    if mism:
+    if total_mism or not all(f["smooth"] for f in fam.values()):
         raise SystemExit("MISMATCH")
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 14)
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 40)

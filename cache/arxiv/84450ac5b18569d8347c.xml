@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/dt7HPZdzx29tQT/GPEf15U12iVc</id>
+  <title>arXiv Query: search_query=all:"morphic words" AND all:"nested recurrence"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:47:05Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22morphic+words%22+AND+all:%22nested+recurrence%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1307.0153v1</id>
+    <title>Morphic Words and Nested Recurrence Relations</title>
+    <updated>2013-06-29T21:50:09Z</updated>
+    <link href="https://arxiv.org/abs/1307.0153v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.0153v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore a family of nested recurrence relations with arbitrary levels of nesting, which have an interpretation in terms of fixed points of morphisms over a countably infinite alphabet. Recurrences in this family are related to a number of well-known sequences, including Hofstadter's G sequence and the Conolly and Tanny sequences. For a recurrence a(n) in this family with only finitely terms, we provide necessary and sufficient conditions for the limit a(n)/n to exist.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-29T21:50:09Z</published>
+    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Marcel Celaya</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+  </entry>
+</feed>

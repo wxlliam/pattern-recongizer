@@ -80,7 +80,7 @@ Both maps preserve the number of fixed points.  Hence in a class closed under in
 (for example Av(P) with P closed under one of them) the totals agree and
    total excedances = (n |C_n| - total fixed points) / 2.
 This explains every "average number of excedances" hit of the census that was not already Elizalde's theorem:
-e.g. (n-1)/2 for Av(132) and Av(321) (total fixed points = |C_n|), n/4 for Av(231,321) composed with its inverse image, etc.
+e.g. (n-1)/2 on average for Av(132) and Av(321), where total fixed points = |C_n|.
 """
 P["SUM321"] = r"""# Fixed points in sum-closed subclasses of Av(321)
 
@@ -110,8 +110,6 @@ permutation is the composition of n recording the block sizes, and
   total cycles = total number of parts of all compositions of n = (n+1) 2^(n-2),
   total fixed points = number of parts equal to 1 = (n+2) 2^(n-3),   total 2-cycles = (n+1) 2^(n-4)   (n >= 4),
   involutions = compositions into parts 1, 2 (Fibonacci), sigma^4 = 1: parts in {1,2,4} (A060945), exactly one n-cycle.
-Since the inverse of the block is 2 3 ... k 1, excedances total n 2^(n-1)/4 ... (n-#parts summed) / the class is not
-inverse-closed and the excedance total is sum (k-1 over blocks reversed) = 2^(n-1) n - totcyc for the inverse class.
 Checked to n = 12 by cyc2.c.
 """
 P["SWAP"] = r"""# Sign balance from an adjacent swap
@@ -136,4 +134,50 @@ A second trivial mechanism: if Av(P) is closed under sigma -> reverse(sigma^{-1}
 n = 2, 3 mod 4.
 
 The classes Av(1243,1342), Av(1234,1432), Av(1432,3412) are sign-balanced in the data but are NOT covered by this lemma.
+"""
+
+P["INVSYM"] = r"""# Permutations lying in a class together with their inverse: complement symmetry
+
+For a pattern set P (classical, vincular or consecutive) put J_n(P) = #{sigma in S_n : sigma and sigma^{-1} both avoid P}.
+
+Lemma. If P is invariant under reverse-complement, then J_n(P) = J_n(c(P)) = J_n(r(P)), c = complement, r = reverse.
+Proof. c(sigma) = w0 o sigma and r(sigma) = sigma o w0, so c(sigma)^{-1} = r(sigma^{-1}).  If sigma and sigma^{-1} avoid P
+then c(sigma) avoids c(P), and c(sigma)^{-1} = r(sigma^{-1}) avoids r(P) = c(rc(P)) = c(P).  So sigma -> c(sigma) is a
+bijection between the two sets (its inverse is the same map with P replaced by c(P), which is again rc-invariant).  QED.
+
+Examples from the census: P = {123 consecutive} versus {321 consecutive} (1,2,5,15,55,238,1187,6719,42530,...),
+{1-2-3-4, 123} versus {4-3-2-1, 321}, {123, 3-4-1-2} versus {321, 2-1-4-3}.
+For classical P, J_n(P) = |Av_n(P union P^{-1})| and the lemma is the usual complement symmetry.
+"""
+
+P["CYC3421"] = r"""# A permutation avoiding 3421 and 4312 that contains 321 has a fixed point or an adjacent 2-cycle
+
+Notation. For a point X = (position x, value sigma(x)) of the permutation diagram let NW(X) be the set of points to the
+left of and above X, SE(X) the points to the right of and below X, SW(X) the points left and below.  Counting the values
+below sigma(x) and the positions before x gives sigma(x) - 1 = |SW| + |SE| and x - 1 = |SW| + |NW|, so for EVERY permutation
+      sigma(x) - x = |SE(X)| - |NW(X)|.                                                       (*)
+
+Step 1. Let sigma avoid 3421 and 4312 and let B be a point with NW(B) and SE(B) both non-empty.  Then NW(B) and SE(B)
+are decreasing sequences.  Indeed, if C1, C2 in NW(B) with C1 left of C2 and C1 below C2, then C1, C2, B, A is a 3421
+for any A in SE(B); if A1, A2 in SE(B) with A1 left of and below A2, then C, B, A1, A2 is a 4312 for any C in NW(B).
+
+Step 2. Suppose sigma contains 321.  Take a decreasing subsequence D_1, ..., D_m (left to right, values decreasing)
+that contains an occurrence of 321 and cannot be extended; m >= 3.  For 1 < t < m the point D_t has NW and SE non-empty,
+so by Step 1 NW(D_t) is a decreasing sequence containing D_1..D_{t-1}; an extra point Z in NW(D_t) would be comparable
+(in the decreasing order) with all D_s, s < t, and lies NW of D_t, ..., D_m, so the sequence could be extended.  Hence
+NW(D_t) = {D_1, ..., D_{t-1}} and likewise SE(D_t) = {D_{t+1}, ..., D_m}.  By (*), sigma(d_t) - d_t = (m - t) - (t - 1),
+where d_t is the position of D_t.
+
+Step 3. If m is odd, t = (m+1)/2 gives a fixed point.  If m = 2s (so s >= 2), then sigma(d_s) = d_s + 1 and
+sigma(d_{s+1}) = d_{s+1} - 1, and both D_s and D_{s+1} are interior points of the sequence.  A point X in a position strictly
+between d_s and d_{s+1} would lie (by its value) either between the two (the sequence could be extended), or above D_s,
+hence in NW(D_{s+1}) = {D_1..D_s} (impossible), or below D_{s+1}, hence in SE(D_s) = {D_{s+1}..D_m} (impossible).  So
+d_{s+1} = d_s + 1 and (d_s, d_s + 1) is a 2-cycle.   QED.
+
+Corollaries.
+ * A permutation in Av(3421, 4312) with no fixed point and no 2-cycle avoids 321.
+ * For n >= 3 the n-cycles of Av_n(3421, 4312) are exactly the n-cycles of Av_n(321) (counted by A309508), and more
+   generally the two classes contain the same permutations of every cycle type without parts 1 and 2.
+Checked: the set statement exhaustively for n <= 8 (pure Python), the two counts to n = 13 (cyc2b.c, statistic no12), the
+n-cycle counts further (see the ledger entry).
 """

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JBjckh3bmMT6CnXNWBDtyM/dQPg</id>
+  <title>arXiv Query: search_query=au:Cloitre AND all:Beatty&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:46:49Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Cloitre+AND+all:Beatty&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.10822v4</id>
+    <title>Beatty solutions of almost Golomb functional equations</title>
+    <updated>2026-07-30T12:44:59Z</updated>
+    <link href="https://arxiv.org/abs/2604.10822v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10822v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the almost Golomb equation of order $r$, $a\bigl(S(n)\bigr)=n$, where $S(n)=a(n)+a(n-1)+\cdots+a(n-r+1)$, for nondecreasing sequences of positive integers. Its greedy solution is $r$-regular in the sense of Allouche and Shallit. Beyond that one, and for every non-square order $r$, the equation has another solution, an inhomogeneous Beatty sequence $a(n)=\lfloor n/\sqrt{r}+d \rfloor$ where $d$ is a parameter. No other positive slope occurs, and the equation holds for all $n\ge r$ exactly when $d$ lies in an explicit closed interval depending on $r$. That interval is a single point when $r=2$ and has positive length for every non-square $r\ge 3$.
+  Iterating the equation gives, for $k\ge 1$, $a^{\circ k}\bigl(S(n)\bigr)=a^{\circ(k-1)}(n)$, with $a^{\circ 0}$ the identity. Its Beatty solutions of positive slope are again of the form $\lfloor n/\sqrt{r}+d \rfloor$, and the sets of admissible $d$ form an increasing chain. The equation for $k$ holds exactly when $a^{\circ(k-1)}$ agrees at $n$ and at $a(S(n))$. We determine these solutions for $k=2$ when $r=2$ and $r=3$. At the right endpoint of the $r=2$ interval the first equation fails on a thin set of indices, which we identify as the return times of an irrational rotation to an explicit interval. The proofs combine equidistribution with an exact computation in $\mathbb{Z}[\sqrt{r}]$ over a finite range of orders.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-12T21:24:15Z</published>
+    <arxiv:comment>43 pages, 2 figures. This version: the shift interval is determined for every non-square r, and the equation is iterated. The Beatty-shift intervals for the triple-nested equation are proved sharp for r=2 and r=3</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.17735v2</id>
+    <title>The Golden Sieve</title>
+    <updated>2026-03-06T13:52:57Z</updated>
+    <link href="https://arxiv.org/abs/2602.17735v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.17735v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We revisit the golden sieve, a self-referential deletion process on increasing sequences of positive integers introduced by the author in 2002. Applied to the natural numbers, the sieve produces the Wythoff pair as a Beatty partition. For arithmetic progressions $a\mathbb{N}+b$, we establish a connection with the $(j,x,y,z)$-hiccup sequences recently studied by Fokkink and Joshi and with Fraenkel's complementary partitions. We further introduce an extraction sieve that also produces hiccup sequences, and whose action on arithmetic progressions is governed by an explicit affine transformation of hiccup parameters.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-18T21:30:11Z</published>
+    <arxiv:comment>26 pages, 2 tables. Added proof chain for the Wythoff identification made clear. Remark on Beatty dichotomy promoted to Corollary with explicit algebraic obstruction. Several redundant remarks removed. Open questions reduced to three</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.18103v2</id>
+    <title>A study of a family of self-referential sequences</title>
+    <updated>2025-08-01T09:44:24Z</updated>
+    <link href="https://arxiv.org/abs/2506.18103v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.18103v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce and analyze a three-parameter family of self-referential integer sequences $S(x,y,z)$: starting from $a(1)=x$, each term advances by $y$ when the index $k$ has already appeared as a value and by $z$ otherwise. This simple rule generates a surprising zoo of behaviors, many of which are catalogued - albeit in a rather unstructured fashion - in the OEIS. This family has recently and independently been studied by Fokkink and Joshi, who named them "hiccup sequences" and established their general morphic nature. Our work provides a complementary, in-depth analysis of major subfamilies. Whenever $y&gt;z&gt;0$, we prove that the density $a(k)/k$ converges to the positive root of $r^{2}-zr-(y-z)=0$. Two subfamilies, $S(x,Z+1,Z)$ and $S(x,Z,Z+1)$, yield explicit non-homogeneous Beatty sequences, providing explicit formulas for numerous OEIS entries. For $y=0$ and $z \ge 2$, the sequences eventually become periodic and satisfy linear recurrences. Critical cases with a zero discriminant unveil geometric patterns on triangular, square, and hexagonal lattices. Finally, via tree-like representations we uncover a tight link with meta-Fibonacci recurrences. These results position $S(x,y,z)$ as a unifying framework connecting additive combinatorics, number theory, and discrete dynamics.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-22T17:14:52Z</published>
+    <arxiv:comment>16 pages, 3 figures. This is a revision that integrates the recent theoretical framework on 'hiccup sequences' by Fokkink and Joshi (arXiv:2407.08639). New remarks show how their work provides a rigorous justification for the explicit Beatty sequence formulas presented in this paper. An appendix with a compendium of known hiccup sequences has also been added</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+</feed>

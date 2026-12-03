@@ -21,3 +21,6 @@
 {"strategy": "S2-round", "label": "wave2 scanB2: symmetric Toeplitz(p) +- Hankel(h), h != p, a(0) variants, 8 types", "wall_s": 15.34, "cpu_s": 5.36, "raw_hypotheses": 207936, "ts": "2026-12-03T05:32:16Z"}
 {"strategy": "S2-round", "label": "wave2 kills.py: holdouts for one-sided symbols, trinomial determinants, scan-A near misses", "wall_s": 20.55, "cpu_s": 6.46, "raw_hypotheses": 414, "ts": "2026-12-03T05:35:55Z"}
 {"strategy": "S2-round", "label": "wave2 trinom.py: fit + holdout to n=40 of trinomial determinant families", "wall_s": 2.83, "cpu_s": 0.75, "raw_hypotheses": 9, "ts": "2026-12-03T05:36:27Z"}
+{"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 0.89, "cpu_s": 0.88, "raw_hypotheses": 0, "ts": "2026-12-03T05:44:54Z"}
+{"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 0.94, "cpu_s": 0.93, "raw_hypotheses": 0, "ts": "2026-12-03T05:45:07Z"}
+{"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 1.28, "cpu_s": 1.23, "raw_hypotheses": 0, "ts": "2026-12-03T05:45:16Z"}

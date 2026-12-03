@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Y2JsAf2eHTCO4a48T/H+FnkYeI0</id>
+  <title>arXiv Query: search_query=all:"Hofstadter" AND all:"Sturmian"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:47:21Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Hofstadter%22+AND+all:%22Sturmian%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1906.02632v1</id>
+    <title>A higher-dimensional quasicrystalline approach to the Hofstadter and Fibonacci butterflies topological phase diagram and band conductance: symbolic sequences, Sturmian coding and self-similar rules at all magnetic fluxes</title>
+    <updated>2019-06-06T15:04:25Z</updated>
+    <link href="https://arxiv.org/abs/1906.02632v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.02632v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The topological properties of the quantum Hall effect in a crystalline lattice, described by Chern numbers of the Hofstadter butterfly quantum phase diagram, are deduced by using a geometrical method to generate the structure of quasicrystals: the cut and projection method. Based on this, we provide a geometric unified approach to the Hofstadter topological phase diagram at all fluxes. Then we show that for any flux, the bands conductance follow a two letter symbolic sequence . As a result, bands conductance at different fluxes obey inflation/deflation rules as the ones observed to build quasicrystals. The bands conductance symbolic sequences are given by the Sturmian coding of the flux and can be found by considering a circle map, a billiard or trajectories on a torus. Simple and fast techniques are thus provided to obtain Chern numbers at any magnetic flux. This approach rationalize the previously observed topological equivalences between the Fibonacci and Harper potentials (also known as the almost Mathieu operator problem) or with other trigonometric potential, as well as the relationship with Farey sequences and trees.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-06T15:04:25Z</published>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <arxiv:journal_ref>Phys. Rev. B 100, 165101 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Gerardo Naumis</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevB.100.165101</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevB.100.165101" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.17722v1</id>
+    <title>Spectral regularity and defects for the Kohmoto model</title>
+    <updated>2024-10-23T09:52:00Z</updated>
+    <link href="https://arxiv.org/abs/2410.17722v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.17722v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the Kohmoto model including Sturmian Hamiltonians and the associated Kohmoto butterfly. We prove spectral estimates for the operators using Farey numbers. In addition, we determine the impurities at rational rotations leading to the spectral defects in the Kohmoto butterfly. Our results are similar to the ones obtained for the Almost-Mathieu operator and the associated Hofstadter butterfly.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-23T09:52:00Z</published>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Siegfried Beckus</name>
+    </author>
+    <author>
+      <name>Jean Bellissard</name>
+    </author>
+    <author>
+      <name>Yannik Thomas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.02796v1</id>
+    <title>Fractal Topology of Majorana Bound States in Superconducting Quasicrystals</title>
+    <updated>2026-02-02T20:56:56Z</updated>
+    <link href="https://arxiv.org/abs/2602.02796v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.02796v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quasicrystalline order induces a fractal energy spectrum, yet its impact on topological protection remains an open fundamental question. Here, we demonstrate that the topological phase transitions characterised by the appearance of Majorana Bound States themselves have a fractal character. By extending this analysis to the full family of Sturmian words, we uncover Kitaev's Butterfly $-$ a spectral fractal analogous to Hofstadter's butterfly, but fundamentally distinguished by a central superconducting gap. Within this framework, we identify Majorana's Butterfly as a fractal topological phase diagram governed by the competition between quasicrystallinity and superconducting pairing. We show that this competition dictates a hierarchy of Majorana stability, where the survival of the topological phase against fractal fragmentation is determined by the relative strength of these competing energy scales.</summary>
+    <category term="cond-mat.mes-hall" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-02T20:56:56Z</published>
+    <arxiv:primary_category term="cond-mat.mes-hall"/>
+    <author>
+      <name>William Caiger</name>
+    </author>
+    <author>
+      <name>Felix Flicker</name>
+    </author>
+    <author>
+      <name>Miguel-Ángel Sánchez-Martínez</name>
+    </author>
+  </entry>
+</feed>

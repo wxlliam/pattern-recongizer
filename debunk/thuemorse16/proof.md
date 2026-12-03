@@ -114,4 +114,5 @@ generating set of W. This gives (*) without listing O.
 
    where n_i are the binary digits of n (c counts the factors 011 and 101 of the binary expansion read with
    leading zeros). In particular a(2n) ≡ a(n) (mod 32) for all n, a(2n+1) ≡ −a(n) (mod 32) exactly when
-   n mod 4 ∈ {0, 3}, and the mod-16 law fails modulo 32 for a set of n of density 1/2.
+   n mod 4 ∈ {0, 3}. Numerically the mod-16 law fails modulo 32 for 549516 of the 1100001 values n ≤ 1.1·10⁶
+   (about half; the density was not computed exactly).

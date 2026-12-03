@@ -1,0 +1,31 @@
+######## all:"nested recurrence" AND all:Beatty qid 221c01727b28 n 0 err None
+######## all:"nested recurrence" AND all:"sqrt(2)" qid 2c71bda850e5 n 0 err None
+######## all:"meta-Fibonacci" AND all:Beatty qid bf0e97ee070b n 1 err None
+   2506.18103v2 2025 A study of a family of self-referential sequences | Benoit Cloitre
+######## all:"Mallows-Conway" qid 091bb704e1d1 n 0 err None
+######## all:"nested recursion" AND all:"Beatty" qid df3d5d1b2c79 n 0 err None
+######## all:"Hofstadter" AND all:"Beatty sequence" AND all:recurrence qid 576d5ef01b11 n 0 err None
+######## au:Cloitre AND all:Beatty qid 147370ad9971 n 3 err None
+   2604.10822v4 2026 Beatty solutions of almost Golomb functional equations | Benoit Cloitre
+   2602.17735v2 2026 The Golden Sieve | Benoit Cloitre
+   2506.18103v2 2025 A study of a family of self-referential sequences | Benoit Cloitre
+######## au:Cloitre AND all:Conway qid deb56edb3255 n 2 err None
+   2610.29631v1 2026 Perturbing the Conway sequence | Benoit Cloitre
+   2611.15815v1 2026 Meta-Nested Recurrences | Benoît Cloitre, Haobo Ma, Wenlin Zhang
+######## all:"morphic words" AND all:"nested recurrence" qid 3925cc534068 n 1 err None
+   1307.0153v1 2013 Morphic Words and Nested Recurrence Relations | Marcel Celaya, Frank Ruskey
+######## all:"Golomb-like" AND all:Beatty qid 7d479ac4c29e n 0 err None
+######## all:"nested recurrence" AND all:"silver ratio" qid 6e6ef2c9d2e9 n 0 err None
+######## all:"nested recurrence" AND all:Pell qid a1eb6144a81c n 0 err None
+######## all:"Hofstadter" AND all:"Sturmian" qid f0b670f27e17 n 3 err None
+   1906.02632v1 2019 A higher-dimensional quasicrystalline approach to the Hofstadter and Fibonacci butterflies topological phase d | Gerardo Naumis
+   2410.17722v1 2024 Spectral regularity and defects for the Kohmoto model | Siegfried Beckus, Jean Bellissard, Yannik Thomas
+   2602.02796v1 2026 Fractal Topology of Majorana Bound States in Superconducting Quasicrystals | William Caiger, Felix Flicker, Miguel-Ángel Sánchez-Martínez
+######## au:Fox_Nathan AND all:nested qid c73763182961 n 5 err None
+   2203.09340v2 2022 Connecting Slow Solutions to Nested Recurrences with Linear Recurrent Sequences | Nathan Fox
+   1807.01365v1 2018 A New Approach to the Hofstadter $Q$-Recurrence | Nathan Fox
+   2406.00904v1 2024 The Behavior of a Three-Term Hofstadter-Like Recurrence with Linear Initial Conditions | Nathan Fox
+   2002.03396v1 2020 On Some Solutions to Hofstadter's $V$-Recurrence | Altug Alkan, Nathan Fox, Orhan Ozgur Aybar
+   1609.06342v1 2016 Finding Linear-Recurrent Solutions to Hofstadter-Like Recurrences Using Symbolic Computation | Nathan Fox
+######## all:"Beatty sequences for a quadratic irrational" qid a9e2c423272e n 1 err None
+   2402.08331v3 2024 Beatty Sequences for a Quadratic Irrational: Decidability and Applications | Luke Schaeffer, Jeffrey Shallit, Stefan Zorcic

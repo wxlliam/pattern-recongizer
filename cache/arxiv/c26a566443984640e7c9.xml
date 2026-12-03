@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/YBOCg7gdna/RTlnwtqXaVmFZKDA</id>
+  <title>arXiv Query: search_query=all:"Beatty sequences for a quadratic irrational"&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:47:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Beatty+sequences+for+a+quadratic+irrational%22&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2402.08331v3</id>
+    <title>Beatty Sequences for a Quadratic Irrational: Decidability and Applications</title>
+    <updated>2026-04-02T11:33:07Z</updated>
+    <link href="https://arxiv.org/abs/2402.08331v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.08331v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $α$ and $β$ belong to the same quadratic field. We show that the inhomogeneous Beatty sequence $(\lfloor n α+ β\rfloor)_{n \geq 1}$ is synchronized, in the sense that there is a finite automaton that takes as input the Ostrowski representations of $n$ and $y$ in parallel, and accepts if and only if $y = \lfloor n α+ β\rfloor$. Since it is already known that the addition relation is computable for Ostrowski representations based on a quadratic number, a consequence is a new and rather simple proof that the first-order logical theory of these sequences with addition is decidable. The decision procedure is easily implemented in the free software Walnut.
+  As an application, we show that for each $r \geq 1$ it is decidable whether the set $\{ \lfloor n α+ β\rfloor \, : \, n \geq 1 \}$ forms an additive basis (or asymptotic additive basis) of order $r$. Using our techniques, we also solve some open problems of Reble and Kimberling, and give an explicit characterization of a sequence of Hildebrand et al.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-13T09:56:33Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Luke Schaeffer</name>
+    </author>
+    <author>
+      <name>Jeffrey Shallit</name>
+    </author>
+    <author>
+      <name>Stefan Zorcic</name>
+    </author>
+  </entry>
+</feed>
