@@ -1,0 +1,12 @@
+modulus 32: R = P^16; R^2 == R(x^2,y^2) mod 32: OK;  nonzero coefficients of R mod 32: 583
+orbit size (twisted states): 173   BFS complete: True
+constant terms over the orbit: [(1, 81), (17, 92)]
+max support radius over orbit: 15
+sanity: automaton vs definition for n <= 400: mismatches = 0
+minimal number of states of the twisted automaton (output CT): 8
+twisted outputs: [1, 17]
+product automaton: 173 reachable pairs; mod-32 law holds on all of them: PASS
+
+real	0m2.014s
+user	0m0.715s
+sys	0m0.000s

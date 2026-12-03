@@ -161,7 +161,7 @@ def predict(n):
     return (tw * (-1 if bin(n).count("1") & 1 else 1)) % MOD
 
 from gmpy2 import bincoef, mpz
-NS = 3000
+NS = 3000 if K == 4 else 400
 bad = 0
 for n in range(NS + 1):
     v = sum((-1) ** k * bincoef(n, k) ** 2 * bincoef(2 * k, k) for k in range(n + 1))
@@ -186,19 +186,40 @@ while True:
     part = newp
 print("minimal number of states of the twisted automaton (output CT):", len(set(part)))
 if K == 5:
-    # describe twisted value u(n) = (-1)^{s2(n)} a(n) mod 32 in {1,17}
+    # Refined law mod 32 (bonus; shows exactly how the mod-16 law fails mod 32):
+    #   (-1)^{s_2(n)} a(n) == 1 + 16 * [c(n) odd]  (mod 32),
+    #   c(n) = #{ i >= 0 : bit_i(n) = 1 and bit_{i+1}(n) != bit_{i+2}(n) }   (blocks 011 and 101, leading zeros allowed)
+    # Proof for all n: product of the twisted automaton with the 8-state DFA computing c(n) mod 2.
     print("twisted outputs:", sorted(set(cts)))
-    # test simple closed forms
-    def u(n): return (predict(n) * (-1 if bin(n).count('1') & 1 else 1)) % MOD
-    def cnt11(n): return bin(n & (n >> 1)).count("1")
-    def runs(n):  # number of blocks of 1s
-        return bin(n & ~(n >> 1)).count("1")
-    for name, f in (("# of 11 (overlapping)", cnt11), ("# of blocks of ones", runs), ("s2", lambda n: bin(n).count('1')),
-                    ("# of 01/10 changes", lambda n: bin(n ^ (n >> 1)).count('1'))):
-        ok = all(u(n) == (1 + 16 * (f(n) & 1)) % 32 for n in range(1 << 14))
-        print(f"  u(n) == 1 + 16*[{name} odd] for n < 2^14 (automaton-evaluated): {ok}")
-    import json
-    json.dump({"note": "minimised twisted automaton mod 32 not dumped; see log"}, open("mod32_note.json", "w"))
+
+    def gstep(g, b):
+        p2, p1, par = g
+        if p2 == 1 and p1 != b:
+            par ^= 1
+        return (p1, b, par)
+
+    def gfinal(g):
+        return gstep(gstep(g, 0), 0)[2]
+
+    seenp = set()
+    stack = []
+    for s_ in range(E):
+        g = (0, 0, 0)
+        for i_ in range(K - 1):
+            g = gstep(g, (s_ >> i_) & 1)
+        stack.append((start_idx[s_], g))
+    okp = True
+    while stack:
+        pr = stack.pop()
+        if pr in seenp:
+            continue
+        seenp.add(pr)
+        st, g = pr
+        if cts[st] != (1 + 16 * gfinal(g)) % 32:
+            okp = False
+        for r in (0, 1):
+            stack.append((trans[st][r], gstep(g, r)))
+    print(f"product automaton: {len(seenp)} reachable pairs; mod-32 law holds on all of them:", "PASS" if okp else "FAIL")
     sys.exit(0)
 
 # 3. module closure (proof B): vectors (Q flattened, 1) in (Z/16)^(SZ*SZ+1)

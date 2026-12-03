@@ -20,3 +20,19 @@ Newest last. Each entry: what was decided, and why.
 16. **S1 and S7 get no wave-2 budget.** S7 (expansions of constants) produced no survivor in about one CPU-hour over 33 million screened expansions: everything regular had a proof or a reference. S1 (partition identities) produced three proved families and no unproved survivor; its remaining leads are of the same provable kind.
 17. **Cross-area matches are recorded under their own strategy name, `S8-crossarea`,** with the coordinator as source. They cost about a minute of compute, so they are left out of the per-hour comparison.
 18. **The "new"/"novel" check on `novelty_detail` stays strict** even though it rejected an innocent phrase ("a new maximum") from one hunter. Reason: rewording costs nothing, and a loophole in that check is worse than a false alarm.
+
+## 19. One-page proofs make lemmas, whatever the debunker called them
+
+Debunkers disagreed on where "trivial" ends: three labelled a one-page elementary proof TRIVIAL (S3-0002, S3-0051, S5-0001) and one labelled a proof of the same length PROVED-NONTRIVIAL (S3-0001), each saying the label was the coordinator's call. The brief says "if a short, elementary proof exists, the pattern is a lemma, not a discovery. Keep it, labelled as such." Rule adopted: a complete proof of about one page or less with elementary tools makes the statement a **lemma** (ledger status `lemma`, truth `Proven`), regardless of the debunker's word. S6-0016 (Gray-code automaton) stays a finding: its proof runs a page and a half, needs two nested inductions, and the auditor had to expand five steps; the paper says plainly that a reader may still call it a lemma.
+
+Reason: the error the brief fears most is overclaiming. Under-ranking a proved statement costs little, because lemmas are kept.
+
+## 20. The paper shows proved lemmas next to findings, with the same apparatus
+
+Lemmas that are `Proven`, `Not found by us` and went through a fresh debunker (S3-0001, S3-0002, S3-0051, S5-0001) are presented in the paper with statement, picture, labels, proof sketch, a `verify/` script and an independent Go recomputation, under the heading "lemma" and never counted as findings. `paper/claims.json` carries `"kind": "finding"` or `"kind": "lemma"`; the validator requires ledger status `paper` for the first and `lemma` for the second.
+
+Reason: the brief asks to keep lemmas "labelled as such", and a curious reader gets more from five illustrated true statements with honest labels than from one finding and a table.
+
+## 21. Sub-agent reports are saved from their hand-back text
+
+The harness refuses sub-agent writes of files named REPORT.md. `tools_save_report.py` copies the report text out of the agent's transcript unchanged and adds one line saying the coordinator saved it.

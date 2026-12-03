@@ -16,3 +16,11 @@ modular through 180 mismatches []
 modular through 200 mismatches []
 modular through 220 mismatches []
 modular through 240 mismatches []
+modular through 260 mismatches []
+modular through 280 mismatches []
+modular through 300 mismatches []
+modular 140<n<=300 done, mismatches: [], 140.4s
+
+real	10m27.911s
+user	3m59.404s
+sys	0m2.390s
