@@ -1,0 +1,14 @@
+x=0 [] [] None
+x=1 [] [] None
+x=2 [] [] None
+x=2 odd [] [] None
+x=3 [] [] None
+x=3 odd [] [] None
+arXiv all:determinant AND all:"trinomial" AND all:"alternating sign matrices" -> [] None
+arXiv all:"determinant" AND all:"1+2z+2z^2" -> [] None
+arXiv all:"2-enumeration" AND all:determinant AND all:"Schroder paths" AND all:"product" -> [] None
+arXiv all:"Aztec" AND all:"Lindstrom-Gessel-Viennot" AND all:"quarter-turn" -> [] None
+arXiv all:"determinant evaluation" AND all:"Gegenbauer" AND all:"coefficients" AND all:"product formula" -> [] None
+arXiv ti:"determinant" AND all:"Krattenthaler" AND all:"trinomial coefficients" -> [('2101.04225v5', 'Hankel determinants of linear combinations of moments of orthogonal po')] None
+kw [('A000984', 'Central binomial coefficients: binomial(2*n,n) = (2*n)!/(n!)')]
+A006139 mentions ['Hankel'] n*a(n) = 2*(2*n-1)*a(n-1) + 4*(n-1)*a(n-2) with a(0) = 1.

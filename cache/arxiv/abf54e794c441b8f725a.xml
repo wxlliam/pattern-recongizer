@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/DbAmxtGtxUfyo5pyy7pRGxml7B0</id>
+  <title>arXiv Query: search_query=all:"sign balance" AND all:"avoiding permutations"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:37:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sign+balance%22+AND+all:%22avoiding+permutations%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0305327v1</id>
+    <title>Refined sign-balance on 321-avoiding permutations</title>
+    <updated>2003-05-23T12:18:21Z</updated>
+    <link href="https://arxiv.org/abs/math/0305327v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0305327v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The number of even 321-avoiding permutations of length n is equal to the number of odd ones if n is even, and exceeds it by the (n-1)/2th Catalan number otherwise. We present an involution that proves a refinement of this sign-balance property respecting the length of the longest increasing subsequence of the permutation. In addition, this yields a combinatorial proof of a recent analogous result of Adin and Roichman dealing with the last descent. In particular, we answer the question how to obtain the sign of a 321-avoiding permutation from the pair of tableaux resulting from the Robinson-Schensted-Knuth algorithm. The proof of the simple solution bases on a matching method given by Elizalde and Pak.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-05-23T12:18:21Z</published>
+    <arxiv:comment>11 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Astrid Reifegerste</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0304429v3</id>
+    <title>Equidistribution and Sign-Balance on 321-Avoiding Permutations</title>
+    <updated>2004-01-12T20:46:46Z</updated>
+    <link href="https://arxiv.org/abs/math/0304429v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0304429v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let $T_n$ be the set of 321-avoiding permutations of order $n$. Two properties of $T_n$ are proved: (1) The {\em last descent} and {\em last index minus one} statistics are equidistributed over $T_n$, and also over subsets of permutations whose inverse has an (almost) prescribed descent set. An analogous result holds for Dyck paths. (2) The sign-and-last-descent enumerators for $T_{2n}$ and $T_{2n+1}$ are essentially equal to the last-descent enumerator for $T_n$. The proofs use a recursion formula for an appropriate multivariate generating function.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-04-27T18:23:37Z</published>
+    <arxiv:comment>17 pages; to appear in Sém. Lothar. Combin</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ron M. Adin</name>
+    </author>
+    <author>
+      <name>Yuval Roichman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.00033v1</id>
+    <title>Sign-Balanced Pattern-Avoiding Permutation Classes</title>
+    <updated>2023-05-31T07:32:14Z</updated>
+    <link href="https://arxiv.org/abs/2306.00033v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.00033v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A set of permutations is called sign-balanced if the set contains the same number of even permutations as odd permutations. Let $S_n(σ_1, σ_2, \ldots, σ_r)$ be the set of permutations in the symmetric group $S_n$ which avoids patterns $σ_1, σ_2, \ldots, σ_r$. The aim of this paper is to investigate when, for certain patterns $σ_1, σ_2, \ldots, σ_r$, $S_n(σ_1, σ_2, \ldots, σ_r)$ is sign-balanced for every integer $n&gt;1$. We prove that for any $\{σ_1, σ_2, \ldots, σ_r\}\subseteq S_3$, if $\{σ_1, σ_2, \ldots, σ_r\}$ is sign-balanced except $\{132, 213, 231, 312\}$, then $S_n(σ_1, σ_2, \ldots, σ_r)$ is sign-balanced for every integer $n&gt;1$. In addition, we give some results in the case of avoiding some patterns of length $4$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-31T07:32:14Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Junyao Pan</name>
+    </author>
+    <author>
+      <name>Pengfei Guo</name>
+    </author>
+  </entry>
+</feed>

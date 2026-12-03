@@ -1,0 +1,17 @@
+[
+ {
+  "n": 1,
+  "title": "A three-colour cellular automaton that counts in Gray code",
+  "area": "cellular automata",
+  "ledger_ids": [
+   "S6-0016"
+  ],
+  "verify": "verify/claim_01.py",
+  "independent": "independent/claim_01/",
+  "debunk": "debunk/graycode/REPORT.md",
+  "evidence": "evidence/claim_01.json",
+  "independent_evidence": "evidence/claim_01.independent.json",
+  "truth_short": "proof written out and audited; simulated to n = 131,072",
+  "novelty_short": "63 logged searches; the number sequence itself is in the OEIS"
+ }
+]

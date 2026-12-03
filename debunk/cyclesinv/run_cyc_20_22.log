@@ -2,3 +2,6 @@ n=20 ncycles=997313824 nodes=2246811730 by_arcs: 0 1 153 9180 278460 4594590 413
   elapsed 42s
 n=21 ncycles=4809701440 nodes=10839493637 by_arcs: 0 1 171 11628 406980 7936110 87297210 523783260 1571349780 1964187225 654729075
   elapsed 262s
+Terminated
+  elapsed 667s
+n=22: run stopped by the debunker after 667 s wall (about 4 min of CPU on a heavily shared machine; an estimated 17 CPU-minutes were needed, so it would have exceeded the 20-minute cap). NOT completed; no n=22 enumeration result.

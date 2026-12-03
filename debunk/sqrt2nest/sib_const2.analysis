@@ -193,3 +193,11 @@ s=6 t=3 u=4 seed=3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Bea
 s=6 t=3 u=4 seed=3,3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12
 s=6 t=3 u=4 seed=3,3,3,3,3,3,3,3,3 c=3 alpha=0.10589071 width=1.7660 bounded-not-Beatty | unidentified | 3 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9
 s=6 t=3 u=5 seed=3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12 12 12
+s=6 t=3 u=5 seed=3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12 12
+s=6 t=3 u=5 seed=3,3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12
+s=6 t=3 u=5 seed=3,3,3,3,3,3,3,3,3 c=3 alpha=0.10589071 width=1.7660 bounded-not-Beatty | unidentified | 3 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9
+s=6 t=3 u=6 seed=3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12 12 12
+s=6 t=3 u=6 seed=3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12 12
+s=6 t=3 u=6 seed=3,3,3,3,3,3,3,3 c=3 alpha=0.12732200 width=1.2546 bounded-not-Beatty | quadratic 9x^2-9x+1 disc=45 | 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9 12
+s=6 t=3 u=6 seed=3,3,3,3,3,3,3,3,3 c=3 alpha=0.10589071 width=1.7660 bounded-not-Beatty | unidentified | 3 3 3 3 3 3 3 3 3 6 6 6 6 6 6 6 6 6 9 9 9 9 9 9
+s=6 t=3 u=6 seed=6,6,6,6,6,6,6,6,6 c=6 alpha=0.16666667 width=0.8333 BEATTY(n>=100) | rational 1/6 | 6 6 6 6 6 6 6 6 6 12 12 12 12 12 12 18 18 18 18 18 18 24 24 24

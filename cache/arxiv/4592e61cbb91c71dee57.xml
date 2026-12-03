@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/xMAiyZJfXrh76G6LLK/F8OjNDws</id>
+  <title>arXiv Query: search_query=all:derangements AND all:"pattern-avoiding" AND all:"generating function" AND all:"length four"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:38:03Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:derangements+AND+(all:%22pattern-avoiding%22+AND+(all:%22generating+function%22+AND+all:%22length+four%22))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

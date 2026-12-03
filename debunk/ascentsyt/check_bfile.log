@@ -1,0 +1,6 @@
+b-file range: 0..1000 ; a(n) == b-file for all 1<=n<=1000: True
+direct tableau count (shape DP) == a(n) for 1<=n<=150: True ; == Gessel/Gouyou-Beauchamps formula: True
+
+real	5m37.932s
+user	1m50.754s
+sys	0m0.292s

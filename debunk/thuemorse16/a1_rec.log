@@ -19,3 +19,5 @@ n=900000 bits=2089711 elapsed=453s violations=0
 n=950000 bits=2205811 elapsed=521s violations=0
 n=1000000 bits=2321907 elapsed=602s violations=0
 n=1050000 bits=2438002 elapsed=681s violations=0
+n=1100000 bits=2554100 elapsed=772s violations=0
+DONE N=1100000: mod-16 Thue-Morse violations: 0 []

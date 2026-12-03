@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/7/fT2jZ3Df6FrPidr9MZL1JLPjA</id>
+  <title>arXiv Query: search_query=all:"sign-imbalance" AND all:permutations&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:37:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sign-imbalance%22+AND+all:permutations&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>6</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1602.00105v1</id>
+    <title>On the Sign-imbalance of Permutation Tableaux</title>
+    <updated>2016-01-30T11:23:42Z</updated>
+    <link href="https://arxiv.org/abs/1602.00105v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.00105v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Permutation tableaux were introduced by Steingrímsson and Williams. Corteel and Kim defined the sign of a permutation tableau in terms of the number of unrestricted columns. The sign-imbalance of permutation tableaux of length $n$ is the sum of signs over permutation tableaux of length $n$. They have btained a formula for the sign-imbalance of permutation tableaux of length $n$ by using generating functions and asked for a combinatorial proof. Moreover, they raised the question of finding a sign-imbalance formula for type $B$ permutation tableaux introduced by Lam and Williams. We define a statistic $\nwnm$ over permutations and show that the number of unrestricted columns over permutation tableaux of length $n$ is equally distributed with $\nwnm$ over permutations of length $n$. This leads to a combinatorial interpretation of the formula of Corteel and Kim. For type $B$ permutation tableaux, we define the sign of a type $B$ permutation tableau in term of the number of certain rows and columns. On the other hand, we construct a bijection between the type $B$ permutation tableaux of length $n$ and symmetric permutations of length $2n$ and we show that the statistic $\nwnm$ over symmetric permutations of length $2n$ is equally distributed with the number of certain rows and columns over type $B$ permutation tableaux of length $n$. Based on this correspondence and an involution on symmetric permutation of length $2n$, we obtain a sign-imbalance formula for type $B$ permutation tableaux.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-30T11:23:42Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joanna N. Chen</name>
+    </author>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.16401v1</id>
+    <title>Bijective Enumeration and Sign-Imbalance for Permutation Depth and Excedances</title>
+    <updated>2024-06-24T08:03:35Z</updated>
+    <link href="https://arxiv.org/abs/2406.16401v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.16401v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a simplified variant of Biane's bijection between permutations and 3-colored Motzkin paths with weight that keeps track of the inversion number, excedance number and a statistic so-called depth of a permutation. This generalizes a result by Guay-Paquet and Petersen about a continued fraction of the generating function for depth on the permutations of n elements. In terms of weighted Motzkin path, we establish an involution on the permutations that reverses the parities of depth and excedance numbers simultaneously, which proves that the numbers of permutations with even and odd depth (excedance numbers, respectively) are equal if n is even and differ by the tangent number if n is odd. Moreover, we present some interesting sign-imbalance results on permutations and derangements, refined with respect to depth and excedance numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-24T08:03:35Z</published>
+    <arxiv:comment>In Proceedings GASCom 2024, arXiv:2406.14588</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>EPTCS 403, 2024, pp. 87-91</arxiv:journal_ref>
+    <author>
+      <name>Sen-Peng Eu</name>
+    </author>
+    <author>
+      <name>Tung-Shan Fu</name>
+    </author>
+    <author>
+      <name>Yuan-Hsun Lo</name>
+    </author>
+    <arxiv:doi>10.4204/EPTCS.403.19</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4204/EPTCS.403.19" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0507338v2</id>
+    <title>On the sign-imbalance of skew partition shapes</title>
+    <updated>2006-09-18T12:04:11Z</updated>
+    <link href="https://arxiv.org/abs/math/0507338v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0507338v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let the sign of a skew standard Young tableau be the sign of the permutation you get by reading it row by row from left to right, like a book. We examine how the sign property is transferred by the skew Robinson-Schensted correspondence invented by Sagan and Stanley. The result is a remarkably simple generalization of the ordinary non-skew formula. The sum of the signs of all standard tableaux on a given skew shape is the sign-imbalance of that shape. We generalize previous results on the sign-imbalance of ordinary partition shapes to skew ones.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-07-16T19:11:43Z</published>
+    <arxiv:comment>14 pages; former section 8 is removed and the rest is slightly updated</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jonas Sjostrand</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0309231v3</id>
+    <title>On the sign-imbalance of partition shapes</title>
+    <updated>2005-09-30T14:41:47Z</updated>
+    <link href="https://arxiv.org/abs/math/0309231v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0309231v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let the sign of a standard Young tableau be the sign of the permutation you get by reading it row by row from left to right, like a book. A conjecture by Richard Stanley says that the sum of the signs of all SYTs with n squares is 2^[n/2]. We present a stronger theorem with a purely combinatorial proof using the Robinson-Schensted correspondence and a new concept called chess tableaux.
+  We also prove a sharpening of another conjecture by Stanley concerning weighted sums of squares of sign-imbalances. The proof is built on a remarkably simple relation between the sign of a permutation and the signs of its RS-corresponding tableaux.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-09-15T09:19:08Z</published>
+    <arxiv:comment>12 pages. Better presentation</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Combinatorial Theory, Series A 111 (2005) 190-203</arxiv:journal_ref>
+    <author>
+      <name>Jonas Sjöstrand</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1006.3812v2</id>
+    <title>Combinatorics on permutation tableaux of type $A$ and type $B$</title>
+    <updated>2011-08-29T14:52:56Z</updated>
+    <link href="https://arxiv.org/abs/1006.3812v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1006.3812v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give another bijective proof of a result of Corteel and Nadeau. We find a generating function related to unrestricted columns of permutation tableaux. As a consequence, we obtain a sign-imbalance formula for permutation tableaux. We extend the first bijection of Corteel and Nadeau between permutations and permutation tableaux to type $B$ objects. Using this type $B$ bijection, we generalize a result of Lam and Williams. We prove that the bijection of Corteel and Nadeau and our type $B$ bijection can be expressed as zigzag maps on the alternative representation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-06-18T21:25:09Z</published>
+    <arxiv:comment>20 pages, 9 figures, final version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>European J. Combin. 32 (2011) 563-579</arxiv:journal_ref>
+    <author>
+      <name>Sylvie Corteel</name>
+    </author>
+    <author>
+      <name>Jang Soo Kim</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.21418v1</id>
+    <title>Decoding Failure Biases IBLT Count Measurements: A Gaussian-Selection Law at the Peeling Threshold</title>
+    <updated>2026-10-15T07:30:49Z</updated>
+    <link href="https://arxiv.org/abs/2610.21418v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.21418v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a self-sizing set-reconciliation protocol, a small first-round Invertible Bloom Lookup Table (IBLT) sketch attempts peeling decoding; after failure, the protocol estimates the difference count $d$ from the count energy and sizes the second round from a lower quantile of the measurement. This quantile must be computed conditionally on failure: the measurement and peeling success are determined by the same random mapping, so conditioning can shift the measurement law.
+  In the ideal peeling model, inside the critical window where failure has nondegenerate probability, the standardized energy and a statistic of the unsigned mapping that governs the peeling outcome (the precritical score) have a joint Gaussian limit with correlation $η_kρ^2$, $ρ$ being the sign imbalance and $η_k$ a closed-form constant. The measurement conditional on failure is thus a bivariate normal truncated to a half-plane, which we call the Gaussian-selection law. Since $η_k$ changes sign between $k=4$ and $k=5$, under one-sided imbalance the unconditional threshold undercovers exactly when $k\ge5$ and is conservative for $k=3,4$.
+  The key tool is a quenched CLT for a signed quadratic form on a random overlap graph; under asymptotically balanced signs, conditioning on any unsigned mapping event that is permutation-invariant and has probability bounded away from zero leaves the standard normal limit unchanged. After failure the protocol observes the total sign; inverting the selection law yields an upper confidence bound for $d$, asymptotically conservative in the critical window and, when $d/\sqrt M\to\infty$, along the whole load axis. The experiments use analytic constants, none fitted; the unconditional threshold carries a selection error that does not vanish with scale, while the corrected selection-law threshold matches per-configuration empirical quantiles.</summary>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-15T07:30:49Z</published>
+    <arxiv:primary_category term="cs.DS"/>
+    <author>
+      <name>Min Wu</name>
+    </author>
+  </entry>
+</feed>

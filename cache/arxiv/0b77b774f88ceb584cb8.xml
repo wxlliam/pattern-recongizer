@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XxxLRVFjSQh5/LVGQPE9/PW8VIQ</id>
+  <title>arXiv Query: search_query=all:"sign-balance" AND all:"pattern"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:37:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22sign-balance%22+AND+all:%22pattern%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2306.00033v1</id>
+    <title>Sign-Balanced Pattern-Avoiding Permutation Classes</title>
+    <updated>2023-05-31T07:32:14Z</updated>
+    <link href="https://arxiv.org/abs/2306.00033v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.00033v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A set of permutations is called sign-balanced if the set contains the same number of even permutations as odd permutations. Let $S_n(σ_1, σ_2, \ldots, σ_r)$ be the set of permutations in the symmetric group $S_n$ which avoids patterns $σ_1, σ_2, \ldots, σ_r$. The aim of this paper is to investigate when, for certain patterns $σ_1, σ_2, \ldots, σ_r$, $S_n(σ_1, σ_2, \ldots, σ_r)$ is sign-balanced for every integer $n&gt;1$. We prove that for any $\{σ_1, σ_2, \ldots, σ_r\}\subseteq S_3$, if $\{σ_1, σ_2, \ldots, σ_r\}$ is sign-balanced except $\{132, 213, 231, 312\}$, then $S_n(σ_1, σ_2, \ldots, σ_r)$ is sign-balanced for every integer $n&gt;1$. In addition, we give some results in the case of avoiding some patterns of length $4$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-31T07:32:14Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Junyao Pan</name>
+    </author>
+    <author>
+      <name>Pengfei Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.20492v1</id>
+    <title>Annotations as Rollouts: Efficient and Scalable Reinforcement Learning for Video MLLMs</title>
+    <updated>2026-08-20T18:28:19Z</updated>
+    <link href="https://arxiv.org/abs/2608.20492v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.20492v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (MLLMs) have become a prevailing paradigm for unified video perception. However, post-training on large multi-task datasets remains challenging, as existing reinforcement learning methods sample on-policy groups with few high-quality rollouts even with costly chain-of-thought (CoT) generation. In this paper, we study the sample efficiency and scalability of RL post-training for video MLLMs and introduce OraRL. We identify an overlooked role for annotations: Beyond scoring rollouts, each can enter its on-policy group as an oracle rollout, a direct positive optimization target. Direct oracle integration, however, is nontrivial: a high-reward oracle raises the group baseline and inverts otherwise positive policy advantages, a failure we term advantage inversion. At the core of OraRL is a decoupled advantage estimator: policy rollouts determine an oracle-free baseline, while the oracle-policy gap modulates both a directional gain and a separate detached oracle advantage. Sign-balanced pruning improves efficiency: by retaining only the oracle and the strongest rollouts of each sign, OraRL requires just 2.2x the step time of SFT, less than half the 4.9x required by GRPO with CoT. OraRL scales with model size and data, surpassing its backbone from 0.8B to 9B and GRPO up to 100k prompts. Without chain-of-thought, Video-ORA-9B decodes in 130 ms instead of 4,780 ms. Compared with the respective prior best models, it raises temporal mIoU from 62.5 to 66.0, tracking AO from 73.0 to 78.2, segmentation from 64.3 to 70.4, and the three-benchmark spatial-intelligence macro average from 51.0 to 56.1; on VSI-Bench, it scores 73.1 against 55.0 for GPT-5 and 55.1 for Gemini-3-Pro.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-20T18:28:19Z</published>
+    <arxiv:comment>Project page: https://orarl.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yunheng Li</name>
+    </author>
+    <author>
+      <name>Guohong Mu</name>
+    </author>
+    <author>
+      <name>Hao Li</name>
+    </author>
+    <author>
+      <name>Shengsheng Qian</name>
+    </author>
+    <author>
+      <name>Dingwen Zhang</name>
+    </author>
+    <author>
+      <name>Qibin Hou</name>
+    </author>
+    <author>
+      <name>Ming-Ming Cheng</name>
+    </author>
+  </entry>
+</feed>

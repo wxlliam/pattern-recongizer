@@ -68,10 +68,11 @@ The words `w` with `core(w) = c` that are avoiders are exactly the concatenation
 
 Indeed: the ascents of such a concatenation are exactly the `k` junctions `B_{t-1} | B_t`
 (bottom `b_t`, top `c_t`); no two are consecutive because `l_t >= 2` for `1 <= t <= k-1`; the
-ascent-sequence condition holds by remark (a) and `c_t <= t`; and a letter of `B_t` is preceded
-(with at least one letter in between, or as a top that already satisfies (U3)) by exactly the
-ascents `1..t`, so 02-1-avoidance says precisely that its letters lie in `A_t`. Conversely every
-avoider with core `c` has this form (Step 1).
+ascent-sequence condition holds by remark (a) and `c_t <= t`. For 02-1: a letter is constrained by
+the ascents whose top lies strictly before it. For a letter of `B_t` other than the first these are
+the ascents `1..t`, so the condition is that it lies in `A_t`; for the first letter `c_t` they are
+the ascents `1..t-1`, and `c_t` avoids their intervals by (U3). Conversely every avoider with core
+`c` has this form (Step 1).
 
 Count them by total length with a variable `q`.
 Let `j_t + 1` be the number of elements of `A_t` in `[b_{t+1}, c_t]` (`1 <= t <= k-1`, `j_t >= 0`), and

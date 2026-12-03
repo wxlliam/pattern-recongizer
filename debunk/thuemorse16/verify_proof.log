@@ -2,3 +2,5 @@
 (L2) R^2 == R(x^2,y^2) mod 16 with exact integer coefficients: ok (mod 32 also: False)
 (C)  orbit recomputed: 33 states, max support radius 7, all constant terms == 1 mod 16: ok
 (J)  certificate automaton_mod16.json agrees (states, transitions, starts, outputs): ok
+sanity: automaton value vs definition mod 16 for n <= 1500: mismatches = 0
+ALL CHECKS PASS

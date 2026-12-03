@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/ZfoPsG7RF1NzdC7VlBM44CU0Lv0</id>
+  <title>arXiv Query: search_query=all:"fixed points" AND all:"vincular"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:37:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22fixed+points%22+AND+all:%22vincular%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2312.08756v2</id>
+    <title>Asymptotic normality of pattern counts in conjugacy classes</title>
+    <updated>2024-03-11T10:09:32Z</updated>
+    <link href="https://arxiv.org/abs/2312.08756v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.08756v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove, under mild conditions on fixed points and two cycles, the asymptotic normality of vincular pattern counts for a permutation chosen uniformly at random in a conjugacy class.Additionally, we prove that the limiting variance is always non-degenerate for classical pattern counts. The proof uses weighted dependency graphs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-14T09:08:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Valentin Féray</name>
+    </author>
+    <author>
+      <name>Mohamed Slim Kammoun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04218v1</id>
+    <title>Arrow pattern avoidance in permutations: structure and enumeration</title>
+    <updated>2026-03-04T16:03:07Z</updated>
+    <link href="https://arxiv.org/abs/2603.04218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns were introduced by Berman and Tenner as a generalization of vincular patterns. They observed that arrow patterns have the potential to bridge the divide between a permutation's cycle notation and its one-line notation; in support of this, they used arrow avoidance to enumerate shallow and cyclic shallow permutations. More recently, $321$-avoiding cyclic permutations were recharacterized entirely in terms of arrow avoidance. Motivated by these results, we initiate a systematic study of arrow avoidance. In this paper, we prove structural results about arrow patterns, including defining arrow-Wilf equivalence, and enumerate several arrow avoidance classes. Finally, we consider the avoidance of pairs of arrow patterns, focusing on cases that prohibit fixed points in the underlying permutation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T16:03:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2001.00280v4</id>
+    <title>Permutations, moments, measures</title>
+    <updated>2020-10-07T17:20:46Z</updated>
+    <link href="https://arxiv.org/abs/2001.00280v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2001.00280v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Which combinatorial sequences correspond to moments of probability measures on the real line? We present a generating function, in the form of a continued fraction, for a fourteen-parameter family of such sequences and interpret these in terms of combinatorial statistics on the symmetric groups. Special cases include several classical and noncommutative probability laws, along with a substantial subset of the orthogonalizing measures in the q-Askey scheme, now given a new combinatorial interpretation in terms of elementary permutation statistics. This framework further captures a variety of interesting combinatorial sequences including, notably, the moment sequences associated to distributions of the numbers of occurrences of (classical and vincular) permutation patterns of length three. This connection between pattern avoidance and broader ideas in classical and noncommutative probability is among several intriguing new corollaries, which generalize and unify results previously appearing in the literature, while opening up new lines of inquiry. The fourteen combinatorial statistics further generalize to signed and colored permutations, and, as an infinite family of statistics, to the k-arrangements: permutations with k-colored fixed points, introduced here along with several related results and conjectures.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-01-01T23:36:21Z</published>
+    <arxiv:comment>Incorporating referee feedback, typo fixes, minor and stylistic changes</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Natasha Blitvić</name>
+    </author>
+    <author>
+      <name>Einar Steingrímsson</name>
+    </author>
+  </entry>
+</feed>

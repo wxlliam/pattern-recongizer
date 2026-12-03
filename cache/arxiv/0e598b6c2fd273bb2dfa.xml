@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/SY+O0k7SZom3aDW/bARlgagKrF4</id>
+  <title>arXiv Query: search_query=ti:"determinant" AND all:"Krattenthaler" AND all:"trinomial coefficients"&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T05:40:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22determinant%22+AND+(all:%22Krattenthaler%22+AND+all:%22trinomial+coefficients%22)&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2101.04225v5</id>
+    <title>Hankel determinants of linear combinations of moments of orthogonal polynomials, II</title>
+    <updated>2021-09-10T22:40:41Z</updated>
+    <link href="https://arxiv.org/abs/2101.04225v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2101.04225v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a formula that expresses the Hankel determinants of a linear combination of length $d+1$ of moments of orthogonal polynomials in terms of a $d\times d$ determinant of the orthogonal polynomials. This formula exists somehow hidden in the folklore of the theory of orthogonal polynomials but deserves to be better known, and be presented correctly and with full proof. We present four fundamentally different proofs, one that uses classical formulae from the theory of orthogonal polynomials, one that uses a vanishing argument and is due to Elouafi [J. Math. Anal. Appl. 431} (2015), 1253-1274] (but given in an incomplete form there), one that is inspired by random matrix theory and is due to Brézin and Hikami [Comm. Math. Phys. 214 (2000), 111-135], and one that uses (Dodgson) condensation. We give two applications of the formula. In the first application, we explain how to compute such Hankel determinants in a singular case. The second application concerns the linear recurrence of such Hankel determinants for a certain class of moments that covers numerous classical combinatorial sequences, including Catalan numbers, Motzkin numbers, central binomial coefficients, central trinomial coefficients, central Delannoy numbers, Schröder numbers, Riordan numbers, and Fine numbers.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-01-11T22:54:33Z</published>
+    <arxiv:comment>AmS-TeX, 28 pages; some typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>Ramanujan J. 61 (2023), 597-627</arxiv:journal_ref>
+    <author>
+      <name>Christian Krattenthaler</name>
+      <arxiv:affiliation>Universität Wien</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

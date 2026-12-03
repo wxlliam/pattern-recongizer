@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/j65kWbsVyfMRZmqkEdeV1zqpV2k</id>
+  <title>arXiv Query: search_query=all:Gessel AND all:Reutenauer AND all:"descent set" AND all:derangements&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T05:37:39Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Gessel+AND+(all:Reutenauer+AND+(all:%22descent+set%22+AND+all:derangements))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0908.4347v2</id>
+    <title>Permutations with Ascending and Descending Blocks</title>
+    <updated>2009-09-01T19:07:40Z</updated>
+    <link href="https://arxiv.org/abs/0908.4347v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0908.4347v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We investigate permutations in terms of their cycle structure and descent set. To do this, we generalize the classical bijection of Gessel and Reutenauer to deal with permutations that have some ascending and some descending blocks. We then provide the first bijective proofs of some known results. We also solve some problems posed in [3] by Eriksen, Freij, and Wastlund, who study derangements that descend in blocks of prescribed lengths.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-08-29T17:03:47Z</published>
+    <arxiv:comment>17 pages, 6 figures, glossary; v2: added reference to earlier version of Corollary 3.1 in [3]</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jacob Steinhardt</name>
+    </author>
+  </entry>
+</feed>

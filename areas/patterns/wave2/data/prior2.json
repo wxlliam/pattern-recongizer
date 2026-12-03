@@ -1,0 +1,260 @@
+{
+"S3-w2-invclass": [
+{
+"q": "all:\"cycle type\" AND all:\"vincular patterns\"",
+"qid": "d88d1618182e",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"cyclic permutations\" AND all:\"consecutive patterns\"",
+"qid": "032fe3a52104",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"fundamental transformation\" AND all:involutions AND all:\"cycle structure\"",
+"qid": "6683d203197f",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"pattern avoidance\" AND all:\"one-line\" AND all:\"cycle form\"",
+"qid": "5ca50954b4e2",
+"error": null,
+"hits": [
+[
+"2505.02045v1",
+"2025",
+"On two conjectures about pattern avoidance of cyclic permutations"
+],
+[
+"2409.17482v1",
+"2024",
+"On a conjecture about pattern avoidance of cycle permutations"
+],
+[
+"2407.06338v1",
+"2024",
+"Pattern avoidance and the fundamental bijection"
+],
+[
+"2603.06269v1",
+"2026",
+"On a question about pattern avoidance of cyclic permutations"
+]
+]
+},
+{
+"q": "ti:\"cyclic permutations avoiding\"",
+"qid": "49f6b4824f59",
+"error": null,
+"hits": [
+[
+"1805.05196v5",
+"2018",
+"Cyclic permutations avoiding pairs of patterns of length three"
+],
+[
+"2312.05145v2",
+"2023",
+"Cyclic permutations avoiding patterns in both one-line and cycle forms"
+]
+]
+},
+{
+"q": "all:\"2-cycles\" AND all:\"pattern-avoiding permutations\"",
+"qid": "becb735e84d1",
+"error": null,
+"hits": []
+}
+],
+"S3-w2-sign": [
+{
+"q": "all:\"sign-balance\" AND all:\"pattern\"",
+"qid": "ccb18888530c",
+"error": null,
+"hits": [
+[
+"2306.00033v1",
+"2023",
+"Sign-Balanced Pattern-Avoiding Permutation Classes"
+],
+[
+"2608.20492v1",
+"2026",
+"Annotations as Rollouts: Efficient and Scalable Reinforcement Learning for Video MLLMs"
+]
+]
+},
+{
+"q": "all:\"sign balance\" AND all:\"avoiding permutations\"",
+"qid": "8860913af7be",
+"error": null,
+"hits": [
+[
+"math/0305327v1",
+"2003",
+"Refined sign-balance on 321-avoiding permutations"
+],
+[
+"math/0304429v3",
+"2003",
+"Equidistribution and Sign-Balance on 321-Avoiding Permutations"
+],
+[
+"2306.00033v1",
+"2023",
+"Sign-Balanced Pattern-Avoiding Permutation Classes"
+]
+]
+},
+{
+"q": "all:\"sign-imbalance\" AND all:permutations",
+"qid": "3d2919a96290",
+"error": null,
+"hits": [
+[
+"1602.00105v1",
+"2016",
+"On the Sign-imbalance of Permutation Tableaux"
+],
+[
+"2406.16401v1",
+"2024",
+"Bijective Enumeration and Sign-Imbalance for Permutation Depth and Excedances"
+],
+[
+"math/0507338v2",
+"2005",
+"On the sign-imbalance of skew partition shapes"
+],
+[
+"math/0309231v3",
+"2003",
+"On the sign-imbalance of partition shapes"
+],
+[
+"1006.3812v2",
+"2010",
+"Combinatorics on permutation tableaux of type $A$ and type $B$"
+],
+[
+"2610.21418v1",
+"2026",
+"Decoding Failure Biases IBLT Count Measurements: A Gaussian-Selection Law at the Peeling Threshold"
+]
+]
+},
+{
+"q": "all:\"even and odd\" AND all:\"pattern-avoiding permutations\"",
+"qid": "0f9b8ca89c82",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"sign-balanced\" AND all:\"consecutive pattern\"",
+"qid": "4933cbba5138",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"sign\" AND all:\"2413\" AND all:avoiding",
+"qid": "bb5c67d8ff94",
+"error": null,
+"hits": []
+}
+],
+"S3-w2-descent": [
+{
+"q": "all:\"descent set\" AND all:\"cycle type\" AND all:complement",
+"qid": "0f5ce211303e",
+"error": null,
+"hits": []
+},
+{
+"q": "all:Gessel AND all:Reutenauer AND all:\"descent set\" AND all:derangements",
+"qid": "3095e30ef798",
+"error": null,
+"hits": [
+[
+"0908.4347v2",
+"2009",
+"Permutations with Ascending and Descending Blocks"
+]
+]
+},
+{
+"q": "all:derangements AND all:\"descent set\" AND all:\"one fixed point\"",
+"qid": "ec0de010d8da",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"descent set\" AND all:\"cycle structure\" AND all:\"order dividing\"",
+"qid": "a0bcea8e8bf1",
+"error": null,
+"hits": []
+}
+],
+"S3-w2-fix": [
+{
+"q": "all:\"fixed points\" AND all:\"vincular\"",
+"qid": "36909159b143",
+"error": null,
+"hits": [
+[
+"2312.08756v2",
+"2023",
+"Asymptotic normality of pattern counts in conjugacy classes"
+],
+[
+"2603.04218v1",
+"2026",
+"Arrow pattern avoidance in permutations: structure and enumeration"
+],
+[
+"2001.00280v4",
+"2020",
+"Permutations, moments, measures"
+]
+]
+},
+{
+"q": "all:\"fixed points\" AND all:\"consecutive patterns\" AND all:permutations",
+"qid": "b8184908e127",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"bivincular\" AND all:\"inverse\" AND all:\"Bell numbers\"",
+"qid": "eef1549772d2",
+"error": null,
+"hits": []
+},
+{
+"q": "all:derangements AND all:\"pattern-avoiding\" AND all:\"generating function\" AND all:\"length four\"",
+"qid": "1e1f07c6b008",
+"error": null,
+"hits": []
+},
+{
+"q": "all:\"pattern-avoiding\" AND all:\"permutation powers\"",
+"qid": "f5ff8ae43c59",
+"error": null,
+"hits": [
+[
+"1907.09451v2",
+"2019",
+"Pattern-Avoiding Permutation Powers"
+]
+]
+},
+{
+"q": "all:\"cycle type\" AND all:\"pattern-avoiding permutations\" AND all:\"fixed points\" AND all:excedances",
+"qid": "6c247177ab48",
+"error": null,
+"hits": []
+}
+]
+}
