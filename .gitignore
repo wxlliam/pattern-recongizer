@@ -21,3 +21,7 @@ scratch/
 /areas/recurrences/flipcmp
 /areas/recurrences/hofcmp
 /areas/recurrences/nested_dump
+# large regenerable intermediate data (each area's scripts rebuild these)
+/areas/congruences/data/zoo.pkl
+/areas/constants/data/zoo_*.jsonl
+/areas/recurrences/data/nested_out.txt
