@@ -1,0 +1,9 @@
+n=1: 3-noncrossing all=1 3-nonnesting all=1 | blocks<=3: 1 / 1 | blocks<=2: 1 / 1
+n=2: 3-noncrossing all=2 3-nonnesting all=2 | blocks<=3: 2 / 2 | blocks<=2: 2 / 2
+n=3: 3-noncrossing all=5 3-nonnesting all=5 | blocks<=3: 5 / 5 | blocks<=2: 4 / 4
+n=4: 3-noncrossing all=15 3-nonnesting all=15 | blocks<=3: 14 / 14 | blocks<=2: 10 / 10
+n=5: 3-noncrossing all=52 3-nonnesting all=52 | blocks<=3: 46 / 46 | blocks<=2: 26 / 26
+n=6: 3-noncrossing all=202 3-nonnesting all=202 | blocks<=3: 165 / 165 | blocks<=2: 75 / 75
+n=7: 3-noncrossing all=859 3-nonnesting all=859 | blocks<=3: 634 / 634 | blocks<=2: 225 / 225
+n=8: 3-noncrossing all=3930 3-nonnesting all=3930 | blocks<=3: 2597 / 2598 | blocks<=2: 715 / 715
+n=9: 3-noncrossing all=19095 3-nonnesting all=19095 | blocks<=3: 11144 / 11157 | blocks<=2: 2347 / 2347

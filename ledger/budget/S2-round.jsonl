@@ -24,3 +24,4 @@
 {"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 0.89, "cpu_s": 0.88, "raw_hypotheses": 0, "ts": "2026-12-03T05:44:54Z"}
 {"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 0.94, "cpu_s": 0.93, "raw_hypotheses": 0, "ts": "2026-12-03T05:45:07Z"}
 {"strategy": "S2-round", "label": "wave2 record2.py: evidence recomputation for the ledger (holdouts to n=60, kill counterexamples)", "wall_s": 1.28, "cpu_s": 1.23, "raw_hypotheses": 0, "ts": "2026-12-03T05:45:16Z"}
+{"strategy": "S2-round", "label": "wave2 fix50.py: re-examination of scan-D kills (prime growth), S2-0050 corrected", "wall_s": 0.1, "cpu_s": 0.1, "raw_hypotheses": 7, "ts": "2026-12-03T05:47:34Z"}

@@ -1,0 +1,17 @@
+Folder: /home/user/pattern-recongizer/independent/claim_06/     Claim number: 6
+
+STATEMENT. An ascent sequence of length n is a word w_1 w_2 ... w_n of non-negative integers with w_1 = 0 and, for each i >= 2, w_i <= 1 + asc(w_1 ... w_{i-1}), where asc counts the positions j with w_j < w_{j+1} inside that prefix. Let A_n be the set of ascent sequences of length n such that
+  (i)  there is no i with w_i < w_{i+1} < w_{i+2}  (no two ascents in a row), and
+  (ii) there are no i and k with k >= i+2 and w_i < w_k < w_{i+1}  (no later letter strictly between the bottom and the top of an earlier ascent).
+A standard Young tableau with n cells is a left-justified array of the numbers 1..n with weakly decreasing row lengths, increasing along rows and down columns. Claim: |A_n| equals the number of standard Young tableaux with n cells and at most 5 rows. Refinement: the number of members of A_n with exactly k ascents is C(n,2k) * (Cat_k * Cat_{k+2} - Cat_{k+1}^2), Cat = Catalan numbers 1, 1, 2, 5, 14, ...
+
+TASK and OUTPUT data object, with N = 15:
+  "N": 15
+  "sequences": list for n = 1..15 of |A_n|, obtained by actually enumerating the words
+  "tableaux": list for n = 1..15 of the number of standard Young tableaux with n cells and at most 5 rows, obtained by a direct count of tableaux (for example by adding cells to shapes, or by the hook length formula summed over shapes) and NOT from the formula in the refinement
+  "by_ascents": list for n = 1..15; entry n is a list of length floor(n/2)+1 whose k-th entry (k = 0..floor(n/2)) is the number of members of A_n with exactly k ascents (from the enumeration)
+  "by_ascents_formula": the same shape, filled from C(n,2k) * (Cat_k * Cat_{k+2} - Cat_{k+1}^2)
+  "mismatches": (number of n with sequences(n) != tableaux(n)) + (number of n with by_ascents(n) != by_ascents_formula(n))
+  "sequences_n4": the members of A_4 as 4-character digit strings such as "0102", in lexicographic order
+  "tableaux_n4": all standard Young tableaux with 4 cells, each written row by row with rows separated by "/", e.g. "13/24" for first row 1 3 and second row 2 4, and "1234" for the single row; the list sorted as plain strings in byte order (so "/" sorts before digits)
+Hint on size only: |A_15| is about five million.

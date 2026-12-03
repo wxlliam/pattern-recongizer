@@ -1,0 +1,27 @@
+Folder: /home/user/pattern-recongizer/independent/claim_02/     Claim number: 2
+
+STATEMENT. D(k) = sum_{j=0..k} C(k,j) C(k+j,j) are the central Delannoy numbers 1, 3, 13, 63, 321, ... For each n >= 1 form four n x n integer matrices with rows and columns indexed 0..n-1:
+  family "a": entry D(|i-j|) - D(i+j+1)
+  family "b": entry D(|i-j|) + D(i+j)
+  family "c": entry D(|i-j|) + D(i+j+1)
+  family "d": entry D(|i-j|) - D(i+j+2)
+Claimed closed forms for the determinants:
+  a: (-1)^n * 2^(2n-1) * prod_{k=1..n-1} C(4k,2k)/C(2k,k)
+  b: (-1)^floor(n/2) * 2 * prod_{m=1..n-1} 4*(4m-3)!! / ((2m-3)!! * (2m-1)!!)      (double factorials, with (-1)!! = 1 and 1!! = 1)
+  c: 0 when n is even; when n = 2m+1 it is (-1)^m * S_m^2, where S_0 = 2, S_1 = 40 and S_{m+2} = S_{m+1}^2 / S_m * (8m+7)(8m+9)(8m+11)(8m+13) / ((4m+3)(4m+5)^2(4m+7))
+  d: X_n with X_1 = -12, X_2 = 240 and X_{n+2} = X_{n+1}^2 / X_n * (4n+e)(4n+e+4) / ((2n+1)(2n+3)), where e = 3 if n is odd and e = 1 if n is even
+(The individual ratios are not integers; use exact rationals, the products are integers.)
+
+TASK. For N = 40 compute every determinant exactly (big integers; e.g. fraction-free Bareiss elimination, or any exact method you prefer) for n = 1..N and all four families, and compare with the closed forms.
+
+OUTPUT data object:
+  "N": 40
+  "factor_N": 24
+  "families": an object with keys "a", "b", "c", "d"; each value is an object with
+     "small": list of the 8 determinants for n = 1..8 as decimal strings (with sign, e.g. "-2")
+     "digits": list of 40 integers: the number of decimal digits of |det| for n = 1..40 (the determinant 0 has 1 digit)
+     "mod1": list of 40 integers: det mod 1000000007, as a value in 0..1000000006 (mathematical residue of the signed determinant)
+     "mod2": list of 40 integers: det mod 998244353, likewise
+     "mismatches": number of n in 1..40 where the exact determinant differs from the closed form
+     "factors": list of 24 entries, for n = 1..24: the prime factorisation of |det| as a list of [prime, exponent] pairs in increasing order of prime, found by trial division by the primes below 400; for a determinant equal to 0 the entry is the empty list []
+     "smooth": true if for every n = 1..24 the determinant is 0 or is completely factored by primes below 400, else false

@@ -1,0 +1,25 @@
+Folder: /home/user/pattern-recongizer/independent/claim_03/     Claim number: 3
+
+STATEMENT. Take a ring of n cells numbered 0..n-1, each holding 0 or 1, and a binary word B = b_1 b_2 ... b_r with r < n. One step of the map G_B: every cell i is flipped exactly when the cells i+1, i+2, ..., i+r (indices mod n) read b_1, b_2, ..., b_r; all cells are updated simultaneously from the old state. This is a map on the 2^n states; draw an arrow from each state to its image. Four statistics of this diagram:
+  "leaves": number of states that are the image of no state;
+  "recurrent": number of states that lie on a cycle (x is recurrent if G^t(x) = x for some t >= 1);
+  "cycles": the list of cycle lengths with multiplicities, as [length, number of cycles of that length] pairs in increasing order of length;
+  "run_in": the largest number of steps any state needs before it first reaches a recurrent state (0 if every state is recurrent).
+The overlap set of B is the set of k in 1..r-1 such that the last r-k letters of B equal the first r-k letters of B (b_{k+1}..b_r = b_1..b_{r-k}).
+Claim: two words of the same length r with the same overlap set give the same four statistics on every ring size n > r. (The diagrams themselves need not be isomorphic.)
+
+TASK. For every r = 2..7, every binary word of length r (all 2^r of them), and every ring size n = r+1..16, compute the four statistics. Group the words of each length by overlap set and check the claim.
+
+OUTPUT data object:
+  "RMAX": 7, "NMAX": 16
+  "graphs": total number of (word, n) pairs computed (an integer)
+  "disagreements": number of (r, overlap set, n) triples in which two words of the class give different statistics
+  "classes": list of objects, ordered by r increasing and, within one r, by overlap set in lexicographic order of the sorted list (the empty list first; [1,2,3] before [2]; i.e. compare the lists element by element, a proper prefix comes first). Each object has
+       "r": the word length
+       "overlaps": the overlap set as an increasing list
+       "words": the words of the class as strings of 0/1 (b_1 first), in increasing order as binary numbers (equivalently lexicographic)
+       "rings": list, for n = r+1..16 in order, of objects {"n": n, "leaves": .., "recurrent": .., "run_in": .., "cycles": [[length, count], ...]} giving the statistics of the first word of the class
+  "example_n6": an object with keys "100" and "110" (the words B = 100 and B = 110 on the ring n = 6); each value is an object with
+       "map": list of 64 integers: the image of each state x = 0..63, where a state is encoded as the integer whose bit i (value 2^i) is the content of cell i
+       "leaves", "recurrent", "run_in", "cycles": as above
+       "indegree": list of [d, number of states having exactly d preimages] pairs for the d that occur, in increasing order of d

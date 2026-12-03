@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/LrvV3eJHKKyWthcA+Vs53BBuBWc</id>
+  <title>arXiv Query: search_query=id:2204.04011&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:50:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=id:2204.04011&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2204.04011v1</id>
+    <title>Solutions of certain meta-Fibonacci recurrences</title>
+    <updated>2022-04-08T11:44:01Z</updated>
+    <link href="https://arxiv.org/abs/2204.04011v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.04011v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we investigate the solutions of certain meta-Fibonacci recurrences of the form $f(n)=f(n-f(n-1))+f(n-2)$ for various sets of initial conditions. In the case when $f(n)=1$ for $n\leq 1$, we prove that the resulting integer sequence is closely related to the function counting binary partitions of a certain type.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-08T11:44:01Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Bartosz Sobolewski</name>
+    </author>
+    <author>
+      <name>Maciej Ulas</name>
+    </author>
+  </entry>
+</feed>

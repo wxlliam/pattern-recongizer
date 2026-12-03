@@ -1,0 +1,12 @@
+(1-x-t)(A-xC) - (e1+e2) = 0
+F-(C-1) - (xC-A)B = 0
+series A == xC to degree 40 : True
+series F == C-1 to degree 40 : True
+c_n: [1, 1, 2, 4, 9, 23, 63, 178, 514, 1515, 4545, 13827]
+b_n: [1, 1, 1, 2, 6, 17, 46, 128, 372, 1109, 3349, 10221]
+B = 1 + x(1-x)B^2 + x^3 B^3 : True
+xC^3-(x+1)C^2+(2x+1)C-x = 0 : True
+e1 with s=x^2B, t=1-x-1/B: 0
+e2 numerator factor: -Bsym**3*x**3 + Bsym**2*x**2 - Bsym**2*x + Bsym - 1  /  Bsym**2
+cubic for B minus that: -Bsym**3*x**3 + Bsym**2*x**2 - Bsym**2*x + Bsym - 1
+C cubic from B cubic: -Csym**3*x + Csym**2*x + Csym**2 - 2*Csym*x - Csym + x

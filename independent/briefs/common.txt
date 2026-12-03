@@ -1,0 +1,15 @@
+You are writing an independent recomputation of a mathematical statement, in Go, standard library only (math/big where needed). A different team computed the same numbers in Python; your output will be compared with theirs value by value. The point is that the two programs share no code and no ideas beyond the statement, so:
+
+- Work ONLY in the folder named below (create it). Do NOT open, list or read anything under these folders of the project: hunter, the hunting-ground folders, verify, debunk, evidence, paper, ledger, tests. Do not read other folders under independent/ either. Everything you need is in this message.
+- Do not look anything up on the network. Run on this machine only. Install nothing. Do not run git.
+- Your Go source files must not contain the words "hunter" or "areas" or the string "verify/" anywhere, even in comments (an automatic check greps for them).
+- `go run .` in your folder must print exactly one JSON object to standard output: {"claim": <number>, "data": {...}} with the keys specified below, and nothing else on stdout (progress may go to stderr). Integers may be printed as JSON numbers or as decimal strings; they are normalised before comparison. Lists must be in the order specified. No floating point anywhere.
+- go.mod: `module claimNN` and `go 1.21`.
+- Choose your own algorithm from the statement. Where you can cheaply cross-check yourself with a second method inside the program (for example a naive brute force on small sizes), do it and exit non-zero on disagreement.
+- If your numbers contradict the statement, do NOT adjust anything to make them agree: report the contradiction. That would be the most valuable outcome.
+- Also write NOTES.md in your folder: what you computed, the method, the running time, anything in the statement you found ambiguous and how you resolved it.
+- Total running time of `go run .` should stay under about two minutes on a shared 4-core machine.
+- Never use the words "new" or "novel" about the mathematics.
+
+Finish with a short report: the first few values of each main list, the value of every "mismatches"/"failures"/"disagreements" key, the running time, and any ambiguity you had to resolve.
+

@@ -1,0 +1,23 @@
+Folder: /home/user/pattern-recongizer/independent/claim_05/     Claim number: 5
+
+STATEMENT. Permutations s of {1..n} in one-line notation s(1) s(2) ... s(n). The class C_n consists of the permutations with
+  (i)  no positions i < j < k such that s(i) > s(j) > s(k)  (no decreasing subsequence of length 3), and
+  (ii) no position i such that s(i) < s(i+2) < s(i+1)  (no three CONSECUTIVE entries in the relative order low, high, middle: "consecutive 132").
+A fixed point is a position i with s(i) = i. Claim: for every n >= 1 the total number of fixed points, summed over all members of C_n, equals the number of members of C_n.
+
+For comparison, the same computation is wanted with condition (ii) replaced by forbidding another relative order of three consecutive entries s(i), s(i+1), s(i+2):
+  "123": s(i) < s(i+1) < s(i+2);   "132": s(i) < s(i+2) < s(i+1);   "213": s(i+1) < s(i) < s(i+2);
+  "231": s(i+2) < s(i) < s(i+1);   "312": s(i+1) < s(i+2) < s(i)
+and with condition (i) alone (no condition (ii) at all).
+
+TASK and OUTPUT data object:
+  "N": 14, "N_siblings": 12
+  "class": object for the class C_n itself (conditions (i) and (ii) as stated, i.e. "132"), n = 1..14:
+       "count": list of |C_n|
+       "fixed": list of the total number of fixed points over C_n
+       "hist": list for n = 1..14; entry n is a list of length n+1 whose k-th entry (k = 0..n) is the number of members of C_n with exactly k fixed points
+       "by_position": list for n = 1..14; entry n is a list of length n whose i-th entry (i = 1..n) is the number of members of C_n with s(i) = i
+  "siblings": object with keys "123", "132", "213", "231", "312"; each value is {"count": [...], "fixed": [...]} for n = 1..12 for the class defined by (i) plus the corresponding forbidden consecutive order
+  "no_decreasing_triple_only": {"count": [...], "fixed": [...]} for n = 1..12 for condition (i) alone
+  "mismatches": number of n in 1..14 with class.count(n) != class.fixed(n)
+Hint on size only: |C_14| is a few hundred thousand, and permutations satisfying (i) alone are counted by Catalan numbers, so enumerate with pruning rather than over all n! permutations; but do include a naive check over all n! permutations for small n (say n <= 8).

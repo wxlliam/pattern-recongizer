@@ -1,0 +1,42 @@
+== check_S5-0049 --far
+far T4^1 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^2 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^3 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^4 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^5 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^6 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^7 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+far T4^8 [base], p=2: v2(n+1); n = 1..20000; failures: 0
+ALL OK
+real	0m12.135s
+user	0m10.870s
+== check_S5-0046 --far
+far B[2,0,0,0,2;1] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[2,0,0,0,2;-3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[1,0,0,0,2;-1] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[1,0,0,0,2;3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[0,2,0,0,2;1] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[0,2,0,0,2;-3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[0,0,0,0,2;1] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[0,0,0,0,4;1] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[0,0,0,0,4;-3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[2,0,0,0,0;-3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+far B[4,0,0,0,0;-3] [base], p=2: log2(#odd terms); n = 1..20000; failures: 0
+ALL OK
+real	0m20.962s
+user	0m18.995s
+== check_S5-0048 --far
+far T1^2 [base], p=2: law; n = 1..20000; failures: 0
+far T1^4 [base], p=2: law; n = 1..20000; failures: 0
+far T1^6 [base], p=2: law; n = 1..20000; failures: 0
+far T1^8 [base], p=2: law; n = 1..20000; failures: 0
+far T7^2 [base], p=2: law; n = 1..20000; failures: 0
+far T7^4 [base], p=2: law; n = 1..20000; failures: 0
+far T7^6 [base], p=2: law; n = 1..20000; failures: 0
+far T7^8 [base], p=2: law; n = 1..20000; failures: 0
+far T6^2 [base], p=2: law; n = 1..20000; failures: 0
+far T6^4 [base], p=2: law; n = 1..20000; failures: 0
+ALL OK
+real	0m21.367s
+user	0m17.921s
+== check_S5-0050 --far

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3jdWIK+qSm6/AVDnuOx/nFem5hE</id>
+  <title>arXiv Query: search_query=all:"self-referential" AND all:"Beatty" AND all:recurrence&amp;id_list=&amp;start=0&amp;max_results=12</title>
+  <updated>2026-12-03T05:50:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22self-referential%22+AND+(all:%22Beatty%22+AND+all:recurrence)&amp;start=0&amp;max_results=12&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>12</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2506.18103v2</id>
+    <title>A study of a family of self-referential sequences</title>
+    <updated>2025-08-01T09:44:24Z</updated>
+    <link href="https://arxiv.org/abs/2506.18103v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.18103v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce and analyze a three-parameter family of self-referential integer sequences $S(x,y,z)$: starting from $a(1)=x$, each term advances by $y$ when the index $k$ has already appeared as a value and by $z$ otherwise. This simple rule generates a surprising zoo of behaviors, many of which are catalogued - albeit in a rather unstructured fashion - in the OEIS. This family has recently and independently been studied by Fokkink and Joshi, who named them "hiccup sequences" and established their general morphic nature. Our work provides a complementary, in-depth analysis of major subfamilies. Whenever $y&gt;z&gt;0$, we prove that the density $a(k)/k$ converges to the positive root of $r^{2}-zr-(y-z)=0$. Two subfamilies, $S(x,Z+1,Z)$ and $S(x,Z,Z+1)$, yield explicit non-homogeneous Beatty sequences, providing explicit formulas for numerous OEIS entries. For $y=0$ and $z \ge 2$, the sequences eventually become periodic and satisfy linear recurrences. Critical cases with a zero discriminant unveil geometric patterns on triangular, square, and hexagonal lattices. Finally, via tree-like representations we uncover a tight link with meta-Fibonacci recurrences. These results position $S(x,y,z)$ as a unifying framework connecting additive combinatorics, number theory, and discrete dynamics.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-22T17:14:52Z</published>
+    <arxiv:comment>16 pages, 3 figures. This is a revision that integrates the recent theoretical framework on 'hiccup sequences' by Fokkink and Joshi (arXiv:2407.08639). New remarks show how their work provides a rigorous justification for the explicit Beatty sequence formulas presented in this paper. An appendix with a compendium of known hiccup sequences has also been added</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+</feed>

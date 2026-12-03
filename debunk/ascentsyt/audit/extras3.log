@@ -1,0 +1,13 @@
+n=1: involutions with no decreasing subsequence of length 6: 1  formula 1  OK
+n=2: involutions with no decreasing subsequence of length 6: 2  formula 2  OK
+n=3: involutions with no decreasing subsequence of length 6: 4  formula 4  OK
+n=4: involutions with no decreasing subsequence of length 6: 10  formula 10  OK
+n=5: involutions with no decreasing subsequence of length 6: 26  formula 26  OK
+n=6: involutions with no decreasing subsequence of length 6: 75  formula 75  OK
+n=7: involutions with no decreasing subsequence of length 6: 225  formula 225  OK
+n=8: involutions with no decreasing subsequence of length 6: 715  formula 715  OK
+n=9: involutions with no decreasing subsequence of length 6: 2347  formula 2347  OK
+n=10: involutions with no decreasing subsequence of length 6: 7990  formula 7990  OK
+avoid 02-1 and consecutive 012 : [1, 2, 4, 10, 26, 75, 225, 715, 2347]
+avoid 02-1 and consecutive 0123: [1, 2, 5, 14, 46, 165, 634, 2597, 11143]
+avoid 02-1 only                : [1, 2, 5, 15, 52, 202, 859, 3930, 19095]

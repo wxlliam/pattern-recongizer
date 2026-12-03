@@ -1,0 +1,14 @@
+Folder: /home/user/pattern-recongizer/independent/claim_04/     Claim number: 4
+
+STATEMENT. An involution of {1..n} is a permutation equal to its inverse; it consists of fixed points and 2-cycles. Write it in cycle notation with every 2-cycle written as (larger smaller), and the cycles ordered by increasing smallest element. Example for n = 4: the involution swapping 1 and 3 and swapping 2 and 4 is written (3 1)(4 2). Now erase the parentheses to get a word w_1 w_2 ... w_n (here 3 1 4 2) and read the word as a permutation in one-line notation: i -> w_i. Claim: for n >= 2, the number of involutions whose word is a single cycle of length n is I(n-2), where I(m) is the number of involutions of an m-element set (I(0) = 1, I(1) = 1, I(m) = I(m-1) + (m-1) I(m-2): 1, 1, 2, 4, 10, 26, 76, ...).
+
+TASK. For N = 14 and every n = 1..N, enumerate all involutions of {1..n}, form the words, and compute the statistics below.
+
+OUTPUT data object:
+  "N": 14
+  "involutions": list for n = 1..14 of the number of involutions of {1..n}
+  "single_cycles": list for n = 1..14 of the number of words that are one cycle of length n (for n = 1 the single word counts: value 1)
+  "by_pairs": list for n = 1..14; entry n is a list of length floor(n/2)+1 whose k-th entry (k = 0..floor(n/2)) is the number of involutions with exactly k two-cycles whose word is a single n-cycle
+  "cycle_of_1": list for n = 1..14; entry n is a list of length n whose l-th entry (l = 1..n) is the number of words in which the cycle containing 1 (of the permutation i -> w_i) has length exactly l
+  "mismatches": (number of n in 2..14 with single_cycles(n) != I(n-2)) + (number of n in 1..14 with involutions(n) != I(n))
+  "examples_n4": list of the 10 words for n = 4 in lexicographic order of the word, each an object {"word": the word as a 4-character string such as "3142", "cycles": the cycle notation it came from in exactly this format: "(3 1)(4 2)" for 2-cycles (larger, space, smaller) and "(2)" for fixed points, cycles concatenated without spaces between them, e.g. "(1)(2)(4 3)", "single_cycle": true or false}

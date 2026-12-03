@@ -123,14 +123,21 @@ def n_raw_short(_cands) -> str:
     return f"{raw / 1e6:.0f} million" if raw >= 1e6 else f"{raw:,}"
 
 
-def n_claims_word(_cands) -> str:
-    n = len(_claims())
+def _word(n: int) -> str:
     return WORDS[n] if n < len(WORDS) else str(n)
+
+
+def n_claims_word(_cands) -> str:
+    return _word(sum(1 for c in _claims() if c.get("kind", "finding") == "finding"))
+
+
+def n_lemmas_word(_cands) -> str:
+    return _word(sum(1 for c in _claims() if c.get("kind") == "lemma"))
 
 
 EXTRA = {
     "debunk_table": debunk_table, "n_debunked": n_debunked, "lemma_table": lemma_table, "leads_table": leads_table,
-    "yield_table_full": yield_table_full, "n_raw_short": n_raw_short, "n_claims_word": n_claims_word,
+    "yield_table_full": yield_table_full, "n_raw_short": n_raw_short, "n_claims_word": n_claims_word, "n_lemmas_word": n_lemmas_word,
     "short_version": _text("short_version"), "findings_intro": _text("findings_intro"),
     "yield_comment": _text("yield_comment"), "verified": _text("verified"),
 }

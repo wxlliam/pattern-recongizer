@@ -118,14 +118,25 @@ def sections(text: str) -> dict[str, str]:
     return {parts[i].strip(): parts[i + 1].strip() for i in range(1, len(parts) - 1, 2)}
 
 
+def labelled(claims: list[dict]) -> list[dict]:
+    """Number findings and lemmas separately, in the order of claims.json."""
+    k = {"finding": 0, "lemma": 0}
+    out = []
+    for cl in claims:
+        kind = cl.get("kind", "finding")
+        k[kind] += 1
+        out.append({**cl, "kind": kind, "label": f"{'Finding' if kind == 'finding' else 'Lemma'} {k[kind]}"})
+    return out
+
+
 def render_finding(cl: dict, cands: dict, figures: dict) -> str:
     n = cl["n"]
     sec = sections((ROOT / "paper" / "findings" / f"claim_{n:02d}.html").read_text())
     ev = json.loads((ROOT / cl["evidence"]).read_text())
     c = cands[cl["ledger_ids"][0]]
     fig = figures[n](ev) if n in figures else ""
-    out = [f'<section id="f{n}">',
-           f'<p class="kicker">Finding {n} · {esc(cl["area"])}</p>',
+    out = [f'<section id="f{n}" class="{cl["kind"]}">',
+           f'<p class="kicker">{esc(cl["label"])} · {esc(cl["area"])}</p>',
            f'<h2 style="border-top:0;padding-top:0;margin-top:.2rem">{esc(cl["title"])}</h2>',
            f'<div class="statement">{sec.get("statement", "")}</div>',
            '<div class="labels">',
@@ -133,6 +144,9 @@ def render_finding(cl: dict, cands: dict, figures: dict) -> str:
            chip("Novelty", c.novelty, cl.get("novelty_short", "")),
            f'<span class="chip">Ledger: <b>{esc(", ".join(cl["ledger_ids"]))}</b></span>',
            '</div>']
+    if cl["kind"] == "lemma":
+        out.append('<p class="note">Filed as a lemma: a debunker found a complete proof of about one page, '
+                   'so by the rule we set ourselves this is explained, not discovered.</p>')
     if fig:
         out.append(f'<figure>{fig}<figcaption>{sec.get("caption", "")}</figcaption></figure>')
     for key, title in (("plain", "What it says"), ("evidence", "Evidence"), ("novelty", "Has anyone written this down?"),
@@ -166,7 +180,7 @@ def main() -> None:
     cands_list = L.merge()
     cands = {c.id: c for c in cands_list}
     st = L.stats(cands_list)
-    claims = json.loads((ROOT / "paper" / "claims.json").read_text())
+    claims = labelled(json.loads((ROOT / "paper" / "claims.json").read_text()))
     try:
         import figures as F
         figures = F.FIGURES
@@ -183,7 +197,9 @@ def main() -> None:
         "n_survivor": bs.get("survivor", 0), "n_paper": bs.get("paper", 0), "n_claims": len(claims),
         "n_queries": f"{queries:,}", "yield_table": yield_html(),
         "findings": "\n".join(render_finding(cl, cands, figures) for cl in claims),
-        "toc": "\n".join(f'<li><span class="n">{cl["n"]}</span><a href="#f{cl["n"]}">{esc(cl["title"])}</a></li>' for cl in claims),
+        "toc": "\n".join(f'<li><span class="n">{esc(cl["label"])}</span><a href="#f{cl["n"]}">{esc(cl["title"])}</a></li>' for cl in claims),
+        "findings_only": "\n".join(render_finding(cl, cands, figures) for cl in claims if cl["kind"] == "finding"),
+        "lemmas_only": "\n".join(render_finding(cl, cands, figures) for cl in claims if cl["kind"] == "lemma"),
     }
     for k, fn in extra.items():
         ph[k] = fn(cands_list)
@@ -196,7 +212,7 @@ def main() -> None:
             f"<style>{CSS}</style></head><body><main>\n{body}\n</main></body></html>\n")
     (ROOT / "paper" / "paper.html").write_text(page)
     left = re.findall(r"\{\{\w+\}\}", page)
-    print(f"wrote paper/paper.html ({len(page) // 1024} KB, {len(claims)} findings)" + (f"; unfilled: {set(left)}" if left else ""))
+    print(f"wrote paper/paper.html ({len(page) // 1024} KB, {sum(c["kind"] == "finding" for c in claims)} findings, {sum(c["kind"] == "lemma" for c in claims)} lemmas)" + (f"; unfilled: {set(left)}" if left else ""))
 
 
 if __name__ == "__main__":

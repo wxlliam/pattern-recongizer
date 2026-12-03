@@ -1,0 +1,2 @@
+length-5 patterns avoiding 321 for which the identity holds for all n<=10: ['13452', '41235']
+first-failure n histogram for the others: [(5, 29), (6, 7), (7, 4)]

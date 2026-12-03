@@ -47,6 +47,14 @@ def diff(a, b, path="data"):
     return None
 
 
+def leaves(x) -> int:
+    if isinstance(x, dict):
+        return sum(leaves(v) for v in x.values())
+    if isinstance(x, list):
+        return sum(leaves(v) for v in x)
+    return 1
+
+
 def main() -> int:
     claims = json.loads((ROOT / "paper" / "claims.json").read_text())
     bad = 0
@@ -58,7 +66,7 @@ def main() -> int:
             continue
         a, b = norm(json.loads(p.read_text())["data"]), norm(json.loads(q.read_text())["data"])
         d = diff(a, b)
-        count = sum(len(v) if isinstance(v, list) else 1 for v in a.values())
+        count = leaves(a)
         if d:
             print(f"claim {cl['n']:02d}: MISMATCH  {d}")
             bad += 1

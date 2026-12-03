@@ -1,0 +1,63 @@
+A194920 | a(n) = n - floor(n/sqrt(2)). | nested-recurrence lines: 0
+A049472 | a(n) = floor(n/sqrt(2)). | nested-recurrence lines: 0
+A080754 | a(n) = ceiling(n*(1+sqrt(2))). | nested-recurrence lines: 0
+A001951 | A Beatty sequence: a(n) = floor(n*sqrt(2)). | nested-recurrence lines: 1
+       Benoit Cloitre, <a href="https://arxiv.org/abs/2604.10822">Beatty solutions of almost Golomb equations</a>, arXiv:2604.10822 [math.NT], 2026. See p. 7.
+A001952 | A Beatty sequence: a(n) = floor(n*(2 + sqrt(2))). | nested-recurrence lines: 1
+       Benoit Cloitre, <a href="https://arxiv.org/abs/2604.10822">Beatty solutions of almost Golomb equations</a>, arXiv:2604.10822 [math.NT], 2026. See p. 7.
+A097508 | a(n) = floor(n*(sqrt(2)-1)). | nested-recurrence lines: 1
+       Marcel Celaya and Frank Ruskey, <a href="https://arxiv.org/abs/1307.0153">Morphic Words and Nested Recurrence Relations</a>, arXiv preprint arXiv:1307.0153 [math.CO], 2013.
+A003151 | Beatty sequence for 1+sqrt(2); a(n) = floor(n*(1+sqrt(2))). | nested-recurrence lines: 0
+A003152 | A Beatty sequence: a(n) = floor(n*(1+1/sqrt(2))). | nested-recurrence lines: 0
+A184922 | a(n) = n + [rn/t] + [sn/t] + [un/t], where []=floor and r=2^(1/2), s=r+1, t=r+2, u=r+3. | nested-recurrence lines: 0
+A006337 | An "eta-sequence": a(n) = floor( (n+1)*sqrt(2) ) - floor( n*sqrt(2) ). | nested-recurrence lines: 4
+       Douglas Hofstadter, "Fluid Concepts and Creative Analogies", Chapter 1: "To seek whence cometh a sequence".
+       D. R. Hofstadter, <a href="/A006336/a006336_1.pdf">Eta-Lore</a> [Cached copy, with permission]
+       D. R. Hofstadter, <a href="/A006336/a006336_2.pdf">Pi-Mu Sequences</a> [Cached copy, with permission]
+       D. R. Hofstadter and N. J. A. Sloane, <a href="/A006336/a006336.pdf">Correspondence, 1977 and 1991</a>
+A080764 | First differences of A049472, floor(n/sqrt(2)). | nested-recurrence lines: 0
+A194921 | Fractalization of (n - [n/sqrt(2)]), where [ ]=floor. | nested-recurrence lines: 0
+A171588 | The Pell word: Fixed point of the morphism 0->001, 1->0. | nested-recurrence lines: 0
+A083051 | First column of table A083050. | nested-recurrence lines: 0
+A276864 | First differences of the Beatty sequence A001952 for 2 + sqrt(2). | nested-recurrence lines: 0
+A333348 | Matching number of the tree of n vertices with the largest number of maximum matchings. | nested-recurrence lines: 0
+A189663 | Partial sums of A189661. | nested-recurrence lines: 2
+       a(n) = a(1+a(n-2))+a(n-1-a(n-2)), n>2. - _Frank Ruskey_, Dec 10 2011
+       a(1) = 0, a(2) = 1; a(n) = n - a(n-1) - a(n-a(n-1)) for n > 2. - _Altug Alkan_, Jun 24 2017
+A060144 | a(n) = floor(n/(1+phi)), or equivalently floor(n/phi^2), where phi is the golden ratio (A001622). | nested-recurrence lines: 3
+       Doug R. Hofstadter, <a href="/A006336/a006336_1.pdf">Eta-Lore</a>. [With permission]
+       Doug R. Hofstadter, <a href="/A006336/a006336_2.pdf">Pi-Mu Sequences</a>. [With permission]
+       Doug R. Hofstadter and N. J. A. Sloane, <a href="/A006336/a006336.pdf">Correspondence, 1977 and 1991</a>. (On page 4 of DRH letter, v[n] = A006336, a[n] = A060144[n+1]). - _N. J. A. Sloane_, Oct 25 2014
+A019446 | a(n) = ceiling(n/tau), where tau = (1+sqrt(5))/2. | nested-recurrence lines: 1
+       a(1)=1; a(n) = n+1 - a(a(n-1)). - _Benoit Cloitre_, Nov 06 2002
+A005206 | Hofstadter G-sequence: a(0) = 0; a(n) = n - a(a(n-1)) for n > 0. | nested-recurrence lines: 23
+       Hofstadter G-sequence: a(0) = 0; a(n) = n - a(a(n-1)) for n > 0.
+       A recursively built tree structure can be obtained from the sequence (see Hofstadter, p. 137):
+       See my 2023 publication on Hofstadter's G-sequence for a proof of the equality of (a(n)) with the sequence A073869. - _Michel Dekking_, Apr 28 2024
+       a(n) + a(a(n+1) - 1) = n.
+       D. R. Hofstadter, Goedel, Escher, Bach: an Eternal Golden Braid, Random House, 1980, p. 137.
+       Marcel Celaya and Frank Ruskey, <a href="https://arxiv.org/abs/1307.0153">Morphic Words and Nested Recurrence Relations</a>, arXiv preprint arXiv:1307.0153 [math.CO], 2013.
+       Benoît Cloitre and France Levallois-Perret, <a href="https://www.researchgate.net/profile/Benoit-Cloitre/publication/416047008">A Relative of the Mallows Conway Sequence</a>, ResearchGate, 2026.
+       F. Michel Dekking, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL26/Dekking2/dek9.html">On Hofstadter's G-sequence</a>, J. Int. Seq. 26 (2023), Art. 23.9.2, 1-11.
+A004641 | Fixed under 0 -> 10, 1 -> 100. | nested-recurrence lines: 0
+A088462 | a(1)=1, a(n) = ceiling((n - a(a(n-1)))/2). | nested-recurrence lines: 2
+       a(1)=1, a(n) = ceiling((n - a(a(n-1)))/2).
+       a(1) = a(2) = 1; a(n) = n - a(n-1) - a(a(n-2)) for n > 2. - _Altug Alkan_, Jun 24 2017
+A005374 | Hofstadter H-sequence: a(n) = n - a(a(a(n-1))). | nested-recurrence lines: 14
+       Hofstadter H-sequence: a(n) = n - a(a(a(n-1))).
+       D. R. Hofstadter, Goedel, Escher, Bach: an Eternal Golden Braid, Random House, 1980, p. 137.
+       Benoît Cloitre, <a href="/A005229/a005229.pdf">On the Mallows-Conway sequence</a>.
+       Benoît Cloitre and France Levallois-Perret, <a href="https://www.researchgate.net/profile/Benoit-Cloitre/publication/416047008">A Relative of the Mallows Conway Sequence</a>, ResearchGate, 2026.
+       D. R. Hofstadter, <a href="/A006336/a006336_1.pdf">Eta-Lore</a>. [Cached copy, with permission]
+       D. R. Hofstadter, <a href="/A006336/a006336_2.pdf">Pi-Mu Sequences</a> [Cached copy, with permission]
+       D. R. Hofstadter and N. J. A. Sloane, <a href="/A006336/a006336.pdf">Correspondence, 1977 and 1991</a>.
+       Pierre Letouzey, S. Li and W. Steiner, <a href="https://arxiv.org/abs/2410.00529">Pointwise order of generalized Hofstadter functions G,H and beyond</a>, arXiv:2410.00529 [cs.DM], 2024.
+A004001 | Hofstadter-Conway $10000 sequence: a(n) = a(a(n-1)) + a(n-a(n-1)) with a(1) = a(2) = 1. | nested-recurrence lines: 27
+       Hofstadter-Conway $10000 sequence: a(n) = a(a(n-1)) + a(n-a(n-1)) with a(1) = a(2) = 1.
+       On Jul 15 1988 during a colloquium talk at Bell Labs, John Conway stated that he could prove that a(n)/n -> 1/2 as n approached infinity, but that the proof was extremely difficult. He therefore offered $100 to someone who could find an n_0 such that for all n
+       B. W. Conolly, Meta-Fibonacci sequences, in S. Vajda, editor, "Fibonacci and Lucas Numbers and the Golden Section", Halstead Press, NY, 1989, pp. 127-138.
+       D. R. Hofstadter, personal communication.
+       Altug Alkan, <a href="https://doi.org/10.1155/2018/8517125">On a Generalization of Hofstadter's Q-Sequence: A Family of Chaotic Generational Structures</a>, Complexity (2018) Art. 8517125.
+       Altug Alkan and O. Ozgur Aybar, <a href="/A004001/a004001_5.pdf">On Families of Solutions for Meta-Fibonacci Recursions Related to Hofstadter-Conway $10000 Sequence</a>, Slides of talk, 5th Int'l Interdisc. Chaos Symp. Chaos Complex Sys. (May 9-12, 2019).
+       Altug Alkan, Nathan Fox, and Orhan Ozgur Aybar, <a href="https://doi.org/10.1155/2017/2614163">On Hofstadter Heart Sequences</a>, Complexity (2017), Art. 2614163, 8 pages.
+       B. Balamohan, A. Kuznetsov, and Stephen Tanny, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL10/Tanny/tanny3.html">On the behavior of a variant of Hofstadter's Q-sequence</a>, J. Int. Seq. 10 (2007), Art. 07.7.1.

@@ -1,17 +1,117 @@
 [
  {
   "n": 1,
+  "kind": "finding",
   "title": "A three-colour cellular automaton that counts in Gray code",
   "area": "cellular automata",
   "ledger_ids": [
    "S6-0016"
   ],
+  "debunk": "debunk/graycode/REPORT.md",
+  "truth_short": "proof written out and audited; simulated to n = 131,072",
+  "novelty_short": "63 logged searches; the number sequence itself is in the OEIS",
   "verify": "verify/claim_01.py",
   "independent": "independent/claim_01/",
-  "debunk": "debunk/graycode/REPORT.md",
   "evidence": "evidence/claim_01.json",
-  "independent_evidence": "evidence/claim_01.independent.json",
-  "truth_short": "proof written out and audited; simulated to n = 131,072",
-  "novelty_short": "63 logged searches; the number sequence itself is in the OEIS"
+  "independent_evidence": "evidence/claim_01.independent.json"
+ },
+ {
+  "n": 2,
+  "kind": "finding",
+  "title": "Four determinants of Delannoy numbers that factor completely",
+  "area": "determinants",
+  "ledger_ids": [
+   "S2-0004",
+   "S2-0005",
+   "S2-0006",
+   "S2-0007"
+  ],
+  "debunk": "debunk/delannoy/REPORT.md",
+  "truth_short": "two-page proof written out; exact to n = 140",
+  "novelty_short": "the product sequences are in the OEIS, the determinants are not",
+  "verify": "verify/claim_02.py",
+  "independent": "independent/claim_02/",
+  "evidence": "evidence/claim_02.json",
+  "independent_evidence": "evidence/claim_02.independent.json"
+ },
+ {
+  "n": 3,
+  "kind": "finding",
+  "title": "Lamps on a ring: the census depends only on how the pattern overlaps itself",
+  "area": "cellular automata",
+  "ledger_ids": [
+   "S6-0030"
+  ],
+  "debunk": "debunk/autocorr/REPORT.md",
+  "truth_short": "pattern length up to 14, rings up to 28 cells (ranges in the text); half of it proved",
+  "novelty_short": "43 logged searches by the debunker; one 1979 paper could not be read",
+  "verify": "verify/claim_03.py",
+  "independent": "independent/claim_03/",
+  "evidence": "evidence/claim_03.json",
+  "independent_evidence": "evidence/claim_03.independent.json"
+ },
+ {
+  "n": 4,
+  "kind": "lemma",
+  "title": "Rub out the brackets of a self-inverse shuffle",
+  "area": "permutations",
+  "ledger_ids": [
+   "S3-0001"
+  ],
+  "debunk": "debunk/cyclesinv/REPORT.md",
+  "truth_short": "one-page proof; enumerated to n = 21",
+  "novelty_short": "61 logged searches",
+  "verify": "verify/claim_04.py",
+  "independent": "independent/claim_04/",
+  "evidence": "evidence/claim_04.json",
+  "independent_evidence": "evidence/claim_04.independent.json"
+ },
+ {
+  "n": 5,
+  "kind": "lemma",
+  "title": "A restricted family of shuffles with exactly one fixed point on average",
+  "area": "permutations",
+  "ledger_ids": [
+   "S3-0002"
+  ],
+  "debunk": "debunk/fixedpoint/REPORT.md",
+  "truth_short": "one-page proof; exact count to n = 3,000",
+  "novelty_short": "52 logged searches; the size of the family is known",
+  "verify": "verify/claim_05.py",
+  "independent": "independent/claim_05/",
+  "evidence": "evidence/claim_05.json",
+  "independent_evidence": "evidence/claim_05.independent.json"
+ },
+ {
+  "n": 6,
+  "kind": "lemma",
+  "title": "Words with no double climb are counted by Young tableaux with at most five rows",
+  "area": "words and tableaux",
+  "ledger_ids": [
+   "S3-0051"
+  ],
+  "debunk": "debunk/ascentsyt/REPORT.md",
+  "truth_short": "one-page proof resting on a 1989 formula; exact count to n = 1,000",
+  "novelty_short": "53 logged searches; one nearby paper could not be read",
+  "verify": "verify/claim_06.py",
+  "independent": "independent/claim_06/",
+  "evidence": "evidence/claim_06.json",
+  "independent_evidence": "evidence/claim_06.independent.json"
+ },
+ {
+  "n": 7,
+  "kind": "lemma",
+  "title": "Twelve triangles and a congruence modulo p squared",
+  "area": "congruences",
+  "ledger_ids": [
+   "S5-0001"
+  ],
+  "debunk": "debunk/trinomial/REPORT.md",
+  "truth_short": "20-line proof; checked for all primes below 6,100",
+  "novelty_short": "four of the twelve cases are in print",
+  "verify": "verify/claim_07.py",
+  "independent": "independent/claim_07/",
+  "evidence": "evidence/claim_07.json",
+  "independent_evidence": "evidence/claim_07.independent.json"
  }
 ]

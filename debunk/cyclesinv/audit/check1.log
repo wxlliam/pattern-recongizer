@@ -1,0 +1,25 @@
+n=1: |Av_n|=1 I(n)=1  n-cycles=1  I(n-2)=-
+n=2: |Av_n|=2 I(n)=2  n-cycles=1  I(n-2)=1
+n=3: |Av_n|=4 I(n)=4  n-cycles=1  I(n-2)=1
+n=4: |Av_n|=10 I(n)=10  n-cycles=2  I(n-2)=2
+n=5: |Av_n|=26 I(n)=26  n-cycles=4  I(n-2)=4
+n=6: |Av_n|=76 I(n)=76  n-cycles=10  I(n-2)=10
+n=7: |Av_n|=232 I(n)=232  n-cycles=26  I(n-2)=26
+n=8: |Av_n|=764 I(n)=764  n-cycles=76  I(n-2)=76
+n=9: |Av_n|=2620 I(n)=2620  n-cycles=232  I(n-2)=232
+n=10: |Av_n|=9496 I(n)=9496  n-cycles=764  I(n-2)=764
+structures n=3: n-cycles=1 I(n-2)=1  (psi checks so far 2)
+structures n=4: n-cycles=2 I(n-2)=2  (psi checks so far 17)
+structures n=5: n-cycles=4 I(n-2)=4  (psi checks so far 117)
+structures n=6: n-cycles=10 I(n-2)=10  (psi checks so far 917)
+structures n=7: n-cycles=26 I(n-2)=26  (psi checks so far 2957)
+structures n=8: n-cycles=76 I(n-2)=76  (psi checks so far 12302)
+structures n=9: n-cycles=232 I(n-2)=232  (psi checks so far 42830)
+structures n=10: n-cycles=764 I(n-2)=764  (psi checks so far 169847)
+structures n=11: n-cycles=2620 I(n-2)=2620  (psi checks so far 636057)
+structures n=12: n-cycles=9496 I(n-2)=9496  (psi checks so far 2590130)
+TOTAL FAILS: 0
+
+real	0m26.418s
+user	0m26.219s
+sys	0m0.065s

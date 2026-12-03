@@ -1,0 +1,3 @@
+(1) d U_p = h phi(d) for the 8 pairs with rational u,v, primes 5..499: 744 cases, all hold mod p^2
+(2) sum_{k<p} C(2k,k)/m^k: direct = Sun's formula = Theorem A at u=v=1/m: 2644 cases, mismatches 0
+(3) S_p(b,c) == (D|p) mod p for random b,c (including p | D, symbol 0): 1830 cases hold

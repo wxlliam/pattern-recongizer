@@ -1,0 +1,24 @@
+p=3: p-adic valuations of the trinomial coefficients of (t+b+c/t)^p: {0: 3, 1: 7}  (valuation 0 only for the three pure powers, 1 otherwise; never >= 2)
+p=5: p-adic valuations of the trinomial coefficients of (t+b+c/t)^p: {0: 3, 1: 18}  (valuation 0 only for the three pure powers, 1 otherwise; never >= 2)
+p=7: p-adic valuations of the trinomial coefficients of (t+b+c/t)^p: {0: 3, 1: 33}  (valuation 0 only for the three pure powers, 1 otherwise; never >= 2)
+p=11: p-adic valuations of the trinomial coefficients of (t+b+c/t)^p: {0: 3, 1: 75}  (valuation 0 only for the three pure powers, 1 otherwise; never >= 2)
+p=13: p-adic valuations of the trinomial coefficients of (t+b+c/t)^p: {0: 3, 1: 102}  (valuation 0 only for the three pure powers, 1 otherwise; never >= 2)
+trinomial coefficient == (-1)^k C(p,n) (p-n)/(p-n-k) C(p-n-k,k) mod p^2: verified for p<60
+p=  3 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p=  5 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p=  7 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 11 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 13 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 17 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 19 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 23 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 29 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p= 31 step1_exact=True step2(n=p)=True step2(p^2|other terms)=True step2_formula=True step3_exact=True TheoremA_mod_p^2=True fails_mod_p^3=True
+p=2 (not claimed): S_2 - RHS = 2*u + 2*v + 2
+exhaustive p=3: 81 pairs (u,v) mod p^2, mismatches=0
+exhaustive p=5: 625 pairs (u,v) mod p^2, mismatches=0
+exhaustive p=7: 2401 pairs (u,v) mod p^2, mismatches=0
+exhaustive p=11: 14641 pairs (u,v) mod p^2, mismatches=0
+recurrence for T_n agrees with the definition (p<60, 20 random (b,c) each)
+random (u,v) mod p^2, primes 13..6000: 3226 cases, mismatches=0
+ALL THEOREM A CHECKS PASSED

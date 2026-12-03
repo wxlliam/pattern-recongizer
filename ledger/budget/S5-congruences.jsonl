@@ -45,3 +45,4 @@
 {"strategy": "S5-congruences", "label": "wave2 kill stage: seqgen to n=20000, 32 sequences mod 2^64", "wall_s": 134.5, "cpu_s": 45.08, "raw_hypotheses": 0, "ts": "2026-12-03T05:34:26Z"}
 {"strategy": "S5-congruences", "label": "wave2 kill stage: seqgen to n=20000, 19 sequences mod 3^39, 5^27, 7^22", "wall_s": 474.38, "cpu_s": 201.43, "raw_hypotheses": 0, "ts": "2026-12-03T05:42:21Z"}
 {"strategy": "S5-congruences", "label": "wave2 kill stage: point evaluations at 50 repdigit-type n up to 10^6, 16 sequences, p=3,5,7", "wall_s": 86.95, "cpu_s": 71.9, "raw_hypotheses": 0, "ts": "2026-12-03T05:43:51Z"}
+{"strategy": "S5-congruences", "label": "wave2 OEIS batch prescreen of 158 sequences", "wall_s": 5.76, "cpu_s": 5.2, "raw_hypotheses": 0, "ts": "2026-12-03T05:51:31Z"}

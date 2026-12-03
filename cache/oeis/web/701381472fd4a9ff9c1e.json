@@ -1,0 +1,47 @@
+[
+	{
+		"number": 97508,
+		"data": "0,0,0,1,1,2,2,2,3,3,4,4,4,5,5,6,6,7,7,7,8,8,9,9,9,10,10,11,11,12,12,12,13,13,14,14,14,15,15,16,16,16,17,17,18,18,19,19,19,20,20,21,21,21,22,22,23,23,24,24,24,25,25,26,26,26,27,27,28,28,28,29,29,30,30,31,31,31",
+		"name": "a(n) = floor(n*(sqrt(2)-1)).",
+		"comment": [
+			"Old name was: Differences between floor(n*sqrt(2)) and n."
+		],
+		"link": [
+			"G. C. Greubel, \u003ca href=\"/A097508/b097508.txt\"\u003eTable of n, a(n) for n = 0..5000\u003c/a\u003e",
+			"Heinz H. Bauschke, Minh N. Dao, and Scott B. Lindstrom, \u003ca href=\"https://arxiv.org/abs/1804.08880\"\u003eThe Douglas-Rachford algorithm for a hyperplane and a doubleton\u003c/a\u003e, arXiv:1804.08880 [math.OC], 2018.",
+			"Marcel Celaya and Frank Ruskey, \u003ca href=\"https://arxiv.org/abs/1307.0153\"\u003eMorphic Words and Nested Recurrence Relations\u003c/a\u003e, arXiv preprint arXiv:1307.0153 [math.CO], 2013.",
+			"Luke Schaeffer, Jeffrey Shallit, and Stefan Zorcic, \u003ca href=\"https://arxiv.org/abs/2402.08331\"\u003eBeatty Sequences for a Quadratic Irrational: Decidability and Applications\u003c/a\u003e, arXiv:2402.08331 [math.NT], 2024. See pp. 17-18."
+		],
+		"formula": [
+			"a(n) = (floor(n / cos(45 degrees))) - n.",
+			"a(n) = A001951(n) - n. - _R. J. Mathar_, Sep 19 2010",
+			"a(n) = floor((sqrt(2)-1)*n). [Celaya-Ruskey] - _N. J. A. Sloane_, Nov 14 2013",
+			"a(2*n) = 2*a(n) + A197879(n). - _Robert Israel_, Aug 21 2014"
+		],
+		"maple": [
+			"seq(floor(n*sqrt(2)) - n, n = 0 .. 100); # _Robert Israel_, Aug 21 2014"
+		],
+		"mathematica": [
+			"Table[Floor[n Sqrt[2]]-n,{n,0,80}] (* _Harvey P. Dale_, Dec 04 2014 *)"
+		],
+		"program": [
+			"(PARI) a(n)=sqrtint(2*n^2)-n \\\\ _Charles R Greathouse IV_, Sep 02 2015",
+			"(Magma) [Floor(n*Sqrt(2)) - n: n in [0..100]]; // _G. C. Greubel_, Mar 27 2018"
+		],
+		"xref": [
+			"Cf. A001951, A197879."
+		],
+		"keyword": "easy,nonn",
+		"offset": "0,6",
+		"author": "_Odimar Fabeny_, Aug 26 2004",
+		"ext": [
+			"Extended by _R. J. Mathar_, Sep 19 2010",
+			"Definition edited by _Robert Israel_, Aug 21 2014",
+			"Name changed by _Michel Dekking_, Jul 01 2023"
+		],
+		"references": 7,
+		"revision": 58,
+		"time": "2024-02-14T17:27:16-05:00",
+		"created": "2004-09-22T03:00:00-04:00"
+	}
+]

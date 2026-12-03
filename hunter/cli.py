@@ -79,8 +79,9 @@ def validate() -> list[str]:
         for lid in cl["ledger_ids"]:
             if lid not in ids:
                 errs.append(f"{tag}: ledger id {lid} not found")
-            elif ids[lid].status != "paper":
-                errs.append(f"{tag}: ledger id {lid} has status {ids[lid].status}, expected paper")
+            elif ids[lid].status != ("lemma" if cl.get("kind") == "lemma" else "paper"):
+                errs.append(f"{tag}: ledger id {lid} has status {ids[lid].status}, expected "
+                            f"{'lemma' if cl.get('kind') == 'lemma' else 'paper'}")
             elif not ids[lid].searches and ids[lid].novelty == "Not found by us":
                 errs.append(f"{tag}: {lid} is 'Not found by us' but lists no searches")
         for key in ("verify", "independent", "debunk", "evidence", "independent_evidence"):

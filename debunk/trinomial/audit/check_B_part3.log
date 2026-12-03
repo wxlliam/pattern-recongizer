@@ -1,0 +1,10 @@
+== part 3: triangles with irrational (b,c), all embeddings Q(b,c) -> Q_p ==
+irrational triangles tested: 572 (N in [5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 20, 24, 30]), primes 3 <= p < 200
+   ('>=5', 'u,v in Q_p', 'holds') 19078
+   ('>=5', 'u,v in unramified quadratic ext', 'holds') 632
+   ('>=5', 'u=v', 'holds') 1843
+(triangle, prime) combinations skipped because no usable primitive element (p ramified in Q(b,c) or index divisor): 441
+   diagnostics: {'L=+1': 9954, 'L=-1': 11599, 'control b+p still holds': 599, 'skipped at p=11': 25, 'skipped at p=13': 36, 'skipped at p=3': 123, 'skipped at p=5': 248, 'skipped at p=7': 9}
+failures with p>=5: 0 []
+failures with p=3: 0 []
+DONE

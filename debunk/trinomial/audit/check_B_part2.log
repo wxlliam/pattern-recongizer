@@ -1,0 +1,16 @@
+== part 2: exact enumeration of rational-angle triangles with b, c rational ==
+triangles examined (theta1<=theta2, any g; N<=48 and N=120): 12464
+  (b,c)=(2/3,1/9)  angles/pi (theta1,theta2,g): (1/6,1/6,2/3)
+  (b,c)=(1,1/16)  angles/pi (theta1,theta2,g): (1/12,5/12,1/2)
+  (b,c)=(1,1/8)  angles/pi (theta1,theta2,g): (1/8,3/8,1/2)
+  (b,c)=(1,3/16)  angles/pi (theta1,theta2,g): (1/6,1/3,1/2)
+  (b,c)=(1,1/4)  angles/pi (theta1,theta2,g): (1/4,1/4,1/2)
+  (b,c)=(4/3,1/9)  angles/pi (theta1,theta2,g): (1/12,7/12,1/3)
+  (b,c)=(5/3,4/9)  angles/pi (theta1,theta2,g): (1/6,1/2,1/3)
+  (b,c)=(2,1/2)  angles/pi (theta1,theta2,g): (1/8,5/8,1/4)
+  (b,c)=(2,1)  angles/pi (theta1,theta2,g): (1/3,1/3,1/3)
+  (b,c)=(3,2)  angles/pi (theta1,theta2,g): (1/4,1/2,1/4)
+  (b,c)=(4,3)  angles/pi (theta1,theta2,g): (1/6,2/3,1/6)
+  (b,c)=(7,12)  angles/pi (theta1,theta2,g): (1/3,1/2,1/6)
+number of distinct rational pairs found: 12; equals the list of 12: True
+DONE
