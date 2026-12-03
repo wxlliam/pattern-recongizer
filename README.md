@@ -129,3 +129,38 @@ Each paper item is recomputed a second time in Go, sharing no code with the firs
 runs the calibration tests, every `verify/claim_*.py` and `verify/graveyard.py`, every Go program under `independent/`, `verify/compare.py` (the two implementations agree on 8,013 values), rebuilds the paper, and ends with `.venv/bin/python -m hunter validate`. It needs no network access and takes about 80 seconds. Go must be installed.
 
 OEIS content is used under the OEIS End-User License; lookups are cached in `cache/` and spaced at least 4 seconds apart.
+
+## Covering designs (areas/coverings)
+
+Local search for covering designs C(v,k,t), compared with the best-known sizes in the frozen La Jolla Covering Repository release (Zenodo 10.5281/zenodo.24119701). Table values are read-only fetches, cached in `cache/coverings/`. Nothing is submitted anywhere.
+
+```bash
+.venv/bin/python areas/coverings/fetch.py            # cache coverdata.json (GET, 4 s spacing, logged)
+.venv/bin/python areas/coverings/scope.py            # writes areas/coverings/table.json, prints tractable gaps
+gcc -O2 -march=native -o areas/coverings/search areas/coverings/search.c -lm
+.venv/bin/python areas/coverings/run.py --n 40 --per 30 --workers 2   # writes results.jsonl, designs/
+.venv/bin/python areas/coverings/check.py 7 3 2 areas/coverings/designs/C_7_3_2.txt   # exact verifier
+.venv/bin/python -m pytest areas/coverings/tests -q
+```
+
+`search.c` is simulated annealing on a fixed block count (deterministic per seed); `check.py` shares no code with it. See `areas/coverings/scoping.md` for what was reachable.
+
+## Your own data (areas/tabular)
+
+The same method pointed at private financial and business tables: bank transactions, sales by product or customer, invoices, daily prices (CSV, XLSX or JSON). It first looks for rules that should always hold and reports the rows that break them. It then looks for patterns, finds them on the first 60% of the data (by time), and only keeps those that hold up on the last 40% after paying for every comparison it made.
+
+**Privacy.** Put files under `data/private/` (git-ignored). Everything the tool writes about them (ledger, evidence, report) goes to the `--out` directory, which inside this repository must also be under `data/private/`; the tool refuses to write into `ledger/`, `evidence/`, `paper/` or anywhere else tracked. Do not paste real rows into issues, commits or the paper.
+
+```bash
+cp ~/exports/bank.csv data/private/            # or a whole folder of exports
+.venv/bin/python -m areas.tabular run data/private/bank.csv --out data/private/run1
+open data/private/run1/report.html             # self-contained; light and dark mode
+```
+
+Useful options: `--threshold-bits 10` (surplus bits required on the holdout), `--min-effect 0.10`, `--scramble 5` (scrambled copies for the control), `--cost 0.0005` (per-step cost charged against lead-lag effects on prices), `--seed`. In `--out`: `report.html`, `ledger.jsonl` (every hypothesis that held on discovery, with its fate and drop reason), `counts.json` (tried / held on discovery / refuted / explained / survived), `evidence/<id>.json` (the numbers each figure is drawn from), `profile.json`, `params.json`.
+
+**Reading the report.** Data problems come first: rules such as "total = subtotal + tax", "balance rolls forward", "invoice ids are unique", "debits are negative", "dates in order", with the data row numbers (1 is the first row under the header) that break them. Then surviving patterns, each with a plain statement, a figure of discovery against holdout, both labels, and "how this could still be wrong". Last, what was set aside and why.
+
+**Labels.** Truth is exactly one of: *Held out of sample* (replicated on rows the search never saw; the rows and period are stated), *In-sample only* (held on the first 60% but not confirmed: too little evidence or too few rows out of sample), *Refuted* (failed on the holdout: sign flipped or effect under half). Obviousness is exactly one of: *Explained by a baseline* (the baseline is named: a derived column, an overall linear trend, plain seasonality or a simpler calendar hypothesis, group size) or *Not explained by the baselines we tried*.
+
+**How much to believe it.** Evidence is in surplus bits, as in the rest of this repository: holdout evidence in bits minus log2 of every comparison tried in the run. The run also repeats the whole search on scrambled copies of your tables (each column shuffled independently); if any scrambled copy yields a survivor the report is marked INVALID and nothing in it should be trusted. Lead-lag effects on prices are statements about past data, not claims of profit; they are reported net of a cost and dropped if the cost removes them. Calibration on synthetic tables (planted patterns found, pure noise and random walks giving zero survivors) is in `tests/test_tabular.py`.

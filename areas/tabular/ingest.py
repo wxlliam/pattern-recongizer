@@ -1,0 +1,472 @@
+"""Load tables (CSV / XLSX / JSON), profile columns, find the time column and derived columns.
+
+A `Table` is the cleaned, time-ordered frame plus everything the generators need
+(numeric arrays, calendar features, differenced series).  Nothing here looks at
+outcomes; it only describes the data.
+"""
+from __future__ import annotations
+
+import itertools
+import json
+import re
+import warnings
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+SUFFIXES = (".csv", ".tsv", ".txt", ".xlsx", ".xlsm", ".json")
+TIME_HINT = re.compile(r"(date|time|day|timestamp|period|posted|booked|month)", re.I)
+ID_HINT = re.compile(r"(^|[_\s])(id|ref|no|num|number|code|uuid|key|invoice|txn|transaction)($|[_\s])|(_id$|id$)", re.I)
+PRICE_HINT = re.compile(r"(price|close|adj|px|nav|rate|index|open|high|low)", re.I)
+SIZE_HINT = re.compile(r"(qty|quantity|units|count|size|volume|items|weight|n_|num_)", re.I)
+DATE_RE = re.compile(r"^\s*\d{1,4}[-/.]\d{1,2}[-/.]\d{1,4}")
+
+
+@dataclass
+class ColProfile:
+    name: str
+    kind: str                 # numeric | categorical | date | identifier | text | constant
+    dtype: str
+    n_missing: int
+    n_unique: int
+    small_int: bool = False   # numeric-valued but few levels: usable as feature and as target
+    price_like: bool = False
+    note: str = ""
+
+    def to_json(self):
+        return dict(self.__dict__)
+
+
+# ---------------------------------------------------------------- loading
+
+def list_files(path: Path) -> list[Path]:
+    if path.is_dir():
+        return sorted(p for p in path.rglob("*") if p.suffix.lower() in SUFFIXES and p.is_file())
+    return [path]
+
+
+def load_file(path: Path) -> list[tuple[str, pd.DataFrame]]:
+    suf = path.suffix.lower()
+    if suf in (".csv", ".tsv", ".txt"):
+        sep = "\t" if suf == ".tsv" else ","
+        try:
+            df = pd.read_csv(path, sep=sep)
+        except UnicodeDecodeError:
+            df = pd.read_csv(path, sep=sep, encoding="latin-1")
+        if df.shape[1] == 1 and suf != ".tsv":
+            df = pd.read_csv(path, sep=None, engine="python")
+        return [(path.stem, df)]
+    if suf in (".xlsx", ".xlsm"):
+        sheets = pd.read_excel(path, sheet_name=None)
+        return [(f"{path.stem}[{s}]", d) for s, d in sheets.items() if len(d)]
+    if suf == ".json":
+        obj = json.loads(path.read_text())
+        if isinstance(obj, dict):
+            lists = [k for k, v in obj.items() if isinstance(v, list) and v and isinstance(v[0], dict)]
+            if lists:
+                return [(f"{path.stem}[{k}]", pd.json_normalize(obj[k])) for k in lists]
+            return [(path.stem, pd.DataFrame(obj))]
+        return [(path.stem, pd.json_normalize(obj))]
+    raise ValueError(f"unsupported file type: {path}")
+
+
+# ---------------------------------------------------------------- cleaning
+
+def _loose_numeric(s: pd.Series) -> pd.Series | None:
+    """Parse '1,234.50', '$12', '(45.00)', '12%' strings; None if fewer than 90% parse."""
+    nn = s.dropna().astype(str).str.strip()
+    nn = nn[nn != ""]
+    if len(nn) == 0:
+        return None
+    t = s.astype(str).str.strip()
+    neg = t.str.match(r"^\(.*\)$")
+    t = t.str.replace(r"[()$€£,%\s]", "", regex=True)
+    out = pd.to_numeric(t.where(s.notna()), errors="coerce")
+    out = out.where(~neg, -out)
+    if out.notna().sum() >= 0.9 * len(nn):
+        return out
+    return None
+
+
+def _loose_date(s: pd.Series, name: str) -> pd.Series | None:
+    nn = s.dropna().astype(str)
+    if len(nn) == 0:
+        return None
+    sample = nn.head(50)
+    if not (sample.str.match(DATE_RE).mean() > 0.8):
+        return None
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        try:
+            d = pd.to_datetime(s, errors="coerce", format="mixed")
+        except (ValueError, TypeError):
+            d = pd.to_datetime(s, errors="coerce")
+    return d if d.notna().sum() >= 0.9 * len(nn) else None
+
+
+def _lag1(x: np.ndarray) -> float:
+    x = x[np.isfinite(x)]
+    if len(x) < 5:
+        return 0.0
+    x = x - x.mean()
+    d = float((x * x).sum())
+    return float((x[:-1] * x[1:]).sum() / d) if d > 0 else 0.0
+
+
+def clean_frame(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy()
+    df.columns = [str(c).strip() for c in df.columns]
+    df = df.loc[:, ~df.columns.duplicated()]
+    df = df.dropna(axis=1, how="all").dropna(axis=0, how="all").reset_index(drop=True)
+    for c in df.columns:
+        s = df[c]
+        if pd.api.types.is_datetime64_any_dtype(s):
+            continue
+        if s.dtype == object or pd.api.types.is_string_dtype(s):
+            d = _loose_date(s, c)
+            if d is not None:
+                df[c] = d
+                continue
+            n = _loose_numeric(s)
+            if n is not None:
+                df[c] = n
+    return df
+
+
+# ---------------------------------------------------------------- profiling
+
+def profile_columns(df: pd.DataFrame) -> dict[str, ColProfile]:
+    n = len(df)
+    prof: dict[str, ColProfile] = {}
+    for c in df.columns:
+        s = df[c]
+        nu = int(s.nunique(dropna=True))
+        miss = int(s.isna().sum())
+        if pd.api.types.is_datetime64_any_dtype(s):
+            prof[c] = ColProfile(c, "date", str(s.dtype), miss, nu)
+        elif nu <= 1:
+            prof[c] = ColProfile(c, "constant", str(s.dtype), miss, nu)
+        elif pd.api.types.is_bool_dtype(s):
+            prof[c] = ColProfile(c, "categorical", "bool", miss, nu)
+        elif pd.api.types.is_numeric_dtype(s):
+            integer = bool(np.all(np.mod(s.dropna().to_numpy(float), 1) == 0)) if nu else False
+            ratio = nu / max(n - miss, 1)
+            mono = bool(integer and nu and n >= 20 and ratio >= 0.99 and (np.diff(s.dropna().to_numpy(float)) > 0).all())
+            if integer and ((ID_HINT.search(c) and ratio >= 0.9 and n >= 20) or mono):
+                prof[c] = ColProfile(c, "identifier", str(s.dtype), miss, nu)
+            elif integer and nu <= 12:
+                prof[c] = ColProfile(c, "categorical", str(s.dtype), miss, nu, small_int=True)
+            else:
+                v = s.to_numpy(float)
+                pl = bool(np.nanmin(v) > 0 and _lag1(v) >= 0.95 and n >= 30)
+                prof[c] = ColProfile(c, "numeric", str(s.dtype), miss, nu, price_like=bool(pl))
+        else:
+            ratio = nu / max(n - miss, 1)
+            ml = s.dropna().astype(str).str.len().mean() if nu else 0
+            if ratio >= 0.9 and n >= 20 and (ID_HINT.search(c) or ml <= 24):
+                prof[c] = ColProfile(c, "identifier", "string", miss, nu)
+            elif ml > 40 and ratio > 0.5:
+                prof[c] = ColProfile(c, "text", "string", miss, nu)
+            elif nu <= max(50, int(0.05 * n)):
+                prof[c] = ColProfile(c, "categorical", "string", miss, nu)
+            else:
+                prof[c] = ColProfile(c, "text", "string", miss, nu, note="high-cardinality strings")
+    return prof
+
+
+def pick_time_col(df: pd.DataFrame, prof: dict[str, ColProfile]) -> str | None:
+    cands = [c for c, p in prof.items() if p.kind == "date" and p.n_missing <= 0.2 * len(df)]
+    if not cands:
+        return None
+    hinted = [c for c in cands if TIME_HINT.search(c)]
+    pool = hinted or cands
+    return max(pool, key=lambda c: prof[c].n_unique)
+
+
+# ---------------------------------------------------------------- derived columns
+
+def _tol(v: np.ndarray) -> float:
+    v = v[np.isfinite(v)]
+    if len(v) == 0:
+        return 1e-9
+    if np.all(np.abs(v * 100 - np.round(v * 100)) < 1e-6):
+        return 0.0051
+    return 1e-6 * max(float(np.abs(v).max()), 1.0)
+
+
+def scan_relations(df: pd.DataFrame, cols: list[str], max_parts: int = 3, sample: int = 120):
+    """Look for columns that equal a sum of 1..3 other columns, or a product of two.
+
+    Returns (relations, tried).  A relation is a dict with target, parts, op, rate (share
+    of non-trivial rows that match).  `tried` counts every combination examined, including
+    those screened out on a row sample; the multiple-comparison correction needs it.
+    """
+    cols = [c for c in cols if np.nanstd(df[c].to_numpy(float)) > 0]
+    arr = {c: df[c].to_numpy(float) for c in cols}
+    n, nc = len(df), len(cols)
+    if nc < 2:
+        return [], 0
+    sel = np.linspace(0, n - 1, min(n, sample)).astype(int)
+    X = np.column_stack([arr[c][sel] for c in cols])
+    combos, ops = [(i,) for i in range(nc)], ["sum"] * nc
+    for k in range(2, max_parts + 1):
+        if k == 3 and nc > 25:
+            continue
+        cs = list(itertools.combinations(range(nc), k))
+        combos += cs
+        ops += ["sum"] * len(cs)
+    pr = list(itertools.combinations(range(nc), 2))
+    combos += pr
+    ops += ["product"] * len(pr)
+    idx = [np.array([c[j] if j < len(c) else -1 for c in combos]) for j in range(3)]
+    S = np.zeros((len(sel), len(combos)))
+    for j in range(3):
+        col = X[:, np.maximum(idx[j], 0)]
+        valid = idx[j] >= 0
+        S = S + np.where(valid, col, 0.0) * np.array([1.0 if (o == "sum" or j == 0) else 0.0 for o in ops])
+    prodmask = np.array([o == "product" for o in ops])
+    if prodmask.any():
+        S[:, prodmask] = X[:, idx[0][prodmask]] * X[:, idx[1][prodmask]]
+    sizes = np.array([len(c) for c in combos], float)
+    member = np.zeros((len(combos), nc), bool)
+    for ci, c in enumerate(combos):
+        member[ci, list(c)] = True
+    rels, tried = [], 0
+    for ti, t in enumerate(cols):
+        T = arr[t]
+        tol = _tol(T)
+        legal = ~member[:, ti]
+        tried += int(legal.sum())
+        Ts = X[:, ti][:, None]
+        ok = np.abs(S - Ts) <= tol * sizes
+        nz = ((Ts != 0) | (S != 0)) & np.isfinite(S) & np.isfinite(Ts)
+        rate = (ok & nz).sum(0) / np.maximum(nz.sum(0), 1)
+        for ci in np.flatnonzero(legal & (rate >= 0.8) & (nz.sum(0) >= 10)):
+            c, op = combos[ci], ops[ci]
+            parts = [cols[j] for j in c]
+            Sf = sum(arr[p] for p in parts) if op == "sum" else arr[parts[0]] * arr[parts[1]]
+            okf = np.abs(Sf - T) <= tol * len(parts)
+            nzf = ((T != 0) | (Sf != 0)) & np.isfinite(T) & np.isfinite(Sf)
+            if nzf.sum() < 10:
+                continue
+            r = float(okf[nzf].mean())
+            if r >= 0.9:
+                rels.append(dict(target=t, parts=parts, op=op, rate=r, tol=tol * len(parts)))
+    best: dict[str, dict] = {}
+    for r in rels:
+        cur = best.get(r["target"])
+        if cur is None or (r["rate"], -len(r["parts"])) > (cur["rate"], -len(cur["parts"])):
+            best[r["target"]] = r
+    return list(best.values()), tried
+
+
+# ---------------------------------------------------------------- the Table
+
+@dataclass
+class Table:
+    name: str
+    df: pd.DataFrame                         # time-ordered; has __row (1-based data row in the file) and __ooo
+    prof: dict
+    time_col: str | None
+    relations: list = field(default_factory=list)     # exact (rate == 1) derived columns
+    rel_candidates: list = field(default_factory=list)  # rate >= 0.9 (includes broken ones)
+    rel_tried: int = 0
+    monotone: list = field(default_factory=list)   # pairs of columns that are rank-for-rank identical
+    notes: list = field(default_factory=list)
+    scrambled: bool = False
+
+    # filled by prepare()
+    num: dict = field(default_factory=dict)       # name -> float array (main frame)
+    feat: dict = field(default_factory=dict)      # calendar feature name -> (codes, labels)
+    series: pd.DataFrame | None = None
+    series_feat: dict = field(default_factory=dict)
+    series_price: dict = field(default_factory=dict)
+    series_time: np.ndarray | None = None
+    cut: tuple | None = None                      # (main_cut_pos, series_cut_pos)
+
+    @property
+    def n(self):
+        return len(self.df)
+
+    def user_cols(self):
+        return [c for c in self.df.columns if not c.startswith("__")]
+
+    def target_cols(self):
+        """Numeric-valued columns usable as the thing being explained."""
+        out = []
+        for c, p in self.prof.items():
+            if p.kind == "numeric" or (p.kind == "categorical" and p.small_int):
+                out.append(c)
+        return out
+
+    def cat_cols(self):
+        return [c for c, p in self.prof.items() if p.kind == "categorical" and 2 <= p.n_unique <= 30]
+
+    def derived_map(self) -> dict:
+        return {r["target"]: r["parts"] for r in self.relations}
+
+    # -------- preparation
+    def prepare(self, P):
+        df = self.df
+        self.num = {}
+        for c in self.target_cols():
+            self.num[c] = df[c].to_numpy(float)
+        # binary string columns become rate targets
+        for c, p in self.prof.items():
+            if p.kind == "categorical" and not p.small_int and p.n_unique == 2:
+                vc = df[c].value_counts()
+                lvl = vc.index[-1]
+                self.num[f"is:{c}={lvl}"] = (df[c] == lvl).to_numpy(float)
+        self.feat = {}
+        if self.time_col is not None:
+            t = df[self.time_col]
+            span = (t.max() - t.min()).days if t.notna().any() else 0
+            if span >= 28:
+                self.feat["weekday"] = (t.dt.day_of_week.to_numpy(), list("Mon Tue Wed Thu Fri Sat Sun".split()))
+            if span >= 90:
+                me = (t.dt.is_month_end | ((t + pd.Timedelta(days=1)).dt.is_month_end)).to_numpy().astype(int)
+                self.feat["month_end"] = (me, ["not month-end", "month-end (last 2 days)"])
+            if span >= 400:
+                self.feat["month"] = (t.dt.month.to_numpy(), None)
+                self.feat["quarter"] = (t.dt.quarter.to_numpy(), None)
+        self._prepare_series(P)
+        self._prepare_cut(P)
+
+    def _prepare_series(self, P):
+        df = self.df
+        cols = [c for c, p in self.prof.items() if p.kind == "numeric"]
+        self.series, self.series_feat, self.series_price, self.series_time = None, {}, {}, None
+        if len(cols) < 2:
+            return
+        if self.time_col is not None:
+            t = df[self.time_col]
+            if t.nunique() < 0.95 * len(t):
+                base = df.assign(__t=t).groupby("__t", sort=True)[cols].mean()
+                tt = base.index.to_numpy()
+                base = base.reset_index(drop=True)
+                self.notes.append("dates repeat: lead-lag uses the daily mean of each numeric column (sums would mix in how many rows a day has)")
+            else:
+                base, tt = df[cols].reset_index(drop=True), t.to_numpy()
+        else:
+            base, tt = df[cols].reset_index(drop=True), None
+        out = {}
+        for c in cols:
+            v = base[c].to_numpy(float)
+            pl = self.prof[c].price_like and np.nanmin(v) > 0
+            if pl:
+                with np.errstate(divide="ignore", invalid="ignore"):
+                    d = np.diff(np.log(v))
+            else:
+                d = np.diff(v)
+            out[c] = np.concatenate([[np.nan], d])
+            self.series_price[c] = bool(pl)
+        self.series = pd.DataFrame(out)
+        self.series_time = tt
+        if tt is not None:
+            tts = pd.Series(pd.to_datetime(tt))
+            self.series_feat = {"weekday": tts.dt.day_of_week.to_numpy(), "month": tts.dt.month.to_numpy()}
+
+    def _prepare_cut(self, P):
+        n = self.n
+        mc = int(round(n * (1 - P.holdout_frac)))
+        if self.time_col is not None and n > 10:
+            t = self.df[self.time_col].to_numpy()
+            ct = t[min(mc, n - 1)]
+            pos = int(np.searchsorted(t, ct, side="left"))
+            if 0 < pos < n:
+                mc = pos
+        sc = None
+        if self.series is not None:
+            if self.series_time is not None:
+                ct = self.df[self.time_col].to_numpy()[min(mc, n - 1)]
+                sc = int(np.searchsorted(self.series_time, ct, side="left"))
+            else:
+                sc = int(round(len(self.series) * (1 - P.holdout_frac)))
+        self.cut = (mc, sc)
+
+    # -------- scrambled copy for the shuffled-data control
+    def scramble(self, rng, P) -> "Table":
+        df = self.df.copy()
+        for c in self.user_cols():
+            if c == self.time_col:
+                continue
+            df[c] = df[c].to_numpy()[rng.permutation(len(df))]
+        t = Table(self.name, df, self.prof, self.time_col, [], [], 0, list(self.notes), scrambled=True)
+        t.prepare(P)
+        return t
+
+
+def build_table(name: str, raw: pd.DataFrame, P) -> Table:
+    df = clean_frame(raw)
+    notes = []
+    df["__row"] = np.arange(1, len(df) + 1)
+    prof = profile_columns(df.drop(columns="__row"))
+    tc = pick_time_col(df, prof)
+    df["__ooo"] = False
+    if tc is not None:
+        if df[tc].isna().any():
+            notes.append(f"{int(df[tc].isna().sum())} rows without a {tc} were left out of the analysis")
+            df = df[df[tc].notna()].reset_index(drop=True)
+        t = df[tc]
+        if len(t) > 2 and t.iloc[0] > t.iloc[-1]:
+            df = df.iloc[::-1].reset_index(drop=True)
+            notes.append("file is newest-first; rows were put in time order")
+            t = df[tc]
+        prevmax = t.cummax().shift(1)
+        df["__ooo"] = (t < prevmax).to_numpy()
+        df = df.sort_values(tc, kind="mergesort").reset_index(drop=True)
+    tab = Table(name, df, prof, tc, notes=notes)
+    nums = [c for c, p in prof.items() if p.kind == "numeric"][:40]
+    if len(df) >= 30 and len(nums) >= 2:
+        cand, tried = scan_relations(df, nums)
+        tab.rel_candidates, tab.rel_tried = cand, tried
+        tab.relations = [r for r in cand if r["rate"] >= 0.999999]
+    tab.monotone = monotone_pairs(df, nums)
+    tab.prepare(P)
+    return tab
+
+
+def monotone_pairs(df, cols, thresh: float = 0.999):
+    """Pairs of numeric columns where one is (nearly) a monotone function of the other."""
+    from scipy.stats import rankdata
+    if len(df) < 30 or len(cols) < 2:
+        return []
+    R = np.column_stack([rankdata(np.nan_to_num(df[c].to_numpy(float), nan=np.nanmedian(df[c].to_numpy(float)))) for c in cols])
+    C = np.corrcoef(R, rowvar=False)
+    return [(cols[i], cols[j]) for i in range(len(cols)) for j in range(i + 1, len(cols)) if abs(C[i, j]) >= thresh]
+
+
+def long_to_wide(tab: Table, P) -> Table | None:
+    """Daily prices in long form (date, symbol, price) become a wide table, one column per symbol."""
+    if tab.time_col is None:
+        return None
+    cats = [c for c in tab.cat_cols() if 2 <= tab.prof[c].n_unique <= 60 and tab.prof[c].dtype == "string"]
+    prices = [c for c, p in tab.prof.items() if p.kind == "numeric" and PRICE_HINT.search(c)]
+    if len(cats) != 1 or len(prices) < 1:
+        return None
+    sym, px = cats[0], prices[0]
+    d = tab.df
+    if d.duplicated([tab.time_col, sym]).mean() > 0.05:
+        return None
+    w = d.pivot_table(index=tab.time_col, columns=sym, values=px, aggfunc="first")
+    w = w.dropna(thresh=int(0.9 * w.shape[1])).ffill().dropna()
+    if len(w) < 60 or w.shape[1] < 2:
+        return None
+    w.columns = [f"{px}[{c}]" for c in w.columns]
+    return build_table(f"{tab.name}::wide({px} by {sym})", w.reset_index(), P)
+
+
+def load_tables(path: str | Path, P) -> list[Table]:
+    out = []
+    for f in list_files(Path(path)):
+        for name, raw in load_file(f):
+            if len(raw) < 30:
+                continue
+            tab = build_table(name, raw, P)
+            out.append(tab)
+            w = long_to_wide(tab, P)
+            if w is not None:
+                out.append(w)
+    return out
