@@ -25,3 +25,5 @@ scratch/
 /areas/congruences/data/zoo.pkl
 /areas/constants/data/zoo_*.jsonl
 /areas/recurrences/data/nested_out.txt
+/areas/patterns/census_pf
+/debunk/fliptree/check
