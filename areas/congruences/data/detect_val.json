@@ -1,0 +1,6431 @@
+{
+"tried": 17526,
+"hits": [
+{
+"seq": "catalan",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n+1)-1",
+"N": 600,
+"nontrivial": 9
+},
+{
+"seq": "catalan",
+"p": 2,
+"rule": "v_p(a(n)) = #carries (n+1)+n",
+"N": 600,
+"nontrivial": 9
+},
+{
+"seq": "catalan",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 600,
+"count_nz": 10
+},
+{
+"seq": "central_trinomial",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_trinomial",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_trinomial",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_trinomial",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 600,
+"count_nz": 64
+},
+{
+"seq": "central_trinomial",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 600,
+"count_nz": 64
+},
+{
+"seq": "central_trinomial",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 600,
+"count_nz": 64
+},
+{
+"seq": "central_trinomial",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 600,
+"count_nz": 64
+},
+{
+"seq": "central_trinomial",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "large_schroeder",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 600,
+"count_nz": 1
+},
+{
+"seq": "large_schroeder",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 600,
+"count_nz": 1
+},
+{
+"seq": "little_schroeder",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "little_schroeder",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "little_schroeder",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_delannoy",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_delannoy",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_delannoy",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "central_delannoy",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "fine",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 2",
+"N": 600,
+"count_nz": 9
+},
+{
+"seq": "involutions",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 600,
+"count_nz": 2
+},
+{
+"seq": "involutions",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 600,
+"count_nz": 2
+},
+{
+"seq": "involutions",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "involutions",
+"p": 5,
+"rule": "p does not divide a(n) iff p does not divide n+1",
+"N": 600,
+"count_nz": 481
+},
+{
+"seq": "derangements",
+"p": 2,
+"rule": "p does not divide a(n) iff n even",
+"N": 600,
+"count_nz": 301
+},
+{
+"seq": "derangements",
+"p": 2,
+"rule": "p does not divide a(n) iff p does not divide n+1",
+"N": 600,
+"count_nz": 301
+},
+{
+"seq": "arrangements",
+"p": 2,
+"rule": "p does not divide a(n) iff n even",
+"N": 600,
+"count_nz": 301
+},
+{
+"seq": "arrangements",
+"p": 2,
+"rule": "p does not divide a(n) iff p does not divide n+1",
+"N": 600,
+"count_nz": 301
+},
+{
+"seq": "arrangements",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 600,
+"count_nz": 601
+},
+{
+"seq": "narayana_sq",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n+1)-1",
+"N": 300,
+"nontrivial": 8
+},
+{
+"seq": "narayana_sq",
+"p": 2,
+"rule": "v_p(a(n)) = #carries (n+1)+n",
+"N": 300,
+"nontrivial": 8
+},
+{
+"seq": "narayana_sq",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 300,
+"count_nz": 9
+},
+{
+"seq": "narayana_alt",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 300,
+"count_nz": 9
+},
+{
+"seq": "narayana_3",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 300,
+"count_nz": 9
+},
+{
+"seq": "narayana_3",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 300,
+"count_nz": 301
+},
+{
+"seq": "zigzag",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 500,
+"count_nz": 501
+},
+{
+"seq": "secant",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 250,
+"count_nz": 251
+},
+{
+"seq": "secant",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 250,
+"count_nz": 251
+},
+{
+"seq": "secant",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 250,
+"count_nz": 251
+},
+{
+"seq": "secant",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 250,
+"count_nz": 251
+},
+{
+"seq": "tangent",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 249,
+"count_nz": 1
+},
+{
+"seq": "tangent",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 249,
+"count_nz": 1
+},
+{
+"seq": "tangent",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 249,
+"count_nz": 250
+},
+{
+"seq": "tangent",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 249,
+"count_nz": 250
+},
+{
+"seq": "genocchi",
+"p": 3,
+"rule": "v_p(a(n)) = v_p(n)",
+"N": 250,
+"nontrivial": 6
+},
+{
+"seq": "genocchi",
+"p": 3,
+"rule": "p does not divide a(n) iff p does not divide n",
+"N": 250,
+"count_nz": 167
+},
+{
+"seq": "genocchi",
+"p": 5,
+"rule": "v_p(a(n)) = v_p(n)",
+"N": 250,
+"nontrivial": 4
+},
+{
+"seq": "genocchi",
+"p": 5,
+"rule": "p does not divide a(n) iff p does not divide n",
+"N": 250,
+"count_nz": 200
+},
+{
+"seq": "fubini",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "fubini",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "fubini",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "sets_of_lists",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "sets_of_lists",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "sets_of_lists",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "sets_of_lists",
+"p": 3,
+"rule": "p does not divide a(n) iff p does not divide n+1",
+"N": 260,
+"count_nz": 174
+},
+{
+"seq": "sets_of_lists",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div3",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div3",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div3",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div3",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div4",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_order_div4",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_order_div4",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div4",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div5",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div5",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div5",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div5",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_order_div6",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_order_div6",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_order_div6",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "setpart_blocks_le3",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_no_2cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_no_2cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_no_2cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_odd_cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_odd_cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_odd_cycles",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "perm_cycles_le3",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_cycles_le3",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 260,
+"count_nz": 2
+},
+{
+"seq": "perm_cycles_le3",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "partial_bijections_like",
+"p": 2,
+"rule": "p does not divide a(n) iff n even",
+"N": 260,
+"count_nz": 131
+},
+{
+"seq": "partial_bijections_like",
+"p": 2,
+"rule": "p does not divide a(n) iff p does not divide n+1",
+"N": 260,
+"count_nz": 131
+},
+{
+"seq": "partial_bijections_like",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "partial_bijections_like",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 260,
+"count_nz": 261
+},
+{
+"seq": "B(0,1,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n+1)-1",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(0,1,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #carries (n+1)+n",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(0,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,1,0,1)",
+"p": 3,
+"rule": "v_p(a(n)) = #carries (n+1)+n",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(0,1,0,1)",
+"p": 5,
+"rule": "v_p(a(n)) = #carries (n+1)+n",
+"N": 330,
+"nontrivial": 5
+},
+{
+"seq": "B(0,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,1,0,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,1,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff n = p^k - 1",
+"N": 330,
+"count_nz": 9
+},
+{
+"seq": "B(0,2,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(0,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 81
+},
+{
+"seq": "B(1,0,1,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 81
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,1,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(1,0,2,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,0,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,1,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,1,2,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-1)",
+"p": 3,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(1,2,0,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,0,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(1,2,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n)/(p-1)",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n)",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #carries n+n",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #digits equal p-1",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 3,
+"rule": "v_p(a(n)) = #carries n+n",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 5,
+"rule": "v_p(a(n)) = #carries n+n",
+"N": 330,
+"nontrivial": 5
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 81
+},
+{
+"seq": "B(2,0,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 81
+},
+{
+"seq": "B(2,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(2,0,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(2,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 181
+},
+{
+"seq": "B(2,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,1,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 181
+},
+{
+"seq": "B(2,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,0,2,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,1)",
+"p": 3,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(2,1,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,1,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,1,2,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,0,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-1)",
+"p": 3,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(2,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,2)",
+"p": 3,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 6
+},
+{
+"seq": "B(2,2,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(2,2,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(3,0,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 181
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,1,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,0,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(3,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,0,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,1,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,1,2,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,-2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,3)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-1)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,1,4)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,2)",
+"p": 5,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(3,2,2,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n)/(p-1)",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = s_p(n)",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #carries n+n",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #digits equal 1",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "v_p(a(n)) = #digits equal p-1",
+"N": 330,
+"nontrivial": 8
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,1)",
+"p": 5,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 181
+},
+{
+"seq": "B(4,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,-1)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,-2)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,3)",
+"p": 2,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 1
+},
+{
+"seq": "B(4,0,0,3)",
+"p": 3,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff always",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 2,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 331
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits < p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits <= p/2",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff all digits of n in {0,1}",
+"N": 330,
+"count_nz": 52
+},
+{
+"seq": "B(4,0,0,4)",
+"p": 3,
+"rule": "p does not divide a(n) iff no digit p-1",
+"N": 330,
+"count_nz": 52
+}
+]
+}

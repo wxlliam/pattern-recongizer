@@ -1,0 +1,20 @@
+  exponent  2: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent  3: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent  4: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent  5: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent  6: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent  7: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent  8: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent  9: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent 10: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent 11: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent 12: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent 13: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent 14: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+  exponent 15: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: False   first failure (n, v_2, s_2(n)) = (3, 3, 2)
+  exponent 16: v_2(sum_k C(n,k)^e) = s_2(n) for all 1 <= n <= 20000: True
+RESULT: even exponents all hold and odd exponents all fail: True
+
+real	0m1.943s
+user	0m2.103s
+sys	0m0.104s

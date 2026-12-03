@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2hXOB97pYxofSEmFGvsgnMbnoLU</id>
+  <title>arXiv Query: search_query=all:"cyclic permutations" AND all:"vincular"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:29:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22cyclic+permutations%22+AND+all:%22vincular%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2107.12353v2</id>
+    <title>Vincular Pattern Avoidance on Cyclic Permutations</title>
+    <updated>2022-01-13T04:42:19Z</updated>
+    <link href="https://arxiv.org/abs/2107.12353v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2107.12353v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pattern avoidance for permutations has been extensively studied, and has been generalized to vincular patterns, where certain elements can be required to be adjacent. In addition, cyclic permutations, i.e., permutations written in a circle rather than a line, have been frequently studied, including in the context of pattern avoidance. We investigate vincular pattern avoidance on cyclic permutations. In particular, we enumerate many avoidance classes of sets of vincular patterns of length 3, including a complete enumeration for all single patterns of length 3. Further, several of the avoidance classes corresponding to a single vincular pattern of length 4 are enumerated by the Catalan numbers. We then study more generally whether sets of vincular patterns of an arbitrary length $k$ can be avoided for arbitrarily long cyclic permutations, in particular investigating the boundary cases of minimal unavoidable sets and maximal avoidable sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-07-26T17:46:39Z</published>
+    <arxiv:comment>To appear in Enumerative Combinatorics and Applications. 32 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Enumer. Comb. Appl. 2(4):PP3 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Rupert Li</name>
+    </author>
+    <arxiv:doi>10.54550/ECA2022V2S4PP3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.54550/ECA2022V2S4PP3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.05651v1</id>
+    <title>Characterizing avoidance in cycles via vincular patterns</title>
+    <updated>2025-05-08T21:16:22Z</updated>
+    <link href="https://arxiv.org/abs/2505.05651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.05651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that cyclic permutations avoiding $321$ are precisely those permutations whose image under the fundamental bijection avoid a set of vincular patterns. We do this by using pattern functions and arrow patterns, in combination with the characterization of $321$ avoidance in terms of equality of the upper bound of the Daiconis-Graham inequalities. We then explore some consequences of this result, including upper and lower bound results on the growth rate of $321$ avoiding cycles.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-08T21:16:22Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.04218v1</id>
+    <title>Arrow pattern avoidance in permutations: structure and enumeration</title>
+    <updated>2026-03-04T16:03:07Z</updated>
+    <link href="https://arxiv.org/abs/2603.04218v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.04218v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns were introduced by Berman and Tenner as a generalization of vincular patterns. They observed that arrow patterns have the potential to bridge the divide between a permutation's cycle notation and its one-line notation; in support of this, they used arrow avoidance to enumerate shallow and cyclic shallow permutations. More recently, $321$-avoiding cyclic permutations were recharacterized entirely in terms of arrow avoidance. Motivated by these results, we initiate a systematic study of arrow avoidance. In this paper, we prove structural results about arrow patterns, including defining arrow-Wilf equivalence, and enumerate several arrow avoidance classes. Finally, we consider the avoidance of pairs of arrow patterns, focusing on cases that prohibit fixed points in the underlying permutation.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-04T16:03:07Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Kassie Archer</name>
+    </author>
+    <author>
+      <name>Robert P. Laudone</name>
+    </author>
+  </entry>
+</feed>

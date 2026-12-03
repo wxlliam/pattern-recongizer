@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/kWftp/KNq9rW4t46+H4VEyvvlhY</id>
+  <title>arXiv Query: search_query=all:"generalized Hofstadter functions"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:24:22Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22generalized+Hofstadter+functions%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00529v2</id>
+    <title>Pointwise order of generalized Hofstadter functions G, H and beyond</title>
+    <updated>2026-05-22T14:41:34Z</updated>
+    <link href="https://arxiv.org/abs/2410.00529v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00529v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hofstadter's G function is recursively defined via $G(0)=0$ and then $G(n)=n-G(G(n-1))$. Following Hofstadter, we vary the number $k$ of nested recursive calls in this equation and obtain a family of functions $(F\_k)$. Here we establish that this family is ordered pointwise: for all $k$ and $n$, we have $F\_k(n) \le F\_{k+1}(n)$. To achieve this, we make a detour via infinite morphic words generalizing the Fibonacci word. We prove various properties of these words, concerning the lengths of substituted prefixes of these words and the number of occurrences of specific letters in these prefixes. We also relate the limits of $\frac{1}{n}F\_k(n)$ to the frequencies of letters in the considered words. We provide a certified formalization of all these results in the Rocq proof assistant.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-01T09:15:10Z</published>
+    <arxiv:primary_category term="cs.DM"/>
+    <arxiv:journal_ref>Journal of Integer Sequences, 2026, 29 (3), pp.26.3.3</arxiv:journal_ref>
+    <author>
+      <name>Pierre Letouzey</name>
+      <arxiv:affiliation>IRIF</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shuo Li</name>
+      <arxiv:affiliation>H3I</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Wolfgang Steiner</name>
+      <arxiv:affiliation>IRIF</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.35994v2</id>
+    <title>Re-Ordering the Generalized Hofstadter Functions G, H, and Beyond</title>
+    <updated>2026-11-26T14:54:04Z</updated>
+    <link href="https://arxiv.org/abs/2610.35994v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.35994v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hofstadter's G function is recursively defined via $G(0) = 0$ and then $G(n) = n-G(G(n -1))$. Following Hofstadter, we vary the number k of nested recursive calls in this equation and obtain a family of functions $(F_k)$. In a previous article, we proved that this family is ordered pointwise: for all k and n, we have $F_k(n) \le F_{k+1}(n)$. Here we propose a much shorter proof of this theorem, without infinite morphic words. The key ingredient for this direct proof is a new formula expressing iterates of the preimages of $F_k$. Thanks to this formula, we also prove several conjectures mentioned in our previous article. In particular we obtain that $F_k(n) &lt; F_{k+1}(n)$ when $n &gt; (k + 1)(k + 6)/2$. We provide a certified formalization of all these results in the Rocq proof assistant.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-26T12:55:10Z</published>
+    <arxiv:comment>v2: various typos, reworked conclusion</arxiv:comment>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Pierre Letouzey</name>
+      <arxiv:affiliation>IRIF</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.12615v5</id>
+    <title>Generalized Hofstadter functions $G, H$ and beyond: numeration systems and discrepancy</title>
+    <updated>2025-04-11T12:30:43Z</updated>
+    <link href="https://arxiv.org/abs/2502.12615v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.12615v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hofstadter's $G$ function is recursively defined via $G(0)=0$ and then $G(n)=n-G(G(n-1))$. Following Hofstadter, a family $(F_k)$ of similar functions is obtained by varying the number $k$ of nested recursive calls in this equation. We study here some Fibonacci-like sequences that are deeply connected with these functions $F_k$. In particular, the Zeckendorf theorem can be adapted to provide digital expansions via sums of terms of these sequences. On these digital expansions, the functions $F_k$ are acting as right shifts of the digits. These Fibonacci-like sequences can be expressed in terms of zeros of the polynomial $X^k{-}X^{k-1}{-}1$. Considering now the discrepancy of each function $F_k$, i.e., the maximal distance between $F_k$ and its linear equivalent, we retrieve the fact that this discrepancy is finite exactly when $k \le 4$. Thanks to that, we solve two twenty-year-old OEIS conjectures stating how close the functions $F_3$ and $F_4$ are from the integer parts of their linear equivalents. Moreover we establish that $F_k$ can coincide exactly with such an integer part only when $k\le 2$, while $F_k$ is almost additive exactly when $k \le 4$. Finally, a nice fractal shape a la Rauzy has been encountered when investigating the discrepancy of $F_3$. Almost all this article has been formalized and verified in the Coq/Rocq proof assistant.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-18T07:56:53Z</published>
+    <arxiv:comment>(v2: add missing files for latex compilation)(v3: add reference to Dilcher 1993 as important previous work; improved results e.g. split positive and negative discrepancies)(v4: same text, force upload of correct title to arxiv metadata)(v5: much better approximations of $Δ_3$ and $Δ_4$, a middle proof via Lagrange instead of Vandermonde)</arxiv:comment>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Pierre Letouzey</name>
+      <arxiv:affiliation>IRIF, PICUBE</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

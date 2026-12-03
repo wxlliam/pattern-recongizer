@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GT6kJsUzGiCJmabEeMx8YHjOCkE</id>
+  <title>arXiv Query: search_query=all:"2-adic valuation" AND all:"binomial sums"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:48:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%222-adic+valuation%22+AND+all:%22binomial+sums%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1912.06919v3</id>
+    <title>Sandpile Groups of Cayley Graphs of $\mathbb{F}_2^r$</title>
+    <updated>2024-04-17T08:01:04Z</updated>
+    <link href="https://arxiv.org/abs/1912.06919v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.06919v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The sandpile group of a connected graph $G$, defined to be the torsion part of the cokernel of the graph Laplacian, is a subtle graph invariant with combinatorial, algebraic, and geometric descriptions. Extending and improving previous works on the sandpile group of hypercubes, we study the sandpile groups of the Cayley graphs of $\mathbb{F}_2^r$, focusing on their poorly understood Sylow-$2$ component. We find the number of Sylow-$2$ cyclic factors for "generic" Cayley graphs and deduce a bound for the non-generic ones. Moreover, we provide a sharp upper bound for their largest Sylow-$2$ cyclic factors. In the case of hypercubes, we give exact formulae for the largest $n-1$ Sylow-$2$ cyclic factors. Some key ingredients of our work include the natural ring structure on these sandpile groups from representation theory, and calculation of the $2$-adic valuations of binomial sums via the combinatorics of carries.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-14T20:24:14Z</published>
+    <arxiv:comment>v2: 19 pages, 1 figure, 1 table; proved Conjecture 6.1 in older version (now Theorem 2.9), change of authorship. v3: 20 pages, 1 figure, 1 table; minor revision from v2</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jiyang Gao</name>
+    </author>
+    <author>
+      <name>Jared Marx-Kuo</name>
+    </author>
+    <author>
+      <name>Vaughan McDonald</name>
+    </author>
+    <author>
+      <name>Chi Ho Yuen</name>
+    </author>
+  </entry>
+</feed>

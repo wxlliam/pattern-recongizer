@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/soadhrKVHWIPUGaakS6C7Nxvm7Y</id>
+  <title>arXiv Query: search_query=all:"ascent sequences" AND all:"vincular"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:54:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ascent+sequences%22+AND+all:%22vincular%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2003.11813v1</id>
+    <title>On $\underline{12}0$-avoiding inversion and ascent sequences</title>
+    <updated>2020-03-26T09:38:15Z</updated>
+    <link href="https://arxiv.org/abs/2003.11813v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.11813v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Yan and the first named author investigated systematically the enumeration of inversion or ascent sequences avoiding vincular patterns of length $3$, where two of the three letters are required to be adjacent. They established many connections with familiar combinatorial families and proposed several interesting conjectures. The objective of this paper is to address two of their conjectures concerning the enumeration of $\underline{12}0$-avoiding inversion or ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-26T09:38:15Z</published>
+    <arxiv:comment>13 pp, comments are welcome</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+  </entry>
+</feed>

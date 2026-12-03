@@ -1,0 +1,232 @@
+{
+"lueroth_beta(c=2)": {
+"ok": true,
+"terms": 28,
+"last_term_bits": 2
+},
+"lueroth_beta(c=3)": {
+"ok": true,
+"terms": 27,
+"last_term_bits": 651
+},
+"lueroth_beta(c=4)": {
+"ok": true,
+"terms": 27,
+"last_term_bits": 762
+},
+"lueroth_beta(c=5)": {
+"ok": true,
+"terms": 25,
+"last_term_bits": 2
+},
+"lueroth_beta(c=6)": {
+"ok": true,
+"terms": 25,
+"last_term_bits": 2
+},
+"lueroth_beta(c=7)": {
+"ok": true,
+"terms": 25,
+"last_term_bits": 2
+},
+"lueroth_beta(c=8)": {
+"ok": true,
+"terms": 24,
+"last_term_bits": 511
+},
+"lueroth_beta(c=9)": {
+"ok": true,
+"terms": 24,
+"last_term_bits": 533
+},
+"lueroth_beta(c=10)": {
+"ok": true,
+"terms": 24,
+"last_term_bits": 552
+},
+"lueroth_beta(c=11)": {
+"ok": true,
+"terms": 24,
+"last_term_bits": 570
+},
+"lueroth_beta(c=12)": {
+"ok": true,
+"terms": 24,
+"last_term_bits": 586
+},
+"lueroth_sqrt3": {
+"ok": true,
+"terms": 27,
+"last_term_bits": 2
+},
+"pierce_sq(c=3)": {
+"ok": true,
+"terms": 9,
+"last_term_bits": 287
+},
+"pierce_sq(c=4)": {
+"ok": true,
+"terms": 9,
+"last_term_bits": 375
+},
+"pierce_sq(c=5)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 221
+},
+"pierce_sq(c=6)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 247
+},
+"pierce_sq(c=7)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 269
+},
+"pierce_sq(c=8)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 287
+},
+"pierce_sq(c=9)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 304
+},
+"pierce_sq(c=10)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 319
+},
+"pierce_sq(c=11)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 332
+},
+"pierce_sq(c=12)": {
+"ok": true,
+"terms": 8,
+"last_term_bits": 344
+},
+"engel_dbl(c=2)": {
+"ok": true,
+"terms": 18,
+"last_term_bits": 313
+},
+"engel_dbl(c=3)": {
+"ok": true,
+"terms": 18,
+"last_term_bits": 451
+},
+"engel_dbl(c=4)": {
+"ok": true,
+"terms": 17,
+"last_term_bits": 275
+},
+"engel_dbl(c=5)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 313
+},
+"engel_dbl(c=6)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 344
+},
+"engel_dbl(c=7)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 371
+},
+"engel_dbl(c=8)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 395
+},
+"engel_dbl(c=9)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 415
+},
+"engel_dbl(c=10)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 434
+},
+"engel_dbl(c=11)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 451
+},
+"engel_dbl(c=12)": {
+"ok": true,
+"terms": 16,
+"last_term_bits": 466
+},
+"engel_prod_fermat": {
+"ok": true,
+"terms": 9,
+"last_term_bits": 257
+},
+"cahen(c=2)": {
+"ok": true,
+"terms": 11
+},
+"cahen(c=3)": {
+"ok": true,
+"terms": 10
+},
+"cahen(c=4)": {
+"ok": true,
+"terms": 10
+},
+"cahen(c=5)": {
+"ok": true,
+"terms": 10
+},
+"cahen(c=6)": {
+"ok": true,
+"terms": 10
+},
+"cahen(c=7)": {
+"ok": true,
+"terms": 10
+},
+"cahen(c=8)": {
+"ok": true,
+"terms": 9
+},
+"engel_q_prod": {
+"ok": true,
+"terms": 52,
+"last_term_bits": 105
+},
+"pierce_q_prod3": {
+"ok": true,
+"terms": 83,
+"last_term_bits": 67
+},
+"fermat_complement": {
+"ok": true,
+"bracket_width_below_2^-": 2992
+},
+"lucas_relation": {
+"ok": true
+},
+"engel_lucas": {
+"ok": true,
+"terms": 18,
+"last_term_bits": 357
+},
+"pierce_f3": {
+"ok": true,
+"terms": 12,
+"last_term_bits": 338
+},
+"engel_f3": {
+"ok": true,
+"terms": 5,
+"last_term_bits": 113
+}
+}

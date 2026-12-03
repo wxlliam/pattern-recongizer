@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JRgQPwWWFGy0zRzEWHn/fif777w</id>
+  <title>arXiv Query: search_query=all:"Luroth series"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:44:19Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Luroth+series%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1311.4784v1</id>
+    <title>A simpler normal number construction for simple Luroth series</title>
+    <updated>2013-11-19T15:48:32Z</updated>
+    <link href="https://arxiv.org/abs/1311.4784v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1311.4784v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Champernowne famously proved that the number $0.(1)(2)(3)(4)(5)(6)(7)(8)(9)(10)(11)(12)...$ formed by concatenating all the integers one after another is normal base 10. We give a generalization of Champernowne's construction to various other digit systems, including generalized Lüroth series with a finite number of digits. For these systems, our construction simplifies a recent construction given by Madritsch and Mance. Along the way we give an estimation of the sum of multinomial coefficients above a tilted hyperplane in Pascal's simplex, which may be of general interest.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-11-19T15:48:32Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Joseph Vandehey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0709.1545v1</id>
+    <title>A non-linear dynamical systems approach to source compression for constrained sources</title>
+    <updated>2007-09-11T08:33:25Z</updated>
+    <link href="https://arxiv.org/abs/0709.1545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0709.1545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We have recently established a strong connection between the Tent map (also known as Generalized Luroth Series or GLS which is a chaotic, ergodic and lebesgue measure preserving non-linear dynamical system) and Arithmetic coding which is a popular source compression algorithm used in international compression standards such as JPEG2000 and H.264. This was for independent and identically distributed binary sources. In this paper, we address the problem of compression of ergodic Markov binary sources with certain words forbidden from the message space. We shall show that GLS can be modified suitably to achieve Shannon's entropy rate for these sources.</summary>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-09-11T08:33:25Z</published>
+    <arxiv:comment>12 pages, 4 figures, this paper is being presented at the International Conference on Non-linear Dynamics and Chaos: Advances and Perspectives, Aberdeen, 17-21 September, 2007</arxiv:comment>
+    <arxiv:primary_category term="nlin.CD"/>
+    <author>
+      <name>Nithin Nagaraj</name>
+    </author>
+    <author>
+      <name>Prabhakar G. Vaidya</name>
+    </author>
+    <author>
+      <name>Rajesh Sundaresan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.02427v1</id>
+    <title>Biologically inspired ChaosNet architecture for Hypothetical Protein Classification</title>
+    <updated>2023-02-05T16:48:49Z</updated>
+    <link href="https://arxiv.org/abs/2302.02427v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.02427v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>ChaosNet is a type of artificial neural network framework developed for classification problems and is influenced by the chaotic property of the human brain. Each neuron of the ChaosNet architecture is the one-dimensional chaotic map called the Generalized Luroth Series (GLS). The addition of GLS as neurons in ChaosNet makes the computations straightforward while utilizing the advantageous elements of chaos. With substantially less data, ChaosNet has been demonstrated to do difficult classification problems on par with or better than traditional ANNs. In this paper, we use Chaosnet to perform a functional classification of Hypothetical proteins [HP], which is indeed a topic of great interest in bioinformatics. The results obtained with significantly lesser training data are compared with the standard machine learning techniques used in the literature.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-05T16:48:49Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sneha K H</name>
+    </author>
+    <author>
+      <name>Adhithya Sudeesh</name>
+    </author>
+    <author>
+      <name>Pramod P Nair</name>
+    </author>
+    <author>
+      <name>Prashanth Suravajhala</name>
+    </author>
+    <arxiv:doi>10.1109/ICECCT56650.2023.10179833</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/ICECCT56650.2023.10179833" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.02423v1</id>
+    <title>ChaosNet: A Chaos based Artificial Neural Network Architecture for Classification</title>
+    <updated>2019-10-06T11:40:40Z</updated>
+    <link href="https://arxiv.org/abs/1910.02423v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.02423v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inspired by chaotic firing of neurons in the brain, we propose ChaosNet -- a novel chaos based artificial neural network architecture for classification tasks. ChaosNet is built using layers of neurons, each of which is a 1D chaotic map known as the Generalized Luroth Series (GLS) which has been shown in earlier works to possess very useful properties for compression, cryptography and for computing XOR and other logical operations. In this work, we design a novel learning algorithm on ChaosNet that exploits the topological transitivity property of the chaotic GLS neurons. The proposed learning algorithm gives consistently good performance accuracy in a number of classification tasks on well known publicly available datasets with very limited training samples. Even with as low as 7 (or fewer) training samples/class (which accounts for less than 0.05% of the total available data), ChaosNet yields performance accuracies in the range 73.89 % - 98.33 %. We demonstrate the robustness of ChaosNet to additive parameter noise and also provide an example implementation of a 2-layer ChaosNet for enhancing classification accuracy. We envisage the development of several other novel learning algorithms on ChaosNet in the near future.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-06T11:40:40Z</published>
+    <arxiv:comment>27 pages, 23 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Harikrishnan Nellippallil Balakrishnan</name>
+    </author>
+    <author>
+      <name>Aditi Kathpalia</name>
+    </author>
+    <author>
+      <name>Snehanshu Saha</name>
+    </author>
+    <author>
+      <name>Nithin Nagaraj</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/nlin/0608051v1</id>
+    <title>Joint Entropy Coding and Encryption using Robust Chaos</title>
+    <updated>2006-08-22T06:53:20Z</updated>
+    <link href="https://arxiv.org/abs/nlin/0608051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/nlin/0608051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We propose a framework for joint entropy coding and encryption using Chaotic maps. We begin by observing that the message symbols can be treated as the symbolic sequence of a discrete dynamical system. For an appropriate choice of the dynamical system, we could back-iterate and encode the message as the initial condition of the dynamical system. We show that such an encoding achieves Shannon's entropy and hence optimal for compression. It turns out that the appropriate discrete dynamical system to achieve optimality is the piecewise-linear Generalized Luroth Series (GLS) and further that such an entropy coding technique is exactly equivalent to the popular Arithmetic Coding algorithm. GLS is a generalization of Arithmetic Coding with different modes of operation.
+  GLS preserves the Lebesgue measure and is ergodic. We show that these properties of GLS enable a framework for joint compression and encryption and thus give a justification of the recent work of Grangetto et al. and Wen et al. Both these methods have the obvious disadvantage of the key length being equal to the message length for strong security. We derive measure preserving piece-wise non-linear GLS (nGLS) and their skewed cousins, which exhibit Robust Chaos. We propose a joint entropy coding and encryption framework using skewed-nGLS and demonstrate Shannon's desired sensitivity to the key parameter. Potentially, our method could improve the security and key efficiency over Grangetto's method while still maintaining the total compression ratio. This is a new area of research with promising applications in communications.</summary>
+    <category term="nlin.CD" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-08-22T06:53:20Z</published>
+    <arxiv:comment>24 pages, 18 figures, A version of this work was recently presented at the National Conference on Mathematical Foundations of Coding, Complexity, Computation and Cryptography IISc., Bangalore, July 20-22nd, 2006</arxiv:comment>
+    <arxiv:primary_category term="nlin.CD"/>
+    <author>
+      <name>Nithin Nagaraj</name>
+    </author>
+    <author>
+      <name>Prabhakar G Vaidya</name>
+    </author>
+    <author>
+      <name>Kishor G Bhat</name>
+    </author>
+  </entry>
+</feed>

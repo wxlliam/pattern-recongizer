@@ -1,0 +1,44 @@
+[
+	{
+		"number": 279555,
+		"data": "1,1,2,5,15,51,189,746,3091,13311,59146,269701,1256820,5966001,28773252,140695923,696332678,3483193924,17589239130,89575160517,459648885327,2374883298183,12346911196912,64555427595970,339276669116222,1791578092326881,9501960180835998",
+		"name": "Number of length n inversion sequences avoiding the patterns 110, 210, 120, and 010.",
+		"comment": [
+			"A length n inversion sequence e_1e_2...e_n is a sequence of integers where 0 \u003c= e_i \u003c= i-1. The term a(n) counts those length n inversion sequences with no entries e_i, e_j, e_k (where i\u003cj\u003ck) such that e_j \u003e e_k and e_i \u003e= e_k. This is the same as the set of length n inversion sequences avoiding 010, 110, 120, and 210.",
+			"It can be shown that this sequence also counts the length n inversion sequences with no entries e_i, e_j, e_k (where i\u003cj\u003ck) such that e_i \u003c\u003e e_j \u003e=e_k and e_i \u003e= e_k. This is the same as the set of length n inversion sequences avoiding 010, 100, 120, and 210.",
+			"From _Andrei Asinowski_, Jan 22 2025: (Start)",
+			"It also enumerates seven other classes of inversion sequences defined by avoidance of four patterns of length 3 (case 166 in Callan and Mansour).",
+			"It also enumerates inversion sequences that avoid the patterns 011 and 201, and inversion sequences that avoid the patterns 011 and 210.",
+			"For n \u003e= 1, it also enumerates strong rectangulations that avoid T-shaped joints. (End)"
+		],
+		"link": [
+			"Jay Pantone, \u003ca href=\"/A279555/b279555.txt\"\u003eTable of n, a(n) for n = 0..500\u003c/a\u003e",
+			"Andrei Asinowski and Michaela A. Polley, \u003ca href=\"https://arxiv.org/abs/2501.11781\"\u003ePatterns in rectangulations. Part I: T-like patterns, inversion sequence classes I(010, 101, 120, 201) and I(011, 201), and rushed Dyck paths\u003c/a\u003e, arXiv:2501.11781 [math.CO], 2025.",
+			"Nathan Britt and Nicholas Beaton, \u003ca href=\"https://arxiv.org/abs/2512.21943\"\u003eCompleting the enumeration of inversion sequences avoiding triples of relations\u003c/a\u003e, arXiv:2512.21943 [math.CO], 2025. See p. 3.",
+			"David Callan and Toufik Mansour, \u003ca href=\"https://math.colgate.edu/~integers/x78/x78.pdf\"\u003eInversion sequences avoiding quadruple length-3 patterns\u003c/a\u003e, Integers, 23 (2023), Article A78.",
+			"Megan A. Martinez and Carla D. Savage, \u003ca href=\"https://arxiv.org/abs/1609.08106\"\u003ePatterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations\u003c/a\u003e, arXiv:1609.08106 [math.CO], 2016.",
+			"Jay Pantone, \u003ca href=\"https://doi.org/10.54550/ECA2024V4S4R25\"\u003eThe enumeration of inversion sequences avoiding the patterns 201 and 210\u003c/a\u003e, Enumerative Combinatorics and Applications, 4:4 (2024), Article S2R25.",
+			"Chunyan Yan and Zhicong Lin, \u003ca href=\"https://arxiv.org/abs/1912.03674\"\u003eInversion sequences avoiding pairs of patterns\u003c/a\u003e, arXiv:1912.03674 [math.CO], 2019."
+		],
+		"formula": [
+			"a(n) ~ c * (1 + sqrt(2))^(2*n) / n^(3/2), where c = 0.00391075995650885016134430802... - _Vaclav Kotesovec_, Jan 23 2025"
+		],
+		"example": [
+			"The length 3 inversion sequences avoiding (010, 110, 120, 210) are 000, 001, 002, 011, 012.",
+			"The length 4 inversion sequences avoiding (010, 110, 120, 210) are 0000, 0001, 0002, 0003, 0011, 0012, 0013, 0021, 0022, 0023, 0111, 0112, 0113, 0122, 0123."
+		],
+		"xref": [
+			"Cf. A263777, A263778, A263779, A263780, A279551, A279552, A279553, A279554, A279556, A279557, A279558, A279559, A279560, A279561, A279562, A279563, A279564, A279565, A279566, A279567, A279568, A279569, A279570, A279571, A279572, A279573."
+		],
+		"keyword": "nonn",
+		"offset": "0,3",
+		"author": "_Megan A. Martinez_, Dec 16 2016",
+		"ext": [
+			"a(10)-a(26) from _Alois P. Heinz_, Jan 05 2017"
+		],
+		"references": 27,
+		"revision": 33,
+		"time": "2026-01-02T09:30:35-05:00",
+		"created": "2017-01-16T14:20:23-05:00"
+	}
+]

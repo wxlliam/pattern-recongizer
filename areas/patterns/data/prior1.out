@@ -1,0 +1,79 @@
+== A000085 Number of self-inverse permutations on n letters, also known as involutions; number of sta FOUND: ['avoid', 'pattern', 'consecutive', 'fixed point']
+     | a(n) is the number of permutations of [n] that avoid the consecutive patterns 123 and 132. Proof. Write a self-inverse permutation in standard cycle form: smallest entry in each cycle in first position, first entries decreasing. F
+     | Number of homomorphisms of the cyclic group Z[2] into the symmetric group S[n] (see proof of Theorem 1 from Godsil et al.).
+     | Filippo Disanto and Thomas Wiehe, <a href="https://arxiv.org/abs/1210.6908">Some instances of a sub-permutation problem on pattern avoiding permutations</a>, arXiv preprint arXiv:1210.6908 [math.CO], 2012.
+     | Adam M. Goyt, <a href="https://arxiv.org/abs/math/0603481">Avoidance of partitions of a 3-element set</a>, arXiv:math/0603481 [math.CO], 2006.
+     | Toufik Mansour and Mark Shattuck, <a href="https://doi.org/10.2298/AADM121130023M">Partial matchings and pattern avoidance</a>, Appl. Anal. Discrete Math. 7(1) (2013), 25-50. - From _N. J. A. Sloane_, Jan 04 2013
+     | Robertas Petuchovas, <a href="https://arxiv.org/abs/1611.02934">Asymptotic analysis of the cyclic structure of permutations</a>, arXiv:1611.02934 [math.CO], 2016. See p. 6.
+== A005043 Riordan numbers: a(n) = (n-1)*(2*a(n-1) + 3*a(n-2))/(n+1). FOUND: ['avoid', 'pattern', 'derangement', 'consecutive']
+     | a(n) = number of 321-avoiding permutations on [n] in which each left-to-right maximum is a descent (i.e., is followed by a smaller number). For example, a(4) counts 4123, 3142, 2143. - _David Callan_, Jul 20 2005
+     | a(n) is the number of derangements of {1,2,...,n} having genus 0. The genus g(p) of a permutation p of {1,2,...,n} is defined by g(p)=(1/2)[n+1-z(p)-z(cp')], where p' is the inverse permutation of p, c = 234...n1 = (1,2,...,n), an
+     | Ryan J. Amaral, Juan B. Gil, and Michael D. Weiner, <a href="https://arxiv.org/abs/2609.27096">Motzkin paths, 321-avoiding permutations, and standard Young tableaux with rows of equal parity</a>, arXiv:2609.27096 [math.CO], 2026. 
+     | Kassie Archer and Robert P. Laudone, <a href="https://arxiv.org/abs/2603.04218">Arrow pattern avoidance in permutations: structure and enumeration</a>, arXiv:2603.04218 [math.CO], 2026. See pp. 3, 15.
+     | Jean Luc Baril, <a href="https://doi.org/10.37236/665">Classical sequences revisited with permutations avoiding dotted pattern</a>, Electron. J. Combin. 18 (2011), Art. P178.
+     | David Callan, <a href="https://doi.org/10.1016/j.disc.2008.11.019">Pattern avoidance in "flattened" partitions</a>, Discrete Math. 309 (2009), 4187-4191.
+     | William Y. C. Chen, Eva Y. P. Deng, and Laura L. M. Yang, <a href="https://arxiv.org/abs/math/0602298">Riordan paths and derangements</a>, arXiv:math/0602298 [math.CO], 2006.
+     | Sergi Elizalde, Philip Hanlon, and Patricia Hersh, <a href="https://arxiv.org/abs/2610.07303">Complexes of pattern-avoiding injective words</a>, arXiv:2610.07303 [math.CO], 2026. See p. 6.
+     | Sergei Kitaev, Pavel Salimov, Christopher Severs and Henning Úlfarsson, <a href="http://staff.ru.is/henningu/papers/maps/maps.pdf">Restricted non-separable planar maps and some pattern avoiding permutations</a>, 2012. - From _N. J
+     | Piera Manara and Claudio Perelli Cippo, <a href="https://web.archive.org/web/20150911054805/http://www.mat.unisi.it/newsito/puma/public_html/22_2/manara_perelli-cippo.pdf">The fine structure of 4321 avoiding involutions and 321 av
+     | Zhousheng Mei and Suijie Wang, <a href="https://arxiv.org/abs/1804.06265">Pattern Avoidance of Generalized Permutations</a>, arXiv:1804.06265 [math.CO], 2018.
+     | The a(0) = 1 through a(6) = 15 lone-child-avoiding (no vertices of outdegree 1) ordered rooted trees with n + 1 vertices (ranked by A358376):
+== A135307 Number of Dyck paths of semilength n that do not contain the string UDDU. FOUND: []
+== A001037 Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with bea FOUND: ['cyclic perm', 'fixed point']
+     | "Number of binary Lyndon words" means: number of binary strings inequivalent modulo rotation (cyclic permutation) of the digits and not having a period smaller than n. This provides a link to A103314, since these strings correspon
+     | Per Alexandersson and Joakim Uhlin, <a href="https://arxiv.org/abs/1908.00083">Cyclic sieving, skew Macdonald polynomials and Schur positivity</a>, arXiv:1908.00083 [math.CO], 2019.
+== A006603 Generalized Fibonacci numbers. FOUND: []
+== A098569 Row sums of the triangle of triangular binomial coefficients given by A098568. FOUND: ['avoid', 'pattern', 'vincular', 'ascent sequence', 'inversion sequence', 'Claesson']
+     | A permutation p avoids a pattern q if it has no subsequence that is order-isomorphic to q. For example, p avoids the pattern 132 if it has no subsequence abc with a < c < b.
+     | Barred pattern avoidance considers permutations that avoid a pattern except in a special case. Given a barred pattern q, we may form two patterns, q1 = the sequence of unbarred letters of q and q2 = the sequence of all letters of 
+     | A permutation p avoids barred pattern q if every instance of q1 in p is embedded in a copy of q2 in p. In other words, p avoids q1, except in the special case that a copy of q1 is a subsequence of a copy of q2.
+     | For example, if q=5{bar 1}32{bar 4}, then q1=532 and q2 = 51324. p avoids q if every for decreasing subsequence acd of length 3 in p, one can find letters b and e so that the subsequence abcde of p has b < d < c < e < a.
+     | Also the number of permutations in S_n avoiding {bar 4}25{bar 1}3 (i.e., every occurrence of 253 is contained in an occurrence of a 42513). - _Lara Pudwell_, Apr 25 2008 (see the Claesson-Dukes-Kitaev article)
+     | a(n) is also the number of length n permutations that simultaneously avoid the bivincular patterns (132,{2},{}) and (132,{},{2}). - _Christian Bean_, Mar 25 2015
+     | a(n) is also the number of length n permutations that simultaneously avoid the bivincular patterns (123,{2},{}) and (123,{},{2}). These are the same as the permutations avoiding {bar 4}23{bar 1}5. - _Christian Bean_, Jun 03 2015
+     | a(n) is the number of ascent sequences [d(1), d(2), ..., d(n)] A022493 for which d(k) comes from the interval [0, d(k-1)] or equals 1 + max([d(1), d(2), ..., d(k-1)]) = 1 + asc([d(1), d(2), ..., d(k-1)]) where asc(.) counts the as
+     | Christian Bean, A. Claesson and H. Ulfarsson, <a href="https://arxiv.org/abs/1512.03226">Simultaneous Avoidance of a Vincular and a Covincular Pattern of Length 3</a>, arXiv preprint arXiv:1512.03226 [math.CO], 2015-2017.
+     | Beáta Bényi, Toufik Mansour, and José L. Ramírez, <a href="https://arxiv.org/abs/2309.06518">Pattern Avoidance in Weak Ascent Sequences</a>, arXiv:2309.06518 [math.CO], 2023.
+     | Mireille Bousquet-Mélou, Anders Claesson, Mark Dukes, and Sergey Kitaev, <a href="https://arxiv.org/abs/0806.0666">(2+2)-free posets, ascent sequences and pattern avoiding permutations</a>, arXiv:0806.0666 [math.CO], 2008-2009.
+     | William Y. C. Chen, Alvin Y. L. Dai, Theodore Dokos, Tim Dwyer, and Bruce E. Sagan, <a href="https://doi.org/10.37236/2472">On 021-Avoiding Ascent Sequences, Electron. J. Combin.</a> 20(1) (2013), Art. P76.
+     | CombOS - Combinatorial Object Server, <a href="https://combos.org/jump">Generate pattern-avoiding permutations</a>.
+     | Mark Dukes and Peter R. W. McNamara, <a href="https://arxiv.org/abs/1807.11505">Refining the bijections among ascent sequences, (2+2)-free posets, integer matrices and pattern-avoiding permutations</a>, arXiv:1807.11505 [math.CO],
+     | Zhicong Lin and Sherry H. F. Yan, <a href="https://doi.org/10.1016/j.amc.2019.124672">Vincular patterns in inversion sequences</a>, Appl. Math. Comput. 364 (2020), Art. 124672.
+     | Lara Pudwell, <a href="https://faculty.valpo.edu/lpudwell/papers/pudwell_thesis.pdf">Enumeration Schemes for Pattern-Avoiding Words and Permutations</a>, Ph. D. Dissertation, Math. Dept., Rutgers Univ., May 2008.
+     | Lara Pudwell, <a href="https://doi.org/10.37236/301">Enumeration schemes for permutations avoiding barred patterns</a>, Electron. J. Combin. 17(1) (2010), Art. R29.
+== A047970 Antidiagonal sums of nexus numbers (A047969). FOUND: ['avoid', 'pattern', 'cyclic perm', 'vincular', 'inversion sequence', 'fixed point']
+     | A permutation p avoids a pattern q if it has no subsequence that is order-isomorphic to q. For example, p avoids the pattern 132 if it has no subsequence abc with a < c < b.
+     | Barred pattern avoidance considers permutations that avoid a pattern except in a special case. Given a barred pattern q, we may form two patterns, q1 = the sequence of unbarred letters of q and q2 = the sequence of all letters of 
+     | A permutation p avoids barred pattern q if every instance of q1 in p is embedded in a copy of q2 in p. In other words, p avoids q1, except in the special case that a copy of q1 is a subsequence of a copy of q2.
+     | For example, if q=5{bar 1}32{bar 4}, then q1=532 and q2 = 51324. p avoids q if every for decreasing subsequence acd of length 3 in p, one can find letters b and e so that the subsequence abcde of p has b < d < c < e < a. (End)
+     | Apparently, also the number of permutations in S_n avoiding {bar 3}{bar 1}542 (i.e., every occurrence of 542 is contained in an occurrence of a 31542). - _Lara Pudwell_, Apr 25 2008
+     | a(n) counts the cyclic permutations of [n+2] that avoid the vincular pattern 12-3-4, i.e., the pattern 1234 where the 1 and 2 are required to be adjacent. - _Rupert Li_, Jul 27 2021
+     | David Callan, <a href="https://arxiv.org/abs/1111.3088">The number of bar(31)542-avoiding permutations</a>, arXiv:1111.3088 [math.CO], 2011.
+     | Rupert Li, <a href="https://arxiv.org/abs/2107.12353">Vincular Pattern Avoidance on Cyclic Permutations</a>, arXiv:2107.12353 [math.CO], 2021.
+     | Zhicong Lin and Sherry H. F. Yan, <a href="https://doi.org/10.1016/j.amc.2019.124672">Vincular patterns in inversion sequences</a>, Applied Mathematics and Computation (2020), Vol. 364, 124672.
+     | Megan A. Martinez and Carla D. Savage, <a href="https://arxiv.org/abs/1609.08106">Patterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations</a>, arXiv:1609.08106 [math.CO], 2016.
+     | Lara Pudwell, <a href="http://faculty.valpo.edu/lpudwell/papers/pudwell_thesis.pdf">Enumeration Schemes for Pattern-Avoiding Words and Permutations</a>, Ph. D. Dissertation, Math. Dept., Rutgers University, May 2008.
+     | Lara Pudwell, <a href="https://doi.org/10.37236/301">Enumeration schemes for permutations avoiding barred patterns</a>, El. J. Combinat. 17 (1) (2010) R29.
+     | Chunyan Yan and Zhicong Lin, <a href="https://arxiv.org/abs/1912.03674">Inversion sequences avoiding pairs of patterns</a>, arXiv:1912.03674 [math.CO], 2019.
+== A030186 a(n) = 3*a(n-1) + a(n-2) - a(n-3) for n >= 3, a(0)=1, a(1)=2, a(2)=7. FOUND: []
+== A162970 Number of 2-cycles in all involutions of {1,2,...,n}. FOUND: []
+== A187306 Alternating sum of Motzkin numbers A001006. FOUND: ['avoid', 'pattern']
+     | Also gives the number of simple permutations of each length that avoid the pattern 321 (i.e., are the union of two increasing sequences, and in one line notation contain no nontrivial block of values which form an interval). There
+     | M. H. Albert and V. Vatter, <a href="https://arxiv.org/abs/1301.3122">Generating and enumerating 321-avoiding and skew-merged simple permutations</a>, arXiv preprint arXiv:1301.3122 [math.CO], 2013. - _N. J. A. Sloane_, Feb 11 201
+== A002026 Generalized ballot numbers (first differences of Motzkin numbers). FOUND: ['avoid', 'pattern', 'consecutive']
+     | For n >= 1, a(n) is the number of length n permutations sorted to the identity by a consecutive-123-avoiding stack followed by a classical-21-avoiding stack. - _Kai Zheng_, Aug 28 2020
+     | Colin Defant and Kai Zheng, <a href="https://arxiv.org/abs/2008.12297">Stack-Sorting with Consecutive-Pattern-Avoiding Stacks</a>, arXiv:2008.12297 [math.CO], 2020.
+     | Anthony J. Guttmann and Iwan Jensen, <a href="https://arxiv.org/abs/2208.06744">Self-avoiding walks and polygons crossing a domain on the square and hexagonal lattices</a>, arXiv:2208.06744 [math-ph], 2022; Journal of Physics A: M
+## arxiv all:"cyclic permutations" AND all:"vincular" e9f597ee64ee None
+     - 2107.12353v2 2021 Vincular Pattern Avoidance on Cyclic Permutations
+     - 2505.05651v1 2025 Characterizing avoidance in cycles via vincular patterns
+     - 2603.04218v1 2026 Arrow pattern avoidance in permutations: structure and enumeration
+## arxiv all:"cyclic permutations" AND all:"pattern" AND all:"involutions" AND all:avoiding dc6914593609 None
+## arxiv all:"cyclic permutations" AND all:avoiding AND all:"Lyndon" c3a923058e98 None
+## arxiv all:"cyclic permutations" AND all:"consecutive pattern" ba3a896587c2 None
+## arxiv all:"fixed points" AND all:"consecutive patterns" AND all:"321-avoiding" 8e7134b92b5a None
+## arxiv all:"pattern-avoiding" AND all:"consecutive" AND all:"classical" AND all:"Dyck paths" AND all:"UDDU" dff565d4b25e None
+## arxiv all:derangements AND all:"pattern-avoiding" AND all:"Schroder" 8cf522931494 None
+## arxiv all:derangements AND all:"vincular patterns" c442c960bec7 None
+     - 2504.14713v1 2025 Avoidance of vincular patterns by flattened derangements
+     - 2609.29392v1 2026 Arrow-Wilf equivalences and enumerative results for short arrow patterns

@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/5/lNmu/kFwPqh9OA3+20uelEmBk</id>
+  <title>arXiv Query: search_query=all:"Pierce expansions"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:44:11Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Pierce+expansions%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>17</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2304.14162v2</id>
+    <title>Hausdorff dimensions in Pierce expansions</title>
+    <updated>2024-07-31T10:51:26Z</updated>
+    <link href="https://arxiv.org/abs/2304.14162v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2304.14162v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The digits of Pierce expansion obey the law of large numbers, the central limit theorem, and the law of the iterated logarithm in the Lebesgue measure sense. We calculate the Hausdorff dimensions of the exceptional sets of each of the three laws. We further determine the Hausdorff dimensions of certain sets arising in Pierce expansions.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-04-27T13:00:47Z</published>
+    <arxiv:comment>46 pages; proof of Lemma 4.6 revised; typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Acta Arith. 215 (2024) 115-160</arxiv:journal_ref>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+    <arxiv:doi>10.4064/aa230427-18-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4064/aa230427-18-3" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.14280v3</id>
+    <title>On the error-sum function of Pierce expansions</title>
+    <updated>2024-02-03T19:30:44Z</updated>
+    <link href="https://arxiv.org/abs/2302.14280v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.14280v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the error-sum function of Pierce expansions. Some basic properties of the error-sum function are analyzed. We also examine the fractal property of the graph of it by calculating the Hausdorff dimension, the box-counting dimension, and the covering dimension of the graph.</summary>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-28T03:29:31Z</published>
+    <arxiv:comment>31 pages; typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CA"/>
+    <arxiv:journal_ref>J. Fractal Geom. 10 (2023) 389-421</arxiv:journal_ref>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+    <arxiv:doi>10.4171/JFG/142</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4171/JFG/142" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.03373v2</id>
+    <title>Faithfulness and fractal (quasi-)equivalence principles for Perron, Engel, and Pierce expansions</title>
+    <updated>2026-07-10T07:46:08Z</updated>
+    <link href="https://arxiv.org/abs/2510.03373v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.03373v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish several unifying principles that clarify the fractal properties of classical number expansions, which are generalized by the Perron expansions. In particular, we prove the fractal equivalence principle for the positive and alternating Perron expansions, the fractal quasi-equivalence principle for the classical and modified Engel expansions, and the fractal quasi-equivalence principle for the Pierce expansions in the Perron and traditional notations. These results explain several known analogies and show that the Hausdorff dimension of sets defined by one expansion often coincides with that for another. The proofs rely on faithful families of coverings. In addition to deriving a range of known theorems as direct corollaries of previous results, our approach yields new fractal properties of the Engel and Pierce expansions and provides a systematic framework for transferring Hausdorff dimension properties between different expansions.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-03T12:18:19Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Math. Anal. Appl. 565 (2027) 130926</arxiv:journal_ref>
+    <author>
+      <name>Mykola Moroz</name>
+    </author>
+    <arxiv:doi>10.1016/j.jmaa.2026.130926</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jmaa.2026.130926" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.00946v1</id>
+    <title>Baire-category transfer between Engel and Pierce expansions</title>
+    <updated>2026-10-01T02:29:15Z</updated>
+    <link href="https://arxiv.org/abs/2610.00946v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.00946v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we construct an explicit correspondence between Engel and Pierce expansion digit sequences, obtained by adding $n-2$ to the $n$th Engel expansion digit, and show that it induces a homeomorphism from the set of irrationals in the unit interval onto the complement of a countable dense subset of this set. This yields a transfer principle for Baire category between the two expansions, and we determine exactly which Borel classes are preserved. We then identify this homeomorphism with the composition of two maps considered by Moroz (2027), and study the continuity of the second map, which sends modified Engel expansions to Pierce expansions. We determine its set of discontinuities, show that every discontinuity is a jump, and prove that the map is nowhere monotone. In particular, this confirms, for this map, the nowhere monotonicity and the continuity outside the exceptional set conjectured by Moroz (2027). As applications, we characterize the non-increasing position-dependent weights for which the associated series of Pierce expansion digits diverges on a comeager set, and we relate the convergence exponents of the Engel and Pierce expansion digit sequences.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-01T02:29:15Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.10081v1</id>
+    <title>A singular homeomorphism between Pierce expansions and continued fraction expansions</title>
+    <updated>2026-11-06T14:14:45Z</updated>
+    <link href="https://arxiv.org/abs/2611.10081v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.10081v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the map $Θ$ which sends each $x\in[0,1]$ to the number whose continued fraction digits are the first Pierce expansion digit of $x$ and the gaps between two consecutive Pierce expansion digits of $x$. We investigate the regularity of $Θ$ and $Θ^{-1}$, including the optimal Hölder exponent of $Θ^{-1}$, and the local and Hausdorff dimensions of the push-forwards of the Lebesgue measure under $Θ$ and $Θ^{-1}$. We also study the differentiability of $Θ$ at rational and irrational points, and calculate the Hausdorff dimension of the set of points at which $Θ$ has an infinite derivative.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-06T14:14:45Z</published>
+    <arxiv:comment>26 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.30919v1</id>
+    <title>Upper and lower fluctuations in Shallit's law of leap years in Pierce expansions</title>
+    <updated>2026-09-25T07:34:01Z</updated>
+    <link href="https://arxiv.org/abs/2609.30919v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.30919v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Shallit's law of leap years in Pierce expansions gives, for Lebesgue-almost every $x\in[0,1]$, the upper and lower limits of a normalized difference between $Nx$ and the number of leap years up to the year $N$ determined by the Pierce expansion digits of $x$. In this paper, we show that, for every $x\in[0,1]$, both limits are determined by the lower limit of a normalized logarithm of the product of the first $n$ digits of $x$. In particular, the upper and lower limits always have the same absolute value. As applications, we characterize the sets of points with prescribed upper and lower limits, and show that each of these sets, if non-empty, is dense in $[0,1]$ and its intersection with any non-empty open subset of $[0,1]$ has full Hausdorff dimension. We also compare these sets with the sets defined by the growth rate of the digits, and show that, for each finite parameter, their difference has full Hausdorff dimension.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-25T07:34:01Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.18855v2</id>
+    <title>Exceptional sets to Shallit's law of leap years in Pierce expansions</title>
+    <updated>2025-01-19T10:18:39Z</updated>
+    <link href="https://arxiv.org/abs/2404.18855v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.18855v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In his 1994 work, Shallit introduced a rule for determining leap years that generalizes both the historically used Julian calendar and the contemporary Gregorian calendar. This rule depends on a so-called intercalation sequence. According to what we term Shallit's law of leap years, almost every point of the interval $[0,1]$ with respect to Lebesgue measure has the same limsup and liminf, respectively, of a quotient defined in terms of the number of leap years determined by the rule using the Pierce expansion digit sequence as an intercalation sequence. In this paper, we show that the set of exceptions to this law is dense and has full Hausdorff dimension in $[0,1]$, and that the exceptional set intersected with any non-empty open subset of $[0,1]$ has full Hausdorff dimension in $[0,1]$. As a more general result, we establish that for certain subsets of $[0,1]$ concerning the limiting behavior of Pierce expansion digits, intersecting with a non-empty open subset of $[0,1]$ preserves the Hausdorff dimension.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-29T16:48:33Z</published>
+    <arxiv:comment>20 pages; Theorem 1.1(i) revised; typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Math. Anal. Appl. 545 (2025), 129124</arxiv:journal_ref>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+    <arxiv:doi>10.1016/j.jmaa.2024.129124</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jmaa.2024.129124" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.26594v1</id>
+    <title>Uniform lower bounds for the average length of finite Pierce expansions</title>
+    <updated>2026-10-19T15:39:11Z</updated>
+    <link href="https://arxiv.org/abs/2610.26594v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.26594v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For integers $1\leq a\leq b$, the length of the finite Pierce expansion of $a/b$ is the number of steps of the iteration $r\mapsto b\bmod r$ which starts at $a$ and ends at zero. Erdős and Shallit (1991) proved that the average of these lengths over $1\leq a\leq b$ is bounded below by a positive constant times $\log\log b$, and suggested that it is at least of order $\log b$. In this paper, we prove that the average length is at least $\sqrt{2\log b}-3(\log b)^{1/4}-11$ for every $b\geq2$. We also show that, for each $0&lt;c&lt;\sqrt2$, the proportion of numerators $a$ for which the length is less than $c\sqrt{\log b}$ tends to zero exponentially fast in $\sqrt{\log b}$, with an explicit rate. Our approach refines the interval-counting argument of Erdős and Shallit by restricting the product of the initial digits. As applications, we obtain similar bounds for reduced fractions and for numerators in a fixed congruence class.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-19T15:39:11Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Min Woong Ahn</name>
+    </author>
+  </entry>
+</feed>

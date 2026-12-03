@@ -1,0 +1,8602 @@
+[
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[F|2^n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 0,
+"b": "pierce:S+[F|2^n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 1,
+"b": "pierce:S+[F|2^n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 633.9
+},
+{
+"a": "lueroth:S+[U31|2^n]",
+"a_offset": 1,
+"b": "lueroth:S+[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 145.2
+},
+{
+"a": "cf:S-[U31|2^n]",
+"a_offset": 1,
+"b": "cf:S-[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.4
+},
+{
+"a": "engel:S-[U31|2^n]",
+"a_offset": 1,
+"b": "engel:S-[F|2^n]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1846.8
+},
+{
+"a": "lueroth:S-[U31|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.2
+},
+{
+"a": "cf:P+[U31|2^n]",
+"a_offset": 1,
+"b": "cf:P+[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.1
+},
+{
+"a": "engel:P+[U31|2^n]",
+"a_offset": 1,
+"b": "engel:P+[F|2^n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1804.6
+},
+{
+"a": "pierce:P+[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2^n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1873.5
+},
+{
+"a": "altsylv:P+[U31|2^n]",
+"a_offset": 1,
+"b": "altsylv:P+[F|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 890.8
+},
+{
+"a": "lueroth:P+[U31|2^n]",
+"a_offset": 1,
+"b": "lueroth:P+[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 130.2
+},
+{
+"a": "cf:P-[U31|2^n]",
+"a_offset": 1,
+"b": "cf:P-[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.2
+},
+{
+"a": "engel:P-[U31|2^n]",
+"a_offset": 1,
+"b": "engel:P-[F|2^n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1862.7
+},
+{
+"a": "pierce:P-[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:P-[F|2^n]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1825.1
+},
+{
+"a": "altsylv:P-[U31|2^n]",
+"a_offset": 1,
+"b": "altsylv:P-[F|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 506.9
+},
+{
+"a": "lueroth:P-[U31|2^n]",
+"a_offset": 1,
+"b": "lueroth:P-[F|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.4
+},
+{
+"a": "cantor:P+[F|2^n+1]",
+"a_offset": 1,
+"b": "sylv:S+[F|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 668.5
+},
+{
+"a": "cantor:sqrt(5)",
+"a_offset": 0,
+"b": "sylv:S+[F|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 668.5
+},
+{
+"a": "sylv:S+[F|2^n+1]",
+"a_offset": 1,
+"b": "cantor:P+[F|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 668.5
+},
+{
+"a": "cantor:sqrt(5)",
+"a_offset": 0,
+"b": "cantor:P+[F|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 668.5
+},
+{
+"a": "engel:P+[F|2n]",
+"a_offset": 1,
+"b": "engel:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:P+[U31|n]",
+"a_offset": 1,
+"b": "engel:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 0,
+"b": "engel:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 1,
+"b": "engel:P+[F|2^n-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1600.6
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "pierce:P+[F|2n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "pierce:P+[U31|n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift2",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift2",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 0,
+"b": "pierce:P+[F|2^n-1]",
+"transform": "shift2",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "altsylv:S+[F|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[F|2n]",
+"a_offset": 1,
+"b": "altsylv:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:S+[U31|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[U31|n]",
+"a_offset": 1,
+"b": "altsylv:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "lueroth:P+[F|2n]",
+"a_offset": 1,
+"b": "lueroth:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:P+[U31|n]",
+"a_offset": 1,
+"b": "lueroth:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 0,
+"b": "lueroth:P+[F|2^n-1]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 1,
+"b": "lueroth:P+[F|2^n-1]",
+"transform": "shift2",
+"terms": 23,
+"surplus_bits": 521.0
+},
+{
+"a": "altsylv:S+[U31|3*2^n]",
+"a_offset": 0,
+"b": "altsylv:S+[F|3*2^n]",
+"transform": "shift2",
+"terms": 8,
+"surplus_bits": 887.2
+},
+{
+"a": "pierce:P-[U31|3*2^n]",
+"a_offset": 1,
+"b": "pierce:P-[F|3*2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1855.6
+},
+{
+"a": "cf:S+[U31|n]",
+"a_offset": 1,
+"b": "cf:S+[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.2
+},
+{
+"a": "engel:S+[U31|n]",
+"a_offset": 1,
+"b": "engel:S+[F|2n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1801.1
+},
+{
+"a": "pierce:S+[U31|n]",
+"a_offset": 1,
+"b": "pierce:S+[F|2n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1755.3
+},
+{
+"a": "altsylv:S+[U31|n]",
+"a_offset": 1,
+"b": "altsylv:S+[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 711.9
+},
+{
+"a": "lueroth:S+[U31|n]",
+"a_offset": 1,
+"b": "lueroth:S+[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 127.3
+},
+{
+"a": "cf:S-[U31|n]",
+"a_offset": 1,
+"b": "cf:S-[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 93.4
+},
+{
+"a": "engel:S-[U31|n]",
+"a_offset": 1,
+"b": "engel:S-[F|2n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1765.1
+},
+{
+"a": "pierce:S-[U31|n]",
+"a_offset": 1,
+"b": "pierce:S-[F|2n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1820.0
+},
+{
+"a": "lueroth:S-[U31|n]",
+"a_offset": 1,
+"b": "lueroth:S-[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.7
+},
+{
+"a": "engel:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "engel:P+[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:P+[U31|n]",
+"a_offset": 1,
+"b": "engel:P+[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 0,
+"b": "engel:P+[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 1,
+"b": "engel:P+[F|2n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1600.6
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[F|2n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "pierce:P+[F|2n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[F|2n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:P+[U31|n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[F|2n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 0,
+"b": "pierce:P+[F|2n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "altsylv:S+[F|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "altsylv:P+[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:S+[U31|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[U31|n]",
+"a_offset": 1,
+"b": "altsylv:P+[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "lueroth:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:P+[F|2n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:P+[U31|n]",
+"a_offset": 1,
+"b": "lueroth:P+[F|2n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 0,
+"b": "lueroth:P+[F|2n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 1,
+"b": "lueroth:P+[F|2n]",
+"transform": "shift2",
+"terms": 23,
+"surplus_bits": 521.0
+},
+{
+"a": "engel:P-[U31|n]",
+"a_offset": 1,
+"b": "engel:P-[F|2n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1766.0
+},
+{
+"a": "pierce:P-[U31|n]",
+"a_offset": 1,
+"b": "pierce:P-[F|2n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "altsylv:P-[U31|n]",
+"a_offset": 1,
+"b": "altsylv:P-[F|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 695.4
+},
+{
+"a": "lueroth:P-[U31|n]",
+"a_offset": 1,
+"b": "lueroth:P-[F|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.3
+},
+{
+"a": "cf:S+[V31|2^n]",
+"a_offset": 1,
+"b": "cf:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "cf:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "cf:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "engel:S+[V31|2^n]",
+"a_offset": 1,
+"b": "engel:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "engel:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "engel:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "pierce:S+[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[L|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "pierce:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:S+[L|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "lueroth:S+[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "lueroth:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "cantor:S+[V31|2^n]",
+"a_offset": 1,
+"b": "cantor:S+[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cantor:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "cantor:S+[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cf:S-[V31|2^n]",
+"a_offset": 1,
+"b": "cf:S-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "cf:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "cf:S-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "engel:S-[V31|2^n]",
+"a_offset": 1,
+"b": "engel:S-[L|2^n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "engel:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "engel:S-[L|2^n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "pierce:S-[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:S-[L|2^n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "pierce:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:S-[L|2^n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "lueroth:S-[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "lueroth:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "cf:P+[V31|2^n]",
+"a_offset": 1,
+"b": "cf:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "cf:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "cf:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "engel:P+[V31|2^n]",
+"a_offset": 1,
+"b": "engel:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "engel:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "engel:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "pierce:P+[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[L|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "pierce:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:P+[L|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "altsylv:P+[V31|2^n]",
+"a_offset": 1,
+"b": "altsylv:P+[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "altsylv:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P+[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "lueroth:P+[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P+[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "engel:P-[V31|2^n]",
+"a_offset": 1,
+"b": "engel:P-[L|2^n]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "engel:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "engel:P-[L|2^n]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "pierce:P-[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:P-[L|2^n]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "pierce:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:P-[L|2^n]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "altsylv:P-[V31|2^n]",
+"a_offset": 1,
+"b": "altsylv:P-[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "altsylv:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P-[L|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "lueroth:P-[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:P-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "lueroth:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P-[L|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 1,
+"b": "pierce:P+[L|2^n+1]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 633.9
+},
+{
+"a": "cf:S+[V31|n]",
+"a_offset": 1,
+"b": "cf:S+[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.5
+},
+{
+"a": "engel:S+[V31|n]",
+"a_offset": 1,
+"b": "engel:S+[L|2n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1728.9
+},
+{
+"a": "pierce:S+[V31|n]",
+"a_offset": 1,
+"b": "pierce:S+[L|2n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1748.8
+},
+{
+"a": "lueroth:S+[V31|n]",
+"a_offset": 1,
+"b": "lueroth:S+[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.6
+},
+{
+"a": "cf:S-[V31|n]",
+"a_offset": 1,
+"b": "cf:S-[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.0
+},
+{
+"a": "engel:S-[V31|n]",
+"a_offset": 1,
+"b": "engel:S-[L|2n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1716.6
+},
+{
+"a": "pierce:S-[V31|n]",
+"a_offset": 1,
+"b": "pierce:S-[L|2n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1798.2
+},
+{
+"a": "lueroth:S-[V31|n]",
+"a_offset": 1,
+"b": "lueroth:S-[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.4
+},
+{
+"a": "cf:P+[V31|n]",
+"a_offset": 1,
+"b": "cf:P+[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.2
+},
+{
+"a": "engel:P+[V31|n]",
+"a_offset": 1,
+"b": "engel:P+[L|2n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1727.2
+},
+{
+"a": "pierce:P+[V31|n]",
+"a_offset": 1,
+"b": "pierce:P+[L|2n]",
+"transform": "shift1",
+"terms": 42,
+"surplus_bits": 1709.6
+},
+{
+"a": "sylv:P+[V31|n]",
+"a_offset": 1,
+"b": "sylv:P+[L|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 832.7
+},
+{
+"a": "lueroth:P+[V31|n]",
+"a_offset": 1,
+"b": "lueroth:P+[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.3
+},
+{
+"a": "cf:P-[V31|n]",
+"a_offset": 1,
+"b": "cf:P-[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.5
+},
+{
+"a": "engel:P-[V31|n]",
+"a_offset": 1,
+"b": "engel:P-[L|2n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1763.7
+},
+{
+"a": "pierce:P-[V31|n]",
+"a_offset": 1,
+"b": "pierce:P-[L|2n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1762.8
+},
+{
+"a": "lueroth:P-[V31|n]",
+"a_offset": 1,
+"b": "lueroth:P-[L|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.3
+},
+{
+"a": "pierce:sqrt(2)",
+"a_offset": 0,
+"b": "pierce:S+[P|2^n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 379.1
+},
+{
+"a": "pierce:P+[P|2^n-1]",
+"a_offset": 1,
+"b": "pierce:S+[P|2^n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 375.9
+},
+{
+"a": "pierce:sqrt(2)",
+"a_offset": 1,
+"b": "pierce:S+[P|2^n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 375.9
+},
+{
+"a": "altsylv:sqrt(2)",
+"a_offset": 0,
+"b": "altsylv:S+[P|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 559.8
+},
+{
+"a": "cantor:P+[P|2^n+1]",
+"a_offset": 1,
+"b": "sylv:S+[P|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 611.0
+},
+{
+"a": "sylv:S+[P|2^n+1]",
+"a_offset": 1,
+"b": "cantor:P+[P|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 611.0
+},
+{
+"a": "pierce:sqrt(2)",
+"a_offset": 1,
+"b": "pierce:P+[P|2^n-1]",
+"transform": "shift1",
+"terms": 9,
+"surplus_bits": 375.9
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[U31|2^n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 0,
+"b": "pierce:S+[U31|2^n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 638.2
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 1,
+"b": "pierce:S+[U31|2^n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 633.9
+},
+{
+"a": "lueroth:S+[F|2^n]",
+"a_offset": 1,
+"b": "lueroth:S+[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 145.2
+},
+{
+"a": "cf:S-[F|2^n]",
+"a_offset": 1,
+"b": "cf:S-[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.4
+},
+{
+"a": "engel:S-[F|2^n]",
+"a_offset": 1,
+"b": "engel:S-[U31|2^n]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1846.8
+},
+{
+"a": "lueroth:S-[F|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.2
+},
+{
+"a": "cf:P+[F|2^n]",
+"a_offset": 1,
+"b": "cf:P+[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.1
+},
+{
+"a": "engel:P+[F|2^n]",
+"a_offset": 1,
+"b": "engel:P+[U31|2^n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1804.6
+},
+{
+"a": "pierce:P+[F|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[U31|2^n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1873.5
+},
+{
+"a": "altsylv:P+[F|2^n]",
+"a_offset": 1,
+"b": "altsylv:P+[U31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 890.8
+},
+{
+"a": "lueroth:P+[F|2^n]",
+"a_offset": 1,
+"b": "lueroth:P+[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 130.2
+},
+{
+"a": "cf:P-[F|2^n]",
+"a_offset": 1,
+"b": "cf:P-[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.2
+},
+{
+"a": "engel:P-[F|2^n]",
+"a_offset": 1,
+"b": "engel:P-[U31|2^n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1862.7
+},
+{
+"a": "pierce:P-[F|2^n]",
+"a_offset": 1,
+"b": "pierce:P-[U31|2^n]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1825.1
+},
+{
+"a": "altsylv:P-[F|2^n]",
+"a_offset": 1,
+"b": "altsylv:P-[U31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 506.9
+},
+{
+"a": "lueroth:P-[F|2^n]",
+"a_offset": 1,
+"b": "lueroth:P-[U31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.4
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 1,
+"b": "pierce:P+[U31|2^n+1]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 633.9
+},
+{
+"a": "pierce:P-[F|3*2^n]",
+"a_offset": 1,
+"b": "pierce:P-[U31|3*2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1855.6
+},
+{
+"a": "cf:S+[F|2n]",
+"a_offset": 1,
+"b": "cf:S+[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.2
+},
+{
+"a": "engel:S+[F|2n]",
+"a_offset": 1,
+"b": "engel:S+[U31|n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1801.1
+},
+{
+"a": "pierce:S+[F|2n]",
+"a_offset": 1,
+"b": "pierce:S+[U31|n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1755.3
+},
+{
+"a": "altsylv:S+[F|2n]",
+"a_offset": 1,
+"b": "altsylv:S+[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 711.9
+},
+{
+"a": "lueroth:S+[F|2n]",
+"a_offset": 1,
+"b": "lueroth:S+[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 127.3
+},
+{
+"a": "cf:S-[F|2n]",
+"a_offset": 1,
+"b": "cf:S-[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 93.4
+},
+{
+"a": "engel:S-[F|2n]",
+"a_offset": 1,
+"b": "engel:S-[U31|n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1765.1
+},
+{
+"a": "pierce:S-[F|2n]",
+"a_offset": 1,
+"b": "pierce:S-[U31|n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1820.0
+},
+{
+"a": "lueroth:S-[F|2n]",
+"a_offset": 1,
+"b": "lueroth:S-[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.7
+},
+{
+"a": "engel:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "engel:P+[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:P+[F|2n]",
+"a_offset": 1,
+"b": "engel:P+[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 0,
+"b": "engel:P+[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1604.5
+},
+{
+"a": "engel:sqrt(5)",
+"a_offset": 1,
+"b": "engel:P+[U31|n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1600.6
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[U31|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "pierce:P+[U31|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:P+[F|2n]",
+"a_offset": 1,
+"b": "pierce:P+[U31|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[U31|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "pierce:S+[F|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[U31|n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "pierce:S+[U31|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[U31|n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "pierce:sqrt(5)",
+"a_offset": 0,
+"b": "pierce:P+[U31|n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 300.8
+},
+{
+"a": "altsylv:S+[F|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "altsylv:P+[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:P+[F|2n]",
+"a_offset": 1,
+"b": "altsylv:P+[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "altsylv:S+[U31|2^n]",
+"a_offset": 0,
+"b": "altsylv:P+[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 471.8
+},
+{
+"a": "lueroth:P+[F|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:P+[U31|n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:P+[F|2n]",
+"a_offset": 1,
+"b": "lueroth:P+[U31|n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 0,
+"b": "lueroth:P+[U31|n]",
+"transform": "shift1",
+"terms": 24,
+"surplus_bits": 523.3
+},
+{
+"a": "lueroth:sqrt(5)",
+"a_offset": 1,
+"b": "lueroth:P+[U31|n]",
+"transform": "shift2",
+"terms": 23,
+"surplus_bits": 521.0
+},
+{
+"a": "engel:P-[F|2n]",
+"a_offset": 1,
+"b": "engel:P-[U31|n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1766.0
+},
+{
+"a": "pierce:P-[F|2n]",
+"a_offset": 1,
+"b": "pierce:P-[U31|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 305.1
+},
+{
+"a": "altsylv:P-[F|2n]",
+"a_offset": 1,
+"b": "altsylv:P-[U31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 695.4
+},
+{
+"a": "lueroth:P-[F|2n]",
+"a_offset": 1,
+"b": "lueroth:P-[U31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.3
+},
+{
+"a": "cf:S+[L|2^n]",
+"a_offset": 1,
+"b": "cf:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "cf:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "cf:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "engel:S+[L|2^n]",
+"a_offset": 1,
+"b": "engel:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "engel:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "engel:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "pierce:S+[L|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "pierce:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "lueroth:S+[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "lueroth:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "cantor:S+[L|2^n]",
+"a_offset": 1,
+"b": "cantor:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cantor:QS+[3,0,-2]",
+"a_offset": 1,
+"b": "cantor:S+[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cf:S-[L|2^n]",
+"a_offset": 1,
+"b": "cf:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "cf:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "cf:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "engel:S-[L|2^n]",
+"a_offset": 1,
+"b": "engel:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "engel:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "engel:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "pierce:S-[L|2^n]",
+"a_offset": 1,
+"b": "pierce:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "pierce:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "lueroth:S-[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "lueroth:QS-[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "cf:P+[L|2^n]",
+"a_offset": 1,
+"b": "cf:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "cf:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "cf:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "engel:P+[L|2^n]",
+"a_offset": 1,
+"b": "engel:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "engel:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "engel:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "pierce:P+[L|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "pierce:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "altsylv:P+[L|2^n]",
+"a_offset": 1,
+"b": "altsylv:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "altsylv:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "lueroth:P+[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P+[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "engel:P-[L|2^n]",
+"a_offset": 1,
+"b": "engel:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "engel:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "engel:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "pierce:P-[L|2^n]",
+"a_offset": 1,
+"b": "pierce:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "pierce:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "pierce:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "altsylv:P-[L|2^n]",
+"a_offset": 1,
+"b": "altsylv:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "altsylv:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "lueroth:P-[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "lueroth:QP-[3,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P-[V31|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "cf:S+[L|2n]",
+"a_offset": 1,
+"b": "cf:S+[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.5
+},
+{
+"a": "engel:S+[L|2n]",
+"a_offset": 1,
+"b": "engel:S+[V31|n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1728.9
+},
+{
+"a": "pierce:S+[L|2n]",
+"a_offset": 1,
+"b": "pierce:S+[V31|n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1748.8
+},
+{
+"a": "lueroth:S+[L|2n]",
+"a_offset": 1,
+"b": "lueroth:S+[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.6
+},
+{
+"a": "cf:S-[L|2n]",
+"a_offset": 1,
+"b": "cf:S-[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.0
+},
+{
+"a": "engel:S-[L|2n]",
+"a_offset": 1,
+"b": "engel:S-[V31|n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1716.6
+},
+{
+"a": "pierce:S-[L|2n]",
+"a_offset": 1,
+"b": "pierce:S-[V31|n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1798.2
+},
+{
+"a": "lueroth:S-[L|2n]",
+"a_offset": 1,
+"b": "lueroth:S-[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.4
+},
+{
+"a": "cf:P+[L|2n]",
+"a_offset": 1,
+"b": "cf:P+[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.2
+},
+{
+"a": "engel:P+[L|2n]",
+"a_offset": 1,
+"b": "engel:P+[V31|n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1727.2
+},
+{
+"a": "pierce:P+[L|2n]",
+"a_offset": 1,
+"b": "pierce:P+[V31|n]",
+"transform": "shift1",
+"terms": 42,
+"surplus_bits": 1709.6
+},
+{
+"a": "sylv:P+[L|2n]",
+"a_offset": 1,
+"b": "sylv:P+[V31|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 832.7
+},
+{
+"a": "lueroth:P+[L|2n]",
+"a_offset": 1,
+"b": "lueroth:P+[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.3
+},
+{
+"a": "cf:P-[L|2n]",
+"a_offset": 1,
+"b": "cf:P-[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.5
+},
+{
+"a": "engel:P-[L|2n]",
+"a_offset": 1,
+"b": "engel:P-[V31|n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1763.7
+},
+{
+"a": "pierce:P-[L|2n]",
+"a_offset": 1,
+"b": "pierce:P-[V31|n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1762.8
+},
+{
+"a": "lueroth:P-[L|2n]",
+"a_offset": 1,
+"b": "lueroth:P-[V31|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.3
+},
+{
+"a": "engel:sqrt(3)",
+"a_offset": 0,
+"b": "engel:P-[U41|2^n-1]",
+"transform": "shift2",
+"terms": 53,
+"surplus_bits": 1862.5
+},
+{
+"a": "lueroth:sqrt(3)",
+"a_offset": 0,
+"b": "lueroth:P-[U41|2^n-1]",
+"transform": "shift2",
+"terms": 26,
+"surplus_bits": 965.1
+},
+{
+"a": "pierce:S+[U41|2^n]",
+"a_offset": 0,
+"b": "pierce:P+[U41|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 427.6
+},
+{
+"a": "pierce:sqrt(3)",
+"a_offset": 1,
+"b": "pierce:P+[U41|n]",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 427.6
+},
+{
+"a": "pierce:S+[U41|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[U41|n]",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 421.9
+},
+{
+"a": "engel:P+[U41|n]",
+"a_offset": 0,
+"b": "engel:P-[U41|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1817.6
+},
+{
+"a": "engel:P+[U41|n]",
+"a_offset": 1,
+"b": "engel:P-[U41|n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1813.7
+},
+{
+"a": "lueroth:P+[U41|n]",
+"a_offset": 0,
+"b": "lueroth:P-[U41|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 128.0
+},
+{
+"a": "lueroth:P+[U41|n]",
+"a_offset": 1,
+"b": "lueroth:P-[U41|n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 126.0
+},
+{
+"a": "cf:QS+[4,0,-2]",
+"a_offset": 1,
+"b": "cf:S+[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.0
+},
+{
+"a": "engel:QS+[4,0,-2]",
+"a_offset": 1,
+"b": "engel:S+[V41|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1814.8
+},
+{
+"a": "pierce:QS+[4,0,-2]",
+"a_offset": 1,
+"b": "pierce:S+[V41|2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1819.2
+},
+{
+"a": "lueroth:QS+[4,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S+[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.9
+},
+{
+"a": "cf:QS-[4,0,-2]",
+"a_offset": 1,
+"b": "cf:S-[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.3
+},
+{
+"a": "engel:QS-[4,0,-2]",
+"a_offset": 1,
+"b": "engel:S-[V41|2^n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1819.5
+},
+{
+"a": "pierce:QS-[4,0,-2]",
+"a_offset": 1,
+"b": "pierce:S-[V41|2^n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1815.4
+},
+{
+"a": "lueroth:QS-[4,0,-2]",
+"a_offset": 1,
+"b": "lueroth:S-[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.9
+},
+{
+"a": "cf:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "cf:P+[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.6
+},
+{
+"a": "engel:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "engel:P+[V41|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1810.0
+},
+{
+"a": "pierce:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "pierce:P+[V41|2^n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1797.4
+},
+{
+"a": "altsylv:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P+[V41|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 874.3
+},
+{
+"a": "lueroth:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P+[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.9
+},
+{
+"a": "engel:QP-[4,0,-2]",
+"a_offset": 1,
+"b": "engel:P-[V41|2^n]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1835.7
+},
+{
+"a": "pierce:QP-[4,0,-2]",
+"a_offset": 1,
+"b": "pierce:P-[V41|2^n]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1852.3
+},
+{
+"a": "sylv:QP-[4,0,-2]",
+"a_offset": 1,
+"b": "sylv:P-[V41|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 741.3
+},
+{
+"a": "altsylv:QP-[4,0,-2]",
+"a_offset": 1,
+"b": "altsylv:P-[V41|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 808.9
+},
+{
+"a": "lueroth:QP-[4,0,-2]",
+"a_offset": 1,
+"b": "lueroth:P-[V41|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.9
+},
+{
+"a": "cantor:P+[V41|2^n-1]",
+"a_offset": 1,
+"b": "sylv:S+[V41|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 917.7
+},
+{
+"a": "sylv:S+[V41|2^n-1]",
+"a_offset": 1,
+"b": "cantor:P+[V41|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 917.7
+},
+{
+"a": "cantor:P+[U3m1|2^n+1]",
+"a_offset": 1,
+"b": "sylv:S+[U3m1|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 839.5
+},
+{
+"a": "sylv:S+[U3m1|2^n+1]",
+"a_offset": 1,
+"b": "cantor:P+[U3m1|2^n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 839.5
+},
+{
+"a": "engel:P+[U3m1|2^n-1]",
+"a_offset": 1,
+"b": "engel:P-[V3m1|2^n]",
+"transform": "shift2",
+"terms": 46,
+"surplus_bits": 1817.5
+},
+{
+"a": "cf:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "cf:S-[J|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "cf:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "cf:S-[J|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "engel:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:S-[J|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "engel:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "engel:S-[J|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "lueroth:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[J|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "lueroth:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:S-[J|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "engel:P-[2^|2^n-1]",
+"a_offset": 1,
+"b": "engel:P-[J|2^n-1]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1807.3
+},
+{
+"a": "cantor:P+[J|2n]",
+"a_offset": 0,
+"b": "cantor:P+[J|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 842.6
+},
+{
+"a": "sylv:S+[2^|2^n]",
+"a_offset": 0,
+"b": "engel:S+[2^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 223.7
+},
+{
+"a": "engel:S+[2^|2^n-1]",
+"a_offset": 0,
+"b": "engel:S+[2^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 223.7
+},
+{
+"a": "pierce:S-[2^|2^n-1]",
+"a_offset": 0,
+"b": "engel:S+[2^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 223.7
+},
+{
+"a": "pierce:S+[2^|2^n+1]",
+"a_offset": 1,
+"b": "pierce:S+[2^|2^n]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1859.1
+},
+{
+"a": "lueroth:S+[2^|2^n-1]",
+"a_offset": 0,
+"b": "lueroth:S+[2^|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.9
+},
+{
+"a": "lueroth:S+[2^|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:S+[2^|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 121.9
+},
+{
+"a": "pierce:S-[2^|2^n+1]",
+"a_offset": 1,
+"b": "pierce:S-[2^|2^n]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1829.4
+},
+{
+"a": "pierce:S+[2^|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[2^|2^n+1]",
+"transform": "shift1",
+"terms": 54,
+"surplus_bits": 1859.1
+},
+{
+"a": "pierce:S-[2^|2^n]",
+"a_offset": 1,
+"b": "pierce:S-[2^|2^n+1]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1829.4
+},
+{
+"a": "cf:P+[2^-1|2^n+1]",
+"a_offset": 0,
+"b": "cf:P-[2^|2^n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 107.2
+},
+{
+"a": "cf:P+[2^-1|2^n+1]",
+"a_offset": 1,
+"b": "cf:P-[2^|2^n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 105.2
+},
+{
+"a": "cf:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "cf:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "cf:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "cf:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "engel:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "engel:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "engel:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "pierce:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "pierce:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "pierce:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "altsylv:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "altsylv:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "altsylv:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "altsylv:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "lueroth:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "lueroth:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:P+[2^|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "engel:P-[J|2^n-1]",
+"a_offset": 1,
+"b": "engel:P-[2^|2^n-1]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1807.3
+},
+{
+"a": "cf:P+[2^-1|3*2^n]",
+"a_offset": 0,
+"b": "cf:P-[2^|3*2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 127.1
+},
+{
+"a": "cf:P+[2^-1|3*2^n]",
+"a_offset": 1,
+"b": "cf:P-[2^|3*2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 125.5
+},
+{
+"a": "cf:P+[2^-1|L(n)]",
+"a_offset": 0,
+"b": "cf:P-[2^|L(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "cf:P+[2^-1|L(n)]",
+"a_offset": 1,
+"b": "cf:P-[2^|L(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 115.9
+},
+{
+"a": "pierce:S-[2^|n^2]",
+"a_offset": 1,
+"b": "engel:S+[2^|n^2]",
+"transform": "shift1",
+"terms": 41,
+"surplus_bits": 1726.6
+},
+{
+"a": "engel:S+[2^|n^2]",
+"a_offset": 1,
+"b": "pierce:S-[2^|n^2]",
+"transform": "shift1",
+"terms": 41,
+"surplus_bits": 1726.6
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 1,
+"b": "engel:S+[2^|T(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1795.9
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 0,
+"b": "engel:S+[2^|T(n)]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "engel:P-[2^-1|2n+1]",
+"a_offset": 1,
+"b": "engel:S+[2^|T(n)]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "pierce:S-[2^|T(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1795.9
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 0,
+"b": "pierce:S-[2^|T(n)]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "engel:P-[2^-1|2n+1]",
+"a_offset": 1,
+"b": "pierce:S-[2^|T(n)]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "pierce:P-[2^|n]",
+"a_offset": 1,
+"b": "engel:P+[2^|n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "engel:P+[2^-1|2n+1]",
+"a_offset": 1,
+"b": "engel:P+[2^|n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "engel:P+[2^|n]",
+"transform": "diff",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 1,
+"b": "engel:P+[2^|n]",
+"transform": "diff",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "engel:P+[2^|n]",
+"a_offset": 1,
+"b": "pierce:P-[2^|n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "engel:P+[2^-1|2n+1]",
+"a_offset": 1,
+"b": "pierce:P-[2^|n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "pierce:P-[2^|n]",
+"transform": "diff",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 1,
+"b": "pierce:P-[2^|n]",
+"transform": "diff",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "cf:P+[2^|n]",
+"a_offset": 0,
+"b": "cf:P-[2^|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.3
+},
+{
+"a": "cf:P+[2^|n]",
+"a_offset": 1,
+"b": "cf:P-[2^|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 111.8
+},
+{
+"a": "pierce:P-[2^+1|n]",
+"a_offset": 1,
+"b": "pierce:P-[2^|2n+1]",
+"transform": "shift1",
+"terms": 41,
+"surplus_bits": 1726.5
+},
+{
+"a": "cf:P+[2^-1|2n]",
+"a_offset": 0,
+"b": "cf:P-[2^|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.0
+},
+{
+"a": "cf:P+[2^-1|2n]",
+"a_offset": 1,
+"b": "cf:P-[2^|2n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 111.4
+},
+{
+"a": "engel:P+[2^|2n]",
+"a_offset": 0,
+"b": "pierce:P-[2^|2n]",
+"transform": "shift1",
+"terms": 42,
+"surplus_bits": 1771.6
+},
+{
+"a": "engel:P+[2^|2n]",
+"a_offset": 1,
+"b": "pierce:P-[2^|2n]",
+"transform": "shift2",
+"terms": 41,
+"surplus_bits": 1765.6
+},
+{
+"a": "sylv:S+[3^|2^n]",
+"a_offset": 0,
+"b": "engel:S+[3^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "engel:S+[3^|2^n-1]",
+"a_offset": 0,
+"b": "engel:S+[3^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S-[3^|2^n-1]",
+"a_offset": 0,
+"b": "engel:S+[3^|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S+[3^|2^n+1]",
+"a_offset": 1,
+"b": "pierce:S+[3^|2^n]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1825.1
+},
+{
+"a": "pierce:S-[3^|2^n+1]",
+"a_offset": 1,
+"b": "pierce:S-[3^|2^n]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1824.5
+},
+{
+"a": "cf:P+[3^-1|2^n]",
+"a_offset": 0,
+"b": "cf:P-[3^|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 101.9
+},
+{
+"a": "cf:QP+[2,2,0]",
+"a_offset": 0,
+"b": "cf:P-[3^|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 101.9
+},
+{
+"a": "cf:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "cf:P-[3^|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 99.9
+},
+{
+"a": "cf:QP+[2,2,0]",
+"a_offset": 1,
+"b": "cf:P-[3^|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 99.9
+},
+{
+"a": "cf:P+[3^-1|3^n]",
+"a_offset": 0,
+"b": "cf:P-[3^|3^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 98.6
+},
+{
+"a": "cf:P+[3^-1|3^n]",
+"a_offset": 1,
+"b": "cf:P-[3^|3^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 96.2
+},
+{
+"a": "pierce:S+[3^|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[3^|2^n+1]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1825.1
+},
+{
+"a": "pierce:S-[3^|2^n]",
+"a_offset": 1,
+"b": "pierce:S-[3^|2^n+1]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1824.5
+},
+{
+"a": "cf:P+[3^-1|2^n+1]",
+"a_offset": 0,
+"b": "cf:P-[3^|2^n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.0
+},
+{
+"a": "cf:P+[3^-1|2^n+1]",
+"a_offset": 1,
+"b": "cf:P-[3^|2^n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 105.7
+},
+{
+"a": "cf:P+[3^-1|2^n-1]",
+"a_offset": 0,
+"b": "cf:P-[3^|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 97.0
+},
+{
+"a": "cf:P+[3^-1|2^n-1]",
+"a_offset": 1,
+"b": "cf:P-[3^|2^n-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 94.7
+},
+{
+"a": "cf:P+[3^-1|3*2^n]",
+"a_offset": 0,
+"b": "cf:P-[3^|3*2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 130.0
+},
+{
+"a": "cf:P+[3^-1|3*2^n]",
+"a_offset": 1,
+"b": "cf:P-[3^|3*2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 128.0
+},
+{
+"a": "cf:P+[3^-1|F(n)]",
+"a_offset": 0,
+"b": "cf:P-[3^|F(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 99.4
+},
+{
+"a": "cf:P+[3^-1|F(n)]",
+"a_offset": 1,
+"b": "cf:P-[3^|F(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 96.4
+},
+{
+"a": "cf:P+[3^-1|L(n)]",
+"a_offset": 0,
+"b": "cf:P-[3^|L(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.6
+},
+{
+"a": "cf:P+[3^-1|L(n)]",
+"a_offset": 1,
+"b": "cf:P-[3^|L(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 102.6
+},
+{
+"a": "cf:P+[3^-1|n!]",
+"a_offset": 0,
+"b": "cf:P-[3^|n!]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 226.4
+},
+{
+"a": "cf:P+[3^-1|n!]",
+"a_offset": 1,
+"b": "cf:P-[3^|n!]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 223.8
+},
+{
+"a": "pierce:S-[3^|n^2]",
+"a_offset": 1,
+"b": "engel:S+[3^|n^2]",
+"transform": "shift1",
+"terms": 32,
+"surplus_bits": 1683.3
+},
+{
+"a": "engel:S+[3^|n^2]",
+"a_offset": 1,
+"b": "pierce:S-[3^|n^2]",
+"transform": "shift1",
+"terms": 32,
+"surplus_bits": 1683.3
+},
+{
+"a": "cf:P+[3^-1|n^2]",
+"a_offset": 0,
+"b": "cf:P-[3^|n^2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 121.6
+},
+{
+"a": "cf:P+[3^-1|n^2]",
+"a_offset": 1,
+"b": "cf:P-[3^|n^2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 117.8
+},
+{
+"a": "pierce:S-[3^|T(n)]",
+"a_offset": 1,
+"b": "engel:S+[3^|T(n)]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "engel:S+[3^|T(n)]",
+"a_offset": 1,
+"b": "pierce:S-[3^|T(n)]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "cf:P+[3^-1|T(n)]",
+"a_offset": 0,
+"b": "cf:P-[3^|T(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 101.5
+},
+{
+"a": "cf:P+[3^-1|T(n)]",
+"a_offset": 1,
+"b": "cf:P-[3^|T(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 99.1
+},
+{
+"a": "cf:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "cf:P+[3^|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.0
+},
+{
+"a": "engel:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "engel:P+[3^|n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "pierce:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "pierce:P+[3^|n]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1802.5
+},
+{
+"a": "altsylv:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "altsylv:P+[3^|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 679.6
+},
+{
+"a": "lueroth:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "lueroth:P+[3^|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "cf:P+[3^-1|n]",
+"a_offset": 0,
+"b": "cf:P-[3^|n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.5
+},
+{
+"a": "cf:P+[3^-1|n]",
+"a_offset": 1,
+"b": "cf:P-[3^|n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 111.9
+},
+{
+"a": "engel:P+[3^|n]",
+"a_offset": 0,
+"b": "pierce:P-[3^|n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1754.7
+},
+{
+"a": "engel:P+[3^-1|2n+1]",
+"a_offset": 0,
+"b": "pierce:P-[3^|n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1754.7
+},
+{
+"a": "engel:P+[3^|n]",
+"a_offset": 1,
+"b": "pierce:P-[3^|n]",
+"transform": "shift2",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "engel:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "pierce:P-[3^|n]",
+"transform": "shift2",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "cf:P+[3^|n]",
+"a_offset": 0,
+"b": "cf:P-[3^|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.7
+},
+{
+"a": "cf:P+[3^-1|2n+1]",
+"a_offset": 0,
+"b": "cf:P-[3^|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.7
+},
+{
+"a": "cf:P+[3^|n]",
+"a_offset": 1,
+"b": "cf:P-[3^|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 113.4
+},
+{
+"a": "cf:P+[3^-1|2n+1]",
+"a_offset": 1,
+"b": "cf:P-[3^|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 113.4
+},
+{
+"a": "engel:P-[3^+1|n]",
+"a_offset": 1,
+"b": "engel:P-[3^|2n+1]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1791.0
+},
+{
+"a": "engel:P+[3^|2n+1]",
+"a_offset": 0,
+"b": "pierce:P-[3^|2n+1]",
+"transform": "shift2",
+"terms": 33,
+"surplus_bits": 1691.2
+},
+{
+"a": "cf:P+[3^-1|2n]",
+"a_offset": 0,
+"b": "cf:P-[3^|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.0
+},
+{
+"a": "cf:P+[3^-1|2n]",
+"a_offset": 1,
+"b": "cf:P-[3^|2n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 121.4
+},
+{
+"a": "engel:P+[3^|2n]",
+"a_offset": 0,
+"b": "pierce:P-[3^|2n]",
+"transform": "shift1",
+"terms": 33,
+"surplus_bits": 1740.4
+},
+{
+"a": "engel:P+[3^|2n]",
+"a_offset": 1,
+"b": "pierce:P-[3^|2n]",
+"transform": "shift2",
+"terms": 32,
+"surplus_bits": 1730.9
+},
+{
+"a": "cf:QS+[3,-2,2]",
+"a_offset": 1,
+"b": "cf:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 95.4
+},
+{
+"a": "cf:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:S+[2^+1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 92.0
+},
+{
+"a": "cf:QS+[3,2,0]",
+"a_offset": 1,
+"b": "cf:S+[2^+1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 92.0
+},
+{
+"a": "engel:QS+[3,-2,2]",
+"a_offset": 1,
+"b": "engel:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1792.6
+},
+{
+"a": "pierce:S+[2^-1|2^n]",
+"a_offset": 0,
+"b": "pierce:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:QS+[3,-2,2]",
+"a_offset": 1,
+"b": "pierce:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:QS+[3,2,0]",
+"a_offset": 0,
+"b": "pierce:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[2^+1|2^n]",
+"transform": "shift2",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "pierce:QS+[3,2,0]",
+"a_offset": 1,
+"b": "pierce:S+[2^+1|2^n]",
+"transform": "shift2",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "altsylv:S+[2^-1|2^n]",
+"a_offset": 0,
+"b": "altsylv:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "altsylv:QS+[3,-2,2]",
+"a_offset": 1,
+"b": "altsylv:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "altsylv:QS+[3,2,0]",
+"a_offset": 0,
+"b": "altsylv:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "lueroth:QS+[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:S+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.6
+},
+{
+"a": "cf:S-[J|2^n]",
+"a_offset": 1,
+"b": "cf:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "cf:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "cf:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "engel:S-[J|2^n]",
+"a_offset": 1,
+"b": "engel:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "engel:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "engel:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "lueroth:S-[J|2^n]",
+"a_offset": 1,
+"b": "lueroth:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "lueroth:QS-[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:S-[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "cf:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "cf:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "cf:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "cf:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "engel:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "engel:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "engel:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "engel:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "pierce:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "pierce:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "pierce:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "pierce:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "altsylv:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "altsylv:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "altsylv:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "altsylv:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "lueroth:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "lueroth:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:P+[2^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "cf:P+[2^|3^n]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|3^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 90.4
+},
+{
+"a": "cf:P+[2^|3^n]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|3^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 87.8
+},
+{
+"a": "cf:P+[2^|2^n+1]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|2^n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.2
+},
+{
+"a": "cf:P+[2^|2^n+1]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|2^n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 107.6
+},
+{
+"a": "engel:P+[2^+1|2^n+1]",
+"a_offset": 0,
+"b": "engel:P-[2^+1|2^n+1]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1758.3
+},
+{
+"a": "engel:P+[2^+1|2^n+1]",
+"a_offset": 1,
+"b": "engel:P-[2^+1|2^n+1]",
+"transform": "shift2",
+"terms": 45,
+"surplus_bits": 1753.3
+},
+{
+"a": "lueroth:P+[2^+1|2^n+1]",
+"a_offset": 0,
+"b": "lueroth:P-[2^+1|2^n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.8
+},
+{
+"a": "lueroth:P+[2^+1|2^n+1]",
+"a_offset": 1,
+"b": "lueroth:P-[2^+1|2^n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 111.2
+},
+{
+"a": "cf:P+[2^|F(n)]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|F(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.8
+},
+{
+"a": "cf:P+[2^|F(n)]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|F(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 120.4
+},
+{
+"a": "cf:P+[2^|L(n)]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|L(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.7
+},
+{
+"a": "cf:P+[2^|L(n)]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|L(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 113.9
+},
+{
+"a": "cf:P+[2^|n!]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|n!]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 867.0
+},
+{
+"a": "cf:P+[2^|n!]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|n!]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 865.0
+},
+{
+"a": "pierce:P-[2^|2n+1]",
+"a_offset": 1,
+"b": "pierce:P-[2^+1|n]",
+"transform": "shift1",
+"terms": 41,
+"surplus_bits": 1726.5
+},
+{
+"a": "engel:S+[J|2n+1]",
+"a_offset": 0,
+"b": "engel:S+[2^+1|2n+1]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1809.4
+},
+{
+"a": "engel:S+[J|2n+1]",
+"a_offset": 1,
+"b": "engel:S+[2^+1|2n+1]",
+"transform": "shift2",
+"terms": 52,
+"surplus_bits": 1805.7
+},
+{
+"a": "cf:P+[2^|2n+1]",
+"a_offset": 0,
+"b": "cf:P-[2^+1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.5
+},
+{
+"a": "cf:P+[2^|2n+1]",
+"a_offset": 1,
+"b": "cf:P-[2^+1|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 110.3
+},
+{
+"a": "engel:S-[2^-1|2n]",
+"a_offset": 1,
+"b": "engel:S+[2^+1|2n]",
+"transform": "shift2",
+"terms": 50,
+"surplus_bits": 1761.2
+},
+{
+"a": "sylv:S-[2^-1|2n]",
+"a_offset": 0,
+"b": "sylv:S+[2^+1|2n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 677.6
+},
+{
+"a": "cf:QS+[3,2,0]",
+"a_offset": 1,
+"b": "cf:S+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 93.5
+},
+{
+"a": "pierce:QS+[3,2,0]",
+"a_offset": 1,
+"b": "pierce:S+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "lueroth:QS+[3,2,0]",
+"a_offset": 1,
+"b": "lueroth:S+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.8
+},
+{
+"a": "cf:QS-[3,2,0]",
+"a_offset": 1,
+"b": "cf:S-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 94.3
+},
+{
+"a": "engel:QS-[3,2,0]",
+"a_offset": 1,
+"b": "engel:S-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1837.9
+},
+{
+"a": "lueroth:QS-[3,2,0]",
+"a_offset": 1,
+"b": "lueroth:S-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.0
+},
+{
+"a": "cf:QP+[3,2,0]",
+"a_offset": 1,
+"b": "cf:P+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.7
+},
+{
+"a": "engel:QP+[3,2,0]",
+"a_offset": 1,
+"b": "engel:P+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 15,
+"surplus_bits": 731.8
+},
+{
+"a": "pierce:QP+[3,2,0]",
+"a_offset": 1,
+"b": "pierce:P+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 16,
+"surplus_bits": 988.0
+},
+{
+"a": "lueroth:QP+[3,2,0]",
+"a_offset": 1,
+"b": "lueroth:P+[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.3
+},
+{
+"a": "cf:QP-[3,2,0]",
+"a_offset": 1,
+"b": "cf:P-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.3
+},
+{
+"a": "engel:QP-[3,2,0]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1765.0
+},
+{
+"a": "pierce:QP-[3,2,0]",
+"a_offset": 1,
+"b": "pierce:P-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1836.3
+},
+{
+"a": "altsylv:QP-[3,2,0]",
+"a_offset": 1,
+"b": "altsylv:P-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 519.3
+},
+{
+"a": "lueroth:QP-[3,2,0]",
+"a_offset": 1,
+"b": "lueroth:P-[2^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.8
+},
+{
+"a": "engel:P+[2^|2^n-1]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 44,
+"surplus_bits": 1814.5
+},
+{
+"a": "engel:P+[2^+1|2^n]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 44,
+"surplus_bits": 1814.5
+},
+{
+"a": "engel:QP+[3,-2,2]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 44,
+"surplus_bits": 1814.5
+},
+{
+"a": "engel:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "engel:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "engel:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "lueroth:P+[2^|2^n-1]",
+"a_offset": 0,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:P+[2^+1|2^n]",
+"a_offset": 0,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:QP+[3,-2,2]",
+"a_offset": 0,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 115.2
+},
+{
+"a": "lueroth:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 115.2
+},
+{
+"a": "lueroth:QP+[3,-2,2]",
+"a_offset": 1,
+"b": "lueroth:P-[2^-1|2^n-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 115.2
+},
+{
+"a": "engel:P+[2^|n]",
+"a_offset": 1,
+"b": "engel:P+[2^-1|2n+1]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "pierce:P-[2^|n]",
+"a_offset": 1,
+"b": "engel:P+[2^-1|2n+1]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1791.6
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1739.2
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 1,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1735.9
+},
+{
+"a": "engel:S+[2^|T(n)]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 1799.2
+},
+{
+"a": "pierce:S-[2^|T(n)]",
+"a_offset": 0,
+"b": "engel:P-[2^-1|2n+1]",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 1799.2
+},
+{
+"a": "lueroth:S+[2^|T(n)]",
+"a_offset": 0,
+"b": "lueroth:P-[2^-1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.4
+},
+{
+"a": "lueroth:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "lueroth:P-[2^-1|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 116.1
+},
+{
+"a": "engel:S+[J|2n]",
+"a_offset": 0,
+"b": "engel:S+[2^-1|2n]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1812.1
+},
+{
+"a": "engel:S+[J|2n]",
+"a_offset": 1,
+"b": "engel:S+[2^-1|2n]",
+"transform": "shift2",
+"terms": 51,
+"surplus_bits": 1805.5
+},
+{
+"a": "pierce:S-[J|2n]",
+"a_offset": 0,
+"b": "pierce:S-[2^-1|2n]",
+"transform": "shift1",
+"terms": 42,
+"surplus_bits": 1761.3
+},
+{
+"a": "pierce:S-[J|2n]",
+"a_offset": 1,
+"b": "pierce:S-[2^-1|2n]",
+"transform": "shift2",
+"terms": 41,
+"surplus_bits": 1754.1
+},
+{
+"a": "cf:S+[2^|T(n)]",
+"a_offset": 0,
+"b": "cf:P-[2^-1|2n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 99.8
+},
+{
+"a": "cf:S+[2^|T(n)]",
+"a_offset": 1,
+"b": "cf:P-[2^-1|2n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 98.2
+},
+{
+"a": "cf:QS+[2,2,0]",
+"a_offset": 1,
+"b": "cf:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.9
+},
+{
+"a": "cf:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "cf:S+[3^-1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.6
+},
+{
+"a": "cf:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "cf:S+[3^-1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.6
+},
+{
+"a": "pierce:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "engel:QS+[2,2,0]",
+"a_offset": 1,
+"b": "engel:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:QS-[2,2,0]",
+"a_offset": 1,
+"b": "engel:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S+[3^+1|2^n]",
+"a_offset": 0,
+"b": "pierce:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:QS+[2,2,0]",
+"a_offset": 1,
+"b": "pierce:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:QS+[4,-2,2]",
+"a_offset": 0,
+"b": "pierce:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:S+[3^-1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "pierce:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "pierce:S+[3^-1|2^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "altsylv:S+[3^+1|2^n]",
+"a_offset": 0,
+"b": "altsylv:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "altsylv:QS+[2,2,0]",
+"a_offset": 1,
+"b": "altsylv:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "altsylv:QS+[4,-2,2]",
+"a_offset": 0,
+"b": "altsylv:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "lueroth:QS+[2,2,0]",
+"a_offset": 1,
+"b": "lueroth:S+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.4
+},
+{
+"a": "cf:QS-[2,2,0]",
+"a_offset": 1,
+"b": "cf:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "engel:S-[3^+1|2^n]",
+"a_offset": 0,
+"b": "engel:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:QS-[2,2,0]",
+"a_offset": 1,
+"b": "engel:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:QS-[4,-2,2]",
+"a_offset": 0,
+"b": "engel:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:S-[3^+1|2^n]",
+"a_offset": 1,
+"b": "engel:S-[3^-1|2^n]",
+"transform": "shift2",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "engel:QS-[4,-2,2]",
+"a_offset": 1,
+"b": "engel:S-[3^-1|2^n]",
+"transform": "shift2",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "engel:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "engel:QS+[2,2,0]",
+"a_offset": 1,
+"b": "pierce:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:QS-[2,2,0]",
+"a_offset": 1,
+"b": "pierce:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "lueroth:QS-[2,2,0]",
+"a_offset": 1,
+"b": "lueroth:S-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.4
+},
+{
+"a": "cf:QP+[2,2,0]",
+"a_offset": 1,
+"b": "cf:P+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 101.9
+},
+{
+"a": "engel:QP+[2,2,0]",
+"a_offset": 1,
+"b": "engel:P+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:QP+[2,2,0]",
+"a_offset": 1,
+"b": "pierce:P+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1827.5
+},
+{
+"a": "altsylv:QP+[2,2,0]",
+"a_offset": 1,
+"b": "altsylv:P+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 660.1
+},
+{
+"a": "lueroth:QP+[2,2,0]",
+"a_offset": 1,
+"b": "lueroth:P+[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.2
+},
+{
+"a": "cf:QP-[2,2,0]",
+"a_offset": 1,
+"b": "cf:P-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "engel:QP-[2,2,0]",
+"a_offset": 1,
+"b": "engel:P-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1786.9
+},
+{
+"a": "pierce:QP-[2,2,0]",
+"a_offset": 1,
+"b": "pierce:P-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1839.1
+},
+{
+"a": "lueroth:QP-[2,2,0]",
+"a_offset": 1,
+"b": "lueroth:P-[3^-1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.4
+},
+{
+"a": "cf:P+[3^|n]",
+"a_offset": 1,
+"b": "cf:P+[3^-1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.0
+},
+{
+"a": "engel:P+[3^|n]",
+"a_offset": 1,
+"b": "engel:P+[3^-1|2n+1]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1749.9
+},
+{
+"a": "pierce:P+[3^|n]",
+"a_offset": 1,
+"b": "pierce:P+[3^-1|2n+1]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1802.5
+},
+{
+"a": "altsylv:P+[3^|n]",
+"a_offset": 1,
+"b": "altsylv:P+[3^-1|2n+1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 679.6
+},
+{
+"a": "lueroth:P+[3^|n]",
+"a_offset": 1,
+"b": "lueroth:P+[3^-1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "cf:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "cf:S+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.4
+},
+{
+"a": "engel:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "engel:S+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1842.6
+},
+{
+"a": "pierce:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "pierce:S+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "lueroth:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "lueroth:S+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 121.2
+},
+{
+"a": "cf:QS-[4,-2,2]",
+"a_offset": 1,
+"b": "cf:S-[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.8
+},
+{
+"a": "engel:QS-[4,-2,2]",
+"a_offset": 1,
+"b": "engel:S-[3^+1|2^n]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "lueroth:QS-[4,-2,2]",
+"a_offset": 1,
+"b": "lueroth:S-[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "cf:QP+[4,-2,2]",
+"a_offset": 1,
+"b": "cf:P+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.7
+},
+{
+"a": "engel:QP+[4,-2,2]",
+"a_offset": 1,
+"b": "engel:P+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1817.2
+},
+{
+"a": "pierce:QP+[4,-2,2]",
+"a_offset": 1,
+"b": "pierce:P+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1782.8
+},
+{
+"a": "lueroth:QP+[4,-2,2]",
+"a_offset": 1,
+"b": "lueroth:P+[3^+1|2^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 126.1
+},
+{
+"a": "cf:P+[3^|3^n]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|3^n]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.7
+},
+{
+"a": "cf:P+[3^|3^n]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|3^n]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 109.2
+},
+{
+"a": "cf:P+[3^|2^n+1]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|2^n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.8
+},
+{
+"a": "cf:P+[3^|2^n+1]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|2^n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.3
+},
+{
+"a": "cantor:P+[3^+1|2^n-1]",
+"a_offset": 1,
+"b": "sylv:S+[3^+1|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 760.9
+},
+{
+"a": "sylv:S+[3^+1|2^n-1]",
+"a_offset": 1,
+"b": "cantor:P+[3^+1|2^n-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 760.9
+},
+{
+"a": "cf:P+[3^|F(n)]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|F(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.4
+},
+{
+"a": "cf:P+[3^|F(n)]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|F(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 116.6
+},
+{
+"a": "cf:P+[3^|L(n)]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|L(n)]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.7
+},
+{
+"a": "cf:P+[3^|L(n)]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|L(n)]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 101.4
+},
+{
+"a": "cf:P+[3^|n!]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|n!]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 927.0
+},
+{
+"a": "cf:P+[3^|n!]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|n!]",
+"transform": "shift2",
+"terms": 56,
+"surplus_bits": 925.4
+},
+{
+"a": "sylv:S-[3^-1|n]",
+"a_offset": 0,
+"b": "sylv:S+[3^+1|n]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 482.8
+},
+{
+"a": "engel:P-[3^|2n+1]",
+"a_offset": 1,
+"b": "engel:P-[3^+1|n]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1791.0
+},
+{
+"a": "cf:P+[3^|2n+1]",
+"a_offset": 0,
+"b": "cf:P-[3^+1|2n+1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.2
+},
+{
+"a": "cf:P+[3^|2n+1]",
+"a_offset": 1,
+"b": "cf:P-[3^+1|2n+1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.6
+},
+{
+"a": "altsylv:S-[3^-1|2n]",
+"a_offset": 0,
+"b": "altsylv:S+[3^+1|2n]",
+"transform": "shift2",
+"terms": 8,
+"surplus_bits": 882.5
+},
+{
+"a": "engel:QS+[4,-1,2]",
+"a_offset": 1,
+"b": "engel:QS+[2,-1,2]",
+"transform": "shift2",
+"terms": 53,
+"surplus_bits": 1812.6
+},
+{
+"a": "sylv:QS+[4,-1,2]",
+"a_offset": 0,
+"b": "sylv:QS+[2,-1,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 445.3
+},
+{
+"a": "pierce:QP-[4,-1,2]",
+"a_offset": 1,
+"b": "pierce:QP-[2,-1,2]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1841.1
+},
+{
+"a": "sylv:QS+[5,0,1]",
+"a_offset": 0,
+"b": "sylv:QS+[2,0,1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 563.9
+},
+{
+"a": "pierce:QS-[5,0,1]",
+"a_offset": 1,
+"b": "pierce:QS-[2,0,1]",
+"transform": "shift2",
+"terms": 44,
+"surplus_bits": 1842.1
+},
+{
+"a": "pierce:QP-[5,0,1]",
+"a_offset": 1,
+"b": "pierce:QP-[2,0,1]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1793.7
+},
+{
+"a": "engel:QS+[4,1,-2]",
+"a_offset": 1,
+"b": "engel:QS+[2,1,-2]",
+"transform": "shift2",
+"terms": 49,
+"surplus_bits": 1818.3
+},
+{
+"a": "cantor:QP+[2,1,-2]",
+"a_offset": 1,
+"b": "sylv:QS+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "sylv:QS+[4,1,-2]",
+"a_offset": 0,
+"b": "sylv:QS+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "cantor:QP+[4,1,-2]",
+"a_offset": 0,
+"b": "sylv:QS+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "sylv:QS+[2,1,-2]",
+"a_offset": 1,
+"b": "cantor:QP+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "sylv:QS+[4,1,-2]",
+"a_offset": 0,
+"b": "cantor:QP+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "cantor:QP+[4,1,-2]",
+"a_offset": 0,
+"b": "cantor:QP+[2,1,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 501.5
+},
+{
+"a": "pierce:QP-[4,1,-2]",
+"a_offset": 1,
+"b": "pierce:QP-[2,1,-2]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1809.7
+},
+{
+"a": "cantor:QP+[2,1,-1]",
+"a_offset": 1,
+"b": "sylv:QS+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "sylv:QS+[5,1,-1]",
+"a_offset": 0,
+"b": "sylv:QS+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "cantor:QP+[5,1,-1]",
+"a_offset": 0,
+"b": "sylv:QS+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "sylv:QS+[2,1,-1]",
+"a_offset": 1,
+"b": "cantor:QP+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "sylv:QS+[5,1,-1]",
+"a_offset": 0,
+"b": "cantor:QP+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "cantor:QP+[5,1,-1]",
+"a_offset": 0,
+"b": "cantor:QP+[2,1,-1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 586.7
+},
+{
+"a": "pierce:QP-[5,1,-1]",
+"a_offset": 1,
+"b": "pierce:QP-[2,1,-1]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1828.1
+},
+{
+"a": "pierce:QS-[2,1,0]",
+"a_offset": 1,
+"b": "engel:QS+[2,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 312.4
+},
+{
+"a": "engel:QS+[2,1,0]",
+"a_offset": 1,
+"b": "pierce:QS-[2,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 312.4
+},
+{
+"a": "sylv:QS+[2,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[2,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 312.4
+},
+{
+"a": "altsylv:QS-[2,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[2,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 312.4
+},
+{
+"a": "cantor:QP+[2,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[2,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 312.4
+},
+{
+"a": "lueroth:QS+[4,-2,0]",
+"a_offset": 1,
+"b": "lueroth:QS+[2,2,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.1
+},
+{
+"a": "pierce:QS-[4,-2,0]",
+"a_offset": 1,
+"b": "pierce:QS-[2,2,-2]",
+"transform": "shift2",
+"terms": 53,
+"surplus_bits": 1819.3
+},
+{
+"a": "cf:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.9
+},
+{
+"a": "cf:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[2,2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.6
+},
+{
+"a": "cf:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "cf:QS+[2,2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.6
+},
+{
+"a": "engel:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:QS-[2,2,0]",
+"a_offset": 1,
+"b": "engel:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:S+[3^+1|2^n]",
+"a_offset": 0,
+"b": "pierce:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:QS+[4,-2,2]",
+"a_offset": 0,
+"b": "pierce:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1870.2
+},
+{
+"a": "pierce:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[2,2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "pierce:QS+[4,-2,2]",
+"a_offset": 1,
+"b": "pierce:QS+[2,2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "altsylv:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "altsylv:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "altsylv:S+[3^+1|2^n]",
+"a_offset": 0,
+"b": "altsylv:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "altsylv:QS+[4,-2,2]",
+"a_offset": 0,
+"b": "altsylv:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 575.8
+},
+{
+"a": "lueroth:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.4
+},
+{
+"a": "cf:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "engel:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:S-[3^+1|2^n]",
+"a_offset": 0,
+"b": "engel:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:QS-[4,-2,2]",
+"a_offset": 0,
+"b": "engel:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1849.5
+},
+{
+"a": "engel:S-[3^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[2,2,0]",
+"transform": "shift2",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "engel:QS-[4,-2,2]",
+"a_offset": 1,
+"b": "engel:QS-[2,2,0]",
+"transform": "shift2",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "engel:S+[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "engel:QS+[2,2,0]",
+"a_offset": 1,
+"b": "pierce:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "lueroth:S-[3^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.4
+},
+{
+"a": "cf:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 101.9
+},
+{
+"a": "engel:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 371.0
+},
+{
+"a": "pierce:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[2,2,0]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1827.5
+},
+{
+"a": "altsylv:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP+[2,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 660.1
+},
+{
+"a": "lueroth:P+[3^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.2
+},
+{
+"a": "cf:P-[3^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QP-[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "engel:P-[3^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QP-[2,2,0]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1786.9
+},
+{
+"a": "pierce:P-[3^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP-[2,2,0]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1839.1
+},
+{
+"a": "lueroth:P-[3^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP-[2,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.4
+},
+{
+"a": "sylv:QS+[3,0,1]",
+"a_offset": 0,
+"b": "engel:QP+[2,2,1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 391.0
+},
+{
+"a": "cantor:QP+[3,0,1]",
+"a_offset": 0,
+"b": "engel:QP+[2,2,1]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 391.0
+},
+{
+"a": "cf:S+[2^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 95.4
+},
+{
+"a": "cf:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[3,-2,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 92.0
+},
+{
+"a": "cf:QS+[3,2,0]",
+"a_offset": 1,
+"b": "cf:QS+[3,-2,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 92.0
+},
+{
+"a": "engel:S+[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1792.6
+},
+{
+"a": "pierce:S+[2^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:S+[2^-1|2^n]",
+"a_offset": 0,
+"b": "pierce:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:QS+[3,2,0]",
+"a_offset": 0,
+"b": "pierce:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1838.9
+},
+{
+"a": "pierce:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[3,-2,2]",
+"transform": "shift2",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "pierce:QS+[3,2,0]",
+"a_offset": 1,
+"b": "pierce:QS+[3,-2,2]",
+"transform": "shift2",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "altsylv:S+[2^+1|2^n]",
+"a_offset": 1,
+"b": "altsylv:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "altsylv:S+[2^-1|2^n]",
+"a_offset": 0,
+"b": "altsylv:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "altsylv:QS+[3,2,0]",
+"a_offset": 0,
+"b": "altsylv:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 697.7
+},
+{
+"a": "lueroth:S+[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.6
+},
+{
+"a": "cf:S-[J|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "cf:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 86.7
+},
+{
+"a": "engel:S-[J|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "engel:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1793.8
+},
+{
+"a": "lueroth:S-[J|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "lueroth:S-[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 102.6
+},
+{
+"a": "cf:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "cf:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "cf:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 111.0
+},
+{
+"a": "engel:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "engel:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "engel:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1811.7
+},
+{
+"a": "pierce:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "pierce:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "pierce:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1828.4
+},
+{
+"a": "altsylv:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "altsylv:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "altsylv:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 708.6
+},
+{
+"a": "lueroth:P+[2^|2^n-1]",
+"a_offset": 1,
+"b": "lueroth:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "lueroth:P+[2^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[3,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.5
+},
+{
+"a": "cf:QP+[2,1,-2]",
+"a_offset": 0,
+"b": "cf:QP-[3,-1,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 96.7
+},
+{
+"a": "cf:QP+[2,1,-2]",
+"a_offset": 1,
+"b": "cf:QP-[3,-1,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 95.1
+},
+{
+"a": "cf:QP+[2,1,-1]",
+"a_offset": 0,
+"b": "cf:QP-[3,-1,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 105.5
+},
+{
+"a": "cf:QP+[2,1,-1]",
+"a_offset": 1,
+"b": "cf:QP-[3,-1,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 103.5
+},
+{
+"a": "cf:QP+[2,1,0]",
+"a_offset": 0,
+"b": "cf:QP-[3,-1,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 182.3
+},
+{
+"a": "cf:QP+[2,1,0]",
+"a_offset": 1,
+"b": "cf:QP-[3,-1,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 180.7
+},
+{
+"a": "cf:QP+[2,1,1]",
+"a_offset": 0,
+"b": "cf:QP-[3,-1,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.1
+},
+{
+"a": "cf:QP+[2,1,1]",
+"a_offset": 1,
+"b": "cf:QP-[3,-1,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 118.5
+},
+{
+"a": "cf:S+[L|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "cf:S+[V31|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.2
+},
+{
+"a": "engel:S+[L|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "engel:S+[V31|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1651.8
+},
+{
+"a": "pierce:S+[L|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "pierce:S+[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1857.1
+},
+{
+"a": "lueroth:S+[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "lueroth:S+[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "cantor:S+[L|2^n]",
+"a_offset": 1,
+"b": "cantor:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cantor:S+[V31|2^n]",
+"a_offset": 1,
+"b": "cantor:QS+[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 951.1
+},
+{
+"a": "cf:S-[L|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "cf:S-[V31|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 100.9
+},
+{
+"a": "engel:S-[L|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "engel:S-[V31|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1825.2
+},
+{
+"a": "pierce:S-[L|2^n]",
+"a_offset": 1,
+"b": "pierce:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "pierce:S-[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1805.0
+},
+{
+"a": "lueroth:S-[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "lueroth:S-[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.8
+},
+{
+"a": "cf:P+[L|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "cf:P+[V31|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.0
+},
+{
+"a": "engel:P+[L|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "engel:P+[V31|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1682.0
+},
+{
+"a": "pierce:P+[L|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "pierce:P+[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1812.3
+},
+{
+"a": "altsylv:P+[L|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "altsylv:P+[V31|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 570.4
+},
+{
+"a": "lueroth:P+[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "lueroth:P+[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 117.5
+},
+{
+"a": "engel:P-[L|2^n]",
+"a_offset": 1,
+"b": "engel:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "engel:P-[V31|2^n]",
+"a_offset": 1,
+"b": "engel:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1833.8
+},
+{
+"a": "pierce:P-[L|2^n]",
+"a_offset": 1,
+"b": "pierce:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "pierce:P-[V31|2^n]",
+"a_offset": 1,
+"b": "pierce:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 11,
+"surplus_bits": 642.5
+},
+{
+"a": "altsylv:P-[L|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "altsylv:P-[V31|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 642.3
+},
+{
+"a": "lueroth:P-[L|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "lueroth:P-[V31|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP-[3,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "cf:QP+[2,2,-1]",
+"a_offset": 0,
+"b": "cf:QP-[3,0,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.1
+},
+{
+"a": "cf:QP+[2,2,-1]",
+"a_offset": 1,
+"b": "cf:QP-[3,0,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 104.5
+},
+{
+"a": "cf:QP+[2,2,1]",
+"a_offset": 0,
+"b": "cf:QP-[3,0,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.9
+},
+{
+"a": "cf:QP+[2,2,1]",
+"a_offset": 1,
+"b": "cf:QP-[3,0,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 101.9
+},
+{
+"a": "cf:QP+[2,2,2]",
+"a_offset": 0,
+"b": "cf:QP-[3,0,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 146.4
+},
+{
+"a": "cf:QP+[2,2,2]",
+"a_offset": 1,
+"b": "cf:QP-[3,0,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 144.8
+},
+{
+"a": "pierce:QS-[3,1,0]",
+"a_offset": 1,
+"b": "engel:QS+[3,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 430.8
+},
+{
+"a": "engel:QS+[3,1,0]",
+"a_offset": 1,
+"b": "pierce:QS-[3,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 430.8
+},
+{
+"a": "sylv:QS+[3,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[3,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 430.8
+},
+{
+"a": "altsylv:QS-[3,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[3,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 430.8
+},
+{
+"a": "cantor:QP+[3,1,0]",
+"a_offset": 0,
+"b": "engel:QP+[3,1,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 430.8
+},
+{
+"a": "cf:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 93.5
+},
+{
+"a": "pierce:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[3,2,0]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1834.2
+},
+{
+"a": "lueroth:S+[2^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.8
+},
+{
+"a": "cf:S-[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 94.3
+},
+{
+"a": "engel:S-[2^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[3,2,0]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1837.9
+},
+{
+"a": "lueroth:S-[2^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.0
+},
+{
+"a": "cf:P+[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.7
+},
+{
+"a": "engel:P+[2^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[3,2,0]",
+"transform": "shift1",
+"terms": 15,
+"surplus_bits": 731.8
+},
+{
+"a": "pierce:P+[2^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[3,2,0]",
+"transform": "shift1",
+"terms": 16,
+"surplus_bits": 988.0
+},
+{
+"a": "lueroth:P+[2^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.3
+},
+{
+"a": "cf:P-[2^-1|2^n]",
+"a_offset": 1,
+"b": "cf:QP-[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.3
+},
+{
+"a": "engel:P-[2^-1|2^n]",
+"a_offset": 1,
+"b": "engel:QP-[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 1765.0
+},
+{
+"a": "pierce:P-[2^-1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP-[3,2,0]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1836.3
+},
+{
+"a": "altsylv:P-[2^-1|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP-[3,2,0]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 519.3
+},
+{
+"a": "lueroth:P-[2^-1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP-[3,2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.8
+},
+{
+"a": "lueroth:QS+[2,2,-2]",
+"a_offset": 1,
+"b": "lueroth:QS+[4,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.1
+},
+{
+"a": "cf:P+[L|2^n]",
+"a_offset": 0,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.6
+},
+{
+"a": "cf:P+[V31|2^n]",
+"a_offset": 0,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.6
+},
+{
+"a": "cf:QP+[3,0,-2]",
+"a_offset": 0,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.6
+},
+{
+"a": "cf:P+[L|2^n]",
+"a_offset": 1,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 118.3
+},
+{
+"a": "cf:P+[V31|2^n]",
+"a_offset": 1,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 118.3
+},
+{
+"a": "cf:QP+[3,0,-2]",
+"a_offset": 1,
+"b": "cf:QP-[4,-2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 118.3
+},
+{
+"a": "cf:QP+[3,0,-1]",
+"a_offset": 0,
+"b": "cf:QP-[4,-2,1]",
+"transform": "shift1",
+"terms": 17,
+"surplus_bits": 490.8
+},
+{
+"a": "cf:QP+[3,0,-1]",
+"a_offset": 1,
+"b": "cf:QP-[4,-2,1]",
+"transform": "shift2",
+"terms": 16,
+"surplus_bits": 487.3
+},
+{
+"a": "cf:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.4
+},
+{
+"a": "engel:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[4,-2,2]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1842.6
+},
+{
+"a": "pierce:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[4,-2,2]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1867.4
+},
+{
+"a": "lueroth:S+[3^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 121.2
+},
+{
+"a": "cf:S-[3^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 104.8
+},
+{
+"a": "engel:S-[3^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[4,-2,2]",
+"transform": "shift1",
+"terms": 55,
+"surplus_bits": 1845.5
+},
+{
+"a": "lueroth:S-[3^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "cf:P+[3^+1|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.7
+},
+{
+"a": "engel:P+[3^+1|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[4,-2,2]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1817.2
+},
+{
+"a": "pierce:P+[3^+1|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[4,-2,2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1782.8
+},
+{
+"a": "lueroth:P+[3^+1|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[4,-2,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 126.1
+},
+{
+"a": "cf:QP+[3,1,-2]",
+"a_offset": 0,
+"b": "cf:QP-[4,-1,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 124.4
+},
+{
+"a": "cf:QP+[3,1,-2]",
+"a_offset": 1,
+"b": "cf:QP-[4,-1,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 121.8
+},
+{
+"a": "cf:QP+[3,1,-1]",
+"a_offset": 0,
+"b": "cf:QP-[4,-1,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.5
+},
+{
+"a": "cf:QP+[3,1,-1]",
+"a_offset": 1,
+"b": "cf:QP-[4,-1,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 105.0
+},
+{
+"a": "engel:QP+[4,-1,0]",
+"a_offset": 0,
+"b": "engel:QP-[4,-1,0]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1846.5
+},
+{
+"a": "engel:QP+[4,-1,0]",
+"a_offset": 1,
+"b": "engel:QP-[4,-1,0]",
+"transform": "shift2",
+"terms": 56,
+"surplus_bits": 1841.3
+},
+{
+"a": "lueroth:QP+[4,-1,0]",
+"a_offset": 0,
+"b": "lueroth:QP-[4,-1,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.9
+},
+{
+"a": "lueroth:QP+[4,-1,0]",
+"a_offset": 1,
+"b": "lueroth:QP-[4,-1,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 120.9
+},
+{
+"a": "cf:QP+[3,1,0]",
+"a_offset": 0,
+"b": "cf:QP-[4,-1,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 147.5
+},
+{
+"a": "cf:QP+[3,1,0]",
+"a_offset": 1,
+"b": "cf:QP-[4,-1,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 145.9
+},
+{
+"a": "cf:QP+[3,1,1]",
+"a_offset": 0,
+"b": "cf:QP-[4,-1,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 141.9
+},
+{
+"a": "cf:QP+[3,1,1]",
+"a_offset": 1,
+"b": "cf:QP-[4,-1,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 140.3
+},
+{
+"a": "pierce:QP-[2,-1,2]",
+"a_offset": 1,
+"b": "pierce:QP-[4,-1,2]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1841.1
+},
+{
+"a": "cf:S+[V41|2^n]",
+"a_offset": 1,
+"b": "cf:QS+[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.0
+},
+{
+"a": "engel:S+[V41|2^n]",
+"a_offset": 1,
+"b": "engel:QS+[4,0,-2]",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1814.8
+},
+{
+"a": "pierce:S+[V41|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[4,0,-2]",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1819.2
+},
+{
+"a": "lueroth:S+[V41|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS+[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.9
+},
+{
+"a": "cf:S-[V41|2^n]",
+"a_offset": 1,
+"b": "cf:QS-[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.3
+},
+{
+"a": "engel:S-[V41|2^n]",
+"a_offset": 1,
+"b": "engel:QS-[4,0,-2]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1819.5
+},
+{
+"a": "pierce:S-[V41|2^n]",
+"a_offset": 1,
+"b": "pierce:QS-[4,0,-2]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1815.4
+},
+{
+"a": "lueroth:S-[V41|2^n]",
+"a_offset": 1,
+"b": "lueroth:QS-[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 123.9
+},
+{
+"a": "cf:P+[V41|2^n]",
+"a_offset": 1,
+"b": "cf:QP+[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.6
+},
+{
+"a": "engel:P+[V41|2^n]",
+"a_offset": 1,
+"b": "engel:QP+[4,0,-2]",
+"transform": "shift1",
+"terms": 49,
+"surplus_bits": 1810.0
+},
+{
+"a": "pierce:P+[V41|2^n]",
+"a_offset": 1,
+"b": "pierce:QP+[4,0,-2]",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1797.4
+},
+{
+"a": "altsylv:P+[V41|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP+[4,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 874.3
+},
+{
+"a": "lueroth:P+[V41|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP+[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.9
+},
+{
+"a": "engel:P-[V41|2^n]",
+"a_offset": 1,
+"b": "engel:QP-[4,0,-2]",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1835.7
+},
+{
+"a": "pierce:P-[V41|2^n]",
+"a_offset": 1,
+"b": "pierce:QP-[4,0,-2]",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1852.3
+},
+{
+"a": "sylv:P-[V41|2^n]",
+"a_offset": 1,
+"b": "sylv:QP-[4,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 741.3
+},
+{
+"a": "altsylv:P-[V41|2^n]",
+"a_offset": 1,
+"b": "altsylv:QP-[4,0,-2]",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 808.9
+},
+{
+"a": "lueroth:P-[V41|2^n]",
+"a_offset": 1,
+"b": "lueroth:QP-[4,0,-2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.9
+},
+{
+"a": "cf:QP+[3,2,-1]",
+"a_offset": 0,
+"b": "cf:QP-[4,0,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 103.7
+},
+{
+"a": "cf:QP+[3,2,-1]",
+"a_offset": 1,
+"b": "cf:QP-[4,0,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 101.7
+},
+{
+"a": "cf:QP+[3,2,1]",
+"a_offset": 0,
+"b": "cf:QP-[4,0,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.6
+},
+{
+"a": "cf:QP+[3,2,1]",
+"a_offset": 1,
+"b": "cf:QP-[4,0,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 114.0
+},
+{
+"a": "cf:QP+[3,2,2]",
+"a_offset": 0,
+"b": "cf:QP-[4,0,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 146.1
+},
+{
+"a": "cf:QP+[3,2,2]",
+"a_offset": 1,
+"b": "cf:QP-[4,0,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 144.1
+},
+{
+"a": "pierce:QP-[2,1,-2]",
+"a_offset": 1,
+"b": "pierce:QP-[4,1,-2]",
+"transform": "shift1",
+"terms": 46,
+"surplus_bits": 1809.7
+},
+{
+"a": "cf:P+[V41|2^n]",
+"a_offset": 0,
+"b": "cf:QP-[5,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.9
+},
+{
+"a": "cf:QP+[4,0,-2]",
+"a_offset": 0,
+"b": "cf:QP-[5,-2,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 109.9
+},
+{
+"a": "cf:P+[V41|2^n]",
+"a_offset": 1,
+"b": "cf:QP-[5,-2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 106.7
+},
+{
+"a": "cf:QP+[4,0,-2]",
+"a_offset": 1,
+"b": "cf:QP-[5,-2,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 106.7
+},
+{
+"a": "cf:QP+[4,0,-1]",
+"a_offset": 0,
+"b": "cf:QP-[5,-2,1]",
+"transform": "shift1",
+"terms": 17,
+"surplus_bits": 646.3
+},
+{
+"a": "cf:QP+[4,0,-1]",
+"a_offset": 1,
+"b": "cf:QP-[5,-2,1]",
+"transform": "shift2",
+"terms": 16,
+"surplus_bits": 642.0
+},
+{
+"a": "pierce:S+[J|2^n]",
+"a_offset": 0,
+"b": "pierce:QS+[5,-2,2]",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1818.6
+},
+{
+"a": "pierce:S+[J|2^n]",
+"a_offset": 1,
+"b": "pierce:QS+[5,-2,2]",
+"transform": "shift2",
+"terms": 56,
+"surplus_bits": 1814.9
+},
+{
+"a": "cf:QP+[4,1,-2]",
+"a_offset": 0,
+"b": "cf:QP-[5,-1,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.8
+},
+{
+"a": "cf:QP+[4,1,-2]",
+"a_offset": 1,
+"b": "cf:QP-[5,-1,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 105.2
+},
+{
+"a": "cf:QP+[4,1,-1]",
+"a_offset": 0,
+"b": "cf:QP-[5,-1,0]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 105.8
+},
+{
+"a": "cf:QP+[4,1,-1]",
+"a_offset": 1,
+"b": "cf:QP-[5,-1,0]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 104.2
+},
+{
+"a": "cf:QP+[4,1,0]",
+"a_offset": 0,
+"b": "cf:QP-[5,-1,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 149.2
+},
+{
+"a": "cf:QP+[4,1,0]",
+"a_offset": 1,
+"b": "cf:QP-[5,-1,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 147.6
+},
+{
+"a": "cf:QP+[4,1,1]",
+"a_offset": 0,
+"b": "cf:QP-[5,-1,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 126.5
+},
+{
+"a": "cf:QP+[4,1,1]",
+"a_offset": 1,
+"b": "cf:QP-[5,-1,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 124.9
+},
+{
+"a": "cf:QP+[4,2,-1]",
+"a_offset": 0,
+"b": "cf:QP-[5,0,-1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.1
+},
+{
+"a": "cf:QP+[4,2,-1]",
+"a_offset": 1,
+"b": "cf:QP-[5,0,-1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 108.5
+},
+{
+"a": "cf:QP+[4,2,1]",
+"a_offset": 0,
+"b": "cf:QP-[5,0,1]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 146.0
+},
+{
+"a": "cf:QP+[4,2,1]",
+"a_offset": 1,
+"b": "cf:QP-[5,0,1]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 143.4
+},
+{
+"a": "pierce:QP-[2,0,1]",
+"a_offset": 1,
+"b": "pierce:QP-[5,0,1]",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1793.7
+},
+{
+"a": "cf:QP+[4,2,2]",
+"a_offset": 0,
+"b": "cf:QP-[5,0,2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 134.6
+},
+{
+"a": "cf:QP+[4,2,2]",
+"a_offset": 1,
+"b": "cf:QP-[5,0,2]",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 133.0
+},
+{
+"a": "pierce:QP-[2,1,-1]",
+"a_offset": 1,
+"b": "pierce:QP-[5,1,-1]",
+"transform": "shift1",
+"terms": 58,
+"surplus_bits": 1828.1
+},
+{
+"a": "cf:I2/I1(2/1)",
+"a_offset": 1,
+"b": "engel:exp(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 252.0
+},
+{
+"a": "pierce:mob_e(1,0,0,2)",
+"a_offset": 1,
+"b": "pierce:exp(1/1)",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1814.3
+},
+{
+"a": "cf:I1/I0(1/1)",
+"a_offset": 1,
+"b": "engel:exp(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I1/I0(2/2)",
+"a_offset": 1,
+"b": "engel:exp(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 0,
+"b": "engel:exp(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 1,
+"b": "engel:exp(1/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 298.7
+},
+{
+"a": "engel:I1(2/1)",
+"a_offset": 0,
+"b": "engel:exp(1/2)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 519.0
+},
+{
+"a": "pierce:J1(2/1)",
+"a_offset": 1,
+"b": "engel:exp(1/2)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 507.2
+},
+{
+"a": "cf:I1/I0(2/3)",
+"a_offset": 1,
+"b": "engel:exp(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 334.1
+},
+{
+"a": "cf:I2/I1(2/3)",
+"a_offset": 0,
+"b": "engel:exp(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 334.1
+},
+{
+"a": "cf:I2/I1(2/3)",
+"a_offset": 1,
+"b": "engel:exp(1/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 330.3
+},
+{
+"a": "cf:I1/I0(1/2)",
+"a_offset": 1,
+"b": "engel:exp(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I1/I0(2/4)",
+"a_offset": 1,
+"b": "engel:exp(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 0,
+"b": "engel:exp(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 1,
+"b": "engel:exp(1/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 352.9
+},
+{
+"a": "cf:I1/I0(2/5)",
+"a_offset": 1,
+"b": "engel:exp(1/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 375.1
+},
+{
+"a": "cf:I2/I1(2/5)",
+"a_offset": 0,
+"b": "engel:exp(1/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 375.1
+},
+{
+"a": "cf:I2/I1(2/5)",
+"a_offset": 1,
+"b": "engel:exp(1/5)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 370.6
+},
+{
+"a": "cf:e^2",
+"a_offset": 1,
+"b": "cf:exp(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 178.6
+},
+{
+"a": "engel:e^2",
+"a_offset": 1,
+"b": "engel:exp(2/1)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1856.6
+},
+{
+"a": "pierce:e^2",
+"a_offset": 1,
+"b": "pierce:exp(2/1)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1844.2
+},
+{
+"a": "lueroth:e^2",
+"a_offset": 1,
+"b": "lueroth:exp(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 0,
+"b": "cf:tanh(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 300.1
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 0,
+"b": "cf:tanh(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 300.1
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "cf:tanh(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 296.9
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "cf:tanh(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 296.9
+},
+{
+"a": "cf:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "cf:cosh(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.2
+},
+{
+"a": "engel:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "engel:cosh(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 622.7
+},
+{
+"a": "pierce:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "pierce:cosh(1/1)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1850.9
+},
+{
+"a": "altsylv:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "altsylv:cosh(1/1)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 714.6
+},
+{
+"a": "lueroth:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "lueroth:cosh(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.9
+},
+{
+"a": "engel:sinh(1/1)",
+"a_offset": 0,
+"b": "pierce:sin(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 618.5
+},
+{
+"a": "engel:sinh(1/1)",
+"a_offset": 1,
+"b": "pierce:sin(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 613.0
+},
+{
+"a": "engel:cosh(1/1)",
+"a_offset": 0,
+"b": "pierce:cos(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 613.9
+},
+{
+"a": "engel:0F1(;1/2;1/4)",
+"a_offset": 0,
+"b": "pierce:cos(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 613.9
+},
+{
+"a": "engel:cosh(1/1)",
+"a_offset": 1,
+"b": "pierce:cos(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 608.9
+},
+{
+"a": "engel:0F1(;1/2;1/4)",
+"a_offset": 1,
+"b": "pierce:cos(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 608.9
+},
+{
+"a": "cf:sum1/(n!^2 choose)[2]",
+"a_offset": 1,
+"b": "cf:I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.2
+},
+{
+"a": "pierce:J0(2/1)",
+"a_offset": 1,
+"b": "engel:I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "engel:sum1/(n!^2 choose)[2]",
+"a_offset": 1,
+"b": "engel:I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "engel:I0(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "engel:I0(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "pierce:sum1/(n!^2 choose)[2]",
+"a_offset": 1,
+"b": "pierce:I0(2/1)",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1821.8
+},
+{
+"a": "lueroth:sum1/(n!^2 choose)[2]",
+"a_offset": 1,
+"b": "lueroth:I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 121.1
+},
+{
+"a": "engel:exp(1/2)",
+"a_offset": 1,
+"b": "engel:I1(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I1/I0(1/1)",
+"a_offset": 1,
+"b": "engel:I1(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I1/I0(2/2)",
+"a_offset": 1,
+"b": "engel:I1(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 0,
+"b": "engel:I1(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "engel:I0(2/1)",
+"a_offset": 1,
+"b": "pierce:J0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "engel:sum1/(n!^2 choose)[2]",
+"a_offset": 1,
+"b": "pierce:J0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "pierce:J0(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "pierce:J0(2/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "engel:I1(2/1)",
+"a_offset": 0,
+"b": "pierce:J1(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 507.2
+},
+{
+"a": "engel:I1(2/1)",
+"a_offset": 1,
+"b": "pierce:J1(2/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 503.4
+},
+{
+"a": "engel:exp(1/1)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 248.7
+},
+{
+"a": "cf:I2/I1(2/1)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 248.7
+},
+{
+"a": "engel:exp(1/1)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 246.1
+},
+{
+"a": "cf:I2/I1(2/1)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 246.1
+},
+{
+"a": "engel:exp(1/1)",
+"a_offset": 1,
+"b": "cf:I2/I1(2/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 252.0
+},
+{
+"a": "cf:I0(2/2)",
+"a_offset": 1,
+"b": "cf:I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 85.6
+},
+{
+"a": "engel:I0(2/2)",
+"a_offset": 1,
+"b": "engel:I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 624.8
+},
+{
+"a": "cf:tanh(1/4)",
+"a_offset": 1,
+"b": "engel:I0(1/1)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 411.1
+},
+{
+"a": "pierce:I0(2/2)",
+"a_offset": 1,
+"b": "pierce:I0(1/1)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1834.4
+},
+{
+"a": "lueroth:I0(2/2)",
+"a_offset": 1,
+"b": "lueroth:I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 128.1
+},
+{
+"a": "engel:exp(1/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I1/I0(2/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 0,
+"b": "cf:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 298.7
+},
+{
+"a": "engel:I1(2/1)",
+"a_offset": 0,
+"b": "cf:I1/I0(1/1)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 519.0
+},
+{
+"a": "pierce:J1(2/1)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/1)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 507.2
+},
+{
+"a": "engel:I1/I0(2/2)",
+"a_offset": 1,
+"b": "engel:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1809.9
+},
+{
+"a": "pierce:I1/I0(2/2)",
+"a_offset": 1,
+"b": "pierce:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1835.2
+},
+{
+"a": "lueroth:I1/I0(2/2)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(1/1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.9
+},
+{
+"a": "engel:1F1(1;3/2;1/1)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/1)",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1803.7
+},
+{
+"a": "engel:1F1(1;1/2;1/1)",
+"a_offset": 1,
+"b": "engel:1F1(1;3/2;1/1)",
+"transform": "shift1",
+"terms": 45,
+"surplus_bits": 1803.7
+},
+{
+"a": "engel:1F1(1;1/2;1/4)",
+"a_offset": 1,
+"b": "cf:tanh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 0,
+"b": "cf:tanh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 0,
+"b": "cf:tanh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "cf:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "cf:tanh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 1,
+"b": "cf:tanh(1/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 1,
+"b": "cf:tanh(1/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "engel:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "engel:tanh(1/2)",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1823.7
+},
+{
+"a": "pierce:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "pierce:tanh(1/2)",
+"transform": "shift1",
+"terms": 44,
+"surplus_bits": 1851.1
+},
+{
+"a": "lueroth:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "lueroth:tanh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.0
+},
+{
+"a": "cantor:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "cantor:tanh(1/2)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 972.4
+},
+{
+"a": "pierce:sin(1/2)",
+"a_offset": 1,
+"b": "engel:sinh(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 732.3
+},
+{
+"a": "engel:sinh(1/2)",
+"a_offset": 1,
+"b": "pierce:sin(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 732.3
+},
+{
+"a": "engel:cosh(1/2)",
+"a_offset": 0,
+"b": "pierce:cos(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 727.7
+},
+{
+"a": "engel:cosh(1/2)",
+"a_offset": 1,
+"b": "pierce:cos(1/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 720.8
+},
+{
+"a": "cf:I0(1/1)",
+"a_offset": 1,
+"b": "cf:I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 85.6
+},
+{
+"a": "engel:I0(1/1)",
+"a_offset": 1,
+"b": "engel:I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 624.8
+},
+{
+"a": "cf:tanh(1/4)",
+"a_offset": 1,
+"b": "engel:I0(2/2)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 411.1
+},
+{
+"a": "pierce:I0(1/1)",
+"a_offset": 1,
+"b": "pierce:I0(2/2)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1834.4
+},
+{
+"a": "lueroth:I0(1/1)",
+"a_offset": 1,
+"b": "lueroth:I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 128.1
+},
+{
+"a": "pierce:J1(2/2)",
+"a_offset": 1,
+"b": "engel:I1(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 620.5
+},
+{
+"a": "engel:I0(1/1)",
+"a_offset": 0,
+"b": "pierce:J0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 616.3
+},
+{
+"a": "engel:I0(2/2)",
+"a_offset": 0,
+"b": "pierce:J0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 616.3
+},
+{
+"a": "engel:I0(1/1)",
+"a_offset": 1,
+"b": "pierce:J0(2/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 611.0
+},
+{
+"a": "engel:I0(2/2)",
+"a_offset": 1,
+"b": "pierce:J0(2/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 611.0
+},
+{
+"a": "engel:I1(2/2)",
+"a_offset": 1,
+"b": "pierce:J1(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 620.5
+},
+{
+"a": "engel:exp(1/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I1/I0(1/1)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 302.0
+},
+{
+"a": "cf:I2/I1(2/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 298.7
+},
+{
+"a": "engel:I1(2/1)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/2)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 519.0
+},
+{
+"a": "pierce:J1(2/1)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/2)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 507.2
+},
+{
+"a": "engel:I1/I0(1/1)",
+"a_offset": 1,
+"b": "engel:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1809.9
+},
+{
+"a": "pierce:I1/I0(1/1)",
+"a_offset": 1,
+"b": "pierce:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1835.2
+},
+{
+"a": "lueroth:I1/I0(1/1)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(2/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 115.9
+},
+{
+"a": "cf:I0(2/4)",
+"a_offset": 1,
+"b": "cf:I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.9
+},
+{
+"a": "engel:I0(2/4)",
+"a_offset": 1,
+"b": "engel:I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 738.7
+},
+{
+"a": "pierce:I0(2/4)",
+"a_offset": 1,
+"b": "pierce:I0(1/2)",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1804.5
+},
+{
+"a": "lueroth:I0(2/4)",
+"a_offset": 1,
+"b": "lueroth:I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.2
+},
+{
+"a": "engel:exp(1/4)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I1/I0(2/4)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 0,
+"b": "cf:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/2)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 352.9
+},
+{
+"a": "engel:I1/I0(2/4)",
+"a_offset": 1,
+"b": "engel:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1835.2
+},
+{
+"a": "pierce:I1/I0(2/4)",
+"a_offset": 1,
+"b": "pierce:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1874.8
+},
+{
+"a": "lueroth:I1/I0(2/4)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "cf:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "cf:1F1(1;1/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.1
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "pierce:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "pierce:1F1(1;1/2;1/2)",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1843.7
+},
+{
+"a": "lueroth:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "lueroth:1F1(1;1/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.2
+},
+{
+"a": "cf:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "cf:1F1(1;3/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 106.1
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "engel:1F1(1;3/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "pierce:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "pierce:1F1(1;3/2;1/2)",
+"transform": "shift1",
+"terms": 43,
+"surplus_bits": 1843.7
+},
+{
+"a": "lueroth:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "lueroth:1F1(1;3/2;1/2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 122.2
+},
+{
+"a": "engel:1F1(1;1/2;1/6)",
+"a_offset": 1,
+"b": "cf:tanh(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 387.7
+},
+{
+"a": "engel:1F1(1;3/2;1/6)",
+"a_offset": 0,
+"b": "cf:tanh(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 387.7
+},
+{
+"a": "engel:1F1(1;3/2;1/6)",
+"a_offset": 1,
+"b": "cf:tanh(1/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 383.2
+},
+{
+"a": "pierce:sin(1/3)",
+"a_offset": 1,
+"b": "engel:sinh(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 798.9
+},
+{
+"a": "engel:sinh(1/3)",
+"a_offset": 1,
+"b": "pierce:sin(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 798.9
+},
+{
+"a": "engel:cosh(1/3)",
+"a_offset": 0,
+"b": "pierce:cos(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 794.4
+},
+{
+"a": "engel:cosh(1/3)",
+"a_offset": 1,
+"b": "pierce:cos(1/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 786.3
+},
+{
+"a": "pierce:J1(2/3)",
+"a_offset": 1,
+"b": "engel:I1(2/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 687.1
+},
+{
+"a": "engel:I0(2/3)",
+"a_offset": 0,
+"b": "pierce:J0(2/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 682.8
+},
+{
+"a": "engel:I0(2/3)",
+"a_offset": 1,
+"b": "pierce:J0(2/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 676.4
+},
+{
+"a": "engel:I1(2/3)",
+"a_offset": 1,
+"b": "pierce:J1(2/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 687.1
+},
+{
+"a": "engel:exp(1/3)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 334.1
+},
+{
+"a": "cf:I2/I1(2/3)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 334.1
+},
+{
+"a": "cf:I2/I1(2/3)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 330.3
+},
+{
+"a": "cf:I0(2/6)",
+"a_offset": 1,
+"b": "cf:I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 126.4
+},
+{
+"a": "engel:I0(2/6)",
+"a_offset": 1,
+"b": "engel:I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 805.3
+},
+{
+"a": "pierce:I0(2/6)",
+"a_offset": 1,
+"b": "pierce:I0(1/3)",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1868.0
+},
+{
+"a": "lueroth:I0(2/6)",
+"a_offset": 1,
+"b": "lueroth:I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "cf:I1/I0(2/6)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 389.8
+},
+{
+"a": "cf:I2/I1(2/6)",
+"a_offset": 0,
+"b": "cf:I1/I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 389.8
+},
+{
+"a": "cf:I2/I1(2/6)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/3)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 385.1
+},
+{
+"a": "engel:I1/I0(2/6)",
+"a_offset": 1,
+"b": "engel:I1/I0(1/3)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1856.4
+},
+{
+"a": "pierce:I1/I0(2/6)",
+"a_offset": 1,
+"b": "pierce:I1/I0(1/3)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1794.5
+},
+{
+"a": "lueroth:I1/I0(2/6)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(1/3)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.9
+},
+{
+"a": "engel:1F1(1;1/3;1/6)",
+"a_offset": 1,
+"b": "engel:0F1(;2/3;1/3)",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 387.0
+},
+{
+"a": "engel:I0(1/1)",
+"a_offset": 0,
+"b": "cf:tanh(1/4)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 630.1
+},
+{
+"a": "engel:I0(2/2)",
+"a_offset": 0,
+"b": "cf:tanh(1/4)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 630.1
+},
+{
+"a": "pierce:J0(2/2)",
+"a_offset": 1,
+"b": "cf:tanh(1/4)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 616.3
+},
+{
+"a": "pierce:sin(1/4)",
+"a_offset": 1,
+"b": "engel:sinh(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 846.2
+},
+{
+"a": "engel:sinh(1/4)",
+"a_offset": 1,
+"b": "pierce:sin(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 846.2
+},
+{
+"a": "engel:cosh(1/4)",
+"a_offset": 0,
+"b": "pierce:cos(1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 841.7
+},
+{
+"a": "engel:cosh(1/4)",
+"a_offset": 1,
+"b": "pierce:cos(1/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 832.7
+},
+{
+"a": "cf:I0(1/2)",
+"a_offset": 1,
+"b": "cf:I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 113.9
+},
+{
+"a": "engel:I0(1/2)",
+"a_offset": 1,
+"b": "engel:I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 738.7
+},
+{
+"a": "pierce:I0(1/2)",
+"a_offset": 1,
+"b": "pierce:I0(2/4)",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1804.5
+},
+{
+"a": "lueroth:I0(1/2)",
+"a_offset": 1,
+"b": "lueroth:I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.2
+},
+{
+"a": "pierce:J1(2/4)",
+"a_offset": 1,
+"b": "engel:I1(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 734.4
+},
+{
+"a": "engel:I0(1/2)",
+"a_offset": 0,
+"b": "pierce:J0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 730.1
+},
+{
+"a": "engel:I0(2/4)",
+"a_offset": 0,
+"b": "pierce:J0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 730.1
+},
+{
+"a": "engel:I0(1/2)",
+"a_offset": 1,
+"b": "pierce:J0(2/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 722.9
+},
+{
+"a": "engel:I0(2/4)",
+"a_offset": 1,
+"b": "pierce:J0(2/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 722.9
+},
+{
+"a": "engel:I1(2/4)",
+"a_offset": 1,
+"b": "pierce:J1(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 734.4
+},
+{
+"a": "engel:exp(1/4)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I1/I0(1/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 357.1
+},
+{
+"a": "cf:I2/I1(2/4)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 352.9
+},
+{
+"a": "engel:I1/I0(1/2)",
+"a_offset": 1,
+"b": "engel:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 56,
+"surplus_bits": 1835.2
+},
+{
+"a": "pierce:I1/I0(1/2)",
+"a_offset": 1,
+"b": "pierce:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1874.8
+},
+{
+"a": "lueroth:I1/I0(1/2)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(2/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "engel:I1(2/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/4)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 620.5
+},
+{
+"a": "pierce:J1(2/2)",
+"a_offset": 1,
+"b": "cf:I1/I0(1/4)",
+"transform": "psum",
+"terms": 59,
+"surplus_bits": 620.5
+},
+{
+"a": "cf:cosh(1/1)",
+"a_offset": 1,
+"b": "cf:0F1(;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 108.2
+},
+{
+"a": "engel:cosh(1/1)",
+"a_offset": 1,
+"b": "engel:0F1(;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 622.7
+},
+{
+"a": "pierce:cosh(1/1)",
+"a_offset": 1,
+"b": "pierce:0F1(;1/2;1/4)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1850.9
+},
+{
+"a": "altsylv:cosh(1/1)",
+"a_offset": 1,
+"b": "altsylv:0F1(;1/2;1/4)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 714.6
+},
+{
+"a": "lueroth:cosh(1/1)",
+"a_offset": 1,
+"b": "lueroth:0F1(;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 118.9
+},
+{
+"a": "cf:tanh(1/2)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 0,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 0,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "cf:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "pierce:1F1(1;3/2;1/4)",
+"a_offset": 0,
+"b": "pierce:1F1(1;1/2;1/4)",
+"transform": "shift2",
+"terms": 50,
+"surplus_bits": 1853.0
+},
+{
+"a": "lueroth:1F1(1;3/2;1/4)",
+"a_offset": 0,
+"b": "lueroth:1F1(1;1/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.5
+},
+{
+"a": "lueroth:1F1(1;3/2;1/4)",
+"a_offset": 1,
+"b": "lueroth:1F1(1;1/2;1/4)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 112.5
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 1,
+"b": "engel:1F1(1;3/2;1/4)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 359.0
+},
+{
+"a": "pierce:sin(1/5)",
+"a_offset": 1,
+"b": "engel:sinh(1/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 882.9
+},
+{
+"a": "engel:sinh(1/5)",
+"a_offset": 1,
+"b": "pierce:sin(1/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 882.9
+},
+{
+"a": "engel:cosh(1/5)",
+"a_offset": 0,
+"b": "pierce:cos(1/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 878.4
+},
+{
+"a": "engel:cosh(1/5)",
+"a_offset": 1,
+"b": "pierce:cos(1/5)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 868.8
+},
+{
+"a": "pierce:J1(2/5)",
+"a_offset": 1,
+"b": "engel:I1(2/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 771.1
+},
+{
+"a": "engel:I0(2/5)",
+"a_offset": 0,
+"b": "pierce:J0(2/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 766.7
+},
+{
+"a": "engel:I0(2/5)",
+"a_offset": 1,
+"b": "pierce:J0(2/5)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 758.9
+},
+{
+"a": "engel:I1(2/5)",
+"a_offset": 1,
+"b": "pierce:J1(2/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 771.1
+},
+{
+"a": "engel:exp(1/5)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 375.1
+},
+{
+"a": "cf:I2/I1(2/5)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/5)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 375.1
+},
+{
+"a": "cf:I2/I1(2/5)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/5)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 370.6
+},
+{
+"a": "pierce:sin(1/6)",
+"a_offset": 1,
+"b": "engel:sinh(1/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 912.9
+},
+{
+"a": "engel:sinh(1/6)",
+"a_offset": 1,
+"b": "pierce:sin(1/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 912.9
+},
+{
+"a": "engel:cosh(1/6)",
+"a_offset": 0,
+"b": "pierce:cos(1/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 908.3
+},
+{
+"a": "engel:cosh(1/6)",
+"a_offset": 1,
+"b": "pierce:cos(1/6)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 898.3
+},
+{
+"a": "cf:I0(1/3)",
+"a_offset": 1,
+"b": "cf:I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 126.4
+},
+{
+"a": "engel:I0(1/3)",
+"a_offset": 1,
+"b": "engel:I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 805.3
+},
+{
+"a": "pierce:I0(1/3)",
+"a_offset": 1,
+"b": "pierce:I0(2/6)",
+"transform": "shift1",
+"terms": 50,
+"surplus_bits": 1868.0
+},
+{
+"a": "lueroth:I0(1/3)",
+"a_offset": 1,
+"b": "lueroth:I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 116.9
+},
+{
+"a": "pierce:J1(2/6)",
+"a_offset": 1,
+"b": "engel:I1(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 801.0
+},
+{
+"a": "engel:I0(1/3)",
+"a_offset": 0,
+"b": "pierce:J0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 796.7
+},
+{
+"a": "engel:I0(2/6)",
+"a_offset": 0,
+"b": "pierce:J0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 796.7
+},
+{
+"a": "engel:I0(1/3)",
+"a_offset": 1,
+"b": "pierce:J0(2/6)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 788.4
+},
+{
+"a": "engel:I0(2/6)",
+"a_offset": 1,
+"b": "pierce:J0(2/6)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 788.4
+},
+{
+"a": "engel:I1(2/6)",
+"a_offset": 1,
+"b": "pierce:J1(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 801.0
+},
+{
+"a": "cf:I1/I0(1/3)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 389.8
+},
+{
+"a": "cf:I2/I1(2/6)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 389.8
+},
+{
+"a": "cf:I2/I1(2/6)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/6)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 385.1
+},
+{
+"a": "engel:I1/I0(1/3)",
+"a_offset": 1,
+"b": "engel:I1/I0(2/6)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1856.4
+},
+{
+"a": "pierce:I1/I0(1/3)",
+"a_offset": 1,
+"b": "pierce:I1/I0(2/6)",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1794.5
+},
+{
+"a": "lueroth:I1/I0(1/3)",
+"a_offset": 1,
+"b": "lueroth:I1/I0(2/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.9
+},
+{
+"a": "cf:tanh(1/3)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 387.7
+},
+{
+"a": "engel:1F1(1;3/2;1/6)",
+"a_offset": 0,
+"b": "engel:1F1(1;1/2;1/6)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 387.7
+},
+{
+"a": "engel:1F1(1;3/2;1/6)",
+"a_offset": 1,
+"b": "engel:1F1(1;1/2;1/6)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 383.2
+},
+{
+"a": "engel:0F1(;2/3;1/3)",
+"a_offset": 0,
+"b": "engel:1F1(1;1/3;1/6)",
+"transform": "psum",
+"terms": 60,
+"surplus_bits": 604.6
+},
+{
+"a": "pierce:sin(1/7)",
+"a_offset": 1,
+"b": "engel:sinh(1/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 938.3
+},
+{
+"a": "engel:sinh(1/7)",
+"a_offset": 1,
+"b": "pierce:sin(1/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 938.3
+},
+{
+"a": "engel:cosh(1/7)",
+"a_offset": 0,
+"b": "pierce:cos(1/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 933.7
+},
+{
+"a": "engel:cosh(1/7)",
+"a_offset": 1,
+"b": "pierce:cos(1/7)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 923.2
+},
+{
+"a": "pierce:J1(2/7)",
+"a_offset": 1,
+"b": "engel:I1(2/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 826.4
+},
+{
+"a": "engel:I0(2/7)",
+"a_offset": 0,
+"b": "pierce:J0(2/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 822.1
+},
+{
+"a": "engel:I0(2/7)",
+"a_offset": 1,
+"b": "pierce:J0(2/7)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 813.3
+},
+{
+"a": "engel:I1(2/7)",
+"a_offset": 1,
+"b": "pierce:J1(2/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 826.4
+},
+{
+"a": "cf:I2/I1(2/7)",
+"a_offset": 0,
+"b": "cf:I1/I0(2/7)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 402.3
+},
+{
+"a": "cf:I2/I1(2/7)",
+"a_offset": 1,
+"b": "cf:I1/I0(2/7)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 397.4
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 1,
+"b": "cf:mob_e(1,1,1,-1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 359.0
+},
+{
+"a": "pierce:exp(1/1)",
+"a_offset": 1,
+"b": "pierce:mob_e(1,0,0,2)",
+"transform": "shift1",
+"terms": 48,
+"surplus_bits": 1814.3
+},
+{
+"a": "cf:exp(1/1)",
+"a_offset": 0,
+"b": "cf:mob_e(2,1,1,1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 109.9
+},
+{
+"a": "engel:tanh(1/2)",
+"a_offset": 0,
+"b": "engel:mob_e(2,1,1,1)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1826.9
+},
+{
+"a": "engel:mob_e(1,-1,1,1)",
+"a_offset": 0,
+"b": "engel:mob_e(2,1,1,1)",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1826.9
+},
+{
+"a": "engel:tanh(1/2)",
+"a_offset": 1,
+"b": "engel:mob_e(2,1,1,1)",
+"transform": "shift2",
+"terms": 51,
+"surplus_bits": 1823.7
+},
+{
+"a": "engel:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "engel:mob_e(2,1,1,1)",
+"transform": "shift2",
+"terms": 51,
+"surplus_bits": 1823.7
+},
+{
+"a": "lueroth:tanh(1/2)",
+"a_offset": 0,
+"b": "lueroth:mob_e(2,1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "lueroth:mob_e(1,-1,1,1)",
+"a_offset": 0,
+"b": "lueroth:mob_e(2,1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 119.2
+},
+{
+"a": "lueroth:tanh(1/2)",
+"a_offset": 1,
+"b": "lueroth:mob_e(2,1,1,1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 117.2
+},
+{
+"a": "lueroth:mob_e(1,-1,1,1)",
+"a_offset": 1,
+"b": "lueroth:mob_e(2,1,1,1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 117.2
+},
+{
+"a": "cf:tanh(1/2)",
+"a_offset": 1,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;1/2;1/4)",
+"a_offset": 1,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 0,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 0,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 355.1
+},
+{
+"a": "engel:1F1(1;3/2;1/4)",
+"a_offset": 1,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "cf:mob_e(1,1,1,-1)",
+"a_offset": 1,
+"b": "cf:mob_e(1,-1,1,1)",
+"transform": "shift2",
+"terms": 58,
+"surplus_bits": 351.1
+},
+{
+"a": "engel:tanh(1/2)",
+"a_offset": 1,
+"b": "engel:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1823.7
+},
+{
+"a": "pierce:tanh(1/2)",
+"a_offset": 1,
+"b": "pierce:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 44,
+"surplus_bits": 1851.1
+},
+{
+"a": "lueroth:tanh(1/2)",
+"a_offset": 1,
+"b": "lueroth:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 120.0
+},
+{
+"a": "cantor:tanh(1/2)",
+"a_offset": 1,
+"b": "cantor:mob_e(1,-1,1,1)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 972.4
+},
+{
+"a": "cf:exp(2/1)",
+"a_offset": 1,
+"b": "cf:e^2",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 178.6
+},
+{
+"a": "engel:exp(2/1)",
+"a_offset": 1,
+"b": "engel:e^2",
+"transform": "shift1",
+"terms": 47,
+"surplus_bits": 1856.6
+},
+{
+"a": "pierce:exp(2/1)",
+"a_offset": 1,
+"b": "pierce:e^2",
+"transform": "shift1",
+"terms": 52,
+"surplus_bits": 1844.2
+},
+{
+"a": "lueroth:exp(2/1)",
+"a_offset": 1,
+"b": "lueroth:e^2",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 112.0
+},
+{
+"a": "cf:log(2)",
+"a_offset": 1,
+"b": "cf:log2",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 97.3
+},
+{
+"a": "engel:log(2)",
+"a_offset": 1,
+"b": "engel:log2",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1834.8
+},
+{
+"a": "pierce:log(2)",
+"a_offset": 1,
+"b": "pierce:log2",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1861.4
+},
+{
+"a": "sylv:log(2)",
+"a_offset": 1,
+"b": "sylv:log2",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 870.5
+},
+{
+"a": "altsylv:log(2)",
+"a_offset": 1,
+"b": "altsylv:log2",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 772.7
+},
+{
+"a": "lueroth:log(2)",
+"a_offset": 1,
+"b": "lueroth:log2",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.5
+},
+{
+"a": "pierce:P+[P|2^n-1]",
+"a_offset": 1,
+"b": "pierce:sqrt(2)",
+"transform": "shift1",
+"terms": 9,
+"surplus_bits": 375.9
+},
+{
+"a": "cf:log2",
+"a_offset": 1,
+"b": "cf:log(2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 97.3
+},
+{
+"a": "engel:log2",
+"a_offset": 1,
+"b": "engel:log(2)",
+"transform": "shift1",
+"terms": 51,
+"surplus_bits": 1834.8
+},
+{
+"a": "pierce:log2",
+"a_offset": 1,
+"b": "pierce:log(2)",
+"transform": "shift1",
+"terms": 57,
+"surplus_bits": 1861.4
+},
+{
+"a": "sylv:log2",
+"a_offset": 1,
+"b": "sylv:log(2)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 870.5
+},
+{
+"a": "altsylv:log2",
+"a_offset": 1,
+"b": "altsylv:log(2)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 772.7
+},
+{
+"a": "lueroth:log2",
+"a_offset": 1,
+"b": "lueroth:log(2)",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 114.5
+},
+{
+"a": "pierce:S+[U41|2^n]",
+"a_offset": 0,
+"b": "pierce:sqrt(3)",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 427.6
+},
+{
+"a": "pierce:P+[U41|n]",
+"a_offset": 1,
+"b": "pierce:sqrt(3)",
+"transform": "shift1",
+"terms": 10,
+"surplus_bits": 427.6
+},
+{
+"a": "pierce:S+[U41|2^n]",
+"a_offset": 1,
+"b": "pierce:sqrt(3)",
+"transform": "shift2",
+"terms": 9,
+"surplus_bits": 421.9
+},
+{
+"a": "altsylv:S+[U41|2^n]",
+"a_offset": 0,
+"b": "altsylv:sqrt(3)",
+"transform": "shift1",
+"terms": 8,
+"surplus_bits": 609.2
+},
+{
+"a": "cf:I0(2/1)",
+"a_offset": 1,
+"b": "cf:sum1/(n!^2 choose)[2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 110.2
+},
+{
+"a": "engel:I0(2/1)",
+"a_offset": 1,
+"b": "engel:sum1/(n!^2 choose)[2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "pierce:J0(2/1)",
+"a_offset": 1,
+"b": "engel:sum1/(n!^2 choose)[2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 519.1
+},
+{
+"a": "engel:1F1(1;1/2;1/2)",
+"a_offset": 1,
+"b": "engel:sum1/(n!^2 choose)[2]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "engel:1F1(1;3/2;1/2)",
+"a_offset": 1,
+"b": "engel:sum1/(n!^2 choose)[2]",
+"transform": "diff",
+"terms": 59,
+"surplus_bits": 303.9
+},
+{
+"a": "pierce:I0(2/1)",
+"a_offset": 1,
+"b": "pierce:sum1/(n!^2 choose)[2]",
+"transform": "shift1",
+"terms": 53,
+"surplus_bits": 1821.8
+},
+{
+"a": "lueroth:I0(2/1)",
+"a_offset": 1,
+"b": "lueroth:sum1/(n!^2 choose)[2]",
+"transform": "shift1",
+"terms": 59,
+"surplus_bits": 121.1
+}
+]

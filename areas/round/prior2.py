@@ -1,0 +1,37 @@
+import sys, json
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from hunter.prior_art import oeis, arxiv
+out = {}
+def O(c, q):
+    r = oeis.search(q, candidate=c)
+    print("OEIS", c, q, "->", r["count"], r.get("error"), [(x["number"], x["name"][:80]) for x in r["results"][:5]], r["qid"], flush=True)
+    out.setdefault(c, []).append(r["qid"])
+def A(c, q):
+    r = arxiv.search(q, candidate=c)
+    print("ARXIV", c, q, "->", r.get("error"), r["qid"], flush=True)
+    for x in r["results"][:6]: print("     ", x["id"], x["year"], x["title"][:110])
+    out.setdefault(c, []).append(r["qid"])
+O("S2-a21-walks", "1,6,120,5040,1693440,718502400")
+O("S2-a21-walks", "2,12,200,23520,4064256")
+O("S2-a21-walks", "1,2,10,140,8400,1155000,924924000")
+O("S2-a21-walks", "1,4,60,2352,544320,235224000")
+O("S2-zigzag21", "1,1,12,6480,391910400")
+O("S2-zigzag21", "1,3,180,680400,370355328000")
+O("S2-invol21", "1,2,16,768,294912,1132462080")
+O("S2-fubini21", "1,36,311040,2031663513600")
+O("S2-zigzagsum", "2,3,18,4860,5248800,49601160000")
+O("S2-zigzagsum", "3,18,540,145800,551124000")
+O("S2-catalan21", "1,3,32,1232,172032,87318528")
+O("S2-delannoy-TH", "2,40,13728,76858496")
+O("S2-delannoy-TH", "12,240,24640,8456448")
+A("S2-a21-walks", 'all:"Hankel" AND all:determinant AND all:"quarter plane" AND all:walks')
+A("S2-a21-walks", 'all:determinant AND all:"Gouyou-Beauchamps"')
+A("S2-a21-walks", 'all:determinant AND all:"product formula" AND all:"central binomial" AND all:"3n"')
+A("S2-zigzag21", 'all:determinant AND all:"Euler numbers" AND all:"orthogonal characters"')
+A("S2-zigzag21", 'all:"Hankel determinants" AND all:"Euler numbers" AND all:"Cauchy identity"')
+A("S2-delannoy-TH", 'all:"Toeplitz" AND all:"Hankel" AND all:"alternating sign matrices"')
+A("S2-delannoy-TH", 'all:"central Delannoy" AND all:determinant')
+A("S2-delannoy-TH", 'all:"Legendre polynomials" AND all:"Toeplitz determinant"')
+A("S2-delannoy-TH", 'all:"quarter-turn" AND all:"domino tilings" AND all:"Aztec"')
+(Path(__file__).parent / "out/prior2.json").write_text(json.dumps(out))

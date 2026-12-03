@@ -1,0 +1,85 @@
+[
+	{
+		"number": 2026,
+		"id": "M1416 N0554",
+		"data": "0,1,2,5,12,30,76,196,512,1353,3610,9713,26324,71799,196938,542895,1503312,4179603,11662902,32652735,91695540,258215664,728997192,2062967382,5850674704,16626415975,47337954326,135015505407,385719506620,1103642686382,3162376205180,9073807670316,26068895429376",
+		"name": "Generalized ballot numbers (first differences of Motzkin numbers).",
+		"comment": [
+			"Number of ordered trees with n+1 edges, having root of degree 2 and nonroot nodes of outdegree at most 2.",
+			"Sequence without the initial 0 is the convolution of the sequence of Motzkin numbers (A001006) with itself.",
+			"Number of horizontal steps at level zero in all Motzkin paths of length n. Example: a(3)=5 because in the four Motzkin paths of length 3, (HHH), (H)UD, UD(H) and UHD, where H=(1,0), U=(1,1), D=(1,-1), we have altogether five horizontal steps H at level zero (shown in parentheses).",
+			"Number of peaks at level 1 in all Motzkin paths of length n+1. Example: a(3)=5 because in the nine Motzkin paths of length 4, HHHH, HH(UD), H(UD)H, HUHD, (UD)HH, (UD)(UD), UHDH, UHHD and UUDD (where H=(1,0), U=(1,1), D=(1,-1)), we have five peaks at level 1 (shown between parentheses).",
+			"a(n) = number of Motzkin paths of length n+1 that start with an up step. - _David Callan_, Jul 19 2004",
+			"Could be called a Motzkin transform of A130716 because the g.f. is obtained from the g.f. x*A130716(x)= x(1+x+x^2) (offset changed to 1) by the substitution x -\u003e x*A001006(x) of the independent variable. - _R. J. Mathar_, Nov 08 2008",
+			"For n \u003e= 1, a(n) is the number of length n permutations sorted to the identity by a consecutive-123-avoiding stack followed by a classical-21-avoiding stack. - _Kai Zheng_, Aug 28 2020"
+		],
+		"reference": [
+			"N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"Alois P. Heinz, \u003ca href=\"/A002026/b002026.txt\"\u003eTable of n, a(n) for n = 0..2105\u003c/a\u003e (first 501 terms from T. D. Noe)",
+			"Jean-Luc Baril, Sergey Kirgizov, and Armen Petrossian, \u003ca href=\"https://math.colgate.edu/~integers/t46/t46.Abstract.html\"\u003eMotzkin paths with a restricted first return decomposition\u003c/a\u003e, Integers (2019) Vol. 19, A46.",
+			"Leonard Carlitz, \u003ca href=\"https://www.jstor.org/stable/2099558\"\u003eSolution of certain recurrences\u003c/a\u003e, SIAM J. Appl. Math., 17 (1969), 251-259.",
+			"John B. Cosgrave, \u003ca href=\"/A103772/a103772.txt\"\u003eThe Gauss-Factorial Motzkin connection\u003c/a\u003e (Maple worksheet, change suffix to .mw)",
+			"Rodrigo De Castro, Andrés L. Ramírez, and José L. Ramírez, \u003ca href=\"https://arxiv.org/abs/1310.2449\"\u003eApplications in Enumerative Combinatorics of Infinite Weighted Automata and Graphs\u003c/a\u003e, arXiv preprint arXiv:1310.2449 [hep-ph], 2013.",
+			"Frédéric Chapoton and Vladimir Dotsenko, \u003ca href=\"https://hal.science/hal-05296668\"\u003eYamaguti algebras and noncrossing partitions\u003c/a\u003e, hal-05296668 (2025). See p. 6.",
+			"Wun-Seng Chou, Tian-Xiao He, and Peter J.-S. Shiue, \u003ca href=\"https://cs.uwaterloo.ca/journals/JIS/VOL21/He/he61.html\"\u003eOn the Primality of the Generalized Fuss-Catalan Numbers\u003c/a\u003e, Journal of Integer Sequences, Vol. 21 (2018), Article 18.2.1.",
+			"Reinis Cirpons, James East, and James D. Mitchell, \u003ca href=\"https://doi.org/10.1093/imrn/rnag041\"\u003eMinimum Transformation Representations of Diagram Monoids\u003c/a\u003e, Int'l Math. Res. Notices 2026(6) (2026), 1-36. See also \u003ca href=\"https://arxiv.org/abs/2411.14693\"\u003earXiv:2411.14693\u003c/a\u003e [math.RA], 2024. See pp. 3, 33.",
+			"Colin Defant and Kai Zheng, \u003ca href=\"https://arxiv.org/abs/2008.12297\"\u003eStack-Sorting with Consecutive-Pattern-Avoiding Stacks\u003c/a\u003e, arXiv:2008.12297 [math.CO], 2020.",
+			"Robert Donaghey and Louis W. Shapiro, \u003ca href=\"https://doi.org/10.1016/0097-3165(77)90020-6\"\u003eMotzkin numbers\u003c/a\u003e, J. Combin. Theory, Series A, 23 (1977), 291-301.",
+			"Gennady Eremin, \u003ca href=\"https://arxiv.org/abs/1911.01673\"\u003eArithmetic on Balanced Parentheses: The case of Ordered Motzkin Words\u003c/a\u003e, arXiv:1911.01673 [math.CO], 2019. See p. 2.",
+			"Gennady Eremin, \u003ca href=\"https://arxiv.org/abs/2002.08067\"\u003eGenerating function for Naturalized Series: The case of Ordered Motzkin Words\u003c/a\u003e, arXiv:2002.08067 [math.CO], 2020.",
+			"Ricardo Gómez Aíza, \u003ca href=\"https://arxiv.org/abs/2402.16111\"\u003eTrees with flowers: A catalog of integer partition and integer composition trees with their asymptotic analysis\u003c/a\u003e, arXiv:2402.16111 [math.CO], 2024. See pp. 19, 21.",
+			"Nancy S. S. Gu, Nelson Y. Li, and Toufik Mansour, \u003ca href=\"https://doi.org/10.1016/j.disc.2007.04.007\"\u003e2-Binary trees: bijections and related issues\u003c/a\u003e, Discr. Math., 308 (2008), 1209-1221.",
+			"Anthony J. Guttmann and Iwan Jensen, \u003ca href=\"https://arxiv.org/abs/2208.06744\"\u003eSelf-avoiding walks and polygons crossing a domain on the square and hexagonal lattices\u003c/a\u003e, arXiv:2208.06744 [math-ph], 2022; Journal of Physics A: Mathematical and Theoretical 55 012345, (33pp).",
+			"Nickolas Hein and Jia Huang, \u003ca href=\"https://arxiv.org/abs/1807.04623\"\u003eVariations of the Catalan numbers from some nonassociative binary operations\u003c/a\u003e, arXiv:1807.04623 [math.CO], 2018.",
+			"John A. Sharp and N. J. A. Sloane, \u003ca href=\"/A002026/a002026.pdf\"\u003eCorrespondence, 1977\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = A001006(n+1) - A001006(n).",
+			"a(n) = Sum_{b = 1..(n+1)/2} C(n, 2b-1)*C(2b, b)/(b+1).",
+			"Number of (s(0), s(1), ..., s(n)) such that s(i) is a nonnegative integer, s(0) = 0 = s(n), s(1) = 1, |s(i) - s(i-1)| \u003c= 1 for i \u003e= 2, Also T(n, n), where T is the array defined in A026105.",
+			"a(n) = Sum_{k=0..n-1} Sum_{i=0..k} C(k, 2i)*A000108(i+1). - _Paul Barry_, Jul 18 2003",
+			"G.f.: 4*z/(1-z+sqrt(1-2*z-3*z^2))^2. - _Emeric Deutsch_, Dec 27 2003",
+			"a(n) = A005043(n+2) - A005043(n). - _Paul Barry_, Apr 17 2005",
+			"D-finite with recurrence: (n+3)*a(n) +(-3*n-4)*a(n-1) +(-n-1)*a(n-2) +3*(n-2)*a(n-3)=0. - _R. J. Mathar_, Dec 03 2012",
+			"a(n) ~ 3^(n+3/2) / (sqrt(Pi)*n^(3/2)). - _Vaclav Kotesovec_, Feb 01 2014",
+			"G.f.: A(z) satisfies z*A(z) = (1-z)*M(z) - 1, where M(z) is the g.f. of A001006. - _Gennady Eremin_, Feb 09 2021",
+			"a(0) = 0, a(1) = 1; a(n) = 2 * a(n-1) + a(n-2) + Sum_{k=0..n-3} a(k) * a(n-k-3). - _Ilya Gutkovskiy_, Nov 09 2021",
+			"G.f.: x*M(x)^2 where M(x) = (1 - x - sqrt(1 - 2*x - 3*x^2)) / (2*x^2) is the g.f. of the Motzkin numbers A001006. - _Peter Bala_, Feb 05 2024"
+		],
+		"maple": [
+			"S := series(4*z/(1-z+sqrt(1-2*z-3*z^2))^2, z, 66):",
+			"seq(coeff(S, z, n), n=0..32);  # _Lezhe Gao_, Sep 06 2026",
+			"# Alternative:",
+			"a:= proc(n) option remember; `if`(n\u003c2, n, n*",
+			"      (3*(n-1)*a(n-2)+(2*n+1)*a(n-1))/(n+3)/(n-1))",
+			"    end:",
+			"seq(a(n), n=0..32);  # _Alois P. Heinz_, Sep 07 2026"
+		],
+		"mathematica": [
+			"CoefficientList[Series[4x/(1-x+Sqrt[1-2x-3x^2])^2,{x,0,32}],x] (* _Harvey P. Dale_, Jul 18 2011 *)",
+			"(* Alternative: *)",
+			"a[n_] := n*Hypergeometric2F1[(1-n)/2, 1-n/2, 3, 4]; Table[a[n], {n, 0, 32}] (* _Jean-François Alcover_, Aug 13 2012 *)"
+		],
+		"program": [
+			"(PARI) my(z='z+O('z^33)); concat(0,Vec(4*z/(1-z+sqrt(1-2*z-3*z^2))^2)) \\\\ _Joerg Arndt_, Mar 08 2016"
+		],
+		"xref": [
+			"Cf. A001006, A026300, A026107, row sums of A348840 and of A348869.",
+			"A diagonal of triangle A020474.",
+			"See A244884 for a variant."
+		],
+		"keyword": "nonn,easy,nice",
+		"offset": "0,3",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"Additional comments from _Emeric Deutsch_, Dec 27 2003"
+		],
+		"references": 37,
+		"revision": 180,
+		"time": "2026-09-07T18:39:23-04:00",
+		"created": "1991-04-30T03:00:00-04:00"
+	}
+]

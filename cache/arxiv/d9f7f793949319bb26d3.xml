@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jTkZrNji3ZQgEXEUYcQJUT82ri4</id>
+  <title>arXiv Query: search_query=all:"nested recursion" AND all:tree AND all:Tanny&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:30:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22nested+recursion%22+AND+(all:tree+AND+all:Tanny)&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1105.2351v2</id>
+    <title>Solving Non-homogeneous Nested Recursions Using Trees</title>
+    <updated>2011-06-26T19:25:49Z</updated>
+    <link href="https://arxiv.org/abs/1105.2351v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1105.2351v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The solutions to certain nested recursions, such as Conolly's C(n) = C(n-C(n-1))+C(n-1-C(n-2)), with initial conditions C(1)=1, C(2)=2, have a well-established combinatorial interpretation in terms of counting leaves in an infinite binary tree. This tree-based interpretation, which has a natural generalization to a k-term nested recursion of this type, only applies to homogeneous recursions, and only solves each recursion for one set of initial conditions determined by the tree. In this paper, we extend the tree-based interpretation to solve a non-homogeneous version of the k-term recursion that includes a constant term. To do so we introduce a tree-grafting methodology that inserts copies of a finite tree into the infinite k-ary tree associated with the solution of the corresponding homogeneous k-term recursion. This technique can also be used to solve the given non-homogeneous recursion with various sets of initial conditions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-05-12T01:23:13Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Ann. Comb. 17 no. 4 (2013), 695-710</arxiv:journal_ref>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Mustazee Rahman</name>
+    </author>
+    <author>
+      <name>Stephen Tanny</name>
+    </author>
+    <arxiv:doi>10.1007/s00026-013-0202-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00026-013-0202-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.5055v1</id>
+    <title>Nested Recursions, Simultaneous Parameters and Tree Superpositions</title>
+    <updated>2013-01-22T01:48:42Z</updated>
+    <link href="https://arxiv.org/abs/1301.5055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.5055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We apply a tree-based methodology to solve new, very broadly defined families of nested recursions of the general form R(n)=sum_{i=1}^k R(n-a_i-sum_{j=1}^p R(n-b_{ij})), where a_i are integers, b_{ij} are natural numbers, and k,p are natural numbers that we use to denote "arity" and "order," respectively, and with some specified initial conditions. The key idea of the tree-based solution method is to associate such recursions with infinite labelled trees in a natural way so that the solution to the recursions solves a counting question relating to the corresponding trees. We characterize certain recursion families within R(n) by introducing "simultaneous parameters" that appear both within the recursion itself and that also specify structural properties of the corresponding tree. First, we extend and unify recently discovered results concerning two families of arity k=2, order p=1 recursions. Next, we investigate the solution of nested recursion families by taking linear combinations of solution sequence frequencies for simpler nested recursions, which correspond to superpositions of the associated trees; this leads us to identify and solve two new recursion families for arity k=2 and general order p. Finally, we extend these results to general arity k&gt;2. We conclude with several related open problems.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-22T01:48:42Z</published>
+    <arxiv:comment>38 pages, 20 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electron. J. Combin. 21 (2014), Article P49</arxiv:journal_ref>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Vitaly Kuznetsov</name>
+    </author>
+    <author>
+      <name>Mustazee Rahman</name>
+    </author>
+    <author>
+      <name>Stephen Tanny</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1107.3852v1</id>
+    <title>Sums of Ceiling Functions Solve Nested Recursions</title>
+    <updated>2011-07-19T21:16:48Z</updated>
+    <link href="https://arxiv.org/abs/1107.3852v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1107.3852v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is known that, for given integers s \geq 0 and j &gt; 0, the nested recursion R(n) = R(n - s - R(n - j)) + R(n - 2j - s - R(n - 3j)) has a closed form solution for which a combinatorial interpretation exists in terms of an infinite, labeled tree. For s = 0, we show that this solution sequence has a closed form as the sum of ceiling functions C(n). Further, given appropriate initial conditions, we derive necessary and sufficient conditions on the parameters s1, a1, s2 and a2 so that C(n) solves the nested recursion R(n) = R(n - s1 - R(n - a1)) + R(n- s2 - R(n - a2)).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-07-19T21:16:48Z</published>
+    <arxiv:comment>To appear in "Journal of Difference Equations and Applications"</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Rafal Drabek</name>
+    </author>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Vitaly Kuznetsov</name>
+    </author>
+    <author>
+      <name>Stephen Tanny</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1202.0276v1</id>
+    <title>A combinatorial approach for solving certain nested recursions with non-slow solutions</title>
+    <updated>2012-02-01T05:19:55Z</updated>
+    <link href="https://arxiv.org/abs/1202.0276v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1202.0276v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We define the generalized Golomb triangular recursion by g_{j,s,lambda}(n) = g_{j,s,lambda}(n - s - g_{j,s,lambda}(n-j)) + λj. For particular choices of the initial conditions, we show that the solution of the recursion is a non-slow monotone sequence for which we can provide a combinatorial interpretation in terms of a weighted count of the leaves of a certain labeled infinite tree. We discover that more than one such tree interpretation is possible, leading to different choices of the initial conditions and alternative solutions that are closely related. In the case lambda=1 the initial conditions for these alternative tree interpretations coincide and we derive explicit closed forms for the solution sequence and its frequency function.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-02-01T05:19:55Z</published>
+    <arxiv:comment>To appear in "Journal of Difference Equations and Applications"</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Vitaly Kuznetsov</name>
+    </author>
+    <author>
+      <name>Stephen Tanny</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02613v1</id>
+    <title>Nested Recurrence Relations With Conolly-Like Solutions</title>
+    <updated>2015-09-09T02:42:46Z</updated>
+    <link href="https://arxiv.org/abs/1509.02613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A nondecreasing sequence of positive integers is $(α,β)$-Conolly, or Conolly-like for short, if for every positive integer $m$ the number of times that $m$ occurs in the sequence is $α+ βr_m$, where $r_m$ is $1$ plus the 2-adic valuation of $m$. A recurrence relation is $(α, β)$-Conolly if it has an $(α, β)$-Conolly solution sequence. We discover that Conolly-like sequences often appear as solutions to nested (or meta-Fibonacci) recurrence relations of the form $A(n) = \sum_{i=1}^k A(n-s_i-\sum_{j=1}^{p_i} A(n-a_{ij}))$ with appropriate initial conditions. For any fixed integers $k$ and $p_1,p_2,\ldots, p_k$ we prove that there are only finitely many pairs $(α, β)$ for which $A(n)$ can be $(α, β)$-Conolly. For the case where $α=0$ and $β=1$, we provide a bijective proof using labelled infinite trees to show that, in addition to the original Conolly recurrence, the recurrence $H(n)=H(n-H(n-2)) + H(n-3-H(n-5))$ also has the Conolly sequence as a solution. When $k=2$ and $p_1=p_2$, we construct an example of an $(α,β)$-Conolly recursion for every possible ($α,β)$ pair, thereby providing the first examples of nested recursions with $p_i&gt;1$ whose solutions are completely understood. Finally, in the case where $k=2$ and $p_1=p_2$, we provide an if and only if condition for a given nested recurrence $A(n)$ to be $(α,0)$-Conolly by proving a very general ceiling function identity.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-09T02:42:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>SIAM J. Discrete Mathematics, 26 2012, pp. 206-238 (33 pages)</arxiv:journal_ref>
+    <author>
+      <name>Alejandro Erickson</name>
+    </author>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Bradley W. Jackson</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+    <author>
+      <name>Stephen M. Tanny</name>
+    </author>
+    <arxiv:doi>10.1137/100795425</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1137/100795425" title="doi"/>
+  </entry>
+</feed>

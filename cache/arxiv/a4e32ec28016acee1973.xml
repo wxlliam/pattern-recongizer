@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api//Nf/8SYxnAWx/U2zCq30iSqC1IU</id>
+  <title>arXiv Query: search_query=all:"inversion sequences" AND all:"Baxter" AND all:"vincular"&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:50:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22inversion+sequences%22+AND+(all:%22Baxter%22+AND+all:%22vincular%22)&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1906.07365v1</id>
+    <title>Consecutive patterns in inversion sequences II: avoiding patterns of relations</title>
+    <updated>2019-06-18T03:55:37Z</updated>
+    <link href="https://arxiv.org/abs/1906.07365v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.07365v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inversion sequences are integer sequences $e=e_{1}e_{2}\dots e_{n}$ such that $0\leq e_{i}&lt;i$ for each $i$. The study of patterns in inversion sequences was initiated by Corteel--Martinez--Savage--Weselcouch and Mansour--Shattuck in the classical (non-consecutive) case, and later by Auli--Elizalde in the consecutive case, where the entries of a pattern are required to occur in adjacent positions. In this paper we continue this investigation by considering {\em consecutive patterns of relations}, in analogy to the work of Martinez--Savage in the classical case. Specifically, given two binary relations $R_{1},R_2\in\{\leq,\geq,&lt;,&gt;,=,\neq\}$, we study inversion sequences $e$ with no subindex $i$ such that $e_{i}R_{1}e_{i+1}R_{2}e_{i+2}$.
+  By enumerating such inversion sequences according to their length, we obtain well-known quantities such as Catalan numbers, Fibonacci numbers and central polynomial numbers, relating inversion sequences to other combinatorial structures. We also classify consecutive patterns of relations into Wilf equivalence classes, according to the number of inversion sequences avoiding them, and into more restrictive classes that consider the positions of the occurrences of the patterns.
+  As a byproduct of our techniques, we obtain a simple bijective proof of a result of Baxter--Shattuck and Kasraoui about Wilf-equivalence of vincular patterns, and we prove a conjecture of Martinez and Savage, as well as related enumeration formulas for inversion sequences satisfying certain unimodality conditions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-18T03:55:37Z</published>
+    <arxiv:comment>32 papes, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Juan S. Auli</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+</feed>

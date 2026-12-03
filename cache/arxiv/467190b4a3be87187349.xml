@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Sm0bv4FsQFAVK+/24A3BPPdyzfE</id>
+  <title>arXiv Query: search_query=all:"Cahen" AND all:"continued fraction"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:44:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Cahen%22+AND+all:%22continued+fraction%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2009.14644v1</id>
+    <title>Irrationality and Transcendence of Alternating Series Via Continued Fractions</title>
+    <updated>2020-09-30T12:52:54Z</updated>
+    <link href="https://arxiv.org/abs/2009.14644v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.14644v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Euler gave recipes for converting alternating series of two types, I and II, into equivalent continued fractions, i.e., ones whose convergents equal the partial sums. A condition we prove for irrationality of a continued fraction then allows easy proofs that $e,\sin1$, and the primorial constant are irrational. Our main result is that, if a series of type II is equivalent to a simple continued fraction, then the sum is transcendental and its irrationality measure exceeds $2$. We construct all $\aleph_0^{\aleph_0}=\mathfrak{c}$ such series and recover the transcendence of the Davison--Shallit and Cahen constants. Along the way, we mention $π$, the golden ratio, Fermat, Fibonacci, and Liouville numbers, Sylvester's sequence, Pierce expansions, Mahler's method, Engel series, and theorems of Lambert, Sierpiński, and Thue-Siegel-Roth. We also make three conjectures.
+  (This manuscript was submitted posthumously. The author passed away on January 16, 2020.)</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-30T12:52:54Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jonathan Sondow</name>
+    </author>
+  </entry>
+</feed>

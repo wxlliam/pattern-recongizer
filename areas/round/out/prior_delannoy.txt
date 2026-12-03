@@ -1,0 +1,24 @@
+A059490: ('Expansion of generating function A_{QT}^(1)(4n;2).', '1,1,5,105,9009,3128697,4379132901,24645892667825,556965289746386625,50494858759761851228625,18354114596951084500741513125,26735929307256782047733105984465625,156023842049488378026019378718492161640625', 'G. C. Greubel, <a href="/A059490/b059490.txt">Table of n, a(n) for n = 0..57</a>\nG. Kuperberg, <a href="https://arxiv.org/abs/math/0008184">Symmetry classes of alternating-sign matrices under one roof</a>, arXiv:math/0008184 [math.CO], 2000-2001 [Th. 5].')
+OEIS 1,3,35,1617,297297 -> 0 None [] f683999c2885
+OEIS 2,24,1120,206976 -> 0 None [] aa323a982655
+OEIS 1,5,429,600457 -> 0 None [] 2e3dc5e078b0
+OEIS 3,15,385,33033,12821523 -> 0 None [] 4022e0a18f94
+OEIS 1,6,28,144,752,4056 -> 0 None [] da1bc57d856a
+OEIS 1,8,48,0,19200,1792000 -> 0 None [] 0ec7cf3cb179
+OEIS Toeplitz Delannoy determinant -> 2 None [('A001006', 'Motzkin numbers: number of ways of drawing any number of nonintersecting chords joining n '), ('A000073', 'Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n >= 3 with a(0) = a(1) = 0 and a(')] 66185daa8986
+OEIS Delannoy Hankel Toeplitz -> 1 None [('A001006', 'Motzkin numbers: number of ways of drawing any number of nonintersecting chords joining n ')] 671ecfb42ce2
+OEIS "quartered Aztec" -> 1 None [('A007726', 'Number of spanning trees of quarter Aztec diamonds of order n.')] fb3fc81a0d4b
+OEIS 2-enumeration quarter-turn alternating sign -> 1 None [('A059487', '2-enumeration of 4n X 4n quarter-turn symmetric alternating-sign matrices.')] 80dfada618de
+ARXIV all:Toeplitz AND all:Delannoy -> None b37a09e743a4
+      2308.05167v1 2023 Total positivity from a kind of lattice paths
+      2512.08369v1 2025 A unified planar network approach to total positivity of combinatorial matrices and real-rootedness of polynom
+ARXIV all:"Toeplitz" AND all:"Hankel" AND all:"Legendre polynomials" AND all:determinant -> None 8fc74f077fcc
+ARXIV all:"quartered Aztec diamond" -> None 4044caad5aba
+      1309.6720v1 2013 A simple proof for the number of tilings of quartered Aztec diamonds
+      1507.08652v2 2015 Asymptotics for the determinant of the combinatorial Laplacian on hypercubic lattices
+      0710.4500v1 2007 Symmetry classes of spanning trees of Aztec diamonds and perfect matchings of odd squares with a unit hole
+      1403.4493v3 2014 Enumeration of tilings of quartered Aztec rectangles
+ARXIV all:"Toeplitz plus Hankel" AND all:determinant AND all:"product formula" -> None 26af3731491e
+ARXIV all:"Delannoy numbers" AND all:determinant AND all:"Aztec" -> None 6d4163d23c4e
+ARXIV all:"2-enumeration" AND all:"alternating sign matrices" AND all:symmetry -> None d541a4a00582
+      math/0008184v3 2000 Symmetry classes of alternating-sign matrices under one roof

@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/2oaHmkwmmvqQgLUmJO0jFGYCQXY</id>
+  <title>arXiv Query: search_query=all:MacMahon OR all:partition OR all:identity OR all:no OR all:consecutive OR all:parts OR all:generalization OR all:modulus OR all:gap OR all:conditions OR all:residue OR all:classes&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:53:54Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:MacMahon+OR+(all:partition+OR+(all:identity+OR+(all:no+OR+(all:consecutive+OR+(all:parts+OR+(all:generalization+OR+(all:modulus+OR+(all:gap+OR+(all:conditions+OR+(all:residue+OR+all:classes))))))))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1603173</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2508.11766v2</id>
+    <title>Separable integer partition classes with restrictions on consecutive parts</title>
+    <updated>2025-10-02T14:50:17Z</updated>
+    <link href="https://arxiv.org/abs/2508.11766v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.11766v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Andrews introduced separable integer partition classes and studied some well-known theorems. In this article, we will consider the types of partitions with restrictions on consecutive parts. We will show that such partitions are separable integer partition classes and then give the generating functions for such partitions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-15T18:34:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Y. Q. Chen</name>
+    </author>
+    <author>
+      <name>Thomas Y. He</name>
+    </author>
+    <author>
+      <name>X. M. Huang</name>
+    </author>
+    <author>
+      <name>T. T. Zou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.16753v1</id>
+    <title>A refinement of and a companion to MacMahon's partition identity</title>
+    <updated>2023-07-31T15:24:34Z</updated>
+    <link href="https://arxiv.org/abs/2307.16753v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.16753v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a refinement of MacMahon's partition identity on sequence-avoiding partitions, and use it to produce another mod 6 partition identity. In addition, we show that our technique also extends to cover Andrews's generalization of MacMahon's identity. Our proofs are bijective in nature, exploiting a theorem of Xiong and Keith.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-31T15:24:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Matthew C. Russell</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.14365v2</id>
+    <title>Residue class biases in unrestricted partitions, partitions into distinct parts, and overpartitions</title>
+    <updated>2025-01-31T14:59:01Z</updated>
+    <link href="https://arxiv.org/abs/2408.14365v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.14365v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove specific biases in the number of occurrences of parts belonging to two different residue classes $a$ and $b$, modulo a fixed non-negative integer $m$, for the sets of unrestricted partitions, partitions into distinct parts, and overpartitions. These biases follow from inequalities for residue-weighted partition functions for the respective sets of partitions. We also establish asymptotic formulas for the numbers of partitions of size $n$ that belong to these sets of partitions and have a symmetric residue class bias (i.e., for $1\le a&lt;m/2$ and $b=m-a$), as $n$ tends to infinity.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-26T15:36:31Z</published>
+    <arxiv:comment>18 pages, to appear in Research in the Mathematical Sciences</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michael J. Schlosser</name>
+    </author>
+    <author>
+      <name>Nian Hong Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2011.11054v2</id>
+    <title>Consecutive Quadratic Residues And Quadratic Nonresidue Modulo $p$</title>
+    <updated>2020-12-28T15:48:39Z</updated>
+    <link href="https://arxiv.org/abs/2011.11054v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2011.11054v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $p$ be a large prime, and let $k\ll \log p$. A new proof of the existence of any pattern of $k$ consecutive quadratic residues and quadratic nonresidues is introduced in this note. Further, an application to the least quadratic nonresidues $n_p$ modulo $p$ shows that $n_p\ll (\log p)(\log \log p)$.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-11-17T19:57:01Z</published>
+    <arxiv:comment>Twenty Pages. Keywords: Least quadratic nonresidue, Consecutive quadratic residues</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>N. A. Carella</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.03015v3</id>
+    <title>On generalizations of theorems of MacMahon and Subbarao</title>
+    <updated>2022-01-19T18:39:41Z</updated>
+    <link href="https://arxiv.org/abs/2201.03015v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.03015v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider various theorems of P.A. MacMahon and M.V. Subbarao. For a non-negative integer $n$, MacMahon proved that the number of partitions of $n$ wherein parts have multiplicity greater than 1 is equal to the number of partitions of $n$ in which odd parts are congruent to 3 modulo 6. We give a new bijective proof for this theorem and its generalization, which consequently provides a new proof of Andrews' extension of the theorem. We also generalize Subbarao's finitization of Andrews' extension. This generalization is based on Glaisher's extension of Euler's mapping for odd-distinct partitions and as a result, a bijection given by Sellers and Fu is also extended. Unlike in the case of Sellers and Fu where two residue classes are fixed, ours takes into consideration all possible residue classes. Furthermore, some arithmetic properties of related partition functions are derived</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-09T14:01:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Darlison Nyirenda</name>
+    </author>
+    <author>
+      <name>Beaullah Mugwangwavari</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.07045v3</id>
+    <title>The Number of Parts in Certain Residue Classes of Integer Partitions</title>
+    <updated>2015-09-30T14:35:48Z</updated>
+    <link href="https://arxiv.org/abs/1505.07045v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.07045v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use the Circle Method to derive asymptotic formulas for functions related to the number of parts of partitions in particular residue classes.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-26T16:46:45Z</published>
+    <arxiv:comment>16 pages, v3: fixed a typo in Theorem 1.3, added Example 1.4, and re-ordered references</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Res. number theory 1, 11 (2015)</arxiv:journal_ref>
+    <author>
+      <name>Olivia Beckwith</name>
+    </author>
+    <author>
+      <name>Michael Mertens</name>
+    </author>
+    <arxiv:doi>10.1007/s40993-015-0012-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s40993-015-0012-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1805.04940v2</id>
+    <title>Negative moments of the gaps between consecutive primes</title>
+    <updated>2018-06-06T20:59:33Z</updated>
+    <link href="https://arxiv.org/abs/1805.04940v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1805.04940v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive heuristically approximate formulas for the negative $k$--moments $M_{-k}(x)$ of the gaps between consecutive primes$&lt;x $ represented directly by $π(x)$ --- the number of primes up to $x$. In particular we propose an analytical formula for the sum of reciprocals of gaps between consecutive primes $&lt;x : ~ M_{-1}(x)\sim \frac{π^2(x)}{x-2π(x)}\log\Big(\frac{x}{2π(x)}\Big) \sim x \log \log(x)/\log^2(x)$. We illustrate obtained results by the enormous computer data up to $x=4\times 10^{18}$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-13T20:13:50Z</published>
+    <arxiv:comment>Many improvements and changes. Apparently for the first time the analytical formula for the sum of reciprocals of gaps between consecutive primes is presented</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Marek Wolf</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12819v2</id>
+    <title>Residue Class Patterns of Consecutive Primes</title>
+    <updated>2026-07-13T11:35:39Z</updated>
+    <link href="https://arxiv.org/abs/2409.12819v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12819v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dickson's conjecture and the Hardy--Littlewood prime tuple conjecture predict that every pattern of reduced residue classes modulo $q$ is attained by infinitely many strings of $m$ consecutive primes. At present, however, even proving that a single non-constant residue class pattern of length $m$ occurs infinitely often is beyond the reach of existing methods. Combining Dirichlet's theorem on primes in arithmetic progressions with a theorem of Shiu (2000) shows that, for any $m,q\in\mathbb N$ with $q \ge 3$, at least $m\varphi(q)$ residue class patterns of length $m$ are attained by infinitely many consecutive primes.
+  In this paper, we prove that if $q$ is squarefree, every prescribed sequence of at least $60m\log m$ reduced residue classes mod $q$ contains, in order, an $m$-term block pattern that occurs infinitely often among consecutive primes, with each constant block of length at most $\lceil\log m\rceil$. A recursive combinatorial argument then shows that if $q$ is squarefree and $q \gg (\log m)^2$, then at least \[ \gg \frac{m}{(\log m)^{10}} \varphi(q)^2 \] residue class patterns of length $m$ occur infinitely often among consecutive primes. Moreover, we also show that if $q$ is squarefree and $q \gg (\log m)^2$, then at least \[ \gg e^{-O(m \log_2 m/\log m)} \varphi(q)^{m/\lceil \log m \rceil} \] residue class patterns of length $m$ occur infinitely often among consecutive primes. The proof consists of a modification of the Maynard--Tao sieve found in Banks, Freiberg, and Maynard (2016), by considering the $r$-th moment instead of the 2nd moment for an integer $r$ depending on $m$, which is then combined with an Erdős--Rankin type construction.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-19T14:46:42Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Cheuk Fung Lau</name>
+    </author>
+  </entry>
+</feed>

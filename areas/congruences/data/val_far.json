@@ -1,0 +1,1 @@
+{"v2_quartic": {"N": 30000, "first_fail": null}, "v2_power2": null, "v2_power6": null, "v2_power8": null, "v2_power10": null, "v2_power3": 3, "v2_power5": 3, "v3_A005258": {"N": 30000, "first_fail": null}, "tauraso_sum_nonzero_primes": [5], "g_psum_x=-3": [], "g_psum_x=-1": [], "g_psum_x=-2": [5, 7, 11, 13, 17], "g_psum_x=3": [5, 7, 11, 13, 17]}

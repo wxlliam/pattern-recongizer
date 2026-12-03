@@ -1,0 +1,37 @@
+{
+"sun1407": "01df56d552cf",
+"v2pow": {
+"qid": "09e8986c11b5",
+"titles": [
+[
+"1912.06919v3",
+"Sandpile Groups of Cayley Graphs of $\\mathbb{F}_2^r$"
+]
+]
+},
+"v2franel": {
+"qid": "e5d2a7cbc720",
+"titles": []
+},
+"tri_arcsin": {
+"qid": "98e7f1db1bff",
+"titles": []
+},
+"tri_trig": {
+"qid": "e64ca5f6a27f",
+"titles": []
+},
+"v2even": {
+"qid": "0aafb6bea8fb",
+"titles": [
+[
+"2110.09906v1",
+"On the divisibility of sums of even powers of $q$-binomial coefficients"
+]
+]
+},
+"v2calkin": {
+"qid": "3e62563c800d",
+"titles": []
+}
+}

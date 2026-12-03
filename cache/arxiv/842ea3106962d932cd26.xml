@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gCEkQP5H3prya1I55LONroVXu94</id>
+  <title>arXiv Query: search_query=all:meta-Fibonacci OR all:nested OR all:recurrence OR all:tree OR all:Narayana OR all:level OR all:concatenation&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:50:54Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:meta-Fibonacci+OR+(all:nested+OR+(all:recurrence+OR+(all:tree+OR+(all:Narayana+OR+(all:level+OR+all:concatenation)))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>400575</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28691v2</id>
+    <title>Two q-Deformations of Narayana Polynomials: Rogers Moments, Hankel Positivity, and q-Narayana Kernels</title>
+    <updated>2026-11-13T11:22:48Z</updated>
+    <link href="https://arxiv.org/abs/2610.28691v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28691v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study two $q$-deformations of the continuous interpolation between type $B$ and shifted type $A$ Narayana polynomials, both based on the continuous $q$-ultraspherical (Rogers) functional. For the affine-moment deformation, we establish coefficientwise Hankel total positivity via a continuant criterion and determine Hankel determinants and extremal coefficients of minors. The Askey--Wilson basis deformation yields a basic-hypergeometric Narayana kernel whose row polynomials have simple negative zeros, strict interlacing, and $γ$-positivity after palindromic normalization. A $q^2$-Askey--Wilson integral gives a continuous-parameter moment proof of the Krattenthaler--Wachs super $q$-Narayana expansion; an ordinary-power expansion recovers Pan's Touchard identity. For $0&lt;q&lt;1$ and $θ&gt;-1$, we establish total positivity of the kernel triangle and strict total positivity of its associated square, extending Wang--Yang's results simultaneously in $(θ,q)$. We also prove coefficientwise total nonnegativity through order two for endpoint triangles and give an exact triangular change of basis between the deformations. Finally, we identify Tevlin's dual super $q$-Narayana polynomials with a normalized kernel, derive the recurrence for their index-two $q$-$γ$ coefficients via Rogers-functional Pearson--Christoffel identities, and deduce total positivity of the dual triangles and strict total positivity of their squares.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T06:46:50Z</published>
+    <arxiv:comment>39 pages. Added a Rogers-functional derivation of Tevlin's recurrence, results on dual \(q\)-Narayana triangles, and further total-positivity consequences</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jiang Zeng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0504400v1</id>
+    <title>Meta-Fibonacci Sequences, Binary Trees, and Extremal Compact Codes</title>
+    <updated>2005-04-19T23:56:35Z</updated>
+    <link href="https://arxiv.org/abs/math/0504400v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0504400v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We look at a family of meta-Fibonacci sequences which arise in studying the number of leaves at the largest level in certain infinite sequences of binary trees, restricted compositions of an integer, and binary compact codes. For this family of meta-Fibonacci sequences and two families of related sequences we derive ordinary generating functions and recurrence relations. Included in these families of sequences are several well-known sequences in the Online Encyclopedia of Integer Sequences (OEIS).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-04-19T23:56:35Z</published>
+    <arxiv:comment>13 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Brad Jackson</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1508.01840v1</id>
+    <title>Linear Recurrent Subsequences of Meta-Fibonacci Sequences</title>
+    <updated>2015-08-07T23:53:40Z</updated>
+    <link href="https://arxiv.org/abs/1508.01840v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1508.01840v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent paper, Frank Ruskey asked whether every linear recurrent sequence can occur in some solution of a meta-Fibonacci sequence. In this paper, we answer his question in the affirmative for recurrences with positive coefficients.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-08-07T23:53:40Z</published>
+    <arxiv:comment>7 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Nathan Fox</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.02929v1</id>
+    <title>A Combinatorial Problem Solved by a Meta-Fibonacci Recurrence Relation</title>
+    <updated>2019-02-08T03:55:07Z</updated>
+    <link href="https://arxiv.org/abs/1902.02929v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.02929v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a natural, combinatorial problem whose solution is given by the meta-Fibonacci recurrence relation $a(n) = \sum_{i=1}^p a(n-i+1 - a(n-i))$, where $p$ is prime. This combinatorial problem is less general than those given in [3] (B. Jackson, F. Ruskey, 2006) and [4] (F. Ruskey, C. Deugau, 2009), but it has the advantage of having a simpler statement.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-08T03:55:07Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ramin Naimi</name>
+    </author>
+    <author>
+      <name>Eric Sundberg</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.07328v1</id>
+    <title>Optimal pebbling of complete binary trees and a meta-Fibonacci sequence</title>
+    <updated>2021-09-15T14:36:06Z</updated>
+    <link href="https://arxiv.org/abs/2109.07328v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.07328v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we present a new method for determining the optimal pebbling number of a complete binary tree. This method reveals a curious connection between the optimal pebbling numbers of complete binary trees and the Conolly-Fox sequence, a type of meta-Fibonacci sequence.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-15T14:36:06Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Thomas M. Lewis</name>
+    </author>
+    <author>
+      <name>Fabian Salinas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.04011v1</id>
+    <title>Solutions of certain meta-Fibonacci recurrences</title>
+    <updated>2022-04-08T11:44:01Z</updated>
+    <link href="https://arxiv.org/abs/2204.04011v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.04011v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we investigate the solutions of certain meta-Fibonacci recurrences of the form $f(n)=f(n-f(n-1))+f(n-2)$ for various sets of initial conditions. In the case when $f(n)=1$ for $n\leq 1$, we prove that the resulting integer sequence is closely related to the function counting binary partitions of a certain type.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-08T11:44:01Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Bartosz Sobolewski</name>
+    </author>
+    <author>
+      <name>Maciej Ulas</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0803.3284v3</id>
+    <title>Recurrence and transience of a multi-excited random walk on a regular tree</title>
+    <updated>2008-12-10T12:19:26Z</updated>
+    <link href="https://arxiv.org/abs/0803.3284v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0803.3284v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We study a model of multi-excited random walk on a regular tree which generalizes the models of the once excited random walk and the digging random walk introduced by Volkov (2003). We show the existence of a phase transition of the recurrence/transience property of the walk. In particular, we prove that the asymptotic behavior of the walk depends on the order of the excitations, which contrasts with the one dimensional setting studied by Zerner (2005). We also consider the limiting speed of the walk in the transient regime and conjecture that it is not a monotonic function of the environment.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-03-22T17:47:34Z</published>
+    <arxiv:comment>Major modifications. Simplified the proof of recurrence/transience and added a proof of recurrence in the critical case. Added a criterion for positive speed, CLT, and positive recurrence</arxiv:comment>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Anne-Laure Basdevant</name>
+    </author>
+    <author>
+      <name>Arvind Singh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.00926v1</id>
+    <title>Members of Narayana's cow sequence that are concatenations of two repdigits</title>
+    <updated>2022-10-03T13:35:27Z</updated>
+    <link href="https://arxiv.org/abs/2210.00926v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.00926v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $ (N_n)_{n\ge 0}$ be the Narayana's cow sequence defined by a third-order recurrence relation $ N_0=0,\ N_1= N_2=1 $, and $ N_{n+3}=N_{n+2}+N_n $ for all $ n\ge 0 $. In this paper, we determine all Narayana numbers that are concatenations of two repdigits. The proof of our main theorem uses lower bounds for linear forms in logarithms and a version of the Baker-Davenport reduction method in Diophantine approximation.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-03T13:35:27Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Mahadi Ddamulira</name>
+    </author>
+    <author>
+      <name>Paul Emong</name>
+    </author>
+    <author>
+      <name>Geoffrey Ismail Mirumbe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0804.4584v1</id>
+    <title>Feature Unification in TAG Derivation Trees</title>
+    <updated>2008-04-29T11:39:18Z</updated>
+    <link href="https://arxiv.org/abs/0804.4584v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0804.4584v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The derivation trees of a tree adjoining grammar provide a first insight into the sentence semantics, and are thus prime targets for generation systems. We define a formalism, feature-based regular tree grammars, and a translation from feature based tree adjoining grammars into this new formalism. The translation preserves the derivation structures of the original grammar, and accounts for feature unification.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-04-29T11:39:18Z</published>
+    <arxiv:comment>12 pages, 4 figures In TAG+9, Ninth International Workshop on Tree Adjoining Grammars and Related Formalisms, 2008</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>In TAG+9, Ninth International Workshop on Tree Adjoining Grammars and Related Formalisms, 2008</arxiv:journal_ref>
+    <author>
+      <name>Sylvain Schmitz</name>
+    </author>
+    <author>
+      <name>Joseph Le Roux</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.17571v1</id>
+    <title>Palindromic concatenations of two distinct repdigits in Narayana's cows sequence</title>
+    <updated>2023-12-29T11:52:49Z</updated>
+    <link href="https://arxiv.org/abs/2312.17571v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.17571v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $(N_{n})_{n\ge 0}$ be Narayana's cows sequence given by a recurrence relation $ N_{n+3}=N_{n+2}+N_n $ for all $ n\ge 0 $, with initial conditions $ N_0=0 $, and $ N_1= N_2=1 $. In this paper, we find all members in Narayana's cow sequence that are palindromic concatenations of two distinct repdigits. Our proofs use techniques on Diophantine approximation which include the theory of linear forms in logarithms of algebraic numbers and Baker's reduction method. We show that $595$ is the only member in Narayana's cow sequence that is a palindromic concatenation of two distinct repdigits in base $10$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-29T11:52:49Z</published>
+    <arxiv:comment>Accepted to appear in the Bulletin of the Iranian Mathematical Society (BIMS)</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Mahadi Ddamulira</name>
+    </author>
+    <author>
+      <name>Paul Emong</name>
+    </author>
+    <author>
+      <name>Geoffrey Ismail Mirumbe</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/560BjGU/HB6N7mZq2e2NaAVJQ2U</id>
+  <title>arXiv Query: search_query=au:Mattarei AND au:Tauraso AND all:congruences&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:37:48Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Mattarei+AND+(au:Tauraso+AND+all:congruences)&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2505.09849v2</id>
+    <title>Congruences for sums involving $\binom{rk}{k}$</title>
+    <updated>2026-03-16T22:07:11Z</updated>
+    <link href="https://arxiv.org/abs/2505.09849v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.09849v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We primarily investigate congruences modulo $p$ for finite sums of the form $\sum_k\binom{rk}{k}x^k/k$ over the ranges $0&lt;k&lt;p$ and $0&lt;k&lt;p/r$, where $p$ is a prime larger than the positive integer $r$. Here $x$ is an indeterminate, thus allowing specialization to numerical congruences where $x$ takes certain algebraic numbers as values. We employ two different approaches that have complementary strengths. In particular, we obtain congruences modulo $p^2$ for the sum $\sum_{0&lt;k&lt;p}\binom{rk}{k}x^k$, expressed in terms of finite polylogarithms of certain quantities related to $x$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-14T23:16:25Z</published>
+    <arxiv:comment>24 pages; improved introduction in this version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Sandro Mattarei</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1012.1308v6</id>
+    <title>Congruences for central binomial sums and finite polylogarithms</title>
+    <updated>2011-09-22T15:23:25Z</updated>
+    <link href="https://arxiv.org/abs/1012.1308v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1012.1308v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove congruences, modulo a power of a prime p, for certain finite sums involving central binomial coefficients $\binom{2k}{k}$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-12-06T20:47:17Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>J. Number Theory 133 (2013), 131-157</arxiv:journal_ref>
+    <author>
+      <name>Sandro Mattarei</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2210.06146v1</id>
+    <title>Congruences for partial sums of the generating series for $\binom{3k}{k}$</title>
+    <updated>2022-10-12T12:50:24Z</updated>
+    <link href="https://arxiv.org/abs/2210.06146v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2210.06146v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We produce congruences modulo a prime $p&gt;3$ for sums $\sum_k\binom{3k}{k}x^k$ over ranges $0\le k&lt;q$ and $0\le k&lt;q/3$, where $q$ is a power of $p$. Here $x$ equals either $c^2/(1-c)^3$, or $4s^2/\bigl(27(s^2-1)\bigr)$, where $c$ and $s$ are indeterminates. In the former case we deal more generally with shifted binomial coefficients $\binom{3k+e}{k}$. Our method derives such congruences directly from closed forms for the corresponding series.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-10-12T12:50:24Z</published>
+    <arxiv:comment>18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Sandro Mattarei</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1703.02322v1</id>
+    <title>From generating series to polynomial congruences</title>
+    <updated>2017-03-07T10:52:48Z</updated>
+    <link href="https://arxiv.org/abs/1703.02322v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1703.02322v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider an ordinary generating function $\sum_{k=0}^{\infty}c_kx^k$, of an integer sequence of some combinatorial relevance, and assume that it admits a closed form $C(x)$. Various instances are known where the corresponding truncated sum $\sum_{k=0}^{q-1}c_kx^k$, with $q$ a power of a prime $p$, also admits a closed form representation when viewed modulo $p$. Such a representation for the truncated sum modulo $p$ frequently bears a resemblance with the shape of $C(x)$, despite being typically proved through independent arguments. One of the simplest examples is the congruence $\sum_{k=0}^{q-1}\binom{2k}{k}x^k\equiv(1-4x)^{(q-1)/2}\pmod{p}$ being a finite match for the well-known generating function $\sum_{k=0}^\infty\binom{2k}{k}x^k= 1/\sqrt{1-4x}$. We develop a method which allows one to directly infer the closed-form representation of the truncated sum from the closed form of the series for a significant class of series involving central binomial coefficients. In particular, we collect various known such series whose closed-form representation involves polylogarithms ${\rm Li}_d(x)=\sum_{k=1}^{\infty}x^k/k^d$, and after supplementing them with some new ones we obtain closed-forms modulo $p$ for the corresponding truncated sums, in terms of finite polylogarithms $£_d(x)=\sum_{k=1}^{p-1}x^k/k^d$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-07T10:52:48Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Sandro Mattarei</name>
+    </author>
+    <author>
+      <name>Roberto Tauraso</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/cmC8etsAa3xvgG3VcNaeSfFbtrY</id>
+  <title>arXiv Query: search_query=all:partitions AND all:"odd parts distinct" AND all:"even parts" AND all:"mod 8" AND all:difference&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:41:39Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:partitions+AND+(all:%22odd+parts+distinct%22+AND+(all:%22even+parts%22+AND+(all:%22mod+8%22+AND+all:difference)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>0</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+</feed>

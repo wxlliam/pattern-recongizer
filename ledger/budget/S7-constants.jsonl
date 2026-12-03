@@ -1,0 +1,1 @@
+{"strategy": "S7-constants", "label": "ledger entries + re-run of calibration and 3000-bit kill checks (zoo, PCF, holdout runs were timed in their own logs, see REPORT.md)", "wall_s": 0.3, "cpu_s": 0.3, "raw_hypotheses": 32938280, "ts": "2026-12-03T04:54:29Z"}

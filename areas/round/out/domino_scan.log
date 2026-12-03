@@ -1,0 +1,15 @@
+len (0, 1) words 3 screened 10 nonzero 10 hits 0 t 0
+len (1, -1) words 3 screened 16 nonzero 16 hits 0 t 0
+len (1, 0) words 15 screened 63 nonzero 63 hits 0 t 0
+len (0, 2) words 6 screened 77 nonzero 77 hits 0 t 0
+len (1, 1) words 48 screened 336 nonzero 294 hits 0 t 1
+len (2, -2) words 6 screened 350 nonzero 307 hits 0 t 1
+len (2, -1) words 48 screened 587 nonzero 518 hits 0 t 1
+len (2, 0) words 78 screened 957 nonzero 859 hits 0 t 4
+len (0, 3) words 12 screened 1046 nonzero 935 hits 0 t 4
+len (1, 2) words 36 screened 1209 nonzero 1060 hits 0 t 4
+len (2, 1) words 36 screened 1339 nonzero 1174 hits 3 t 5
+len (3, -3) words 12 screened 1373 nonzero 1202 hits 3 t 6
+len (3, -2) words 36 screened 1497 nonzero 1303 hits 3 t 7
+len (3, -1) words 36 screened 1615 nonzero 1401 hits 3 t 9
+len (3, 0) words 12 screened 1644 nonzero 1426 hits 3 t 9

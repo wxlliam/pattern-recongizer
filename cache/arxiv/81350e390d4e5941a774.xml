@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/dVSaroGIr4BIglazotD7LhcNNeM</id>
+  <title>arXiv Query: search_query=all:derangements AND all:"vincular patterns"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:29:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:derangements+AND+all:%22vincular+patterns%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2504.14713v1</id>
+    <title>Avoidance of vincular patterns by flattened derangements</title>
+    <updated>2025-04-20T19:01:51Z</updated>
+    <link href="https://arxiv.org/abs/2504.14713v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.14713v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider the problem of avoiding a single vincular pattern of length three by derangements in the flattened sense and find explicit formulas for the generating functions enumerating members of each corresponding avoidance class according to the number of cycles. We make frequent use of the kernel method in solving the functional equations that arise which are satisfied by these (ordinary) generating functions. In the case of avoiding 23-1, which is equivalent to 32-1 in the flattened sense, it is more convenient to consider the exponential generating function instead due to the form of the recurrence. This leads to an explicit expression for the distribution of the number of cycles in terms of Stirling numbers of the second kind and the determinant of a certain tridiagonal matrix. Finally, the cases of 3-12 and 3-21 are perhaps the most difficult of all, and here we make use of a pair of auxiliary statistics in order to find a system of recurrences that enumerate each avoidance class.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-20T19:01:51Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Toufik Mansour</name>
+    </author>
+    <author>
+      <name>Mark Shattuck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.29392v1</id>
+    <title>Arrow-Wilf equivalences and enumerative results for short arrow patterns</title>
+    <updated>2026-09-24T11:20:22Z</updated>
+    <link href="https://arxiv.org/abs/2609.29392v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.29392v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Arrow patterns, introduced by Berman and Tenner, provide a unified framework for studying permutation classes where both one-line and cycle structure constraints are present. In this paper, we continue the systematic study of arrow pattern avoidance initiated by Archer and Laudone. We establish several structural results, including a key lemma that translates arrow patterns into vincular patterns under certain conditions, and derive a series of arrow-Wilf equivalences arising from reversal, complementation, and insertion operations. We also resolve the two cases $(12;3\to 3)$ and $(21;3\to 3)$ left open by Archer and Laudone, and enumerate the arrow patterns of the form $(ν; b\to c)$ of size $3$ with $ν\in \{31, 23, 32\}$ and $b,c\in [3]$, providing explicit formulas connecting the results to Bell numbers, Bessel numbers, Catalan numbers, and derangement numbers. Together with earlier work of Archer and Laudone, this leaves only $(32;1\to 3)$ unresolved for $|ν|\le 2$, which we pose as an open problem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-24T11:20:22Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Robin D. P. Zhou</name>
+    </author>
+    <author>
+      <name>Xinyang Yu</name>
+    </author>
+  </entry>
+</feed>

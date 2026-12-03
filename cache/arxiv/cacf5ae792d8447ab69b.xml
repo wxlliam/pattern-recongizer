@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MBI3jUGHkk51HM+XOjBUysGHvgA</id>
+  <title>arXiv Query: search_query=all:"set partitions" AND all:"vincular patterns"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:36:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22set+partitions%22+AND+all:%22vincular+patterns%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1810.06052v2</id>
+    <title>From $q$-Stirling numbers to the Delta Conjecture: a viewpoint from vincular patterns</title>
+    <updated>2019-02-17T05:11:25Z</updated>
+    <link href="https://arxiv.org/abs/1810.06052v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.06052v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The distribution of certain Mahonian statistic (called $\mathrm{BAST}$) introduced by Babson and Steingrímsson over the set of permutations that avoid vincular pattern $1\underline{32}$, is shown bijectively to match the distribution of major index over the same set. This new layer of equidistribution is then applied to give alternative interpretations of two related $q$-Stirling numbers of the second kind, studied by Carlitz and Gould. Moreover, extensions to an Euler-Mahonian statistic over ordered set partitions, and to statistics over ordered multiset partitions present themselves naturally. The latter of which is shown to be related to the recently proven Delta Conjecture. During the course, a refined relation between $\mathrm{BAST}$ and its reverse complement $\mathrm{STAT}$ is derived as well.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-14T16:14:45Z</published>
+    <arxiv:comment>29 pages, a new extension to ordered multiset partitions added</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joanna N. Chen</name>
+    </author>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.03674v3</id>
+    <title>Inversion sequences avoiding pairs of patterns</title>
+    <updated>2020-06-07T07:53:07Z</updated>
+    <link href="https://arxiv.org/abs/1912.03674v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.03674v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The enumeration of inversion sequences avoiding a single pattern was initiated by Corteel--Martinez--Savage--Weselcouch and Mansour--Shattuck independently. Their work has sparked various investigations of generalized patterns in inversion sequences, including patterns of relation triples by Martinez and Savage, consecutive patterns by Auli and Elizalde, and vincular patterns by Lin and Yan. In this paper, we carried out the systematic study of inversion sequences avoiding two patterns of length $3$. Our enumerative results establish further connections to the OEIS sequences and some classical combinatorial objects, such as restricted permutations, weighted ordered trees and set partitions. Since patterns of relation triples are some special multiple patterns of length $3$, our results complement the work by Martinez and Savage. In particular, one of their conjectures regarding the enumeration of $(021,120)$-avoiding inversion sequences is solved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-08T13:08:27Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, vol. 22 no. 1, Combinatorics (June 29, 2020) dmtcs:5964</arxiv:journal_ref>
+    <author>
+      <name>Chunyan Yan</name>
+    </author>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-22-1-23</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-22-1-23" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2109.09183v1</id>
+    <title>Moments of permutation statistics and central limit theorems</title>
+    <updated>2021-09-19T18:13:08Z</updated>
+    <link href="https://arxiv.org/abs/2109.09183v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2109.09183v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that if a permutation statistic can be written as a linear combination of bivincular patterns, then its moments can be expressed as a linear combination of factorials with constant coefficients. This generalizes a result of Zeilberger. We use an approach of Chern, Diaconis, Kane and Rhoades, previously applied on set partitions and matchings. In addition, we give a new proof of the central limit theorem (CLT) for the number of occurrences of classical patterns, which uses a lemma of Burstein and Hasto. We give a simple interpretation of this lemma and an analogous lemma that would imply the CLT for the number of occurrences of any vincular pattern. Furthermore, we obtain explicit formulas for the moments of the descents and the minimal descents statistics. The latter is used to give a new direct proof of the fact that we do not necessarily have asymptotic normality of the number of pattern occurrences in the case of bivincular patterns. Closed forms for some of the higher moments of several popular statistics on permutations are also obtained.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-09-19T18:13:08Z</published>
+    <arxiv:comment>27 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Stoyan Dimitrov</name>
+    </author>
+    <author>
+      <name>Niraj Khare</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.06069v4</id>
+    <title>Combinatorial generation via permutation languages. I. Fundamentals</title>
+    <updated>2021-11-03T20:46:11Z</updated>
+    <link href="https://arxiv.org/abs/1906.06069v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.06069v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work we present a general and versatile algorithmic framework for exhaustively generating a large variety of different combinatorial objects, based on encoding them as permutations. This approach provides a unified view on many known results and allows us to prove many new ones. In particular, we obtain four classical Gray codes for permutations, bitstrings, binary trees and set partitions as special cases. We present two distinct applications for our new framework: The first main application is the generation of pattern-avoiding permutations, yielding new Gray codes for different families of permutations that are characterized by the avoidance of certain classical patterns, (bi)vincular patterns, barred patterns, boxed patterns, Bruhat-restricted patterns, mesh patterns, monotone and geometric grid classes, and many others. We also obtain new Gray codes for all the combinatorial objects that are in bijection to these permutations, in particular for five different types of geometric rectangulations, also known as floorplans, which are divisions of a square into $n$ rectangles subject to certain restrictions. The second main application of our framework are lattice congruences of the weak order on the symmetric group $S_n$. Recently, Pilaud and Santos realized all those lattice congruences as $(n-1)$-dimensional polytopes, called quotientopes, which generalize hypercubes, associahedra, permutahedra etc. Our algorithm generates the equivalence classes of each of those lattice congruences, by producing a Hamilton path on the skeleton of the corresponding quotientope, yielding a constructive proof that each of these highly symmetric graphs is Hamiltonian. We thus also obtain a provable notion of optimality for the Gray codes obtained from our framework: They translate into walks along the edges of a polytope.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-14T08:14:39Z</published>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Elizabeth Hartung</name>
+    </author>
+    <author>
+      <name>Hung Phuc Hoang</name>
+    </author>
+    <author>
+      <name>Torsten Mütze</name>
+    </author>
+    <author>
+      <name>Aaron Williams</name>
+    </author>
+  </entry>
+</feed>

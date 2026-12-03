@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/CeqwIg9/LqP5ESVlPRXQSzS3ujs</id>
+  <title>arXiv Query: search_query=all:"MacMahon" AND all:"partition identity" AND (all:generalization OR all:refinement OR all:companion)&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:41:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22MacMahon%22+AND+(all:%22partition+identity%22+AND+(all:generalization+OR+(all:refinement+OR+all:companion)))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2307.16753v1</id>
+    <title>A refinement of and a companion to MacMahon's partition identity</title>
+    <updated>2023-07-31T15:24:34Z</updated>
+    <link href="https://arxiv.org/abs/2307.16753v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.16753v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a refinement of MacMahon's partition identity on sequence-avoiding partitions, and use it to produce another mod 6 partition identity. In addition, we show that our technique also extends to cover Andrews's generalization of MacMahon's identity. Our proofs are bijective in nature, exploiting a theorem of Xiong and Keith.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-31T15:24:34Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Matthew C. Russell</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.23354v1</id>
+    <title>MacMahon's Double Vision: Partition Diamonds Revisited</title>
+    <updated>2025-06-29T18:15:36Z</updated>
+    <link href="https://arxiv.org/abs/2506.23354v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.23354v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Plane partition diamonds were introduced by Andrews, Paule, and Riese (2001) as part of their study of MacMahon's $Ω$-operator in search for integer partition identities. More recently, Dockery, Jameson, Sellers, and Wilson (2024) extended this concept to $d$-fold partition diamonds and found their generating function in a recursive form. We approach $d$-fold partition diamonds via Stanley's (1972) theory of $P$-partitions and give a closed formula for a bivariate generalization of the Dockery--Jameson--Sellers--Wilson generating function; its main ingredient is the Euler--Mahonian polynomial encoding descent statistics of permutations.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-29T18:15:36Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Integers: the Electronic Journal of Combinatorial Number Theory 26 (2026), A13 (7 pages)</arxiv:journal_ref>
+    <author>
+      <name>Matthias Beck</name>
+    </author>
+    <author>
+      <name>Kobe Wijesekera</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.23233v1</id>
+    <title>Partition analysis and the little Göllnitz identites</title>
+    <updated>2025-10-27T11:37:17Z</updated>
+    <link href="https://arxiv.org/abs/2510.23233v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.23233v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work follows the spirit of Andrews' series of papers on Partition Analysis. In $2011$, Savage and Sills found new sum sides for the little Göllnitz identities and provided their partition interpretations. It turns out that similar companions exist for a mod $8$ partition identity due to Andrews. In this work, we use MacMahon's Partition Analysis to study partitions related to these identities. We find refined generating functions for them, where we keep track of the size of each part. Finally, by considering the alternating sum and Schmidt weight, we show the application of these refined functions in the study of partition statistics.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-27T11:37:17Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Runqiao Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0706.2282v1</id>
+    <title>Partition Identities and the Coin Exchange Problem</title>
+    <updated>2007-06-15T18:28:41Z</updated>
+    <link href="https://arxiv.org/abs/0706.2282v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0706.2282v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The number of partitions of n into parts divisible by a or b equals the number of partitions of n in which each part and each difference of two parts is expressible as a non-negative integer combination of a or b. This generalizes identities of MacMahon and Andrews. The analogous identities for three or more integers (in place of a,b) hold in certain cases.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-06-15T18:28:41Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Alexander E. Holroyd</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1103.1070v2</id>
+    <title>Mahonian Partition Identities Via Polyhedral Geometry</title>
+    <updated>2011-04-04T02:56:51Z</updated>
+    <link href="https://arxiv.org/abs/1103.1070v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1103.1070v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a series of papers, George Andrews and various coauthors successfully revitalized seemingly forgotten, powerful machinery based on MacMahon's $Ω$ operator to systematically compute generating functions $\sum_{\la \in P} z_1^{\la_1}...z_n^{\la_n}$ for some set $P$ of integer partitions $\la = (\la_1,..., \la_n)$. Our goal is to geometrically prove and extend many of the Andrews et al theorems, by realizing a given family of partitions as the set of integer lattice points in a certain polyhedron.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-03-05T17:49:16Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>From Fourier Analysis and Number Theory to Radon Transforms and Geometry: In Memory of Leon Ehrenpreis (H. Farkas, R. Gunning, M. Knopp, and B. A. Taylor, eds.), Developments in Mathematics 28 (2013), 41-54</arxiv:journal_ref>
+    <author>
+      <name>Matthias Beck</name>
+    </author>
+    <author>
+      <name>Benjamin Braun</name>
+    </author>
+    <author>
+      <name>Nguyen Le</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/OhaffwpZLVu91Nicj61H1MGSOJE</id>
+  <title>arXiv Query: search_query=all:"quarter-turn" AND all:"domino tilings" AND all:"Aztec"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:35:37Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22quarter-turn%22+AND+(all:%22domino+tilings%22+AND+all:%22Aztec%22)&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1905.12387v1</id>
+    <title>Twenty-Vertex model with domain wall boundaries and domino tilings</title>
+    <updated>2019-05-29T12:52:14Z</updated>
+    <link href="https://arxiv.org/abs/1905.12387v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.12387v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the triangular lattice ice model (20-Vertex model) with four types of domain-wall type boundary conditions. In types 1 and 2, the configurations are shown to be equinumerous to the quarter-turn symmetric domino tilings of an Aztec-like holey square, with a central cross-shaped hole. The proof of this statement makes extensive use of integrability and of a connection to the 6-Vertex model. The type 3 configurations are conjectured to be in same number as domino tilings of a particular triangle. The four enumeration problems are reformulated in terms of four types of Alternating Phase Matrices with entries 0 and sixth roots of unity, subject to suitable alternation conditions. Our result is a generalization of the ASM-DPP correspondence. Several refined versions of the above correspondences are also discussed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-29T12:52:14Z</published>
+    <arxiv:comment>63 pages, 22+16 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electronic Journal of Combinatorics 27(2) (2020), #P2.13</arxiv:journal_ref>
+    <author>
+      <name>Philippe Di Francesco</name>
+    </author>
+    <author>
+      <name>Emmanuel Guitter</name>
+    </author>
+    <arxiv:doi>10.37236/8809</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.37236/8809" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1910.06833v1</id>
+    <title>Arctic curves of the twenty-vertex model with domain wall boundaries</title>
+    <updated>2019-10-15T14:48:20Z</updated>
+    <link href="https://arxiv.org/abs/1910.06833v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1910.06833v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use the tangent method to compute the arctic curve of the Twenty-Vertex (20V) model with particular domain wall boundary conditions for a wide set of integrable weights. To this end, we extend to the finite geometry of domain wall boundary conditions the standard connection between the bulk 20V and 6V models via the Kagome lattice ice model. This allows to express refined partition functions of the 20V model in terms of their 6V counterparts, leading to explicit parametric expressions for the various portions of its arctic curve. The latter displays a large variety of shapes depending on the weights and separates a central liquid phase from up to six different frozen phases. A number of numerical simulations are also presented, which highlight the arctic curve phenomenon and corroborate perfectly the analytic predictions of the tangent method. We finally compute the arctic curve of the Quarter-turn symmetric Holey Aztec Domino Tiling (QTHADT) model, a problem closely related to the 20V model and whose asymptotics may be analyzed via a similar tangent method approach. Again results for the QTHADT model are found to be in perfect agreement with our numerical simulations.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-10-15T14:48:20Z</published>
+    <arxiv:comment>68 pages, 37 figures</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <arxiv:journal_ref>J Stat Phys 179, 33-89 (2020)</arxiv:journal_ref>
+    <author>
+      <name>Bryan Debin</name>
+    </author>
+    <author>
+      <name>Philippe Di Francesco</name>
+    </author>
+    <author>
+      <name>Emmanuel Guitter</name>
+    </author>
+    <arxiv:doi>10.1007/s10955-020-02518-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10955-020-02518-y" title="doi"/>
+  </entry>
+</feed>

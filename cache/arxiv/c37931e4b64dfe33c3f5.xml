@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/cCcUZZ2TptkrqZAQINGL5UGZfgU</id>
+  <title>arXiv Query: search_query=all:partitions OR all:parts OR all:congruent OR all:1 OR all:modulo OR all:3 OR all:repeated OR all:at OR all:most OR all:twice OR all:multiples OR all:of OR all:3 OR all:difference OR all:conditions&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:53:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:partitions+OR+(all:parts+OR+(all:congruent+OR+(all:1+OR+(all:modulo+OR+(all:3+OR+(all:repeated+OR+(all:at+OR+(all:most+OR+(all:twice+OR+(all:multiples+OR+(all:of+OR+(all:3+OR+(all:difference+OR+all:conditions)))))))))))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2008275</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1303.4033v1</id>
+    <title>Two-dimensional magnetic interactions in LaFeAsO</title>
+    <updated>2013-03-17T05:50:14Z</updated>
+    <link href="https://arxiv.org/abs/1303.4033v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1303.4033v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inelastic neutron scattering measurements demonstrate that the magnetic interactions in antiferromagnetic LaFeAsO are two-dimensional. Spin wave velocities within the Fe layer and the magnitude of the spin gap are similar to the \textit{A}Fe$_2$As$_2$ based materials. However, the ratio of interlayer and intralayer exchange is found to be less than $\sim 10^{-4}$ in LaFeAsO, very similar to the cuprates, and $\sim$ 100 times smaller than that found in \textit{A}Fe$_2$As$_2$ compounds. The results suggest that the effective dimensionality of the magnetic system is highly variable in the parent compounds of the iron arsenides and weak 3-D interactions may limit the maximum attainable superconducting $T_{c}$.</summary>
+    <category term="cond-mat.supr-con" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-03-17T05:50:14Z</published>
+    <arxiv:comment>4 pages 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cond-mat.supr-con"/>
+    <author>
+      <name>M. Ramazanoglu</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 J. Lamsal</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 G. S. Tucker</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 J. -Q. Yan</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>3 S. Calder</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>3 T. Guidi</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>4 T. Perring</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>4 R. W. McCallum</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 T. A. Lograsso</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 A. Kreyssig</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 A. I. Goldman</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 2</name>
+      <arxiv:affiliation>Iowa State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>R. J. McQueeney1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name>2 1</name>
+      <arxiv:affiliation>Ames Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 2</name>
+      <arxiv:affiliation>Iowa State University</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 3</name>
+      <arxiv:affiliation>Oak Ridge National Laboratory</arxiv:affiliation>
+    </author>
+    <author>
+      <name> 4</name>
+      <arxiv:affiliation>Rutherford Appleton Laboratory</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1103/PhysRevB.87.140509</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevB.87.140509" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.15164v2</id>
+    <title>Congruence properties modulo powers of 3 for designated summands in partitions into odd parts</title>
+    <updated>2026-11-24T01:48:09Z</updated>
+    <link href="https://arxiv.org/abs/2611.15164v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.15164v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $\textup{PDO}_\textup{t}(n)$ denote the total number of tagged parts over all partitions of $n$ into odd parts with designated summands. Using $3$-dissection identities and coefficient extraction, we obtain explicit polynomial expansions for the generating functions of two infinite families of arithmetic subsequences of $\textup{PDO}_\textup{t}(n)$. We establish lower bounds for the $3$-adic valuations of the polynomial coefficients, thereby proving two infinite families of congruences conjectured by Lin (J. Number Theory,~2018). We then estimate the $3$-adic valuations of two-by-two determinants formed from consecutive coefficient vectors. These estimates yield two infinite families of internal congruences modulo high powers of $3$. The internal congruences and the initial generating functions also establish the generating-function congruences conjectured by Singh and Barman (Ramanujan J.,~2025).</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T07:59:43Z</published>
+    <arxiv:comment>26 pages, in this version, we include a proof of a conjecture of Singh and Barman (Ramanujan J., 2025) on congruences modulo arbitrary powers of 3 for the generating functions of certain subsequences of $\textup{PDO}_\textup{t}(n)$</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Xingyi Li</name>
+    </author>
+    <author>
+      <name>Dazhao Tang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.12321v2</id>
+    <title>Elementary Proofs of Two Congruences for Partitions with Odd Parts Repeated at Most Twice</title>
+    <updated>2025-08-08T14:25:24Z</updated>
+    <link href="https://arxiv.org/abs/2409.12321v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.12321v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In a recent article on overpartitions, Merca considered the auxiliary function $a(n)$ which counts the number of partitions of $n$ where odd parts are repeated at most twice (and there are no restrictions on the even parts). In the course of his work, Merca proved the following: For all $n\geq 0$, \begin{align*} a(4n+2) &amp;\equiv 0 \pmod{2}, \textrm{\ \ and} \\ a(4n+3) &amp;\equiv 0 \pmod{2}. \end{align*} Merca then indicates that a classical proof of these congruences would be very interesting. The goal of this short note is to fulfill Merca's request by providing two truly elementary (classical) proofs of these congruences.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-18T21:29:45Z</published>
+    <arxiv:comment>Small changes made in light of referee suggestions. Paper to appear in The Mathematics Student</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>The Mathematics Student 94, no. 3-4 (2025), 85-92</arxiv:journal_ref>
+    <author>
+      <name>James A. Sellers</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1304.0661v1</id>
+    <title>Ramanujan-type Congruences for Broken 2-Diamond Partitions Modulo 3</title>
+    <updated>2013-04-02T15:09:22Z</updated>
+    <link href="https://arxiv.org/abs/1304.0661v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1304.0661v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The notion of broken $k$-diamond partitions was introduced by Andrews and Paule. Let $Δ_k(n)$ denote the number of broken k-diamond partitions of $n$. They also posed three conjectures on the congruences of $Δ_2(n)$ modulo 2, 5 and 25. Hirschhorn and sellers proved the conjectures for modulo 2, and Chan proved cases of modulo 5. For the case of modulo 3, Radu and Sellers obtained an infinite family of congruences for $Δ_2(n)$. In this paper, we obtain two infinite families of congruences for $Δ_2(n)$ modulo 3 based on a formula of Radu and Sellers, the 3-dissection formula of the generating function of triangular number due to Berndt, and the properties of the $U$-operator, the $V$-operator, the Hecke operator and the Hecke eigenform. For example, we find that $Δ_2(243n+142)\equiv Δ_2(243n+223)\equiv0\pmod{3}$. The infinite family of Radu and Sellers and the two infinite families derived in this paper have two congruences in common, namely, $Δ_2(27n+16)\equivΔ_2(27n+25)\equiv0 \pmod{3}$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-04-02T15:09:22Z</published>
+    <arxiv:comment>10 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>William Y. C. Chen</name>
+    </author>
+    <author>
+      <name>Anna R. B. Fan</name>
+    </author>
+    <author>
+      <name>Rebecca T. Yu</name>
+    </author>
+    <arxiv:doi>10.1007/s11425-014-4846-7</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11425-014-4846-7" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.05284v1</id>
+    <title>Goldilocks mixing in oceanic shear-induced turbulent overturns</title>
+    <updated>2021-08-11T15:31:59Z</updated>
+    <link href="https://arxiv.org/abs/2108.05284v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.05284v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new physically-motivated parameterization, based on the ratio of Thorpe and Ozmidov scales, for the irreversible turbulent flux coefficient $Γ_{\mathcal M}= {\mathcal M}/ε$, i.e. the ratio of the irreversible rate ${\mathcal M}$ at which the background potential energy increases in a stratified flow due to macroscopic motions to the dissipation rate of turbulent kinetic energy. Our parameterization covers all three key phases (crucially, in time) of a shear-induced stratified turbulence life cycle: the initial, `hot' growing phase, the intermediate energetically forced phase, and the final `cold' fossilization decaying phase. Covering all three phases allows us to highlight the importance of the intermediate one, to which we refer as the `Goldilocks' phase due to its apparently optimal (and so neither too hot nor too cold, but just right) balance, in which energy transfer from background shear to the turbulent mixing is most efficient. $Γ_{\mathcal M}$ is close to 1/3 during this phase, which we demonstrate appears to be related to an adjustment towards a critical or marginal Richardson number for sustained turbulence $\sim 0.2-0.25$.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-11T15:31:59Z</published>
+    <arxiv:comment>32 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>A. Mashayek1</name>
+    </author>
+    <author>
+      <name>C. P. Caulfield2</name>
+    </author>
+    <author>
+      <name> 3</name>
+    </author>
+    <author>
+      <name>M. H. Alford</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.06764v2</id>
+    <title>Combinatorial proofs of theorems of Merca on the sum of different parts congruent to $r$ modulo $m$ in all partitions of $n$</title>
+    <updated>2023-03-24T21:29:33Z</updated>
+    <link href="https://arxiv.org/abs/2303.06764v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.06764v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give combinatorial proofs of several recent results due to Merca on the sum of different parts congruent to $r$ modulo $m$ in all partitions of $n$. The proofs make use of some well known involutions from the literature and some new involutions introduced here.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-12T22:01:31Z</published>
+    <arxiv:comment>9 pages fixed some typos and added new theorems</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Cristina Ballantine</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1306.0136v2</id>
+    <title>Congruences for 9-regular partitions modulo 3</title>
+    <updated>2013-06-06T01:05:21Z</updated>
+    <link href="https://arxiv.org/abs/1306.0136v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.0136v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is proved that the number of 9-regular partitions of n is divisible by 3 when n is congruent to 3 mod 4, and by 6 when n is congruent to 13 mod 16. An infinite family of congruences mod 3 holds in other progressions modulo powers of 4 and 5. A collection of conjectures includes two congruences modulo higher powers of 2 and a large family of "congruences with exceptions" for these and other regular partitions mod 3.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-01T18:36:33Z</published>
+    <arxiv:comment>7 pages. v2: added citations and proof of one conjecture from a reader. Submitted version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>William J. Keith</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.22340v1</id>
+    <title>A quadratic-residue dichotomy for two partition functions modulo 3</title>
+    <updated>2026-09-16T20:15:12Z</updated>
+    <link href="https://arxiv.org/abs/2609.22340v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.22340v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $f_{0,1,4}(n)$ denote the number of partitions of $n$ into parts congruent to 0, 1 or 4 modulo 5 with each part used at most twice, and let $f_{0,2,3}(n)$ be defined analogously for parts congruent to 0, 2 or 3 modulo 5. We prove that for every prime $p \equiv 3 \pmod 4$ there are explicit non-negative integers $a(p)$ and $b(p)$, determined by $20a(p) \equiv -9$ and $20b(p) \equiv -1 \pmod{p^2}$, such that $f_{0,1,4}(p^2m + a(p))$ and $f_{0,2,3}(p^2m + b(p))$ are congruent modulo 3 to $f_{0,1,4}(m)$ and $f_{0,2,3}(m)$ when $p \equiv \pm 1 \pmod 5$, and to $f_{0,2,3}(m)$ and $f_{0,1,4}(m)$ when $p \equiv \pm 2 \pmod 5$. By quadratic reciprocity the two functions are preserved exactly when 5 is a quadratic residue modulo $p$, and interchanged otherwise. The smallest cases are $f_{0,1,4}(9m) \equiv f_{0,2,3}(m)$ and $f_{0,2,3}(9m+4) \equiv f_{0,1,4}(m)$. The proof reduces each generating function modulo 3 to the square of a Rogers-Ramanujan-type theta function by means of $(1-x)^{\ell} \equiv 1-x^{\ell} \pmod{\ell}$ and the Jacobi triple product, and then dissects the resulting binary quadratic form using the fact that $-1$ is a quadratic non-residue modulo $p$. As corollaries we obtain, for each such $p$, a congruence with exceptions on a progression of modulus $p$, and an infinite family of self-similarity congruences on progressions of modulus $p^{dn}$ with $d = 2$ or $d = 4$ and constants $9(p^{dn}-1)/20$ and $(p^{dn}-1)/20$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-16T20:15:12Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Jiyuan Li</name>
+    </author>
+  </entry>
+</feed>

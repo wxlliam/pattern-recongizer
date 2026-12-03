@@ -1,0 +1,59 @@
+[
+	{
+		"number": 129442,
+		"data": "1,2,6,21,80,322,1348,5814,25674,115566,528528,2449746,11485068,54377288,259663576,1249249981,6049846848,29469261934,144293491564,709806846980,3506278661820,17385618278700,86500622296800",
+		"name": "Expansion of c(x)*c(x*c(x)) where c(x) is the g.f. of A000108.",
+		"comment": [
+			"The sequence b(n) = [0,1,2,6,21,80,322,1348,...] for n \u003e= 0 is the Catalan transform of Catalan numbers C(n-1), with C(-1)=0; Sum_{k=0..n} A106566(n,k) * A000108(k-1) = b(n).",
+			"A121988 is an essentially identical sequence. - _R. J. Mathar_, Jun 13 2008",
+			"Catalan transform of A014137. - _R. J. Mathar_, Nov 11 2008"
+		],
+		"link": [
+			"Vincenzo Librandi, \u003ca href=\"/A129442/b129442.txt\"\u003eTable of n, a(n) for n = 0..300\u003c/a\u003e",
+			"Miklos Bona and Ricardo Gomez Aiza, \u003ca href=\"https://arxiv.org/abs/2610.03579\"\u003eOn the Average Sizes of Ideals and Antichains in Some Infinite Families of Posets\u003c/a\u003e, arXiv:2610.03579 [math.CO], 2026. See p. 3.",
+			"Elżbieta Liszewska and Wojciech Młotkowski, \u003ca href=\"https://arxiv.org/abs/1907.10725\"\u003eSome relatives of the Catalan sequence\u003c/a\u003e, arXiv:1907.10725 [math.CO], 2019."
+		],
+		"formula": [
+			"a(n-1) = (1/n)*Sum_{k=1..n} binomial(2*n-k-1, n-1)*binomial(2*k-2, k-1).",
+			"G.f.: (1-sqrt(2*sqrt(1-4*x)-1))/(2*x). - _Emeric Deutsch_, Jun 20 2007 Corrected by Stefan Forcey (sforcey(AT)tnstate.edu), Aug 02 2007",
+			"From _Vaclav Kotesovec_, Oct 20 2012: (Start)",
+			"Recurrence: 3*n*(n+1)*a(n) = 14*n*(2*n-1)*a(n-1) - 4*(4*n-5)*(4*n-3)*a(n-2).",
+			"a(n) ~ 2^(4*n+3/2)/(3^(n+1/2)*sqrt(Pi)*n^(3/2)). (End)",
+			"0 = +a(n)*(+a(n+1)*(+262144*a(n+2) -275968*a(n+3) +52608*a(n+4)) +a(n+2)*(-50176*a(n+2) +107680*a(n+3) -27930*a(n+4)) +a(n+3)*(-6006*a(n+3) +2574*a(n+4))) +a(n+1)*(+a(n+1)*(-17920*a(n+2) +21952*a(n+3) -4494*a(n+4)) +a(n+2)*(+5152*a(n+2) -15820*a(n+3) +4611*a(n+4)) +a(n+3)*(+1470*a(n+3) -630*a(n+4))) +a(n+2)*(+a(n+2)*(+42*a(n+2) +129*a(n+3) -63*a(n+4)) +a(n+3)*(-63*a(n+3) +27*a(n+4))) for n\u003e=0. - _Michael Somos_, May 28 2023",
+			"From _Seiichi Manyama_, Jan 10 2023: (Start)",
+			"G.f.: (1/x) * Series_Reversion( x * (1-x) * (1-x+x^2) ).",
+			"a(n) = (1/(n+1)) * Sum_{k=0..floor(n/2)} (-1)^k * binomial(n+k,k) * binomial(3*n-k+1,n-2*k). (End)"
+		],
+		"example": [
+			"G.f. = 1 + 2*x + 6*x^2 + 21*x^3 + 80*x^4 + 322*x^5 + 1349*x^6 + ... - _Michael Somos_, May 28 2023"
+		],
+		"maple": [
+			"c := proc (x) options operator, arrow; (1/2)*(1-sqrt(1-4*x))/x end proc; G := simplify(c(x)*c(x*c(x))); Gser := series(G, x = 0, 28); seq(coeff(Gser, x, n), n = 0 .. 24); # _Emeric Deutsch_, Jun 20 2007"
+		],
+		"mathematica": [
+			"a[n_]:= Sum[ Binomial[2n -k-1, n-1]*Binomial[2k-2, k-1], {k, n}]/n;",
+			"Array[a, 23] (* _Robert G. Wilson v_, Jul 18 2007 *)"
+		],
+		"program": [
+			"(Magma) R\u003cx\u003e:=PowerSeriesRing(Rationals(), 40); Coefficients(R!( (1-Sqrt(2*Sqrt(1-4*x)-1))/(2*x) )); // _G. C. Greubel_, Feb 06 2024",
+			"(SageMath)",
+			"def A129442_list(prec):",
+			"    P.\u003cx\u003e = PowerSeriesRing(ZZ, prec)",
+			"    return P( (1-sqrt(2*sqrt(1-4*x)-1))/(2*x) ).list()",
+			"A129442_list(40) # _G. C. Greubel_, Feb 06 2024"
+		],
+		"xref": [
+			"Cf. A000108, A014137, A106566, A121988, A236339."
+		],
+		"keyword": "nonn",
+		"offset": "0,2",
+		"author": "_Philippe Deléham_, May 28 2007, Jun 20 2007",
+		"ext": [
+			"More terms from _Emeric Deutsch_, Jun 20 2007"
+		],
+		"references": 16,
+		"revision": 51,
+		"time": "2026-10-08T10:28:24-04:00",
+		"created": "2007-11-10T03:00:00-05:00"
+	}
+]

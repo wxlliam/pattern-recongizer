@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/GjUQrPqg1+W6yMU3z01RD1BRg7g</id>
+  <title>arXiv Query: search_query=all:Hofstadter AND all:flipped AND all:tree&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:24:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Hofstadter+AND+(all:flipped+AND+all:tree)&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02479v3</id>
+    <title>Hofstadter's problem for curious readers</title>
+    <updated>2018-04-17T12:17:01Z</updated>
+    <link href="https://arxiv.org/abs/1509.02479v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02479v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This document summarizes the proofs made during a Coq development inSummer 2015. This development investigates the function G introducedby Hofstadter in his famous "G{ö}del, Escher, Bach" bookas well as a related infinite tree. The left/right flipped variantof this G tree has also been studied here, followingHofstadter's "problem for the curious reader".The initial G function is refered as sequence A005206 inOEIS, while the flipped version is the sequence A123070.</summary>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.HO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-08T18:11:31Z</published>
+    <arxiv:primary_category term="cs.LO"/>
+    <author>
+      <name>Pierre Letouzey</name>
+    </author>
+  </entry>
+</feed>

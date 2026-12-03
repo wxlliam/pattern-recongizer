@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/eDvcb4jrHDVAzMpXKCWV9QD76k4</id>
+  <title>arXiv Query: search_query=all:"ordered set partitions" AND all:"vincular patterns"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:46:07Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22ordered+set+partitions%22+AND+all:%22vincular+patterns%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1810.06052v2</id>
+    <title>From $q$-Stirling numbers to the Delta Conjecture: a viewpoint from vincular patterns</title>
+    <updated>2019-02-17T05:11:25Z</updated>
+    <link href="https://arxiv.org/abs/1810.06052v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.06052v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The distribution of certain Mahonian statistic (called $\mathrm{BAST}$) introduced by Babson and Steingrímsson over the set of permutations that avoid vincular pattern $1\underline{32}$, is shown bijectively to match the distribution of major index over the same set. This new layer of equidistribution is then applied to give alternative interpretations of two related $q$-Stirling numbers of the second kind, studied by Carlitz and Gould. Moreover, extensions to an Euler-Mahonian statistic over ordered set partitions, and to statistics over ordered multiset partitions present themselves naturally. The latter of which is shown to be related to the recently proven Delta Conjecture. During the course, a refined relation between $\mathrm{BAST}$ and its reverse complement $\mathrm{STAT}$ is derived as well.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-14T16:14:45Z</published>
+    <arxiv:comment>29 pages, a new extension to ordered multiset partitions added</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joanna N. Chen</name>
+    </author>
+    <author>
+      <name>Shishuo Fu</name>
+    </author>
+  </entry>
+</feed>

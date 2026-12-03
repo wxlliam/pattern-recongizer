@@ -1,0 +1,37 @@
+transfer-monoid counts agree with the brute-force ring census (n = 3..26) for 88 of 88 rules; mismatches: []
+  group [1, 128] monoid sizes [20, 20] equality proved for all n >= 3: True
+  group [2, 8] monoid sizes [14, 14] equality proved for all n >= 3: True
+  group [3, 11, 19, 136, 138, 200] monoid sizes [16, 27, 21, 16, 27, 21] equality proved for all n >= 3: True
+  group [4, 12, 32, 34] monoid sizes [20, 10, 20, 10] equality proved for all n >= 3: True
+  group [5, 160] monoid sizes [92, 92] equality proved for all n >= 3: True
+  group [6, 40] monoid sizes [125, 125] equality proved for all n >= 3: True
+  group [7, 35, 140, 168] monoid sizes [37, 25, 25, 37] equality proved for all n >= 3: True
+  group [9, 130] monoid sizes [122, 122] equality proved for all n >= 3: True
+  group [13, 33, 132, 162] monoid sizes [44, 71, 71, 44] equality proved for all n >= 3: True
+  group [14, 28, 42, 50, 56, 76] monoid sizes [25, 44, 25, 23, 44, 23] equality proved for all n >= 3: True
+  group [15, 51, 170, 204] monoid sizes [7, 5, 7, 5] equality proved for all n >= 3: True
+  group [18, 72] monoid sizes [38, 38] equality proved for all n >= 3: True
+  group [22, 104] monoid sizes [2375, 2375] equality proved for all n >= 3: False
+  group [23, 232] monoid sizes [120, 120] equality proved for all n >= 3: True
+  group [25, 152] monoid sizes [84, 84] equality proved for all n >= 3: True
+  group [26, 74] monoid sizes [839, 839] equality proved for all n >= 3: False
+  group [27, 172] monoid sizes [83, 83] equality proved for all n >= 3: True
+  group [29, 184] monoid sizes [34, 34] equality proved for all n >= 3: True
+  group [30, 106] monoid sizes [41, 41] equality proved for all n >= 3: True
+  group [37, 164] monoid sizes [1008, 1008] equality proved for all n >= 3: False
+  group [38, 44] monoid sizes [43, 43] equality proved for all n >= 3: True
+  group [41, 134] monoid sizes [975, 975] equality proved for all n >= 3: False
+  group [43, 142] monoid sizes [74, 74] equality proved for all n >= 3: True
+  group [45, 154] monoid sizes [21, 21] equality proved for all n >= 3: True
+  group [54, 108] monoid sizes [109, 109] equality proved for all n >= 3: True
+  group [57, 156] monoid sizes [126, 126] equality proved for all n >= 3: True
+  group [58, 78] monoid sizes [89, 89] equality proved for all n >= 3: True
+  group [62, 110] monoid sizes [75, 75] equality proved for all n >= 3: True
+  group [73, 146] monoid sizes [735, 735] equality proved for all n >= 3: False
+  group [77, 178] monoid sizes [120, 120] equality proved for all n >= 3: True
+  group [94, 122] monoid sizes [1246, 1246] equality proved for all n >= 3: False
+  group [105, 150] monoid sizes [12, 12] equality proved for all n >= 3: True
+coincidence groups: 32 proved: 26
+GoE recurrence certified (2(s+1) exact terms) for 56 of 88 rules; orders: {0: 2, 1: 5, 2: 4, 3: 4, 4: 3, 7: 5, 8: 4, 10: 5, 11: 4, 12: 3, 13: 6, 14: 4, 15: 0, 18: 8, 19: 4, 24: 7, 28: 4, 29: 5, 30: 6, 32: 3, 33: 6, 34: 3, 35: 5, 36: 12, 38: 6, 42: 4, 43: 9, 44: 6, 45: 2, 46: 5, 50: 4, 51: 0, 56: 4, 60: 1, 62: 10, 72: 8, 76: 4, 90: 2, 105: 3, 106: 6, 110: 10, 126: 12, 128: 5, 132: 6, 136: 4, 138: 4, 140: 5, 142: 9, 150: 3, 154: 2, 162: 6, 168: 5, 170: 0, 184: 5, 200: 4, 204: 0}
+monoid sizes > 80 (not certified here): {5: 92, 6: 125, 9: 122, 22: 2375, 23: 120, 25: 84, 26: 839, 27: 83, 37: 1008, 40: 125, 41: 975, 54: 109, 57: 126, 58: 89, 73: 735, 74: 839, 77: 120, 78: 89, 94: 1246, 104: 2375, 108: 109, 122: 1246, 130: 122, 134: 975, 146: 735, 152: 84, 156: 126, 160: 92, 164: 1008, 172: 83, 178: 120, 232: 120}
+time 0.6s

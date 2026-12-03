@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XAJVNLZ5VFSgIym9mJHsEFi8UaE</id>
+  <title>arXiv Query: search_query=all:Celaya OR all:Ruskey OR all:morphic OR all:words OR all:nested OR all:recurrence OR all:relations&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:53:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Celaya+OR+(all:Ruskey+OR+(all:morphic+OR+(all:words+OR+(all:nested+OR+(all:recurrence+OR+all:relations)))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>410932</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1307.0153v1</id>
+    <title>Morphic Words and Nested Recurrence Relations</title>
+    <updated>2013-06-29T21:50:09Z</updated>
+    <link href="https://arxiv.org/abs/1307.0153v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.0153v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore a family of nested recurrence relations with arbitrary levels of nesting, which have an interpretation in terms of fixed points of morphisms over a countably infinite alphabet. Recurrences in this family are related to a number of well-known sequences, including Hofstadter's G sequence and the Conolly and Tanny sequences. For a recurrence a(n) in this family with only finitely terms, we provide necessary and sufficient conditions for the limit a(n)/n to exist.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-29T21:50:09Z</published>
+    <arxiv:comment>20 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Marcel Celaya</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.4972v2</id>
+    <title>Extremal words in morphic subshifts</title>
+    <updated>2013-07-19T19:42:59Z</updated>
+    <link href="https://arxiv.org/abs/1301.4972v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.4972v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given an infinite word X over an alphabet A a letter b occurring in X, and a total order σon A, we call the smallest word with respect to σstarting with b in the shift orbit closure of X an extremal word of X. In this paper we consider the extremal words of morphic words. If X = g(f^ω(a)) for some morphisms f and g, we give two simple conditions on f and g that guarantees that all extremal words are morphic. This happens, in particular, when X is a primitive morphic or a binary pure morphic word. Our techniques provide characterizations of the extremal words of the Period-doubling word and the Chacon word and give a new proof of the form of the lexicographically least word in the shift orbit closure of the Rudin-Shapiro word.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-21T20:10:20Z</published>
+    <arxiv:comment>Replaces a previous version entitled "Extremal words in the shift orbit closure of a morphic sequence" with an added result on primitive morphic sequences. Submitted</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>James D. Currie</name>
+    </author>
+    <author>
+      <name>Narad Rampersad</name>
+    </author>
+    <author>
+      <name>Kalle Saari</name>
+    </author>
+    <author>
+      <name>Luca Q. Zamboni</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1203.0586v1</id>
+    <title>An Undecidable Nested Recurrence Relation</title>
+    <updated>2012-03-02T23:15:42Z</updated>
+    <link href="https://arxiv.org/abs/1203.0586v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1203.0586v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Roughly speaking, a recurrence relation is nested if it contains a subexpression of the form ... A(...A(...)...). Many nested recurrence relations occur in the literature, and determining their behavior seems to be quite difficult and highly dependent on their initial conditions. A nested recurrence relation A(n) is said to be undecidable if the following problem is undecidable: given a finite set of initial conditions for A(n), is the recurrence relation calculable? Here calculable means that for every n &gt;= 0, either A(n) is an initial condition or the calculation of A(n) involves only invocations of A on arguments in {0,1,...,n-1}. We show that the recurrence relation A(n) = A(n-4-A(A(n-4)))+4A(A(n-4)) +A(2A(n-4-A(n-2))+A(n-2)). is undecidable by showing how it can be used, together with carefully chosen initial conditions, to simulate Post 2-tag systems, a known Turing complete problem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-03-02T23:15:42Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Marcel Celaya</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.15319v2</id>
+    <title>On extended boundary sequences of morphic and Sturmian words</title>
+    <updated>2022-12-08T13:00:06Z</updated>
+    <link href="https://arxiv.org/abs/2206.15319v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.15319v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Generalizing the notion of the boundary sequence introduced by Chen and Wen, the $n$th term of the $\ell$-boundary sequence of an infinite word is the finite set of pairs $(u,v)$ of prefixes and suffixes of length $\ell$ appearing in factors $uyv$ of length $n+\ell$ ($n\ge \ell\ge 1$). Otherwise stated, for increasing values of $n$, one looks for all pairs of factors of length $\ell$ separated by $n-\ell$ symbols.
+  For the large class of addable abstract numeration systems $S$, we show that if an infinite word is $S$-automatic, then the same holds for its $\ell$-boundary sequence. In particular, they are both morphic (or generated by an HD0L system). To precise the limits of this result, we discuss examples of non-addable numeration systems and $S$-automatic words for which the boundary sequence is nevertheless $S$-automatic and conversely, $S$-automatic words with a boundary sequence that is not $S$-automatic. In the second part of the paper, we study the $\ell$-boundary sequence of a Sturmian word. We show that it is obtained through a sliding block code from the characteristic Sturmian word of the same slope. We also show that it is the image under a morphism of some other characteristic Sturmian word.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-30T14:45:18Z</published>
+    <arxiv:comment>32 pages, 8 figures. Short version: M. Rigo, M. Stipulanti, M. A. Whiteland, On extended boundary sequences of morphic and Sturmian words, MFCS 2022, Leibniz Int. Proc. Inform. 241 (2022), Paper 79</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Michel Rigo</name>
+    </author>
+    <author>
+      <name>Manon Stipulanti</name>
+    </author>
+    <author>
+      <name>Markus A. Whiteland</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.11445v1</id>
+    <title>Infinite Words and Morphic Languages Formalized in Isabelle/HOL</title>
+    <updated>2023-03-20T20:44:18Z</updated>
+    <link href="https://arxiv.org/abs/2303.11445v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.11445v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a formalization of basics related to infinite words in the generic proof assistant Isabelle/HOL. Furthermore, we present a formalization of purely morphic and morphic languages. Finally, we present a formalized definition of Sturmian words as lower mechanical words and prove some very elementary facts. The formalization is based on an ongoing larger project of formalization of combinatorics on words.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-20T20:44:18Z</published>
+    <arxiv:comment>Submitted to Words 2023</arxiv:comment>
+    <arxiv:primary_category term="cs.FL"/>
+    <author>
+      <name>Štěpán Starosta</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02613v1</id>
+    <title>Nested Recurrence Relations With Conolly-Like Solutions</title>
+    <updated>2015-09-09T02:42:46Z</updated>
+    <link href="https://arxiv.org/abs/1509.02613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A nondecreasing sequence of positive integers is $(α,β)$-Conolly, or Conolly-like for short, if for every positive integer $m$ the number of times that $m$ occurs in the sequence is $α+ βr_m$, where $r_m$ is $1$ plus the 2-adic valuation of $m$. A recurrence relation is $(α, β)$-Conolly if it has an $(α, β)$-Conolly solution sequence. We discover that Conolly-like sequences often appear as solutions to nested (or meta-Fibonacci) recurrence relations of the form $A(n) = \sum_{i=1}^k A(n-s_i-\sum_{j=1}^{p_i} A(n-a_{ij}))$ with appropriate initial conditions. For any fixed integers $k$ and $p_1,p_2,\ldots, p_k$ we prove that there are only finitely many pairs $(α, β)$ for which $A(n)$ can be $(α, β)$-Conolly. For the case where $α=0$ and $β=1$, we provide a bijective proof using labelled infinite trees to show that, in addition to the original Conolly recurrence, the recurrence $H(n)=H(n-H(n-2)) + H(n-3-H(n-5))$ also has the Conolly sequence as a solution. When $k=2$ and $p_1=p_2$, we construct an example of an $(α,β)$-Conolly recursion for every possible ($α,β)$ pair, thereby providing the first examples of nested recursions with $p_i&gt;1$ whose solutions are completely understood. Finally, in the case where $k=2$ and $p_1=p_2$, we provide an if and only if condition for a given nested recurrence $A(n)$ to be $(α,0)$-Conolly by proving a very general ceiling function identity.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-09T02:42:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>SIAM J. Discrete Mathematics, 26 2012, pp. 206-238 (33 pages)</arxiv:journal_ref>
+    <author>
+      <name>Alejandro Erickson</name>
+    </author>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Bradley W. Jackson</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+    <author>
+      <name>Stephen M. Tanny</name>
+    </author>
+    <arxiv:doi>10.1137/100795425</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1137/100795425" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1510.08371v1</id>
+    <title>Canonical Representatives of Morphic Permutations</title>
+    <updated>2015-10-28T16:35:41Z</updated>
+    <link href="https://arxiv.org/abs/1510.08371v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1510.08371v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>An infinite permutation can be defined as a linear ordering of the set of natural numbers. In particular, an infinite permutation can be constructed with an aperiodic infinite word over $\{0,\ldots,q-1\}$ as the lexicographic order of the shifts of the word. In this paper, we discuss the question if an infinite permutation defined this way admits a canonical representative, that is, can be defined by a sequence of numbers from [0, 1], such that the frequency of its elements in any interval is equal to the length of that interval. We show that a canonical representative exists if and only if the word is uniquely ergodic, and that is why we use the term ergodic permutations. We also discuss ways to construct the canonical representative of a permutation defined by a morphic word and generalize the construction of Makarov, 2009, for the Thue-Morse permutation to a wider class of infinite words.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-28T16:35:41Z</published>
+    <arxiv:comment>Springer. WORDS 2015, Sep 2015, Kiel, Germany. Combinatorics on Words: 10th International Conference. arXiv admin note: text overlap with arXiv:1503.06188</arxiv:comment>
+    <arxiv:primary_category term="cs.DM"/>
+    <arxiv:journal_ref>WORDS 2015, 9304, pp.59-72, 2015, Lecture Notes in Computer Science</arxiv:journal_ref>
+    <author>
+      <name>Sergey Avgustinovich</name>
+      <arxiv:affiliation>I2M</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anna Frid</name>
+      <arxiv:affiliation>I2M</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Svetlana Puzynina</name>
+      <arxiv:affiliation>ENS Lyon</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1007/978-3-319-23660-5_6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-319-23660-5_6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1108.3623v1</id>
+    <title>Recurrent Partial Words</title>
+    <updated>2011-08-18T03:52:57Z</updated>
+    <link href="https://arxiv.org/abs/1108.3623v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1108.3623v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Partial words are sequences over a finite alphabet that may contain wildcard symbols, called holes, which match or are compatible with all letters; partial words without holes are said to be full words (or simply words). Given an infinite partial word w, the number of distinct full words over the alphabet that are compatible with factors of w of length n, called subwords of w, refers to a measure of complexity of infinite partial words so-called subword complexity.  This measure is of particular interest because we can construct partial words with subword complexities not achievable by full words. In this paper, we consider the notion of recurrence over infinite partial words, that is, we study whether all of the finite subwords of a given infinite partial word appear infinitely often, and we establish connections between subword complexity and recurrence in this more general framework. </summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-08-18T03:52:57Z</published>
+    <arxiv:comment>In Proceedings WORDS 2011, arXiv:1108.3412</arxiv:comment>
+    <arxiv:primary_category term="cs.DM"/>
+    <arxiv:journal_ref>EPTCS 63, 2011, pp. 71-82</arxiv:journal_ref>
+    <author>
+      <name>Francine Blanchet-Sadri</name>
+      <arxiv:affiliation>University of North Carolina at Greensboro</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Aleksandar Chakarov</name>
+      <arxiv:affiliation>University of Colorado at Boulder</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lucas Manuelli</name>
+      <arxiv:affiliation>Princeton University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jarett Schwartz</name>
+      <arxiv:affiliation>Princeton University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Slater Stich</name>
+      <arxiv:affiliation>Princeton University</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.4204/EPTCS.63.11</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4204/EPTCS.63.11" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1204.5393v2</id>
+    <title>Decidability of uniform recurrence of morphic sequences</title>
+    <updated>2012-08-31T06:39:56Z</updated>
+    <link href="https://arxiv.org/abs/1204.5393v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1204.5393v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that the uniform recurrence of morphic sequences is decidable. For this we show that the number of derived sequences of uniformly recurrent morphic sequences is bounded. As a corollary we obtain that uniformly recurrent morphic sequences are primitive substitutive sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-04-24T14:48:52Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Fabien Durand</name>
+      <arxiv:affiliation>LAMFA</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.09905v4</id>
+    <title>A Characterization of Morphic Words with Polynomial Growth</title>
+    <updated>2020-02-04T18:00:42Z</updated>
+    <link href="https://arxiv.org/abs/1903.09905v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.09905v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A morphic word is obtained by iterating a morphism to generate an infinite word, and then applying a coding. We characterize morphic words with polynomial growth in terms of a new type of infinite word called a $\textit{zigzag word}$. A zigzag word is represented by an initial string, followed by a finite list of terms, each of which repeats for each $n \geq 1$ in one of three ways: it grows forward [$t(1)\ t(2)\ \dotsm\ t(n)]$, backward [$t(n)\ \dotsm\ t(2)\ t(1)$], or just occurs once [$t$]. Each term can recursively contain subterms with their own forward and backward repetitions. We show that an infinite word is morphic with growth $Θ(n^k)$ iff it is a zigzag word of depth $k$. As corollaries, we obtain that the morphic words with growth $O(n)$ are exactly the ultimately periodic words, and the morphic words with growth $O(n^2)$ are exactly the multilinear words.</summary>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-24T00:24:05Z</published>
+    <arxiv:primary_category term="cs.FL"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, vol. 22 no. 1, Automata, Logic and Semantics (February 6, 2020) dmtcs:5324</arxiv:journal_ref>
+    <author>
+      <name>Tim Smith</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-22-1-3</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-22-1-3" title="doi"/>
+  </entry>
+</feed>

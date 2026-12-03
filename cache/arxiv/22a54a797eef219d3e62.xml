@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/WN9jnxgTsaDX6bsTE+VgQSFezRA</id>
+  <title>arXiv Query: search_query=all:"Legendre polynomials" AND all:congruences AND all:"mod p^2" AND all:"sum_{k=0}^{p-1}"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:33:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Legendre+polynomials%22+AND+(all:congruences+AND+(all:%22mod+p%5E2%22+AND+all:%22sum_%7Bk%3D0%7D%5E%7Bp-1%7D%22))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1101.5386v5</id>
+    <title>Generalized Legendre polynomials and related congruences modulo $p^2$</title>
+    <updated>2012-02-01T19:54:11Z</updated>
+    <link href="https://arxiv.org/abs/1101.5386v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1101.5386v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For any positive integer $n$ and variables $a$ and $x$ we define the generalized Legendre polynomial $P_n(a,x)=\sum_{k=0}^n\b ak\b{-1-a}k(\frac{1-x}2)^k$. Let $p$ be an odd prime. In the paper we prove many congruences modulo $p^2$ related to $P_{p-1}(a,x)$. For example, we show that $P_{p-1}(a,x)\e (-1)^{&lt;a&gt;_p}P_{p-1}(a,-x)\mod {p^2}$, where $&lt;a&gt;_p$ is the least nonnegative residue of $a$ modulo $p$. We also generalize some congruences of Zhi-Wei Sun, and determine $\sum_{k=0}^{p-1}\binom{2k}k\binom{3k}k{54^{-k}}$ and $\sum_{k=0}^{p-1}\binom ak\binom{b-a}k\mod {p^2}$, where $[x]$ is the greatest integer function. Finally we pose some supercongruences modulo $p^2$ concerning binary quadratic forms.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-01-27T20:34:32Z</published>
+    <arxiv:comment>37 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Zhi-Hong Sun</name>
+    </author>
+  </entry>
+</feed>

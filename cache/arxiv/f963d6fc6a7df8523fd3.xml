@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/9TtTJ/yealIfR/hcV4k9okgqu9Q</id>
+  <title>arXiv Query: search_query=all:"inversion sequences" AND all:"Baxter numbers"&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:50:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22inversion+sequences%22+AND+all:%22Baxter+numbers%22&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1706.07208v2</id>
+    <title>Refined restricted inversion sequences</title>
+    <updated>2020-03-18T15:57:52Z</updated>
+    <link href="https://arxiv.org/abs/1706.07208v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.07208v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, the study of patterns in inversion sequences was initiated by Corteel-Martinez-Savage-Weselcouch and Mansour-Shattuck independently. Motivated by their works and a double Eulerian equidistribution due to Foata (1977), we investigate several classical statistics on restricted inversion sequences that are either known or conjectured to be enumerated by {\em Catalan}, {\em Large Schröder}, {\em Baxter} and {\em Euler} numbers. One of the two highlights of our results is a fascinating bijection between $000$-avoiding inversion sequences and Simsun permutations, which together with Foata's V- and S-codes, provide a proof of a restriced double Eulerian equdistribution. The other one is a refinement of a conjecture due to Martinez and Savage that the cardinality of $\I_n(\geq,\geq,&gt;)$ is the $n$-th Baxter number, which is proved via the so-called {\em obstinate kernel method} developed by Bousquet-Mélou.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-22T08:40:12Z</published>
+    <arxiv:comment>25 pages, 6 figures. This is the full version of the extended abstract that appears in FPSAC'17 London</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Dongsu Kim</name>
+    </author>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+  </entry>
+</feed>

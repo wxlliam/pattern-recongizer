@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/XQ1zJn7YHceA8iNzaC5rvYnIAlg</id>
+  <title>arXiv Query: search_query=all:"Cayley permutations" AND all:"Fishburn"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:46:27Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Cayley+permutations%22+AND+all:%22Fishburn%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2005.07950v3</id>
+    <title>Transport of patterns by Burge transpose</title>
+    <updated>2022-09-26T07:46:34Z</updated>
+    <link href="https://arxiv.org/abs/2005.07950v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.07950v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We take the first steps in developing a theory of transport of patterns from Fishburn permutations to (modified) ascent sequences. Given a set of pattern avoiding Fishburn permutations, we provide an explicit construction for the basis of the corresponding set of modified ascent sequences. Our approach is in fact more general and can transport patterns between permutations and equivalence classes of so called Cayley permutations. This transport of patterns relies on a simple operation we call the Burge transpose. It operates on certain biwords called Burge words. Moreover, using mesh patterns on Cayley permutations, we present an alternative view of the transport of patterns as a Wilf-equivalence between subsets of Cayley permutations. We also highlight a connection with primitive ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-16T10:58:57Z</published>
+    <arxiv:comment>30 pages, 6 figures. To appear in the European Journal of Combinatorics</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giulio Cerbai</name>
+    </author>
+    <author>
+      <name>Anders Claesson</name>
+    </author>
+  </entry>
+</feed>

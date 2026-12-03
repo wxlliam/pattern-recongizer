@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jMEa9piKIlKXt06UQDp2zXeBVRo</id>
+  <title>arXiv Query: search_query=all:nested OR all:recurrence OR all:relation OR all:solution OR all:Beatty OR all:sequence OR all:quadratic OR all:irrational OR all:sqrt OR (all:2)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:53:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:nested+OR+(all:recurrence+OR+(all:relation+OR+(all:solution+OR+(all:Beatty+OR+(all:sequence+OR+(all:quadratic+OR+(all:irrational+OR+(all:sqrt+OR+all:2))))))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1380891</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2604.10822v4</id>
+    <title>Beatty solutions of almost Golomb functional equations</title>
+    <updated>2026-07-30T12:44:59Z</updated>
+    <link href="https://arxiv.org/abs/2604.10822v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.10822v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the almost Golomb equation of order $r$, $a\bigl(S(n)\bigr)=n$, where $S(n)=a(n)+a(n-1)+\cdots+a(n-r+1)$, for nondecreasing sequences of positive integers. Its greedy solution is $r$-regular in the sense of Allouche and Shallit. Beyond that one, and for every non-square order $r$, the equation has another solution, an inhomogeneous Beatty sequence $a(n)=\lfloor n/\sqrt{r}+d \rfloor$ where $d$ is a parameter. No other positive slope occurs, and the equation holds for all $n\ge r$ exactly when $d$ lies in an explicit closed interval depending on $r$. That interval is a single point when $r=2$ and has positive length for every non-square $r\ge 3$.
+  Iterating the equation gives, for $k\ge 1$, $a^{\circ k}\bigl(S(n)\bigr)=a^{\circ(k-1)}(n)$, with $a^{\circ 0}$ the identity. Its Beatty solutions of positive slope are again of the form $\lfloor n/\sqrt{r}+d \rfloor$, and the sets of admissible $d$ form an increasing chain. The equation for $k$ holds exactly when $a^{\circ(k-1)}$ agrees at $n$ and at $a(S(n))$. We determine these solutions for $k=2$ when $r=2$ and $r=3$. At the right endpoint of the $r=2$ interval the first equation fails on a thin set of indices, which we identify as the return times of an irrational rotation to an explicit interval. The proofs combine equidistribution with an exact computation in $\mathbb{Z}[\sqrt{r}]$ over a finite range of orders.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-12T21:24:15Z</published>
+    <arxiv:comment>43 pages, 2 figures. This version: the shift interval is determined for every non-square r, and the equation is iterated. The Beatty-shift intervals for the triple-nested equation are proved sharp for r=2 and r=3</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1307.2164v1</id>
+    <title>Efficiently determining Convergence in Polynomial Recurrence Sequences</title>
+    <updated>2013-07-04T21:12:09Z</updated>
+    <link href="https://arxiv.org/abs/1307.2164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1307.2164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive the necessary and sufficient condition, for a given Polynomial Recurrence Sequence to converge to a given target rational K. By converge, we mean that the Nth term of the sequence, is equal to K, as N tends to positive infinity. The basic idea of our approach is to construct a univariate polynomial equation in x, whose coefficients correspond to the terms of the Sequence. The approach then obtains the condition by analyzing five cases that cover all possible real values of x. The condition can be evaluated within time that is a polynomial function of the size of the description of the Polynomial Recurrence Sequence, hence convergence or non-convergence can be efficiently determined.</summary>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-07-04T21:12:09Z</published>
+    <arxiv:comment>11 pages, 4 Theorems, 1 Example for Polynomial Recurrence Sequence</arxiv:comment>
+    <arxiv:primary_category term="cs.DM"/>
+    <author>
+      <name>Deepak Ponvel Chermakani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1008.2295v1</id>
+    <title>On m-covering families of Beatty sequences with irrational moduli</title>
+    <updated>2010-08-13T11:21:13Z</updated>
+    <link href="https://arxiv.org/abs/1008.2295v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1008.2295v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalise Uspensky's theorem characterising eventual exact (e.e.) covers of the positive integers by homogeneous Beatty sequences, to e.e. m-covers, for any m \in \N, by homogeneous sequences with irrational moduli. We also consider inhomogeneous sequences, again with irrational moduli, and obtain a purely arithmetical characterisation of e.e. m-covers. This generalises a result of Graham for m = 1, but when m &gt; 1 the arithmetical description is more complicated. Finally we speculate on how one might make sense of the notion of an exact m-cover when m is not an integer, and present a "fractional version" of Beatty's theorem.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-08-13T11:21:13Z</published>
+    <arxiv:comment>21 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Peter Hegarty</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1503.08512v1</id>
+    <title>Logarithm of Irrationals and Beatty Sequences</title>
+    <updated>2015-03-30T00:58:33Z</updated>
+    <link href="https://arxiv.org/abs/1503.08512v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.08512v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we find an identity that gives a representation for the logarithm of any two irrational numbers $a, b &gt;1$ in terms of a series whose terms are ratios of elements from the Beatty Sequences generated by these two numbers. We also show that Sturmian sequences can be defined in terms of these ratios. Furthermore, we find an identity for such series that bears a superficial resemblance to (a discrete version of) Frullani's Integral.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-30T00:58:33Z</published>
+    <arxiv:comment>26 pages including bibliography</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Geremías Polanco E</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1509.02613v1</id>
+    <title>Nested Recurrence Relations With Conolly-Like Solutions</title>
+    <updated>2015-09-09T02:42:46Z</updated>
+    <link href="https://arxiv.org/abs/1509.02613v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1509.02613v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A nondecreasing sequence of positive integers is $(α,β)$-Conolly, or Conolly-like for short, if for every positive integer $m$ the number of times that $m$ occurs in the sequence is $α+ βr_m$, where $r_m$ is $1$ plus the 2-adic valuation of $m$. A recurrence relation is $(α, β)$-Conolly if it has an $(α, β)$-Conolly solution sequence. We discover that Conolly-like sequences often appear as solutions to nested (or meta-Fibonacci) recurrence relations of the form $A(n) = \sum_{i=1}^k A(n-s_i-\sum_{j=1}^{p_i} A(n-a_{ij}))$ with appropriate initial conditions. For any fixed integers $k$ and $p_1,p_2,\ldots, p_k$ we prove that there are only finitely many pairs $(α, β)$ for which $A(n)$ can be $(α, β)$-Conolly. For the case where $α=0$ and $β=1$, we provide a bijective proof using labelled infinite trees to show that, in addition to the original Conolly recurrence, the recurrence $H(n)=H(n-H(n-2)) + H(n-3-H(n-5))$ also has the Conolly sequence as a solution. When $k=2$ and $p_1=p_2$, we construct an example of an $(α,β)$-Conolly recursion for every possible ($α,β)$ pair, thereby providing the first examples of nested recursions with $p_i&gt;1$ whose solutions are completely understood. Finally, in the case where $k=2$ and $p_1=p_2$, we provide an if and only if condition for a given nested recurrence $A(n)$ to be $(α,0)$-Conolly by proving a very general ceiling function identity.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-09-09T02:42:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>SIAM J. Discrete Mathematics, 26 2012, pp. 206-238 (33 pages)</arxiv:journal_ref>
+    <author>
+      <name>Alejandro Erickson</name>
+    </author>
+    <author>
+      <name>Abraham Isgur</name>
+    </author>
+    <author>
+      <name>Bradley W. Jackson</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+    <author>
+      <name>Stephen M. Tanny</name>
+    </author>
+    <arxiv:doi>10.1137/100795425</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1137/100795425" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.08331v3</id>
+    <title>Beatty Sequences for a Quadratic Irrational: Decidability and Applications</title>
+    <updated>2026-04-02T11:33:07Z</updated>
+    <link href="https://arxiv.org/abs/2402.08331v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.08331v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $α$ and $β$ belong to the same quadratic field. We show that the inhomogeneous Beatty sequence $(\lfloor n α+ β\rfloor)_{n \geq 1}$ is synchronized, in the sense that there is a finite automaton that takes as input the Ostrowski representations of $n$ and $y$ in parallel, and accepts if and only if $y = \lfloor n α+ β\rfloor$. Since it is already known that the addition relation is computable for Ostrowski representations based on a quadratic number, a consequence is a new and rather simple proof that the first-order logical theory of these sequences with addition is decidable. The decision procedure is easily implemented in the free software Walnut.
+  As an application, we show that for each $r \geq 1$ it is decidable whether the set $\{ \lfloor n α+ β\rfloor \, : \, n \geq 1 \}$ forms an additive basis (or asymptotic additive basis) of order $r$. Using our techniques, we also solve some open problems of Reble and Kimberling, and give an explicit characterization of a sequence of Hildebrand et al.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.FL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.LO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-13T09:56:33Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Luke Schaeffer</name>
+    </author>
+    <author>
+      <name>Jeffrey Shallit</name>
+    </author>
+    <author>
+      <name>Stefan Zorcic</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.00644v1</id>
+    <title>Equivalent conditions for the $n$th element of the Beatty sequence $B_{\sqrt{2}}$ being even</title>
+    <updated>2022-12-28T08:40:50Z</updated>
+    <link href="https://arxiv.org/abs/2301.00644v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.00644v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide equivalent conditions for the $n$th element of the Beatty sequence $B_{\sqrt{2}}$ being even. In particular, we show that the integer sequences A090892 and A120752 in the OEIS are essentially identical.</summary>
+    <category term="math.HO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-28T08:40:50Z</published>
+    <arxiv:primary_category term="math.HO"/>
+    <author>
+      <name>Sela Fried</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.09340v2</id>
+    <title>Connecting Slow Solutions to Nested Recurrences with Linear Recurrent Sequences</title>
+    <updated>2022-11-03T23:54:31Z</updated>
+    <link href="https://arxiv.org/abs/2203.09340v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.09340v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Labeled infinite trees provide combinatorial interpretations for many integer sequences generated by nested recurrence relations. Typically, such sequences are monotone increasing. Several of these sequences also have straightforward descriptions in terms of how often each value in the sequence occurs. In this paper, we generalize the most classical examples to a larger family of sequences parametrized by linear recurrence relations. Each of our sequences can be constructed in three different ways: via a nested recurrence relation, from labeled infinite trees, or by using Zeckendorf-like strings of digits to describe its frequency sequence. We conclude the paper by discussing the asymptotic behaviors of our sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-17T14:17:38Z</published>
+    <arxiv:comment>48 pages, 10 figures, 3 tables, 4 algorithms To be published in Journal of Difference Equations and Applications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Nathan Fox</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.1948v5</id>
+    <title>Solution of Polynomial Equations with Nested Radicals</title>
+    <updated>2022-12-19T03:56:59Z</updated>
+    <link href="https://arxiv.org/abs/1406.1948v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.1948v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article we present solutions of certain polynomial equations in periodic nested radicals. We also present a new way to solve the general tetranomial equation with new functions. As application of these new functions we solve the general sextic equation.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-08T05:09:56Z</published>
+    <arxiv:comment>Bring Radicals, Nested Radicals</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Nikos Bagis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1203.0586v1</id>
+    <title>An Undecidable Nested Recurrence Relation</title>
+    <updated>2012-03-02T23:15:42Z</updated>
+    <link href="https://arxiv.org/abs/1203.0586v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1203.0586v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Roughly speaking, a recurrence relation is nested if it contains a subexpression of the form ... A(...A(...)...). Many nested recurrence relations occur in the literature, and determining their behavior seems to be quite difficult and highly dependent on their initial conditions. A nested recurrence relation A(n) is said to be undecidable if the following problem is undecidable: given a finite set of initial conditions for A(n), is the recurrence relation calculable? Here calculable means that for every n &gt;= 0, either A(n) is an initial condition or the calculation of A(n) involves only invocations of A on arguments in {0,1,...,n-1}. We show that the recurrence relation A(n) = A(n-4-A(A(n-4)))+4A(A(n-4)) +A(2A(n-4-A(n-2))+A(n-2)). is undecidable by showing how it can be used, together with carefully chosen initial conditions, to simulate Post 2-tag systems, a known Turing complete problem.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-03-02T23:15:42Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Marcel Celaya</name>
+    </author>
+    <author>
+      <name>Frank Ruskey</name>
+    </author>
+  </entry>
+</feed>

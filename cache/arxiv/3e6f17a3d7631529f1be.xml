@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nGfEP/t7nGpJTg4q6yWE/J1Ny4E</id>
+  <title>arXiv Query: search_query=all:supercongruences AND all:"sporadic sequences"&amp;id_list=&amp;start=0&amp;max_results=5</title>
+  <updated>2026-12-03T04:42:42Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:supercongruences+AND+all:%22sporadic+sequences%22&amp;start=0&amp;max_results=5&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1312.2195v2</id>
+    <title>Supercongruences for sporadic sequences</title>
+    <updated>2014-06-18T10:04:20Z</updated>
+    <link href="https://arxiv.org/abs/1312.2195v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1312.2195v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove two-term supercongruences for generalizations of recently discovered sporadic sequences of Cooper. We also discuss recent progress and future directions concerning other types of supercongruences.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-12-08T11:53:44Z</published>
+    <arxiv:comment>16 pages, to appear in Proceedings of the Edinburgh Mathematical Society</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Proceedings of the Edinburgh Mathematical Society (2) 59 (2016), no. 2, 503-518</arxiv:journal_ref>
+    <author>
+      <name>Robert Osburn</name>
+    </author>
+    <author>
+      <name>Brundaban Sahu</name>
+    </author>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+    <arxiv:doi>10.1017/S0013091515000255</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1017/S0013091515000255" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.07134v2</id>
+    <title>On sporadic sequences</title>
+    <updated>2024-05-10T09:11:57Z</updated>
+    <link href="https://arxiv.org/abs/2312.07134v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.07134v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note, we prove the last remaining case of the original 15 two-term supercongruence conjectures for sporadic sequences. The proof utilizes a new representation for this sequence (due to Gorodetsky) as the constant term of powers of a Laurent polynomial.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-12T10:13:08Z</published>
+    <arxiv:comment>15 pages, added Section 4, to appear in Monatshefte für Mathematik</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Monatshefte für Mathematik 205 (2024), no. 2, 217-234</arxiv:journal_ref>
+    <author>
+      <name>Brendan Alinquant</name>
+    </author>
+    <author>
+      <name>Robert Osburn</name>
+    </author>
+    <arxiv:doi>10.1007/s00605-024-01994-8</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00605-024-01994-8" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.12248v1</id>
+    <title>Gessel-Lucas congruences for sporadic sequences</title>
+    <updated>2023-01-28T16:51:06Z</updated>
+    <link href="https://arxiv.org/abs/2301.12248v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.12248v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For each of the $15$ known sporadic Apéry-like sequences, we prove congruences modulo $p^2$ that are natural extensions of the Lucas congruences modulo $p$. This extends a result of Gessel for the numbers used by Apéry in his proof of the irrationality of $ζ(3)$. Moreover, we show that each of these sequences satisfies two-term supercongruences modulo $p^{2r}$. Using special constant term representations recently discovered by Gorodetsky, we prove these supercongruences in the two cases that remained previously open.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-28T16:51:06Z</published>
+    <arxiv:comment>17 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Armin Straub</name>
+    </author>
+  </entry>
+</feed>

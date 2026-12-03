@@ -1,0 +1,21 @@
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [3, 11, 19, 136, 138, 200] [3, 6, 15, 35, 77, 166, 354, 747, 1562, 3243]
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [4, 12, 32, 34] [4, 9, 21, 46, 99, 209, 436, 901, 1849, 3774]
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [7, 35, 140, 168] [3, 4, 10, 21, 49, 108, 237, 510, 1089, 2305]
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [13, 33, 132, 162] [3, 8, 15, 33, 70, 152, 327, 695, 1463, 3053]
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [14, 28, 42, 50, 56, 76] [1, 5, 11, 25, 57, 125, 271, 581, 1233, 2597]
+GoE coincidence NOT explained by reflection/input-complement/output-complement: [15, 51, 170, 204] [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+GoE coincidence groups among the 88 classes: 32 unexplained: 6
+  rule 22 GoE: monoid size 2375 (too large to certify with 24 terms); guessed: 12
+  rule 30 GoE: monoid size 41 (too large to certify with 24 terms); guessed: 6
+  rule 54 GoE: monoid size 109 (too large to certify with 24 terms); guessed: 7
+  rule 90 GoE: monoid size 8 recurrence order 2 ['0', '4']
+  rule 110 GoE: monoid size 75 (too large to certify with 24 terms); guessed: 10
+GoE recurrences certified by order bound for 9 of 88 rules
+rule 15 ndistinct: [2, 3, 2, 4, 2, 4, 3, 4, 2, 6, 2, 4, 4, 5, 2, 6, 2, 6, 4, 4, 2, 8, 3, 4] d(n): [2, 3, 2, 4, 2, 4, 3, 4, 2, 6, 2, 4, 4, 5, 2, 6, 2, 6, 4, 4, 2, 8, 3, 4] equal: True
+cyc18 == cyc126: True  ncycles equal: True  longest equal: True
+cyc146 == cyc18 + 1: True  cyc122 == cyc18 + 2[n even]: True
+cyc134 == cyc6 + 1: True
+cyc1 == cyc19 == fixed232: True
+rule 164 longest = 1 (n odd or n/2 a power of 2) else 2*longest90(n/2): True [1, 1, 1, 2, 1, 1, 1, 6, 1, 4, 1, 14, 1, 1, 1, 14, 1, 12, 1, 62, 1, 8, 1, 126]
+honeycomb vs 3-regular tree total topplings: first difference at n = 33
+tree3 sandpile formulas (root topplings, total topplings, support) vs simulation: mismatches [] tested n <= 300

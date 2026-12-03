@@ -1,0 +1,49 @@
+lueroth_beta(c=2): 55 certified terms, all as predicted
+lueroth_beta(c=3): 54 certified terms, all as predicted
+lueroth_beta(c=4): 54 certified terms, all as predicted
+lueroth_beta(c=5): 52 certified terms, all as predicted
+lueroth_beta(c=6): 52 certified terms, all as predicted
+lueroth_beta(c=7): 52 certified terms, all as predicted
+lueroth_beta(c=8): 52 certified terms, all as predicted
+lueroth_beta(c=9): 51 certified terms, all as predicted
+lueroth_beta(c=10): 51 certified terms, all as predicted
+lueroth_beta(c=11): 51 certified terms, all as predicted
+lueroth_beta(c=12): 51 certified terms, all as predicted
+lueroth_sqrt3: 54 certified terms, all as predicted
+pierce_sq(c=3): 18 certified terms, all as predicted
+pierce_sq(c=4): 18 certified terms, all as predicted
+pierce_sq(c=5): 17 certified terms, all as predicted
+pierce_sq(c=6): 17 certified terms, all as predicted
+pierce_sq(c=7): 17 certified terms, all as predicted
+pierce_sq(c=8): 17 certified terms, all as predicted
+pierce_sq(c=9): 17 certified terms, all as predicted
+pierce_sq(c=10): 17 certified terms, all as predicted
+pierce_sq(c=11): 17 certified terms, all as predicted
+pierce_sq(c=12): 17 certified terms, all as predicted
+engel_dbl(c=2): 37 certified terms, all as predicted
+engel_dbl(c=3): 36 certified terms, all as predicted
+engel_dbl(c=4): 35 certified terms, all as predicted
+engel_dbl(c=5): 35 certified terms, all as predicted
+engel_dbl(c=6): 34 certified terms, all as predicted
+engel_dbl(c=7): 34 certified terms, all as predicted
+engel_dbl(c=8): 34 certified terms, all as predicted
+engel_dbl(c=9): 34 certified terms, all as predicted
+engel_dbl(c=10): 34 certified terms, all as predicted
+engel_dbl(c=11): 34 certified terms, all as predicted
+engel_dbl(c=12): 34 certified terms, all as predicted
+engel_prod_fermat: 18 certified terms, all as predicted
+cahen(c=2): 20 certified partial quotients; all from the 4th on are squares: True
+cahen(c=3): 19 certified partial quotients; all from the 4th on are squares: True
+cahen(c=4): 19 certified partial quotients; all from the 4th on are squares: True
+cahen(c=5): 19 certified partial quotients; all from the 4th on are squares: True
+cahen(c=6): 19 certified partial quotients; all from the 4th on are squares: True
+cahen(c=7): 19 certified partial quotients; all from the 4th on are squares: True
+cahen(c=8): 18 certified partial quotients; all from the 4th on are squares: True
+engel_q_prod: 170 certified terms, all as predicted
+pierce_q_prod3: 271 certified terms, all as predicted
+fermat_complement: 1 lies in the bracket of A+B: True ; width < 2^-1599992
+lucas_relation: A - 3B = -1/2 lies in the bracket: True
+engel_lucas: 36 certified terms, all as predicted
+pierce_f3: 23 certified terms, all as predicted
+engel_f3: 11 certified terms, all as predicted
+ALL OK

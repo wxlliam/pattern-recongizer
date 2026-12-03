@@ -1,0 +1,35 @@
+{"strategy": "S5-congruences", "label": "detect resid", "wall_s": 1.39, "cpu_s": 0.62, "raw_hypotheses": 4720, "ts": "2026-12-03T04:17:57Z"}
+{"strategy": "S5-congruences", "label": "detect lucas", "wall_s": 0.42, "cpu_s": 0.18, "raw_hypotheses": 1416, "ts": "2026-12-03T04:17:57Z"}
+{"strategy": "S5-congruences", "label": "detect val", "wall_s": 5.09, "cpu_s": 2.23, "raw_hypotheses": 17526, "ts": "2026-12-03T04:18:02Z"}
+{"strategy": "S5-congruences", "label": "detect super", "wall_s": 21.38, "cpu_s": 9.58, "raw_hypotheses": 30569, "ts": "2026-12-03T04:18:24Z"}
+{"strategy": "S5-congruences", "label": "detect ramanujan-type", "wall_s": 13.91, "cpu_s": 5.48, "raw_hypotheses": 3993912, "ts": "2026-12-03T04:18:57Z"}
+{"strategy": "S5-congruences", "label": "kill ramanujan-type", "wall_s": 85.09, "cpu_s": 39.41, "raw_hypotheses": 0, "ts": "2026-12-03T04:20:30Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid motzkin 100000", "wall_s": 14.65, "cpu_s": 7.14, "raw_hypotheses": 0, "ts": "2026-12-03T04:28:47Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid riordan 100000", "wall_s": 13.89, "cpu_s": 7.16, "raw_hypotheses": 0, "ts": "2026-12-03T04:29:01Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid central_delannoy 100000", "wall_s": 22.45, "cpu_s": 11.28, "raw_hypotheses": 0, "ts": "2026-12-03T04:29:24Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid large_schroeder 100000", "wall_s": 20.5, "cpu_s": 11.27, "raw_hypotheses": 0, "ts": "2026-12-03T04:29:44Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid little_schroeder 100000", "wall_s": 21.2, "cpu_s": 11.38, "raw_hypotheses": 0, "ts": "2026-12-03T04:30:06Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid fine 100000", "wall_s": 15.81, "cpu_s": 8.99, "raw_hypotheses": 0, "ts": "2026-12-03T04:30:22Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid catalan 100000", "wall_s": 17.31, "cpu_s": 8.26, "raw_hypotheses": 0, "ts": "2026-12-03T04:30:39Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid B(2,0,1,-1) 100000", "wall_s": 41.62, "cpu_s": 17.34, "raw_hypotheses": 0, "ts": "2026-12-03T04:31:21Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid B(2,1,0,1) 100000", "wall_s": 61.94, "cpu_s": 20.19, "raw_hypotheses": 0, "ts": "2026-12-03T04:32:23Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid B(3,0,0,1) 100000", "wall_s": 60.76, "cpu_s": 17.68, "raw_hypotheses": 0, "ts": "2026-12-03T04:33:24Z"}
+{"strategy": "S5-congruences", "label": "arith forbidden residues N=20000", "wall_s": 1.88, "cpu_s": 0.6, "raw_hypotheses": 234, "ts": "2026-12-03T04:34:53Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid B(2,2,0,1) 100000", "wall_s": 93.41, "cpu_s": 32.36, "raw_hypotheses": 0, "ts": "2026-12-03T04:34:58Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid B(2,0,1,1) 100000", "wall_s": 44.62, "cpu_s": 19.05, "raw_hypotheses": 0, "ts": "2026-12-03T04:35:43Z"}
+{"strategy": "S5-congruences", "label": "kill_far resid central_trinomial 100000", "wall_s": 16.75, "cpu_s": 7.31, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:00Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,2,0,1) 3000", "wall_s": 1.8, "cpu_s": 0.69, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:02Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,1,0,-1) 3000", "wall_s": 0.99, "cpu_s": 0.41, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:03Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,0,1,-1) 3000", "wall_s": 0.89, "cpu_s": 0.36, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:04Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(1,1,1,-1) 3000", "wall_s": 1.31, "cpu_s": 0.5, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:06Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,0,1,1) 3000", "wall_s": 0.94, "cpu_s": 0.42, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:07Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(3,0,0,1) 3000", "wall_s": 0.91, "cpu_s": 0.39, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:08Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(1,1,0,1) 3000", "wall_s": 0.86, "cpu_s": 0.36, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:09Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(0,1,0,1) 3000", "wall_s": 0.65, "cpu_s": 0.31, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:10Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,1,1,-1) 3000", "wall_s": 1.51, "cpu_s": 0.69, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:12Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(1,2,0,-1) 3000", "wall_s": 1.24, "cpu_s": 0.47, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:13Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(0,2,0,1) 3000", "wall_s": 1.33, "cpu_s": 0.54, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:15Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(3,1,0,-1) 3000", "wall_s": 1.53, "cpu_s": 0.59, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:17Z"}
+{"strategy": "S5-congruences", "label": "kill_far super B(2,2,0,-1) 3000", "wall_s": 1.42, "cpu_s": 0.68, "raw_hypotheses": 0, "ts": "2026-12-03T04:36:18Z"}
+{"strategy": "S5-congruences", "label": "arith forbidden residues N=300000", "wall_s": 16.98, "cpu_s": 16.25, "raw_hypotheses": 234, "ts": "2026-12-03T04:38:47Z"}
+{"strategy": "S5-congruences", "label": "val_far 30000", "wall_s": 5.47, "cpu_s": 5.45, "raw_hypotheses": 0, "ts": "2026-12-03T04:40:48Z"}

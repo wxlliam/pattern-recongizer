@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zxZ92RGATtzbA/gyLhIXOKB3NV4</id>
+  <title>arXiv Query: search_query=all:"Fermat numbers" AND all:"continued fraction" AND all:reciprocals&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:41:47Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Fermat+numbers%22+AND+(all:%22continued+fraction%22+AND+all:reciprocals)&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1503.02797v2</id>
+    <title>Hankel determinants, Padé approximations, and irrationality exponents</title>
+    <updated>2015-09-01T13:58:42Z</updated>
+    <link href="https://arxiv.org/abs/1503.02797v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1503.02797v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The irrationality exponent of an irrational number $ξ$, which measures the approximation rate of $ξ$ by rationals, is in general extremely difficult to compute explicitly, unless we know the continued fraction expansion of $ξ$. Results obtained so far are rather fragmentary, and often treated case by case. In this work, we shall unify all the known results on the subject by showing that the irrationality exponents of large classes of automatic numbers and Mahler numbers (which are transcendental) are exactly equal to $2$. Our classes contain the Thue--Morse--Mahler numbers, the sum of the reciprocals of the Fermat numbers, the regular paperfolding numbers, which have been previously considered respectively by Bugeaud, Coons, and Guo, Wu and Wen, but also new classes such as the Stern numbers and so on. Among other ingredients, our proofs use results on Hankel determinants obtained recently by Han.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-03-10T07:39:28Z</published>
+    <arxiv:comment>International Mathematics Research Notices 2015</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yann Bugeaud</name>
+    </author>
+    <author>
+      <name>Guo-Niu Han</name>
+    </author>
+    <author>
+      <name>Zhi-Ying Wen</name>
+    </author>
+    <author>
+      <name>Jia-Yan Yao</name>
+    </author>
+    <arxiv:doi>10.1093/imrn/rnv185</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/imrn/rnv185" title="doi"/>
+  </entry>
+</feed>

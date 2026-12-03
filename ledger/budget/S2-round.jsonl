@@ -1,0 +1,8 @@
+{"strategy": "S2-round", "label": "detscan: 42 seqs x 16 derived x 21 matrix types, n<=16 (two runs) + local OEIS lookups of 324 groups [recorded from run logs]", "wall_s": 175, "cpu_s": 175, "raw_hypotheses": 14112, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "Toeplitz+-Hankel: Legendre grid, zoo scan, nu-transform scan, fits [recorded from run logs]", "wall_s": 60, "cpu_s": 60, "raw_hypotheses": 7344, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "Delannoy T+-H kill stage: all n <= 130 (4 types + Toeplitz), plus n<=60 runs [recorded from run logs]", "wall_s": 315, "cpu_s": 315, "raw_hypotheses": 0, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "a(2i+j) families: interleave scan, fits, check_a21 n<=78, lemma check [recorded from run logs]", "wall_s": 80, "cpu_s": 80, "raw_hypotheses": 2160, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "domino polygon grammar: 3-block and 4-block scans, reduction [recorded from run logs]", "wall_s": 330, "cpu_s": 330, "raw_hypotheses": 19862, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "Aztec/square landmark-hole scans, aztec_holes n<=16, misc_checks (holdouts to n=30..40) [recorded from run logs]", "wall_s": 190, "cpu_s": 190, "raw_hypotheses": 3446, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "lozenge bowtie scan + kill stage to n=10 [recorded from run logs]", "wall_s": 50, "cpu_s": 50, "raw_hypotheses": 761, "ts": "2026-12-03T04:50:32Z"}
+{"strategy": "S2-round", "label": "identity-plus-array scan, symbolic Legendre, exploration scripts [recorded from run logs]", "wall_s": 40, "cpu_s": 40, "raw_hypotheses": 810, "ts": "2026-12-03T04:50:32Z"}

@@ -31,12 +31,12 @@ int main(int argc,char**argv){
         case 3: m=llabs(nn*(nn+1)/2+c); g=gcd(m,prev); break;
         case 4: m=llabs(2*nn-1+c); g=gcd(m,prev); break;
         case 5: g=gcd(nn,(u64)llabs((long long)prev+c)); break;
-        case 6: g=gcd(nn,prev)+c; break;
+        case 6: g=gcd(nn,prev); break;
         case 7: { i128 t=(i128)nn*nn*nn+c; if(t<0)t=-t; g=gcd((u64)(t%( (i128)prev )),prev); if(prev==0) g=(u64)t; } break;
         default: g=1;
       }
-      u64 cur=prev+g; long long step=g;
-      if(step!=1+(var==6?c:0)){
+      u64 cur=prev+g+(var==6?c:0); long long step=g;
+      if(step!=1){
         if(nnon1<60){sn[nnon1]=n;sg[nnon1]=step;}
         nnon1++;
         if(!isprime(step)){ ncomp++; lastcomp=n; if(!firstn){firstn=n;firstg=step;} }

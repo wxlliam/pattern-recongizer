@@ -1,0 +1,111 @@
+[
+	{
+		"number": 6068,
+		"id": "M2253",
+		"data": "0,1,3,2,7,6,4,5,15,14,12,13,8,9,11,10,31,30,28,29,24,25,27,26,16,17,19,18,23,22,20,21,63,62,60,61,56,57,59,58,48,49,51,50,55,54,52,53,32,33,35,34,39,38,36,37,47,46,44,45,40,41,43,42,127,126,124,125,120,121",
+		"name": "a(n) is Gray-coded into n.",
+		"comment": [
+			"Equivalently, if binary expansion of n has m bits (say), compute derivative of n (A038554), getting sequence n' of length m-1; sort on n'.",
+			"Inverse of sequence A003188 considered as a permutation of the nonnegative integers, i.e., a(A003188(n)) = n = A003188(a(n)). - _Howard A. Landman_, Sep 25 2001",
+			"The sequence exhibits glide reflections that grow fractally. These show up well on the scatterplot, also audibly using the \"listen\" link. - _Peter Munn_, Aug 18 2019",
+			"Each bit at bit-index k (counted from the right hand end, with the least significant bit having bit-index 0) in the binary representation of a(n) is the parity of the number of 1's among the bits of the binary representation of n that have a bit-index of k or higher. - _Frederik P.J. Vandecasteele_, May 26 2025"
+		],
+		"reference": [
+			"M. Gardner, Mathematical Games, Sci. Amer. Vol. 227 (No. 2, Feb. 1972), p. 107.",
+			"M. Gardner, Knotted Doughnuts and Other Mathematical Entertainments. Freeman, NY, 1986, p. 15.",
+			"N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence)."
+		],
+		"link": [
+			"T. D. Noe, \u003ca href=\"/A006068/b006068.txt\"\u003eTable of n, a(n) for n = 0..1023\u003c/a\u003e",
+			"Joerg Arndt, \u003ca href=\"https://www.jjj.de/fxt/#fxtbook\"\u003eMatters Computational (The Fxtbook)\u003c/a\u003e, section 1.16 Gray code, C code inverse_gray_code() with \"version 3\" giving the PARI code here.",
+			"Dana G. Korssjoen, Biyao Li, Stefan Steinerberger, Raghavendra Tripathi, and Ruimin Zhang, \u003ca href=\"https://arxiv.org/abs/2012.04625\"\u003eFinding structure in sequences of real numbers via graph theory: a problem list\u003c/a\u003e, arXiv:2012.04625 [math.CO], 2020-2021.",
+			"Eric Rowland and Reem Yassawi, \u003ca href=\"https://arxiv.org/abs/1403.7659\"\u003eProfinite automata\u003c/a\u003e, arXiv:1403.7659 [math.DS], 2014-2016. See p. 22.",
+			"Paul Tarau, \u003ca href=\"http://www.cse.unt.edu/~tarau/research/2009/fISO.pdf\"\u003eIsomorphic Data Encodings and their Generalization to Hylomorphisms on Hereditarily Finite Data Types\u003c/a\u003e; see also \u003ca href=\"https://citeseerx.ist.psu.edu/pdf/e34cf8ebf7b733aca025b3d62e2c470c95278b44\"\u003ealternate link\u003c/a\u003e.",
+			"\u003ca href=\"/index/Per#IntegerPermutation\"\u003eIndex entries for sequences that are permutations of the natural numbers\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = 2*a(ceiling((n+1)/2)) + A010060(n-1). If 3*2^(k-1) \u003c n \u003c= 2^(k+1), a(n) = 2^(k+1) - 1 - a(n-2^k); if 2^(k+1) \u003c n \u003c= 3*2^k, a(n) = a(n-2^k) + 2^k. - _Henry Bottomley_, Jan 10 2001",
+			"a(n) = n XOR [n/2] XOR [n/4] XOR [n/8] ... XOR [n/2^m] where m = [log(n)/log(2)] (for n\u003e0) and [x] is integer floor of x. - _Paul D. Hanna_, Jun 04 2002",
+			"a(n) XOR [a(n)/2] = n. - _Paul D. Hanna_, Jan 18 2012",
+			"A066194(n) = a(n-1) + 1, n\u003e=1. - _Philippe Deléham_, Apr 29 2005",
+			"a(n) = if n\u003c2 then n else 2*m + (n mod 2 + m mod 2) mod 2, with m=a(floor(n/2)). - _Reinhard Zumkeller_, Aug 10 2010",
+			"a(n XOR m) = a(n) XOR a(m), where XOR is the bitwise exclusive-or operator, A003987. - _Peter Munn_, Dec 14 2019",
+			"a(0) = 0. For all n \u003e= 0 if a(n) is even a(2*n) = 2*a(n), a(2*n+1) = 2*a(n)+1, else a(2*n) = 2*a(n)+1, a(2*n+1) = 2*a(n). - _Yosu Yurramendi_, Oct 12 2021",
+			"Conjecture: a(n) = a(A053645(A063946(n))) + A053644(n) for n \u003e 0 with a(0) = 0. - _Mikhail Kurkov_, Sep 09 2023",
+			"a(n) = 2*A265263(n) - 2*A377404(n) - A010060(n). - _Alan Michael Gómez Calderón_, Jun 26 2025"
+		],
+		"example": [
+			"The first few values of n' are -,-,1,0,10,11,01,00,100,101,111,110,010,011,001,000,... (for n=0..15) and to put these in lexicographic order we must take n in the order 0,1,3,2,7,6,4,5,15,14,12,13,8,9,11,10,..."
+		],
+		"maple": [
+			"a:= proc(n) option remember; `if`(n\u003c2, n,",
+			"      Bits[Xor](n, a(iquo(n, 2))))",
+			"    end:",
+			"seq(a(n), n=0..100);  # _Alois P. Heinz_, Apr 17 2018"
+		],
+		"mathematica": [
+			"a[n_] := BitXor @@ Table[Floor[n/2^m], {m, 0, Floor[Log[2, n]]}]; a[0]=0; Table[a[n], {n, 0, 69}] (* _Jean-François Alcover_, Jul 19 2012, after _Paul D. Hanna_ *)",
+			"Table[Fold[BitXor, n, Quotient[n, 2^Range[BitLength[n] - 1]]], {n, 0, 70}] (* _Jan Mangaldan_, Mar 20 2013 *)"
+		],
+		"program": [
+			"(PARI) {a(n)=local(B=n);for(k=1,logint(n+1,2),B=bitxor(B,n\\2^k));B} /* _Paul D. Hanna_, Jan 18 2012 */",
+			"(PARI) /* the following routine needs only O(log_2(n)) operations */",
+			"a(n)= {",
+			"    my( s=1, ns );",
+			"    while ( 1,",
+			"        ns = n \u003e\u003e s;",
+			"        if ( 0==ns, break() );",
+			"        n = bitxor(n, ns);",
+			"        s \u003c\u003c= 1;",
+			"    );",
+			"    return ( n );",
+			"} /* _Joerg Arndt_, Jul 19 2012 */",
+			"(Haskell)",
+			"a006068 n = foldl xor 0 $",
+			"                  map (div n) $ takeWhile (\u003c= n) a000079_list :: Integer",
+			"-- _Reinhard Zumkeller_, Apr 28 2012",
+			"(Python)",
+			"def a(n):",
+			"    s=1",
+			"    while True:",
+			"        ns=n\u003e\u003es",
+			"        if ns==0: break",
+			"        n=n^ns",
+			"        s\u003c\u003c=1",
+			"    return n",
+			"print([a(n) for n in range(101)]) # _Indranil Ghosh_, Jun 07 2017, after PARI code by _Joerg Arndt_",
+			"(R) nmax \u003c- 63 # by choice",
+			"a \u003c- vector()",
+			"for(n in 1:nmax){",
+			"  ones \u003c- which(as.integer(intToBits(n)) == 1)",
+			"  nbit \u003c- as.integer(intToBits(n))[1:tail(ones, n = 1)]",
+			"  level \u003c- 0; anbit \u003c- nbit; anbit.s \u003c- nbit",
+			"  while(sum(anbit.s) \u003e 0){",
+			"    s \u003c- 2^level; if(s \u003e length(anbit.s)) break",
+			"    anbit.s \u003c- c(anbit[-(1:s)], rep(0,s))",
+			"    anbit \u003c- bitwXor(anbit, anbit.s)",
+			"    level \u003c- level + 1",
+			"  }",
+			"  a \u003c- c(a, sum(anbit*2^(0:(length(anbit) - 1))))",
+			"}",
+			"(a \u003c- c(0,a))",
+			"# _Yosu Yurramendi_, Oct 12 2021, after PARI code by Joerg Arndt"
+		],
+		"xref": [
+			"Cf. A038554, A005811, A003188, A014550, A003100, A265263, A377404.",
+			"Cf. A054429, A180200. - _Reinhard Zumkeller_, Aug 15 2010",
+			"Cf. A000079, A055975 (first differences), A209281 (binary weight).",
+			"A003987, A010060 are used to express relationship between terms of this sequence."
+		],
+		"keyword": "nonn,easy,nice,look,hear",
+		"offset": "0,3",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"More terms from _Henry Bottomley_, Jan 10 2001"
+		],
+		"references": 165,
+		"revision": 173,
+		"time": "2026-01-03T23:51:31-05:00",
+		"created": "1991-07-11T03:00:00-04:00"
+	}
+]

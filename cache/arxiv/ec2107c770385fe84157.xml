@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/q/Rs/XnwZGjXG014eOab74rb5hY</id>
+  <title>arXiv Query: search_query=all:chip-firing OR all:infinite OR all:binary OR all:tree OR all:stable OR all:configuration OR all:binary OR all:expansion&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:44:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:chip-firing+OR+(all:infinite+OR+(all:binary+OR+(all:tree+OR+(all:stable+OR+(all:configuration+OR+(all:binary+OR+all:expansion))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>493608</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2504.00151v1</id>
+    <title>cozy: Comparative Symbolic Execution for Binary Programs</title>
+    <updated>2025-03-31T18:59:30Z</updated>
+    <link href="https://arxiv.org/abs/2504.00151v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.00151v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces cozy, a tool for analyzing and visualizing differences between two versions of a software binary. The primary use case for cozy is validating "micropatches": small binary or assembly-level patches inserted into existing compiled binaries. To perform this task, cozy leverages the Python-based angr symbolic execution framework. Our tool analyzes the output of symbolic execution to find end states for the pre- and post-patched binaries that are compatible (reachable from the same input). The tool then compares compatible states for observable differences in registers, memory, and side effects. To aid in usability, cozy comes with a web-based visual interface for viewing comparison results. This interface provides a rich set of operations for pruning, filtering, and exploring different types of program data.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-31T18:59:30Z</published>
+    <arxiv:comment>to appear in the proceedings of the Workshop on Binary Analysis Research (BAR) 2025, winner of the BAR 2025 distinguished paper award</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <arxiv:journal_ref>Proceedings 2025 Workshop on Binary Analysis Research</arxiv:journal_ref>
+    <author>
+      <name>Caleb Helbling</name>
+    </author>
+    <author>
+      <name>Graham Leach-Krouse</name>
+    </author>
+    <author>
+      <name>Sam Lasser</name>
+    </author>
+    <author>
+      <name>Greg Sullivan</name>
+    </author>
+    <arxiv:doi>10.14722/bar.2025.23004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.14722/bar.2025.23004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/0412185v1</id>
+    <title>Evolutionary Memory in Binary Systems?</title>
+    <updated>2004-12-08T13:56:25Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/0412185v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/0412185v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Correlation between the spins (rotational velocities) in binaries has previously been established. We now continue and show that the degree of spin correlation is independent of the components' separation. Such a result might be related for example to Zhang's non-linear model for the formation of binary stars from a nebula.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2004-12-08T13:56:25Z</published>
+    <arxiv:comment>5 pages, 2 figures, Spectroscopically And Spatially Resolving The Components Of Close Binary Stars</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <arxiv:journal_ref>ASP Conference Series 318: Spectroscopically and Spatially Resolving the Components of Close Binary Stars, editors: Hilditch Ronald W., Hensberge Herman, and Pavlovski Kresimir, 2004, 226</arxiv:journal_ref>
+    <author>
+      <name>Netzach Farbiash</name>
+    </author>
+    <author>
+      <name>Raphael Steinitz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.00039v1</id>
+    <title>On Chip-Firing on Undirected Binary Trees</title>
+    <updated>2024-09-26T20:19:17Z</updated>
+    <link href="https://arxiv.org/abs/2410.00039v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.00039v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Chip-firing is a combinatorial game played on an undirected graph in which we place chips on vertices. We study chip-firing on an infinite binary tree in which we add a self-loop to the root to ensure each vertex has degree 3. A vertex can fire if the number of chips placed on it is at least its degree. In our case, a vertex can fire if it has at least 3 chips, and it fires by dispersing $1$ chip to each neighbor. Motivated by a 2023 paper by Musiker and Nguyen on this setting of chip-firing, we give an upper bound for the number of stable configurations when we place $2^\ell - 1$ labeled chips at the root. When starting with $N$ chips at the root where $N$ is a positive integer, we determine the number of times each vertex fires when $N$ is not necessarily of the form $2^\ell - 1$. We also calculate the total number of fires in this case.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-26T20:19:17Z</published>
+    <arxiv:comment>24 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ryota Inagaki</name>
+    </author>
+    <author>
+      <name>Tanya Khovanova</name>
+    </author>
+    <author>
+      <name>Austin Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0110335v1</id>
+    <title>Introductory Topics in Distributions over Binary Test Functions</title>
+    <updated>2001-10-31T10:16:19Z</updated>
+    <link href="https://arxiv.org/abs/math/0110335v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0110335v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We note with B2 the Boole algebra with two elements. We define for the R-&gt;B2 functions the limits, the derivatives, the differentiability, the test functions, the integrals. We also define the distributions over the space of these test functions, the regular and the singular distributions, the support sets of the distributions. We also define for the RxR-&gt;{0,1} functions the test functions and the distributions over them. The direct product of the distributions is presented, as well as the convolution algebras of distributions. Generalizations of the binary test functions and of the distributions over them are given.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2001-10-31T10:16:19Z</published>
+    <arxiv:comment>the MSC-class was chosen by analogy: we refer to binary valued functions here, not to real valued functions</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <arxiv:journal_ref>Serban E. Vlad, Introductory Topics in Distributions over Binary Test Functions, Analele Universitatii din Oradea, Fascicola matematica, Tom VII, 1999</arxiv:journal_ref>
+    <author>
+      <name>Serban E. Vlad</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/0006288v1</id>
+    <title>Implications of Binary Properties for Theories of Star Formation</title>
+    <updated>2000-06-20T21:53:59Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/0006288v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/0006288v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The overall frequency and other statistical properties of binary systems suggest that star formation is intrinsically a complex and chaotic process, and that most binaries and single stars actually originate from the decay of multiple systems. Interactions between stars forming in close proximity to each other may play an important role in the star formation process itself, for example via tidally induced accretion from disks. Some of the energetic activity of newly formed stars could be due to bursts of rapid accretion triggered by interactions with close companions.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-06-20T21:53:59Z</published>
+    <arxiv:comment>12 pages, text only, presented at IAU Symposium 200, "The Formation of Binary Stars", Potsdam, Germany, April 10-15, 2000; to be published by ASP, San Francisco, edited by R. D. Mathieu and H. Zinnecker</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <arxiv:journal_ref>Published in "The Formation of Binary Stars", IAU Symposium 200, eds. H. Zinnecker and R. D. Mathieu (ASP, San Francisco, 2001), p. 93</arxiv:journal_ref>
+    <author>
+      <name>Richard B. Larson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.02007v3</id>
+    <title>Labeled Chip-firing on Binary Trees with $2^n-1$ Chips</title>
+    <updated>2023-11-14T01:16:30Z</updated>
+    <link href="https://arxiv.org/abs/2206.02007v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.02007v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study labeled chip-firing on binary trees and some of its modifications. We prove a sorting property of terminal configurations of the process. We also analyze the endgame moves poset and prove that this poset is a modular lattice.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-04T15:08:38Z</published>
+    <arxiv:comment>Updated version to appear in Annals of Combinatorics</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Gregg Musiker</name>
+    </author>
+    <author>
+      <name>Son Nguyen</name>
+    </author>
+  </entry>
+</feed>

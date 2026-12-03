@@ -1,0 +1,44 @@
+all:"Engel series" AND all:"continued fraction" a817855466e3 None
+     1508.07438v2 2015 On the continued fraction expansion of certain Engel series
+     2005.14590v2 2020 Continued fractions for strong Engel series and Lüroth series with signs
+     1810.10127v1 2018 Continued fractions and irrationality exponents for modified Engel and Pierce series
+     2009.14644v1 2020 Irrationality and Transcendence of Alternating Series Via Continued Fractions
+all:"Pierce expansions" ced8c7454f78 None
+     2304.14162v2 2023 Hausdorff dimensions in Pierce expansions
+     2302.14280v3 2023 On the error-sum function of Pierce expansions
+     2510.03373v2 2025 Faithfulness and fractal (quasi-)equivalence principles for Perron, Engel, and Pierce expansions
+     2610.00946v1 2026 Baire-category transfer between Engel and Pierce expansions
+     2611.10081v1 2026 A singular homeomorphism between Pierce expansions and continued fraction expansions
+     2609.30919v1 2026 Upper and lower fluctuations in Shallit's law of leap years in Pierce expansions
+     2404.18855v2 2024 Exceptional sets to Shallit's law of leap years in Pierce expansions
+     2610.26594v1 2026 Uniform lower bounds for the average length of finite Pierce expansions
+all:"Luroth series" fc5a0c8eea60 None
+     1311.4784v1 2013 A simpler normal number construction for simple Luroth series
+     0709.1545v1 2007 A non-linear dynamical systems approach to source compression for constrained sources
+     2302.02427v1 2023 Biologically inspired ChaosNet architecture for Hypothetical Protein Classification
+     1910.02423v1 2019 ChaosNet: A Chaos based Artificial Neural Network Architecture for Classification
+     nlin/0608051v1 2006 Joint Entropy Coding and Encryption using Robust Chaos
+all:"Cahen" AND all:"continued fraction" 8765ed743b2f None
+     2009.14644v1 2020 Irrationality and Transcendence of Alternating Series Via Continued Fractions
+all:"polynomial continued fractions" b9d5ad921112 None
+     2308.02567v2 2023 On Euler polynomial continued fractions
+     math/0402462v2 2004 Real Numbers With Polynomial Continued Fraction Expansions
+     2111.04468v2 2021 On the Connection Between Irrationality Measures and Polynomial Continued Fractions
+     1812.08251v1 2018 Polynomial Continued Fractions
+     2502.19575v1 2025 Polynomial Continued Fractions for Algebraic Numbers
+     1912.11978v2 2019 A Theorem of Joseph-Alfred Serret and its Relation to Perfect Quantum State Transfer
+     2304.11727v1 2023 Parametric Continued Fractions for $π^2$, $ζ(3)$, and other Constants
+     2601.08461v2 2026 A Rigorous Proof of a Ramanujan Machine Identity for $-π/4$ via Exact Recurrence Solving
+all:"folding lemma" AND all:"continued fraction" f3a5bad2aef2 None
+     2310.11279v1 2023 Zaremba's Conjecture for Geometric Sequences: An Algorithm
+     2310.11698v1 2023 Complex numbers with a prescribed order of approximation and Zaremba's conjecture
+all:"Luroth" AND all:"algebraic" 84233ac80865 None
+     0903.5149v2 2009 On the hypersurface of Luroth quartics
+     1211.1327v2 2012 An explicit expression of the Luroth invariant
+     0911.2101v2 2009 On singular Luroth quartics
+     1811.12279v1 2018 Numerical Software to Compute Newton Polytopes and Tropical Membership
+     1001.4574v5 2010 Birational invariants and A^1-connectedness
+     alg-geom/9210009v2 1992 Elliptic Three-folds I: Ogg-Shafarevich Theory
+     0709.1334v1 2007 Le degre de la variete des courbes de Poncelet
+     1701.06065v1 2017 A note on the stratification by automorphisms of smooth plane curves of genus 6
+all:"Engel expansion" AND all:quadratic 5c73ac9fbf41 None

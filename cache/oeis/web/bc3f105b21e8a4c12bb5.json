@@ -1,0 +1,33 @@
+[
+	{
+		"number": 48650,
+		"data": "1,2,2,9,1,3,5,1,2,1,1,1,1,8,2,1,1,2,1,12,19,24,1,18,12,1,2,1,1,2,2,1,1,1,1,2,1,8,1,1,5,2,5,8,1,4,2,5,1,1,8,1,2,1,1,1,1,2,2,1,1,2,1,12,18,1,7,2,1,1,2,4,1,5,4,2,1,1,1,1,1,4,64,14,1,6,3,1,6",
+		"name": "Continued fraction for Sum_{m\u003e=0} 1/(2^2^m - 1).",
+		"link": [
+			"Harry J. Smith, \u003ca href=\"/A048650/b048650.txt\"\u003eTable of n, a(n) for n = 0..19999\u003c/a\u003e",
+			"G. Xiao, \u003ca href=\"http://wims.unice.fr/~wims/en_tool~number~contfrac.en.html\"\u003eContfrac\u003c/a\u003e",
+			"\u003ca href=\"/index/Con#confC\"\u003eIndex entries for continued fractions for constants\u003c/a\u003e"
+		],
+		"example": [
+			"1.40393682788217832057620607413720935453...",
+			"1.403936827882178320576206074... = 1 + 1/(2 + 1/(2 + 1/(9 + 1/(1 + ...)))). - _Harry J. Smith_, May 03 2009"
+		],
+		"program": [
+			"(PARI) { allocatemem(932245000); default(realprecision, 21000); x=suminf(m=0, 1/(2^2^m - 1)); x=contfrac(x); for (n=1, 20000, write(\"b048650.txt\", n-1, \" \", x[n])); } \\\\ _Harry J. Smith_, May 07 2009"
+		],
+		"xref": [
+			"Cf. A048164, A048649 (decimal expansion)."
+		],
+		"keyword": "nonn,cofr",
+		"offset": "0,2",
+		"author": "_N. J. A. Sloane_",
+		"ext": [
+			"Deleted old PARI program. - _Harry J. Smith_, May 20 2009",
+			"Offset changed by _Andrew Howroyd_, Aug 03 2024"
+		],
+		"references": 2,
+		"revision": 15,
+		"time": "2024-08-03T13:24:49-04:00",
+		"created": "1999-12-11T03:00:00-05:00"
+	}
+]

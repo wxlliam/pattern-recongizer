@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Ke9zV4VPEJpLwZzUjN9EXXer9D0</id>
+  <title>arXiv Query: search_query=all:Motzkin AND all:"modulo" AND (all:"powers of 2" OR all:"mod 8")&amp;id_list=&amp;start=0&amp;max_results=5</title>
+  <updated>2026-12-03T04:42:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Motzkin+AND+(all:%22modulo%22+AND+(all:%22powers+of+2%22+OR+all:%22mod+8%22))&amp;start=0&amp;max_results=5&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1608.05657v3</id>
+    <title>Motzkin numbers and related sequences modulo powers of $2$</title>
+    <updated>2018-06-13T09:59:11Z</updated>
+    <link href="https://arxiv.org/abs/1608.05657v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1608.05657v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that the generating function $\sum_{n\ge0}M_n\,z^n$ for Motzkin numbers $M_n$, when coefficients are reduced modulo a given power of $2$, can be expressed as a polynomial in the basic series $\sum _{e\ge0} ^{} {z^{4^e}}/( {1-z^{2\cdot 4^e}})$ with coefficients being Laurent polynomials in $z$ and $1-z$. We use this result to determine $M_n$ modulo $8$ in terms of the binary digits of~$n$, thus improving, respectively complementing earlier results by Eu, Liu and Yeh [Europ. J. Combin. 29 (2008), 1449-1466] and by Rowland and Yassawi [J. Théorie Nombres Bordeaux 27 (2015), 245-288]. Analogous results are also shown to hold for related combinatorial sequences, namely for the Motzkin prefix numbers, Riordan numbers, central trinomial coefficients, and for the sequence of hex tree numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-19T16:27:45Z</published>
+    <arxiv:comment>28 pages, AmS-LaTeX; minor typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Europ. J. Combin. 73 (2018), 114-137</arxiv:journal_ref>
+    <author>
+      <name>Christian Krattenthaler</name>
+      <arxiv:affiliation>Universität Wien</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Thomas W. Müller</name>
+      <arxiv:affiliation>Queen Mary &amp; Westfield College, University of London</arxiv:affiliation>
+    </author>
+  </entry>
+</feed>

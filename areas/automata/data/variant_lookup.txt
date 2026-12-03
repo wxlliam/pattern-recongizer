@@ -1,0 +1,9 @@
+193 structured sequences without direct hit
+tot3c186.total | a/2 (from n=1) | [('A071051', "Number of 1's in n-th row of triangle in A071035.", 'as given'), ('A267447', 'Number of OFF (white) cells in the n-th iteration of the "Rule 129" el', 'as given')]
+tot3c1482.total | a/2 (from n=1) | [('A071053', 'Number of ON cells at n-th generation of 1-D CA defined by Rule 150, s', 'as given')]
+tot3c1749.total | a-1 | [('A268716', 'a(n) = 2*A006068(n); main diagonal of A268714.', 'as given')]
+tot3c1749.total | (a-1)/2 | [('A006068', 'a(n) is Gray-coded into n.', 'as given')]
+tot3c1749.total | (a+1)/2 | [('A066194', 'A permutation of the integers (a fractal sequence): a(n) = A006068(n-1', 'as given')]
+tot3c2103.total | psum | [('A139596', 'A033587(n) followed by even hexagonal number A014635(n+1).', 'drop first 3')]
+tot2r2c58.pop | (a-1)/2 | [('A047445', 'Numbers that are congruent to {1, 3, 5, 6} mod 8.', 'drop first 2')]
+tot2r2c58.pop | (a+1)/2 | [('A047510', 'Numbers that are congruent to {2, 4, 6, 7} mod 8.', 'drop first 2')]

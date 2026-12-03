@@ -130,43 +130,56 @@ def all_expansions(lo, hi):
 
 # ------------------------------------------------------------------ brackets
 
-def series_bracket(term, bits, n0=0, max_terms=100000):
-    """Bracket for sum_{n>=n0} term(n), term(n) exact rationals of constant or alternating sign with
-    |term(n+1)| <= (3/4)|term(n)| for all n >= the cut (caller's responsibility; the last three ratios
-    are checked).  Tail of a series with ratio <= 3/4 is at most 3|next term| in absolute value."""
-    s = mpq(0)
+def _ratio_ok(prev, t):
+    return (len(prev) >= 3 and abs(t) * 4 <= abs(prev[-1]) * 3 and abs(prev[-1]) * 4 <= abs(prev[-2]) * 3
+            and abs(prev[-2]) * 4 <= abs(prev[-3]) * 3)
+
+
+def series_bracket(term, bits, n0=0, max_terms=200000):
+    """Bracket for sum_{n>=n0} term(n).  term(n) exact rationals with |term(n+1)| <= (3/4)|term(n)| for all
+    n >= the cut (caller's responsibility; the last three ratios are checked), so |tail| <= 4|first omitted term|.
+    Partial sums are accumulated in fixed point with W = bits+64 fractional bits, rounding each term down for the
+    lower end and up for the upper end, so the result is a rigorous bracket."""
+    W = bits + 64
+    one = mpz(1) << W
+    lo = hi = mpz(0)
     prev = []
     n = n0
     eps = mpq(1, mpz(1) << bits)
     while True:
         t = mpq(term(n))
-        if len(prev) >= 3 and abs(t) < eps:
-            assert all(abs(prev[i + 1]) * 4 <= abs(prev[i]) * 3 for i in range(-3, -1)) and abs(t) * 4 <= abs(prev[-1]) * 3, "ratio"
-            # tail = t + later terms, |tail| <= 4|t|
-            return s - 4 * abs(t), s + 4 * abs(t)
-        s += t
-        prev.append(t)
+        if abs(t) < eps and _ratio_ok(prev, t):
+            tt = 4 * abs(t)
+            return mpq(lo, one) - tt, mpq(hi, one) + tt
+        num = t.numerator * one
+        lo += gmpy2.f_div(num, t.denominator)
+        hi += gmpy2.c_div(num, t.denominator)
+        prev = (prev + [t])[-3:]
         n += 1
         if n - n0 > max_terms:
             raise RuntimeError("too many terms")
 
 
-def product_bracket(term, bits, n0=0, sign=1, max_terms=100000):
-    """Bracket for prod_{n>=n0} (1 + sign*term(n)), term(n) > 0 rational, ratio <= 3/4 eventually,
-    cut where term < 2^-bits (so 4*term <= 1/2).  For sign=+1: P_N <= P <= P_N*exp(4t) <= P_N(1+8t).
-    For sign=-1: P_N(1-4t) <= P <= P_N."""
-    p = mpq(1)
+def product_bracket(term, bits, n0=0, sign=1, max_terms=200000):
+    """Bracket for prod_{n>=n0} (1 + sign*term(n)), 0 < term(n) < 1 rational, ratio <= 3/4 from the cut on,
+    cut where term < 2^-bits.  Tail product lies in [1, exp(4t)] subset [1, 1+8t] for sign=+1 and in
+    [1-4t, 1] for sign=-1 (t = first omitted term).  Fixed-point accumulation with directed rounding."""
+    W = bits + 64
+    one = mpz(1) << W
+    lo = hi = one
     prev = []
     n = n0
     eps = mpq(1, mpz(1) << bits)
     while True:
         t = mpq(term(n))
-        assert t > 0
-        if len(prev) >= 3 and t < eps:
-            assert all(prev[i + 1] * 4 <= prev[i] * 3 for i in range(-3, -1)) and t * 4 <= prev[-1] * 3, "ratio"
-            return (p, p * (1 + 8 * t)) if sign > 0 else (p * (1 - 4 * t), p)
-        p *= (1 + sign * t)
-        prev.append(t)
+        assert 0 < t < 1 or (sign > 0 and t > 0)
+        if t < eps and _ratio_ok(prev, t):
+            l, h = mpq(lo, one), mpq(hi, one)
+            return (l, h * (1 + 8 * t)) if sign > 0 else (l * (1 - 4 * t), h)
+        f = 1 + sign * t
+        lo = gmpy2.f_div(lo * f.numerator, f.denominator)
+        hi = gmpy2.c_div(hi * f.numerator, f.denominator)
+        prev = (prev + [t])[-3:]
         n += 1
         if n - n0 > max_terms:
             raise RuntimeError("too many terms")
@@ -306,7 +319,7 @@ def progression_fits(s, max_mod=6, skip=(0, 1, 2)):
     degree <= 3 with at least 5 zero differences.  Returns (skip, m, degrees) for the smallest m."""
     from hunter.detect import recur
     for k in skip:
-        t = s[k:]
+        t = s[k:k + 150]
         for m in range(1, max_mod + 1):
             degs = []
             for r in range(m):
@@ -332,7 +345,7 @@ def detect_all(s):
         flags["quasipoly"] = qp
         return flags
     for k in (0, 1, 2):
-        t = s[k:]
+        t = s[k:k + 120]
         if len(t) >= 14 and len(set(t)) >= 5:
             c = recur.cfinite(t, margin=6)
             if c and c["order"] <= 6:
@@ -347,8 +360,8 @@ def detect_all(s):
         if nl:
             flags["nonlinear"] = (k, [(nm, [str(x) for x in c], chk) for nm, c, chk in nl])
             break
-    st, ln = palindrome_info(s)
-    if ln >= 9 and ln >= 0.4 * len(s) and len(set(s[st:st + ln])) >= 3:
+    st, ln = palindrome_info(s[:600])
+    if ln >= 9 and ln >= 0.4 * min(len(s), 600) and len(set(s[st:st + ln])) >= 3:
         flags["palindrome"] = (st, ln, len(s))
     big = [x for x in s[1:] if x > 50]
     if len(big) >= 5 and len(big) <= 0.5 * len(s):

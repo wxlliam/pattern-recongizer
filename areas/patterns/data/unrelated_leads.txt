@@ -1,0 +1,121 @@
+['A'] A|0-12,0-21|all (+0) last 8768 | A084261 [11] A binomial transform of factorial numbers.
+['A'] A|012,02-1|all (+0) last 27908 | A049401 [11] Number of Young tableaux of height <= 5.
+['A'] A|0-21,2-1-0|all (+0) last 116455 | A254314 [11] Hankel transform of a(n) is A006720(n). Hankel transform of 
+['A', 'I'] A|0-21,021|all (+8) last 182905 | A047970 [11] Antidiagonal sums of nexus numbers (A047969).
+['A', 'I'] A|0-11,0-21|all (+5) last 49864 | A026898 [11] a(n) = Sum_{k=0..n} (n-k+1)^k.
+['A', 'I', 'P:all'] A|21-0,210|all (+36) last 678570 | A000110 [11] Bell or exponential numbers: number of ways to partition a s
+['A', 'I', 'P:all', 'P:inv', 'P:totfix', 'R'] A|0-2-1,0-21|all (+159) last 208012 | A000108 [12] Catalan numbers: C(n) = binomial(2n,n)/(n+1) = (2n)!/(n!(n+1 ; A120588 [12] G.f. is 1 + x*c(x), where c(x) is the g.f. of the Catalan nu
+['A', 'I', 'P:inv', 'R'] A|1-01,101|all (+23) last 674338 | A098569 [12] Row sums of the triangle of triangular binomial coefficients
+['A', 'I', 'R'] A|0-00,1-01|all (+8) last 233671 | A121690 [12] G.f.: A(x) = Sum_{k>=0} x^k * (1+x)^(k*(k+1)/2).
+['A', 'I', 'R'] A|0-2-1,1-10|all (+15) last 62642 | A025242 [12] Generalized Catalan numbers A(x)^2 -(1+x)^2*A(x) +x*(2+x+x^2 ; A082582 [12] Expansion of (1 + x^2 - sqrt( 1 - 4*x + 2*x^2 + x^4)) / (2*x
+['A', 'I', 'R'] A|12-0,21-0|all (+5) last 538078 | A005425 [12] a(n) = 2*a(n-1) + (n-1)*a(n-2).
+['A', 'P:all', 'P:invol', 'R'] A|0-0-0,1-0-1|all (+30) last 15511 | A001006 [12] Motzkin numbers: number of ways of drawing any number of non ; A086246 [12] Expansion of (1 + x - sqrt(1 - 2*x - 3*x^2)) / 2 in powers o
+['A', 'P:all', 'R'] A|0-11,0-2-1|all (+13) last 31160 | A105633 [12] Row sums of triangle A105632.
+['A', 'R'] A|0-0-0,1-01|all (+3) last 47138 | A124380 [12] O.g.f.: A(x) = Sum_{n>=0} x^n*Product_{k=0..n} (1 + k*x).
+['A', 'R'] A|0-00,1-0-1|all (+4) last 53872 | A102407 [12] Number of Dyck paths of semilength n having no ascents of le
+['A', 'R'] A|010,1-0-1|all (+2) last 84618 | A187256 [12] Number of peakless Motzkin paths of length n, assuming that 
+['A', 'R'] A|1-0-0,1-01|all (+9) last 151327 | A370886 [12] Number of Git graphs (also called Git feature branch graphs)
+['A', 'R'] A|0-2-1,1-00|all (+14) last 101082 | A087626 [12] Expansion of 2/(1-2x+sqrt(1-4x+4x^3)).
+['A', 'R'] A|1-0-1,2-10|all (+1) last 122261 | A365510 [12] Number of n-vertex binary trees that do not contain 0((00)[0
+['A', 'R'] A|1-0-1,210|all (+3) last 140922 | A159771 [12] Number of n-leaf binary trees that do not contain (()((()())
+['A', 'R'] A|0-2-1,102|all (+2) last 107157 | A114465 [12] Number of Dyck paths of semilength n having no ascents of le
+['A', 'R'] A|2-0-1,2-1-0|all (+11) last 974427 | A007317 [12] Binomial transform of Catalan numbers. ; A181768 [12] G.f.: (1/2)*(3 - sqrt((1-5*x)/(1-x))).
+['C'] C|0-0-0,0-00|all (+2) last 4740120 | A080599 [9] Expansion of e.g.f.: 2/(2-2*x-x^2).
+['C'] C|0-0-1,0-01|all (+6) last 1814400 | A001710 [9] Order of alternating group A_n, or number of even permutatio ; A077134 [9] Duplicate of A001710.
+['C'] C|0-01,001|all (+3) last 237348 | A158691 [8] The number of upper-triangular matrices with at least one no
+['C'] C|0-1-2,0-12|all (+6) last 275808 | A226316 [9] Expansion of g.f. 1/2 + 1/(1+sqrt(1-8*x+8*x^2)).
+['C'] C|02-1,021|all (+1) last 63244 | A151498 [8] Number of walks within N^2 (the first quadrant of Z^2) start
+['C'] C|0-0-0,0-0-1|all (+1) last 1468457 | A000255 [9] a(n) = n*a(n-1) + (n-1)*a(n-2), a(0) = 1, a(1) = 1.
+['C'] C|0-00,0-01|all (+2) last 209717 | A207556 [8] G.f.: Sum_{n>=0} (1+x)^n * Product_{k=1..n} ((1+x)^k - 1).
+['C'] C|0-10,000|all (+0) last 222625 | A207433 [8] G.f.: Sum_{n>=0} Product_{k=1..n} (q^k - 1) where q = (1-x^3
+['C'] C|0-0-1,0-1-0|all (+7) last 876809 | A001339 [9] a(n) = Sum_{k=0..n} (k+1)! binomial(n,k).
+['C'] C|0-0-1,1-1-0|all (+2) last 725759 | A020543 [9] a(0) = 1, a(1) = 1, a(n+1) = (n+1)*a(n) + n.
+['C'] C|0-0-1,0-1-2|all (+14) last 103049 | A001003 [9] Schroeder's second problem (generalized parentheses); also c
+['C'] C|0-0-1,01-2|all (+3) last 44959 | A035009 [8] STIRLING transform of [1,1,2,4,8,16,32,...].
+['C'] C|0-0-1,1-20|all (+0) last 12111 | A026671 [8] Number of lattice paths from (0,0) to (n,n) with steps (0,1)
+['C'] C|02-1,1-02|all (+0) last 15242 | A059715 [8] Number of multi-directed animals on the triangular lattice.
+['C'] C|02-1,20-1|all (+0) last 18769 | A151128 [8] Number of walks within N^3 (the first octant of Z^3) startin
+['I'] I|0-0-0,0-00|all (+3) last 353792 | A000111 [10] Euler or up/down numbers: e.g.f. sec(x) + tan(x). Also for n
+['I'] I|000|all (+0) last 2523223 | A052169 [10] Equivalent of the Kurepa hypothesis for left factorial.
+['I'] I|01-0,010|all (+3) last 201608 | A022493 [10] Fishburn numbers: number of linearized chord diagrams of deg
+['I'] I|0-11,011|all (+4) last 1257686 | A102038 [10] a(n+1) = n*a(n) + a(n-1), a(0)=1, a(1)=1.
+['I'] I|0-21,021|all (+3) last 423948 | A091768 [10] Similar to Bell numbers (A000110).
+['I'] I|1-0-2,1-02|all (+3) last 171831 | A200753 [10] G.f. satisfies: A(x) = 1 + (x-x^2)*A(x)^3.
+['I'] I|00-0,01-1|all (+0) last 16412 | A225588 [10] Number of descent sequences of length n.
+['I'] I|0-11,10-1|all (+2) last 339386 | A138265 [10] Number of upper triangular zero-one matrices with n ones and
+['I'] I|0-00,0-1-1|all (+1) last 20248 | A229046 [10] G.f.: Sum_{n>=0} n! * x^n * (1+x)^n / Product_{k=1..n} (1 + 
+['I'] I|0-00,0-11|all (+0) last 725760 | A052849 [9] a(0) = 0; a(n) = 2*n! (n >= 1). ; A098558 [10] Expansion of e.g.f. (1+x)/(1-x).
+['I'] I|0-00,0-2-1|all (+0) last 50830 | A157418 [10] a(n) is the number of ways to insert single pairs of parenth
+['I'] I|00-1,11-0|all (+4) last 409114 | A003422 [10] Left factorials: !n = Sum_{k=0..n-1} k!.
+['I'] I|0-11,1-00|all (+4) last 986410 | A000522 [10] Total number of ordered k-tuples (k=0..n) of distinct elemen ; A370973 [8] Nearest integer to e*n!.
+['I'] I|0-11,0-12|all (+0) last 41823 | A127782 [10] G.f. satisfies A(x) = 1 + x*A(x+x^2).
+['I'] I|0-12,011|all (+0) last 53165 | A344489 [10] a(n) = 1 + Sum_{k=0..n-2} binomial(n-1,k) * a(k).
+['I'] I|1-0-0,10-1|all (+0) last 610182 | A001861 [10] Expansion of e.g.f. exp(2*(exp(x) - 1)).
+['I'] I|0-21,10-0|all (+0) last 115566 | A121988 [10] Number of vertices of the n-th multiplihedron. ; A129442 [10] Expansion of c(x)*c(x*c(x)) where c(x) is the g.f. of A00010
+['I'] I|1-0-1,1-1-0|all (+0) last 411142 | A074664 [10] Number of algebraically independent elements of degree n in 
+['I'] I|02-1,1-0-1|all (+1) last 326240 | A001181 [10] Number of Baxter permutations of length n (also called Baxte
+['I'] I|02-1,1-0-2|all (+0) last 77746 | A254316 [10] Hankel transform of a(n) is A006720(n+1). Hankel transform o
+['I'] I|2-0-1,2-1-0|all (+3) last 983072 | A212198 [10] Leading diagonal of triangle in A211321.
+['I', 'P:all', 'P:inv'] I|0-2-1,0-21|all (+32) last 1037718 | A006318 [11] Large Schröder numbers (or large Schroeder numbers, or big S ; A025240 [10] a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ...+ a(n-2)*a(2) for n >=
+['I', 'P:inv'] I|0-2-1,1-0-1|all (+8) last 114236 | A106228 [10] G.f. A(x) satisfies A(x) = 1 + x*A(x)/(1 - x*A(x)^2).
+['I', 'R'] I|0-12,001|all (+2) last 700653 | A160181 [12] Number of partitions of sets containing from 0 to n elements
+['I', 'R'] I|0-1-1,12-0|all (+4) last 948716 | A207081 [12] G.f.: Sum_{n>=0} x^n * Product_{k=1..n} (1 + (1+x)^k).
+['P:all'] P|0-1-2,210|all (+0) last 264 | A059348 [9] Third diagonal of array in A059347. ; A104722 [9] Self-convolution of repeated Catalan numbers.
+['P:all'] P|0-12,2-01|all (+0) last 33825 | A007476 [11] Shifts 2 places left under binomial transform. ; A245160 [11] Number of length n 0..5 arrays with new values introduced in
+['P:all'] P|0-21,210|all (+0) last 231950 | A186021 [11] a(n) = Bell(n)*(2 - 0^n).
+['P:all'] P|012,210|all (+0) last 707584 | A001250 [11] Number of alternating permutations of order n. ; A260786 [10] Twice the Euler or up/down numbers A000111.
+['P:all'] P|0-21,10-2|all (+0) last 20075 | A092920 [11] Number of strongly monotone partitions of [n].
+['P:all'] P|0-21,201|all (+0) last 43090 | A129698 [11] Arises in patience sorting and its generalizations.
+['P:all', 'P:inv'] P|1-0-3-2,2-3-0-1|all (+1) last 79932 | A029759 [10] Number of permutations which are the union of an increasing 
+['P:all', 'P:totfix'] P|0-1-2,120|all (+1) last 13827 | A135307 [11] Number of Dyck paths of semilength n that do not contain the
+['P:all', 'R'] P|0-12,0-21|all (+11) last 140152 | A000085 [12] Number of self-inverse permutations on n letters, also known
+['P:cyc'] P|0-21,2-1-0|cyc (+2) last 186 | A001037 [10] Number of degree-n irreducible polynomials over GF(2); numbe ; A059966 [11] a(n) = (1/n) * Sum_{ d divides n } mu(n/d) * (2^d - 1).
+['P:cyc'] P|12-0,21-0|cyc (+3) last 2620 | A000085 [10] Number of self-inverse permutations on n letters, also known ; A212915 [10] Number of standard Young tableaux of n cells and height <= 9
+['P:cyc2'] P|1-2-3-0,2-1-0|cyc2 (+0) last 940 | A384497 [11] a(n) is the number of binary strings of length n which conta
+['P:der'] P|0-1-3-2,0-2-1|der (+21) last 25724 | A000957 [11] Fine's sequence (or Fine numbers): number of relations of va ; A104629 [10] Expansion of (1-2*x-sqrt(1-4*x))/(x^2 * (1+2*x+sqrt(1-4*x)))
+['P:der'] P|12-0,2-1-0|der (+3) last 1585 | A005043 [11] Riordan numbers: a(n) = (n-1)*(2*a(n-1) + 3*a(n-2))/(n+1). ; A342912 [10] a(n) = [x^n] (1 - 2*x - sqrt((1 - 3*x)/(1 + x)))/(2*x^3).
+['P:der'] P|0-1-3-2,2-1-0|der (+0) last 202 | A121968 [10] a(n) = 2*a(n-1) - a(n-2) + n + 1.
+['P:der'] P|0-2-3-1,2-1-0|der (+0) last 585 | A192966 [11] Coefficient of x in the reduction by x^2 -> x+1 of the polyn
+['P:der'] P|1-3-0-2,2-0-3-1|der (+0) last 60955 | A393394 [10] Number of separable derangements on [n].
+['P:der'] P|2-3-1-0,3-2-1-0|der (+0) last 49101 | A006603 [9] Generalized Fibonacci numbers.
+['P:fix1'] P|0-1-3-2,0-2-1|fix1 (+21) last 17672 | A065601 [11] Number of Dyck paths of length 2n with exactly 1 hill.
+['P:fix1'] P|12-0,2-1-0|fix1 (+3) last 1586 | A187306 [11] Alternating sum of Motzkin numbers A001006.
+['P:fix1'] P|0-2-1,3-2-1-0|fix1 (+0) last 186 | A046127 [10] a(0) = 0; for n>0, a(n) = maximal number of regions into whi
+['P:fix1'] P|0-1-3-2,2-1-0|fix1 (+0) last 158 | A349417 [9] a(n) is the Wiener index of a sling on n+1 vertices.
+['P:fix1'] P|1-0-3-2,2-1-0|fix1 (+0) last 1006 | A132732 [9] Row sums of triangle A132731. ; A132824 [9] Row sums of triangle A132823.
+['P:inv'] P|0-1-2,0-21|inv (+9) last 2283 | A004148 [11] Generalized Catalan numbers: a(n+1) = a(n) + Sum_{k=1..n-1}  ; A025241 [11] Essentially same as A004148.
+['P:inv'] P|0-12,0-21|inv (+3) last 5216 | A024428 [11] S(n,n) + S(n-1,n-2) + S(n-2,n-4) + ... + S(n-k+1,n-2k+2), wh
+['P:inv'] P|012,210|inv (+0) last 14868 | A332345 [11] a(n) is the number of totally alternating permutations of 1,
+['P:inv'] P|0-2-3-1,1-3-0-2|inv (+1) last 55432 | A078482 [10] Expansion of g.f. (1 - 3*x + x^2 - sqrt(1 - 6*x + 7*x^2 - 2*
+['P:inv'] P|1-0-3-2,1-3-0-2|inv (+1) last 96900 | A033321 [10] Binomial transform of Fine's sequence A000957: 1, 0, 1, 2, 6
+['P:inv'] P|1-3-0-2,1-3-2-0|inv (+1) last 42312 | A078483 [10] Expansion of g.f. -2*x/(1 - 5*x - sqrt(1-4*x) + x*sqrt(1-4*x
+['P:invol'] P|0-1-2,0-1-2-3|invol (+29) last 462 | A001405 [11] a(n) = binomial(n, floor(n/2)). ; A056202 [11] Central binomial coefficient A001405(n) divided by its chara
+['P:invol'] P|0-12,0-21|invol (+3) last 142 | A158422 [9] a[n] = number of bit strings of length n which have exactly 
+['P:invol'] P|1-3-0-2,2-0-3-1|invol (+1) last 9600 | A121704 [11] Number of separable involutions.
+['P:invol'] P|0-1-2-3,0-1-3-2|invol (+2) last 1002 | A110110 [10] Number of symmetric Schroeder paths of length 2n (A Schroede
+['P:pow'] P|0-2-1,2-3-1-0|pow (+0) last 117 | A028347 [9] a(n) = n^2 - 4.
+['P:sq'] P|0-1-3-2,1-2-0|sq (+1) last 60 | A007590 [10] a(n) = floor(n^2/2). ; A080476 [11] Floor( geometric mean of next n numbers ).
+['P:totdes'] P|0-1-3-2,0-2-1|totdes (+33) last 293930 | A002054 [10] Binomial coefficient C(2n+1, n-1).
+['P:totdes'] P|0-21,021|totdes (+1) last 2856457 | A033452 [11] "STIRLING" transform of squares A000290.
+['P:totdes'] P|12-0,120|totdes (+1) last 3929243 | A278677 [10] a(n) = Sum_{k=0..n} A011971(n, k)*(k + 1). The Aitken-Bell t
+['P:totdes'] P|0-3-2-1,2-1-0|totdes (+8) last 167960 | A001791 [11] a(n) = binomial coefficient C(2n, n-1).
+['P:totdes'] P|2-10,210|totdes (+1) last 2259302 | A124325 [11] Number of blocks of size >1 in all partitions of an n-set.
+['P:totdes'] P|0-2-1,201|totdes (+3) last 58395 | A273714 [11] Number of doublerises in all bargraphs having semiperimeter 
+['P:totdes'] P|0-2-1,210|totdes (+9) last 19855 | A014531 [10] Form array in which n-th row is obtained by expanding (1+x+x
+['P:totdes'] P|12-0,21-0|totdes (+3) last 144100 | A162970 [11] Number of 2-cycles in all involutions of {1,2,...,n}.
+['P:totdes'] P|0-1-3-2,1-0-3-2|totdes (+6) last 927441 | A050151 [10] a(n) = T(n,n+2), array T as in A050143.
+['P:totdes'] P|0-3-2-1,1-3-2-0|totdes (+8) last 822560 | A125190 [10] Number of ascents in all Schroeder paths of length 2n.
+['P:totfix'] P|12-0,2-1-0|totfix (+3) last 9713 | A002026 [11] Generalized ballot numbers (first differences of Motzkin num ; A105695 [11] Expansion of (1-x)*c(x/(1+x)), where c(x) is the g.f. of the
+['Q:sq2'] Q|1-2-0,2-1-0|sq2 (+0) last 17414 | A317553 [10] Sum of coefficients in the expansion of Sum_{y a composition
+['R'] R|1-1-0,2-01|all (+0) last 113219 | A365508 [12] Number of n-vertex binary trees that do not contain 0[0(0[0(
+['R'] R|0-11,011|all (+7) last 1084180 | A261041 [12] Number of partitions of subsets of {1,...,n}, where consecut
+['R'] R|0-0-0,02-1|all (+3) last 40968 | A049125 [12] Revert transform of (1 + x - x^2) / (1 + x)^2.
+['R'] R|0-00,0-11|all (+3) last 794545 | A011968 [12] Apply (1+Shift) to Bell numbers.
+['R'] R|000,2-0-1|all (+1) last 615296 | A025227 [12] a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ... + a(n-1)*a(1) for n >
+['R'] R|0-11,1-00|all (+9) last 820988 | A005001 [12] a(n) = Sum_{k=0..n-1} Bell(k), where the Bell numbers Bell(k
+['R'] R|0-11,2-0-1|all (+1) last 127219 | A135336 [12] Number of Dyck paths of semilength n with no UUDU's starting
+['R'] R|1-1-0,201|all (+0) last 135370 | A159770 [12] Number of n-leaf binary trees that do not contain (()(()((((
+['R'] R|11-0,2-0-1|all (+0) last 279168 | A181496 [12] Number of degree n polynomials p(x,y) with all coefficients 
+['R'] R|0-12,0-21|all (+0) last 16737 | A243634 [10] Number of length n+2 0..n arrays with no three unequal eleme
+['R'] R|0-12,20-1|all (+0) last 22192 | A025247 [12] a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ... + a(n-3)*a(3) for n > ; A025265 [12] a(n) = a(1)*a(n-1) + a(2)*a(n-2) + ... + a(n-1)*a(1) for n >
+120

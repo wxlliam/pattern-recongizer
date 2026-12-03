@@ -1,0 +1,6 @@
+{"strategy": "S4-recurrences", "label": "division grid", "wall_s": 124.9, "cpu_s": 69.7, "raw_hypotheses": 0, "ts": "2026-12-03T04:21:29Z"}
+{"strategy": "S4-recurrences", "label": "division grid", "wall_s": 82.91, "cpu_s": 71.66, "raw_hypotheses": 2903, "ts": "2026-12-03T04:23:40Z"}
+{"strategy": "S4-recurrences", "label": "nested grid to 10^6 (C rerun for timing; 16594 runs + 3 feature tests on 3652 distinct survivors + 115600 F_r shift/complement matches)", "wall_s": 35.86, "cpu_s": 35.71, "raw_hypotheses": 143150, "ts": "2026-12-03T04:47:26Z"}
+{"strategy": "S4-recurrences", "label": "mirrored-tree and F_r kill runs (flipcmp to 3*10^7, hofcmp to 10^7)", "wall_s": 13.7, "cpu_s": 13.6, "raw_hypotheses": 59, "ts": "2026-12-03T04:47:40Z"}
+{"strategy": "S4-recurrences", "label": "gcd grid discovery rerun at 10^4 (the 10^7 kill run cost about 9 CPU-minutes and is not re-timed here)", "wall_s": 0.31, "cpu_s": 0.31, "raw_hypotheses": 560, "ts": "2026-12-03T04:47:40Z"}
+{"strategy": "S4-recurrences", "label": "untimed work, hypotheses only: late-failure scan (1539 runs, ~5 CPU-min), initial-condition probes (169+135), OEIS lookups of 2934 grid sequences (~12 min wall)", "wall_s": 0.0, "cpu_s": 0.0, "raw_hypotheses": 1843, "ts": "2026-12-03T04:47:40Z"}

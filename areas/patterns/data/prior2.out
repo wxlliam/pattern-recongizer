@@ -1,0 +1,107 @@
+== A000110 Bell or exponential numbers: number of ways to partition a set of n labeled elements. FOUND: ['avoid', 'inversion sequence', 'restricted growth', 'vincular', 'consecutive', 'set partition', 'derangement']
+     | In other words, number of length-n restricted growth strings (RGS) [s(0),s(1),...,s(n-1)] where s(0)=0 and s(k) <= 1 + max(prefix) for k >= 1, see example (cf. A080337 and A189845). - _Joerg Arndt_, A
+     | Permutations of [n] avoiding any given one of the 8 dashed patterns in the equivalence classes (i) 1-23, 3-21, 12-3, 32-1, and (ii) 1-32, 3-12, 21-3, 23-1. (See Claesson 2001 reference.) - _David Call
+     | Number of treeshelves avoiding pattern T231. See A278677 for definitions and examples. - _Sergey Kirgizov_, Dec 24 2016
+     | Anders Claesson, Generalized Pattern Avoidance, European Journal of Combinatorics, 22 (2001) 961-971.
+     | Kassie Archer and Robert P. Laudone, <a href="https://arxiv.org/abs/2603.04218">Arrow pattern avoidance in permutations: structure and enumeration</a>, arXiv:2603.04218 [math.CO], 2026. See pp. 3, 6, 
+     | Juan S. Auli and Sergi Elizalde, <a href="https://arxiv.org/abs/2003.11533">Wilf equivalences between vincular patterns in inversion sequences</a>, arXiv:2003.11533 [math.CO], 2020.
+     | Shane Chern, <a href="https://arxiv.org/abs/2006.04318">On 0012-avoiding inversion sequences and a Conjecture of Lin and Ma</a>, arXiv:2006.04318 [math.CO], 2020.
+== A108304 Number of set partitions of {1, ..., n} that avoid 3-crossings. FOUND: ['avoid', 'ascent sequence', 'inversion sequence', 'vincular', 'set partition']
+     | Also partitions avoiding a certain pattern (see J. Bloom and S. Elizalde). - _N. J. A. Sloane_, Jan 02 2013
+     | Jonathan Bloom and Sergi Elizalde, <a href="https://arxiv.org/abs/1211.3442">Pattern avoidance in matchings and partitions</a>, arXiv preprint arXiv:1211.3442 [math.CO], 2012.
+     | M. Bousquet-Mélou and G. Xin, <a href="https://arxiv.org/abs/math/0506551">On partitions avoiding 3-crossings</a>, arXiv:math/0506551 [math.CO], 2005-2006.
+     | Andrew R. Conway, Miles Conway, Andrew Elvey Price and Anthony J. Guttmann, <a href="https://arxiv.org/abs/2111.01279">Pattern-avoiding ascent sequences of length 3</a>, arXiv:2111.01279 [math.CO], No
+     | P. Duncan and Einar Steingrimsson, <a href="https://arxiv.org/abs/1109.3641">Pattern avoidance in ascent sequences</a>, arXiv preprint arXiv:1109.3641 [math.CO], 2011.
+     | Zhicong Lin, <a href="https://arxiv.org/abs/1706.07213">Restricted inversion sequences and enhanced 3-noncrossing partitions</a>, arXiv:1706.07213 [math.CO], 2017.
+     | Zhicong Lin, Sherry H. F. Yan, <a href="https://doi.org/10.1016/j.amc.2019.124672">Vincular patterns in inversion sequences</a>, Applied Mathematics and Computation (2020), Vol. 364, 124672.
+== A005425 a(n) = 2*a(n-1) + (n-1)*a(n-2). FOUND: ['avoid']
+     | Number of '12-3 and 214-3'-avoiding permutations.
+     | Adam M. Goyt and Lara K. Pudwell, <a href="https://arxiv.org/abs/1203.3786">Avoiding colored partitions of two elements in the pattern sense</a>, arXiv preprint arXiv:1203.3786 [math.CO], 2012. - From
+== A207081 G.f.: Sum_{n>=0} x^n * Product_{k=1..n} (1 + (1+x)^k). FOUND: []
+== A121690 G.f.: A(x) = Sum_{k>=0} x^k * (1+x)^(k*(k+1)/2). FOUND: ['avoid', 'vincular']
+     | a(n) is the number of length n permutations that simultaneously avoid the bivincular patterns (123,{2},{}) and (132,{},{2}). - _Christian Bean_, Jun 03 2015
+     | Christian Bean, A Claesson, H Ulfarsson, <a href="https://arxiv.org/abs/1512.03226">Simultaneous Avoidance of a Vincular and a Covincular Pattern of Length 3</a>, arXiv preprint arXiv:1512.03226, 2015
+== A124380 O.g.f.: A(x) = Sum_{n>=0} x^n*Product_{k=0..n} (1 + k*x). FOUND: ['ascent sequence']
+     | Giulio Cerbai, Anders Claesson, and Bruce E. Sagan, <a href="https://arxiv.org/abs/2408.06959">Self-modified difference ascent sequences</a>, arXiv:2408.06959 [math.CO], 2024. See p. 15.
+== A026898 a(n) = Sum_{k=0..n} (n-k+1)^k. FOUND: ['avoid', 'ascent sequence', 'inversion sequence', 'restricted growth', 'set partition', 'Cayley']
+     | a(n-1), for n>=1, is the number of length-n restricted growth strings (RGS) [s(0),s(1),...,s(n-1)] where s(0)=0 and s(k)<=1+max(prefix) for k>=1, that are simultaneously projections as maps f: [n] -> 
+     | Giulio Cerbai, <a href="https://arxiv.org/abs/2401.10027">Pattern-avoiding modified ascent sequences</a>, arXiv:2401.10027 [math.CO], 2024. See p. 12.
+     | Chunyan Yan and Zhicong Lin, <a href="https://arxiv.org/abs/1912.03674">Inversion sequences avoiding pairs of patterns</a>, arXiv:1912.03674 [math.CO], 2019. See p. 3.
+     | Robin D. P. Zhou, <a href="https://arxiv.org/abs/2505.05171">Pattern avoidance in revised ascent sequences</a>, arXiv:2505.05171 [math.CO], 2025. See p. 4.
+== A106228 G.f. A(x) satisfies A(x) = 1 + x*A(x)/(1 - x*A(x)^2). FOUND: ['avoid', 'ascent sequence', 'inversion sequence']
+     | Number of permutations of length n that avoid 4123, 4132, and 4213. - _Jay Pantone_, Oct 01 2015
+     | a(n) is the number of permutations of length n avoiding the partially ordered pattern (POP) {1>3, 1>4, 4>2} of length 4. That is, the number of length n permutations having no subsequences of length 4
+     | Beáta Bényi, Toufik Mansour, and José L. Ramírez, <a href="https://arxiv.org/abs/2309.06518">Pattern Avoidance in Weak Ascent Sequences</a>, arXiv:2309.06518 [math.CO], 2023.
+     | David Callan and Toufik Mansour, <a href="https://doi.org/10.1515/puma-2015-0027">Enumeration of small Wilf classes avoiding 1342 and two other 4-letter patterns</a>, Pure Math. Appl. 27(1) (2018), 62
+     | Wenqin Cao, Emma Yu Jin, and Zhicong Lin, <a href="https://doi.org/10.1016/j.dam.2019.01.035">Enumeration of inversion sequences avoiding triples of relations</a>, Disc. Appl. Math. (2019). See also <
+     | JiSun Huh, Sangwook Kim, Seunghyun Seo, and Heesung Shin, <a href="https://arxiv.org/abs/2404.04091">Bijections on pattern avoiding inversion sequences and related objects</a>, arXiv:2404.04091 [math.
+     | Megan A. Martinez and Carla D. Savage, <a href="https://arxiv.org/abs/1609.08106">Patterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations</a>, arXiv:1609.08106 [math.CO],
+== A160181 Number of partitions of sets containing from 0 to n elements into blocks of at least 2 ele FOUND: ['set partition']
+== A279555 Number of length n inversion sequences avoiding the patterns 110, 210, 120, and 010. FOUND: ['avoid', 'inversion sequence']
+     | A length n inversion sequence e_1e_2...e_n is a sequence of integers where 0 <= e_i <= i-1. The term a(n) counts those length n inversion sequences with no entries e_i, e_j, e_k (where i<j<k) such tha
+     | It can be shown that this sequence also counts the length n inversion sequences with no entries e_i, e_j, e_k (where i<j<k) such that e_i <> e_j >=e_k and e_i >= e_k. This is the same as the set of le
+     | It also enumerates seven other classes of inversion sequences defined by avoidance of four patterns of length 3 (case 166 in Callan and Mansour).
+     | It also enumerates inversion sequences that avoid the patterns 011 and 201, and inversion sequences that avoid the patterns 011 and 210.
+     | For n >= 1, it also enumerates strong rectangulations that avoid T-shaped joints. (End)
+     | Andrei Asinowski and Michaela A. Polley, <a href="https://arxiv.org/abs/2501.11781">Patterns in rectangulations. Part I: T-like patterns, inversion sequence classes I(010, 101, 120, 201) and I(011, 20
+     | Nathan Britt and Nicholas Beaton, <a href="https://arxiv.org/abs/2512.21943">Completing the enumeration of inversion sequences avoiding triples of relations</a>, arXiv:2512.21943 [math.CO], 2025. See 
+== A249560 Number of length n permutations avoiding (231,{1},{}) and (132,{},{2}). FOUND: ['avoid', 'vincular']
+     | (231,{1},{}) is a vincular pattern. It has underlying classical pattern 231 and the extra requirement that the 2 and the 3 are adjacent in the permutation.
+     | (132,{},{2}) is a co-vincular pattern. It has underlying classical pattern 132 and the extra requirement that the 2 and 3 are exactly one apart in the permutation.
+     | Christian Bean, A Claesson, H Ulfarsson, <a href="https://arxiv.org/abs/1512.03226">Simultaneous Avoidance of a Vincular and a Covincular Pattern of Length 3</a>, arXiv preprint arXiv:1512.03226, 2015
+== A105633 Row sums of triangle A105632. FOUND: ['avoid', 'ascent sequence', 'consecutive', 'Fishburn']
+     | a(n) = the number of Dyck paths of semilength n+1 avoiding UUDU. a(n) = the number of Dyck paths of semilength n+1 avoiding UDUU = the number of binary trees without zigzag (i.e., with no node with a 
+     | Marilena Barnabei, Flavio Bonetti, Niccolò Castronuovo, and Matteo Silimbani, <a href="https://doi.org/10.37236/9482">Permutations avoiding a simsun pattern</a>, The Electronic Journal of Combinatoric
+     | Jean-Luc Baril, Daniela Colmenares, José L. Ramírez, Emmanuel D. Silva, Lina M. Simbaqueba, and Diana A. Toquica, <a href="http://jl.baril.u-bourgogne.fr/bacorasisito.pdf">Consecutive pattern-avoidanc
+     | Jean-Luc Baril and José Luis Ramírez, <a href="https://arxiv.org/abs/2302.12741">Descent distribution on Catalan words avoiding ordered pairs of Relations</a>, arXiv:2302.12741 [math.CO], 2023. See pp
+     | Juan B. Gil and Michael D. Weiner, <a href="https://arxiv.org/abs/1812.01682">On pattern-avoiding Fishburn permutations</a>, arXiv:1812.01682 [math.CO], 2018. See pp. 4, 6.
+     | Robin D. P. Zhou, <a href="https://arxiv.org/abs/2505.05171">Pattern avoidance in revised ascent sequences</a>, arXiv:2505.05171 [math.CO], 2025. See pp. 4, 20.
+== A025242 Generalized Catalan numbers A(x)^2 -(1+x)^2*A(x) +x*(2+x+x^2) =0. FOUND: ['avoid', 'ascent sequence', 'vincular', 'set partition']
+     | a(n) is the number of Dyck (n-2)-paths with no DDUU (n>2). Example: a(6)=13 counts all 14 Dyck 4-paths except UUDDUUDD which contains a DDUU. There is a simple bijective proof: given a Dyck path that 
+     | For n>1, a(n) is the number of cyclic permutations of [n-1] that avoid the vincular pattern 13-4-2, i.e., the pattern 1342 where the 1 and 3 must be adjacent. By the trivial Wilf equivalence, the same
+     | Petr Gregor, Torsten Mütze, and Namrata, <a href="https://doi.org/10.4230/LIPIcs.ISAAC.2023.33">Pattern-Avoiding Binary Trees-Generation, Counting, and Bijections</a>, Leibniz Int'l Proc. Informatics 
+     | Vít Jelínek, Toufik Mansour and Mark Shattuck, <a href="https://doi.org/10.1016/j.aam.2012.09.002">On multiple pattern avoiding set partitions</a>, Adv. Appl. Math. 50 (2) (2013) 292-326, Theorem 4.1,
+     | Rupert Li, <a href="https://arxiv.org/abs/2107.12353">Vincular Pattern Avoidance on Cyclic Permutations</a>, arXiv:2107.12353 [math.CO], 2021.
+     | Lara Pudwell, <a href="http://faculty.valpo.edu/lpudwell/slides/ascseq.pdf">Pattern-avoiding ascent sequences</a>, Slides from a talk, 2015.
+     | Lara Pudwell and Andrew Baxter, <a href="http://faculty.valpo.edu/lpudwell/slides/pp2014_pudwell.pdf">Ascent sequences avoiding pairs of patterns</a>, Slides, Permutation Patterns 2014, East Tennessee
+== A034943 Binomial transform of Padovan sequence A000931. FOUND: ['avoid', 'inversion sequence']
+     | a(n+1) is also the number of 321-avoiding separable permutations. (A permutation is separable if it avoids both 2413 and 3142.) - Vince Vatter, Sep 21 2009
+     | Miklos Bona and Rebecca Smith, <a href="https://arxiv.org/abs/1901.00026">Pattern avoidance in permutations and their squares</a>, arXiv:1901.00026 [math.CO], 2018. See H(z), Ex. 4.1.
+     | Michael Dairyko, Samantha Tyner, Lara Pudwell, and Casey Wynn, <a href="https://doi.org/10.37236/2099">Non-contiguous pattern avoidance in binary trees</a>, Electron. J. Combin. 19 (2012), no. 3, Pape
+     | Phan Thuan Do, Thi Thu Huong Tran, and Vincent Vajnovszki, <a href="https://arxiv.org/abs/1809.00742">Exhaustive generation for permutations avoiding a (colored) regular sets of patterns</a>, arXiv:18
+     | Shuzhen Lv and Sergey Kitaev, <a href="https://arxiv.org/abs/2509.12726">Stoimenow matchings avoiding multiple Catalan patterns simultaneously</a>, arXiv:2509.12726 [math.CO], 2025. See pp. 3, 16.
+     | Megan A. Martinez and Carla D. Savage, <a href="https://arxiv.org/abs/1609.08106">Patterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations</a>, arXiv:1609.08106 [math.CO],
+     | Chunyan Yan and Zhicong Lin, <a href="https://arxiv.org/abs/1912.03674">Inversion sequences avoiding pairs of patterns</a>, arXiv:1912.03674 [math.CO], 2019.
+== A122584 Expansion of x*(1+x)*(1-2*x)/(1 - 2*x - x^2 + 2*x^3 - x^4). FOUND: ['avoid']
+     | Miklos Bona and Rebecca Smith, <a href="https://arxiv.org/abs/1901.00026">Pattern avoidance in permutations and their squares</a>, arXiv:1901.00026 [math.CO], 2018. See p. 6.
+== A000957 Fine's sequence (or Fine numbers): number of relations of valence >= 1 on an n-set; also n FOUND: ['avoid', 'consecutive']
+     | a(n+1) is the number of Dyck paths of semilength n avoiding UD at Level 0. For n = 3 the a(4) = 2 such Dyck paths are UUUDDD and UUDUDD. - _Ran Pan_, Sep 23 2015
+     | For n >= 3, a(n) is the number of permutations pi of [n-2] such that s(pi) avoids the patterns 132, 231, and 312, where s is West's stack-sorting map. - _Colin Defant_, Sep 16 2018
+     | Jean-Luc Baril, <a href="https://doi.org/10.37236/665">Classical sequences revisited with permutations avoiding dotted pattern</a>, Electro. J. Combin. 18 (2011), Art. P178.
+     | Sergey Kitaev, Jeffrey Remmel and Mark Tiefenbruck, <a href="https://arxiv.org/abs/1201.6243">Marked mesh patterns in 132-avoiding permutations I</a>, arXiv preprint arXiv:1201.6243 [math.CO], 2012. -
+     | Sergey Kitaev, Jeffrey Remmel, and Mark Tiefenbruck, <a href="https://math.colgate.edu/~integers/p16/p16.Abstract.html">Quadrant Marked Mesh Patterns in 132-Avoiding Permutations II</a>, Integers 15 (
+== A087626 Expansion of 2/(1-2x+sqrt(1-4x+4x^3)). FOUND: ['avoid']
+     | Jean-Luc Baril and José Luis Ramírez, <a href="https://arxiv.org/abs/2302.12741">Descent distribution on Catalan words avoiding ordered pairs of Relations</a>, arXiv:2302.12741 [math.CO], 2023.
+== A102407 Number of Dyck paths of semilength n having no ascents of length 1 that start at an odd le FOUND: []
+== A187256 Number of peakless Motzkin paths of length n, assuming that the (1,0)-steps come in 2 colo FOUND: ['avoid', 'consecutive']
+     | Also the number of Catalan words of length n avoiding the consecutive pattern 010. - _Sela Fried_, May 21 2025
+== A114465 Number of Dyck paths of semilength n having no ascents of length 2 that start at an odd le FOUND: ['avoid', 'consecutive']
+     | Jean-Luc Baril, Daniela Colmenares, José L. Ramírez, Emmanuel D. Silva, Lina M. Simbaqueba, and Diana A. Toquica, <a href="http://jl.baril.u-bourgogne.fr/bacorasisito.pdf">Consecutive pattern-avoidanc
+## arxiv all:"inversion sequences" AND all:"ascent sequences" AND all:"vincular" e29035d3caf4 None
+## arxiv all:"ascent sequences" AND all:"vincular patterns" 13613a15b21d None
+     - 2003.11813v1 2020 On $\underline{12}0$-avoiding inversion and ascent sequences
+## arxiv all:"inversion sequences" AND all:"set partitions" AND all:"011" AND all:avoiding 4166b8d51736 None
+## arxiv all:"restricted growth functions" AND all:"consecutive patterns" 8ab66ce4e25e None
+## arxiv all:"set partitions" AND all:"vincular patterns" 4f2252d5b995 None
+     - 1810.06052v2 2018 From $q$-Stirling numbers to the Delta Conjecture: a viewpoint from vincular patterns
+     - 1912.03674v3 2019 Inversion sequences avoiding pairs of patterns
+     - 2109.09183v1 2021 Moments of permutation statistics and central limit theorems
+     - 1906.06069v4 2019 Combinatorial generation via permutation languages. I. Fundamentals
+## arxiv all:"cyclic permutations" AND all:"pattern avoidance" AND all:"consecutive" 54e5fdb0e4d2 None
+## arxiv all:"cycle type" AND all:"vincular pattern" AND all:permutations ca280edee6a5 None
+## arxiv all:"321-avoiding" AND all:"consecutive pattern" AND all:"fixed points" 29b818080964 None
+## arxiv all:"classical and consecutive" AND all:"pattern avoidance" 7ebd50c3ec58 None
+     - 2005.08889v2 2020 Classical and consecutive pattern avoidance in rooted forests
+     - 2310.02499v1 2023 Stanley-Wilf Limits for Patterns in Rooted Labeled Forests
+     - 2007.12690v2 2020 Wilf Equivalences for Patterns in Rooted Labeled Forests
+     - 2609.33137v1 2026 Maximal Lehmer Codes for Permutations with Classical and Consecutive 321-Avoidance

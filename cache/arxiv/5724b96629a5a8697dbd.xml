@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vQJpdI4L9FTsiswy5lsNPDL3B2k</id>
+  <title>arXiv Query: search_query=all:"folding lemma" AND all:"continued fraction"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:44:51Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22folding+lemma%22+AND+all:%22continued+fraction%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>2</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11279v1</id>
+    <title>Zaremba's Conjecture for Geometric Sequences: An Algorithm</title>
+    <updated>2023-10-17T13:59:11Z</updated>
+    <link href="https://arxiv.org/abs/2310.11279v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11279v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Even though Zaremba's conjecture remains open, Bourgain and Kontorovich solved the problem for a full density subset. Nevertheless, there are only a handful of explicit sequences known to satisfy the strong version of the conjecture, all of which were obtained using essentially the same algorithm. In this note, we provide a refined algorithm using the folding lemma for continued fractions, which both generalizes and improves on the old one. As a result, we uncover new examples that fulfill the strong version of Zaremba's conjecture.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-17T13:59:11Z</published>
+    <arxiv:comment>To appear in the American Mathematical Monthly</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Elias Dubno</name>
+    </author>
+    <arxiv:doi>10.1080/00029890.2024.2323902</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/00029890.2024.2323902" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11698v1</id>
+    <title>Complex numbers with a prescribed order of approximation and Zaremba's conjecture</title>
+    <updated>2023-10-18T04:02:34Z</updated>
+    <link href="https://arxiv.org/abs/2310.11698v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11698v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given $b=-A\pm i$ with $A$ being a positive integer, we can represent any complex number as a power series in $b$ with coefficients in $\mathcal A=\{0,1,\ldots, A^2\}$. We prove that, for any real $τ\geq 2$ and any non-empty proper subset $J(b)$ of $\mathcal A$, there are uncountably many complex numbers (including transcendental numbers) that can be expressed as a power series in $b$ with coefficients in $J(b)$ and with the irrationality exponent (in terms of Gaussian integers) equal to $τ$. One of the key ingredients in our construction is the `Folding Lemma' applied to Hurwitz continued fractions. This motivates a Hurwitz continued fraction analogue of the well-known Zaremba's conjecture. We prove several results in support of this conjecture.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-18T04:02:34Z</published>
+    <arxiv:comment>15 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Gerardo González Robert</name>
+    </author>
+    <author>
+      <name>Mumtaz Hussain</name>
+    </author>
+    <author>
+      <name>Nikita Shulga</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,44 @@
+[
+	{
+		"number": 122584,
+		"data": "1,1,1,1,2,4,9,19,41,87,186,396,845,1801,3841,8189,17462,37232,79389,169275,360937,769603,1640982,3498968,7460649,15907905,33919505,72324585,154213514,328820508,701124865,1494967795,3187632953",
+		"name": "Expansion of x*(1+x)*(1-2*x)/(1 - 2*x - x^2 + 2*x^3 - x^4).",
+		"reference": [
+			"A. Messiah, Quantum mechanics, vol. 2, pp. 608-609, eq.(XIV.57), North Holland, 1969."
+		],
+		"link": [
+			"Muniru A Asiru, \u003ca href=\"/A122584/b122584.txt\"\u003eTable of n, a(n) for n = 1..3000\u003c/a\u003e",
+			"Miklos Bona and Rebecca Smith, \u003ca href=\"https://arxiv.org/abs/1901.00026\"\u003ePattern avoidance in permutations and their squares\u003c/a\u003e, arXiv:1901.00026 [math.CO], 2018. See p. 6.",
+			"\u003ca href=\"/index/Rec#order_04\"\u003eIndex entries for linear recurrences with constant coefficients\u003c/a\u003e, signature (2,1,-2,1)."
+		],
+		"formula": [
+			"G.f.: x*(1+x)*(1-2*x)/(1 - 2*x - x^2 + 2*x^3 - x^4).",
+			"a(n) = 2*a(n-1) + a(n-2) - 2*a(n-3) + a(n-4)."
+		],
+		"maple": [
+			"seq(coeff(series((x*(1+x)*(2*x-1))/(x^4-2*x^3+x^2+2*x-1),x,n+1), x, n), n = 1 .. 40); # _Muniru A Asiru_, Jan 03 2019"
+		],
+		"mathematica": [
+			"a[n_]:= a[n]= If[n\u003c4, 1, 2*a[n-1] +a[n-2] -2*a[n-3] +a[n-4]];",
+			"Table[a[n], {n, 50}] (* modified by _G. C. Greubel_, Nov 28 2021 *)"
+		],
+		"program": [
+			"(PARI) Vec(x*(1+x)*(2*x-1)/(-1+2*x+x^2-2*x^3+x^4)+O(x^99)) \\\\ _Charles R Greathouse IV_, Sep 27 2012",
+			"(Magma) [n le 5 select 1 else 2*Self(n-1) +Self(n-2) -2*Self(n-3) +Self(n-4): n in [1..50]]; // _G. C. Greubel_, Nov 28 2021",
+			"(SageMath)",
+			"@CachedFunction # a=A122584",
+			"def a(n): return 1 if (n\u003c5) else 2*a(n-1) +a(n-2) -2*a(n-3) +a(n-4)",
+			"[a(n) for n in (1..50)] # _G. C. Greubel_, Nov 28 2021"
+		],
+		"xref": [
+			"Cf. A122581, A122582, A122583."
+		],
+		"keyword": "nonn,easy",
+		"offset": "1,5",
+		"author": "_Roger L. Bagula_, Sep 19 2006",
+		"references": 6,
+		"revision": 34,
+		"time": "2025-09-22T16:00:50-04:00",
+		"created": "2006-09-29T03:00:00-04:00"
+	}
+]

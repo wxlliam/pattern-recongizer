@@ -1,0 +1,85 @@
+1770 distinct (family, sequence) pairs
+EQ20 [('eca', 'eca2.tot'), ('ring', 'ring13.maxtrans')] [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+EQ20 [('eca', 'eca14.tot'), ('tot3c', 'tot3c39.nonzero')] [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23]
+EQ20 [('eca', 'eca18.pop'), ('lin', 'lin6_013.nonzero')] [1, 2, 2, 4, 2, 4, 4, 8, 2, 4, 4, 8]
+EQ20 [('eca', 'eca22.pop'), ('tot3c', 'tot3c3.nonzero')] [1, 3, 2, 6, 2, 6, 4, 12, 2, 6, 4, 12]
+EQ20 [('eca', 'eca28.pop'), ('ring', 'ring50.maxtrans')] [1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7]
+EQ20 [('eca', 'eca50.centre'), ('ring', 'ring23.maxtrans')] [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6]
+EQ20 [('eca', 'eca54.centre'), ('ring', 'ring14.maxtrans')] [1, 2, 2, 2, 3, 4, 4, 4, 5, 6, 6, 6]
+EQ20 [('eca', 'eca126.pop'), ('tot3c', 'tot3c12.nonzero')] [1, 3, 4, 7, 4, 8, 8, 15, 4, 8, 8, 16]
+EQ20 [('eca', 'eca150.pop'), ('lin', 'lin6_133.nonzero'), ('tot3c', 'tot3c30.nonzero')] [1, 3, 3, 5, 3, 9, 5, 11, 3, 9, 9, 15]
+EQ20 [('2d', 'vn.B124.S'), ('eca', 'eca222.tot')] [1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144]
+EQ20 [('lin', 'lin3_111.nonzero'), ('tot3c', 'tot3c420.nonzero')] [1, 3, 4, 3, 9, 4, 4, 12, 12, 3, 9, 12]
+EQ20 [('lin', 'lin3_222.total'), ('tot3c', 'tot3c420.total')] [1, 6, 6, 6, 9, 6, 6, 18, 18, 6, 9, 18]
+EQ20 [('lin', 'lin3_111.total'), ('tot3c', 'tot3c588.total')] [1, 3, 6, 3, 9, 6, 6, 18, 18, 3, 9, 18]
+EQ20 [('ring', 'ring28.maxtrans'), ('tot3c', 'tot3c2085.nonzero')] [1, 3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13]
+EQ20 [('pile', 'pile.Z.supp'), ('ring', 'ring13.seedtrans')] [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+X vn.B124.S 0 eca14.tot psum 60 519.1
+X eca222.tot 0 tot3c39.nonzero psum 60 519.1
+X vn.B124.S 0 tot3c39.nonzero psum 60 519.1
+X vn.B124.S 1 eca222.tot shift1 59 515.7
+X eca222.tot 1 vn.B124.S shift1 59 515.7
+X eca126.tot 0 tot3c12.nonzero psum 60 450.8
+X eca150.tot 0 tot3c30.nonzero psum 60 442.7
+X eca150.tot 0 lin6_133.nonzero psum 60 442.7
+X eca22.tot 0 tot3c3.nonzero psum 60 419.2
+X eca18.tot 0 lin6_013.nonzero psum 60 396.4
+X tot3c39.nonzero 1 eca14.tot shift1 59 304.4
+X tot3c39.nonzero 1 eca222.tot diff 59 304.4
+X eca14.tot 1 tot3c39.nonzero shift1 59 304.4
+X eca14.tot 1 vn.B124.S diff 59 304.4
+X tot3c39.nonzero 1 vn.B124.S diff 59 304.4
+X tot3c2085.nonzero 0 pile.Z.vis shift1 59 251.1
+X eca2.tot 0 pile.Z.supp shift1 59 249.3
+X lin3_222.total 1 tot3c420.total shift1 59 225.5
+X tot3c420.total 1 lin3_222.total shift1 59 225.5
+X lin3_111.total 1 tot3c588.total shift1 59 219.7
+X tot3c588.total 1 lin3_111.total shift1 59 219.7
+X tot3c12.nonzero 1 eca126.pop shift1 59 214.5
+X tot3c12.nonzero 1 eca126.tot diff 59 214.5
+X eca126.pop 1 tot3c12.nonzero shift1 59 214.5
+X tot3c30.nonzero 1 eca150.pop shift1 59 211.0
+X lin6_133.nonzero 1 eca150.pop shift1 59 211.0
+X tot3c30.nonzero 1 eca150.tot diff 59 211.0
+X lin6_133.nonzero 1 eca150.tot diff 59 211.0
+X eca150.pop 1 tot3c30.nonzero shift1 59 211.0
+X lin6_133.nonzero 1 tot3c30.nonzero shift1 59 211.0
+X eca150.pop 1 lin6_133.nonzero shift1 59 211.0
+X tot3c30.nonzero 1 lin6_133.nonzero shift1 59 211.0
+X lin3_111.nonzero 1 tot3c420.nonzero shift1 59 197.9
+X tot3c420.nonzero 1 lin3_111.nonzero shift1 59 197.9
+X tot3c3.nonzero 1 eca22.pop shift1 59 182.2
+X tot3c3.nonzero 1 eca22.tot diff 59 182.2
+X eca22.pop 1 tot3c3.nonzero shift1 59 182.2
+X lin6_013.nonzero 1 eca18.pop shift1 59 167.8
+X lin6_013.nonzero 1 eca18.tot diff 59 167.8
+X eca18.pop 1 lin6_013.nonzero shift1 59 167.8
+X eca50.tot 0 ring13.maxtrans psum 24 114.5
+X eca28.tot 0 ring50.maxtrans psum 24 100.3
+X ring7.maxtrans 0 eca2.tot shift1 24 62.1
+X ring7.maxtrans 0 eca50.tot diff 24 62.1
+X ring28.maxtrans 0 pile.Z.vis shift1 24 60.8
+X ring13.maxtrans 0 pile.Z.supp shift1 24 59.6
+X ring28.maxtrans 1 tot3c2085.nonzero shift1 23 58.5
+X tot3c2085.nonzero 1 ring28.maxtrans shift1 23 58.5
+X ring13.maxtrans 1 eca2.tot shift1 23 57.3
+X ring13.maxtrans 1 eca50.tot diff 23 57.3
+X eca2.tot 1 ring13.maxtrans shift1 23 57.3
+X ring13.seedtrans 1 pile.Z.supp shift1 23 54.9
+X eca2.tot 0 ring13.seedtrans shift1 23 54.9
+X pile.Z.supp 1 ring13.seedtrans shift1 23 54.9
+X ring32.maxtrans 0 eca28.pop shift1 24 47.2
+X ring32.maxtrans 0 eca28.tot diff 24 47.2
+X ring50.maxtrans 0 eca50.centre shift1 24 45.3
+X ring32.maxtrans 1 eca78.pop shift1 23 44.8
+X ring32.maxtrans 1 eca78.tot diff 23 44.8
+X eca78.pop 1 ring32.maxtrans shift1 23 44.8
+X ring50.maxtrans 1 eca28.pop shift1 23 43.3
+X ring50.maxtrans 1 eca28.tot diff 23 43.3
+X eca28.pop 1 ring50.maxtrans shift1 23 43.3
+X ring14.maxtrans 1 eca54.centre shift1 23 42.2
+X eca54.centre 1 ring14.maxtrans shift1 23 42.2
+X ring23.maxtrans 1 eca50.centre shift1 23 41.4
+X eca28.pop 0 ring23.maxtrans shift1 23 41.4
+X eca50.centre 1 ring23.maxtrans shift1 23 41.4
+X eca50.centre 0 ring50.seedtrans shift1 23 39.5

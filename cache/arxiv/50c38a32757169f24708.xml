@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/kPd1RhrBd8c9L0LSQGCN0aR6psU</id>
+  <title>arXiv Query: search_query=all:"Luroth" AND all:"algebraic"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:44:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Luroth%22+AND+all:%22algebraic%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0903.5149v2</id>
+    <title>On the hypersurface of Luroth quartics</title>
+    <updated>2009-11-11T10:50:43Z</updated>
+    <link href="https://arxiv.org/abs/0903.5149v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0903.5149v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The hypersurface of Luroth quartic curves inside the projective space of plane quartics has degree 54. We give a proof of this fact along the lines outlined in a paper by Morley, published in 1919. Another proof has been given by Le Potier and Tikhomirov in 2001, in the setting of moduli spaces of vector bundles on the projective plane. Morley's proof uses the description of plane quartics as branch curves of Geiser involutions and gives new geometrical interpretations of the 36 planes associated to the Cremona hexahedral representations of a nonsingular cubic surface.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-03-30T08:26:11Z</published>
+    <arxiv:comment>Final version to appear in Michigan Math. Journal. The last section of v1 has been removed and expanded in the paper "On singular Luroth quartics", arXiv:0911.2101v1</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Giorgio Ottaviani</name>
+    </author>
+    <author>
+      <name>Edoardo Sernesi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.1327v2</id>
+    <title>An explicit expression of the Luroth invariant</title>
+    <updated>2015-01-10T20:31:00Z</updated>
+    <link href="https://arxiv.org/abs/1211.1327v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.1327v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this short note, we give an algorithm to get an explicit expression of the Luroth invariant in terms of the Dixmier-Ohno invariants. We also get the explicit factorized expression on the locus of Ciani quartics in terms of the coefficients. Finally, we answer two open questions on sub-loci of singular Luroth quartics.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-06T17:55:43Z</published>
+    <arxiv:primary_category term="math.AG"/>
+    <arxiv:journal_ref>Proceedings of the 38th International Symposium on Symbolic and Algebraic Computation, ISSAC '13, pages 31-36, 2013. Association for Computing Machinery</arxiv:journal_ref>
+    <author>
+      <name>Romain Basson</name>
+    </author>
+    <author>
+      <name>Reynald Lercier</name>
+    </author>
+    <author>
+      <name>Christophe Ritzenthaler</name>
+    </author>
+    <author>
+      <name>Jeroen Sijsling</name>
+    </author>
+    <arxiv:doi>10.1145/2465506.2465507</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/2465506.2465507" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0911.2101v2</id>
+    <title>On singular Luroth quartics</title>
+    <updated>2010-07-09T07:53:16Z</updated>
+    <link href="https://arxiv.org/abs/0911.2101v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0911.2101v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Plane quartics containing the ten vertices of a complete pentalateral and limits of them are called Lüroth quartics. The locus of singular Lüroth quartics has two irreducible components, both of codimension two in $¶^{14}$. We compute the degree of them and we discuss the consequences of this computation on the explicit form of the Lüroth invariant. One important tool are the Cremona hexahedral equations of the cubic surface. We also compute the class in $\overline{M}_3$ of the closure of the locus of nonsingular Lüroth quartics.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-11-11T11:57:29Z</published>
+    <arxiv:comment>Enlarged version. Computation of the class of the locus of Luroth quartics in the moduli space added</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Giorgio Ottaviani</name>
+    </author>
+    <author>
+      <name>Edoardo Sernesi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.12279v1</id>
+    <title>Numerical Software to Compute Newton Polytopes and Tropical Membership</title>
+    <updated>2018-11-29T16:12:55Z</updated>
+    <link href="https://arxiv.org/abs/1811.12279v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.12279v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present our implementation of an algorithm which functions as a numerical oracle for the Newton polytope of a hypersurface in the Macaulay2 package NumericalNP.m2. We propose a tropical membership test, relying on this algorithm, for higher codimension varieties based on ideas from Hept and Theobald. To showcase this software, we investigate the Newton polytope of both a hypersurface coming from algebraic vision and the Luroth invariant.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-29T16:12:55Z</published>
+    <arxiv:comment>16 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Taylor Brysiewicz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1001.4574v5</id>
+    <title>Birational invariants and A^1-connectedness</title>
+    <updated>2011-11-19T01:58:14Z</updated>
+    <link href="https://arxiv.org/abs/1001.4574v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1001.4574v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study some aspects of the relationship between A^1-homotopy theory and birational geometry. We study the so-called A^1-singular chain complex and zeroth A^1-homology sheaf of smooth algebraic varieties over a field k. We exhibit some ways in which these objects are similar to their counterparts in classical topology and similar to their motivic counterparts (the (Voevodsky) motive and zeroth Suslin homology sheaf). We show that if k is infinite the zeroth A^1-homology sheaf is a birational invariant of smooth proper varieties, and we explain how these sheaves control various cohomological invariants, e.g., unramified étale cohomology. In particular, we deduce a number of vanishing results for cohomology of A^1-connected varieties. Finally, we give a partial converse to these vanishing statements by giving a characterization of A^1-connectedness by means of vanishing of unramified invariants.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.KT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-01-26T04:26:52Z</published>
+    <arxiv:comment>24 pages; To appear Crelle's journal. Part II of ArXiV v2 (regarding the Luroth problem) is being reworked and will be uploaded separately; the old version is still available at http://www-bcf.usc.edu/~asok</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Aravind Asok</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/alg-geom/9210009v2</id>
+    <title>Elliptic Three-folds I: Ogg-Shafarevich Theory</title>
+    <updated>1993-04-16T22:12:34Z</updated>
+    <link href="https://arxiv.org/abs/alg-geom/9210009v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/alg-geom/9210009v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We calculate the Tate-Shafarevich group of an elliptic three-fold $f:X\rightarrow S$ when $X$ and $S$ are regular and $f$ is flat, relating it to the Brauer group of $X$ and $S$. We show that given certain hypotheses on $f$, the Tate-Shafarevich group has the interpretation of isomorphism classes of elliptic curves over the function field of $S$ which have the same jacobian as the generic fibre of $f$, and for which there exists a relatively minimal model which has no multiple fibres. We use this to give examples of elliptic fibrations with isolated multiple fibres, and also to give a new counterexample to the Luroth problem in dimension three. This is a revised, hopefully improved, version with a few extra theorems and a few errors corrected.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1992-10-30T23:47:33Z</published>
+    <arxiv:comment>39 pages, plain TeX</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>I. Dolgachev</name>
+    </author>
+    <author>
+      <name>M. Gross</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0709.1334v1</id>
+    <title>Le degre de la variete des courbes de Poncelet</title>
+    <updated>2007-09-10T09:35:51Z</updated>
+    <link href="https://arxiv.org/abs/0709.1334v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0709.1334v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We compute the degree of the projective variety of Poncelet curves of degree $n$. This variety is irreducible of dimension $2 n + 5$, and lies inside the projective space of degree $n$ plane curves. It is classically defined as the closure on this projective space of the locally closed subset of curves passing through the vertices of some nondegenerate $n$ sided polygone inscribed in some smooth conic (the polygone and the conic being variable). It is related to a specific class of semi-stable sheaves on the projective (dual) plane, named Poncelet sheaves. Using moduli spaces birational to the variety of Poncelet curves, we compute the requested degree. It involves quite cumbersome computations, and we obtain general formulas for $n \geq 4$. We do numerical applications for $n \leq 6$. For $n=4$ we find back the well known Donaldson number of the projective plane, 54, which is the degree of the hypersurface of Luroth quartics.</summary>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-09-10T09:35:51Z</published>
+    <arxiv:comment>48 pages, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="math.AG"/>
+    <author>
+      <name>Yann Sepulcre</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1701.06065v1</id>
+    <title>A note on the stratification by automorphisms of smooth plane curves of genus 6</title>
+    <updated>2017-01-21T18:34:17Z</updated>
+    <link href="https://arxiv.org/abs/1701.06065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1701.06065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note, we give a so-called representative classification for the strata by automorphism group of smooth $\bar{k}$-plane curves of genus $6$, where $\bar{k}$ is a fixed separable closure of a field $k$ of characteristic $p = 0$ or $p &gt; 13$. We start with a classification already obtained by the first author and we use standard techniques.
+  Interestingly, in the way to get these families for the different strata, we find two remarkable phenomenons that did not appear before. One is the existence of a non $0$-dimensional final stratum of plane curves. At a first sight it may sound odd, but we will see that this is a normal situation for higher degrees and we will give a explanation for it.
+  We explicitly describe representative families for all strata, except for the stratum with automorphism group $\mathbb{Z}/5\mathbb{Z}$. Here we find the second difference with the lower genus cases where the previous techniques do not fully work. Fortunately, we are still able to prove the existence of such family by applying a version of Luroth's theorem in dimension $2$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-01-21T18:34:17Z</published>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Eslam Badr</name>
+    </author>
+    <author>
+      <name>Elisa Lorenzo García</name>
+    </author>
+  </entry>
+</feed>

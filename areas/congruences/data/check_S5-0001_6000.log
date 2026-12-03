@@ -1,0 +1,22 @@
+Part A: rational instances, primes 5..6000
+  (b,c)=(2,1) theta=(1/3,1/3)pi D=-3: primes tested 781, first failure None; T_0..6 = ['1', '2', '6', '20', '70', '252', '924']  [Sun-Tauraso: sum C(2k,k) == (p|3)]
+  (b,c)=(1,1/4) theta=(1/4,1/4)pi D=-1: primes tested 781, first failure None; T_0..6 = ['1', '1', '3/2', '5/2', '35/8', '63/8', '231/16']  [Sun-Tauraso: sum C(2k,k)/2^k == (-1|p)]
+  (b,c)=(2/3,1/9) theta=(1/6,1/6)pi D=-1/3: primes tested 781, first failure None; T_0..6 = ['1', '2/3', '2/3', '20/27', '70/81', '28/27', '308/243']  [Sun-Tauraso: sum C(2k,k)/3^k == (p|3)]
+  (b,c)=(3,2) theta=(1/4,1/2)pi D=-4: primes tested 781, first failure None; T_0..6 = ['1', '3', '13', '63', '321', '1683', '8989']  [Sun 2011: sum of central Delannoy numbers == (-1|p)]
+  (b,c)=(4,3) theta=(1/6,2/3)pi D=-3: primes tested 781, first failure None; T_0..6 = ['1', '4', '22', '136', '886', '5944', '40636']  [not found: sum_n sum_k C(n,k)^2 3^k]
+  (b,c)=(7,12) theta=(1/3,1/2)pi D=-12: primes tested 781, first failure None; T_0..6 = ['1', '7', '73', '847', '10321', '129367', '1651609']  [not found: sum_n P_n(7) = sum_n D_n(3)]
+  (b,c)=(5/3,4/9) theta=(1/6,1/2)pi D=-4/3: primes tested 781, first failure None; T_0..6 = ['1', '5/3', '11/3', '245/27', '1921/81', '575/9', '42635/243']  [not found: sum_n 3^-n sum_k C(n,k)^2 4^k]
+  (b,c)=(2,1/2) theta=(1/8,5/8)pi D=-1: primes tested 781, first failure None; T_0..6 = ['1', '2', '5', '14', '83/2', '127', '793/2']  [not found: sum_n T_n(4,2)/2^n]
+  (b,c)=(4/3,1/9) theta=(1/12,7/12)pi D=-1/3: primes tested 781, first failure None; T_0..6 = ['1', '4/3', '2', '88/27', '454/81', '808/81', '4412/243']  [not found: sum_n T_n(4,1)/3^n]
+  (b,c)=(1,1/16) theta=(1/12,5/12)pi D=-1/4: primes tested 781, first failure None; T_0..6 = ['1', '1', '9/8', '11/8', '227/128', '303/128', '3309/1024']  [right triangle]
+  (b,c)=(1,1/8) theta=(1/8,3/8)pi D=-1/2: primes tested 781, first failure None; T_0..6 = ['1', '1', '5/4', '7/4', '83/32', '127/32', '793/128']  [right triangle]
+  (b,c)=(1,3/16) theta=(1/6,1/3)pi D=-3/4: primes tested 781, first failure None; T_0..6 = ['1', '1', '11/8', '17/8', '443/128', '743/128', '10159/1024']  [right triangle]
+Part B: irrational instances (both embeddings), primes 5..3000
+  theta=(1/5,2/5)pi: u=1, v=(3-sqrt5)/2: (prime,embedding) pairs tested 414, first failure at p = None
+  theta=(1/5,1/5)pi: u=v=(3-sqrt5)/2: (prime,embedding) pairs tested 414, first failure at p = None
+  theta=(1/5,3/5)pi: u=(3+sqrt5)/2*..., see code: (prime,embedding) pairs tested 414, first failure at p = None
+  theta=(1/8,1/4)pi: u=2-sqrt2, v=3-2sqrt2: (prime,embedding) pairs tested 420, first failure at p = None
+  theta=(1/12,1/4)pi: u=sin^2(45)/sin^2(60)=2/3, v=sin^2(15)/sin^2(60)=(2-sqrt3)/3: (prime,embedding) pairs tested 416, first failure at p = None
+  CONTROL (not on the law): u=1, v=(5-sqrt5)/2: (prime,embedding) pairs tested 414, first failure at p = None
+  CONTROL (not on the law): u=2-sqrt2, v=3-sqrt2: (prime,embedding) pairs tested 419, first failure at p = 7
+RESULT: part A all hold: True | part B all law instances hold: True | part C scan == law: None

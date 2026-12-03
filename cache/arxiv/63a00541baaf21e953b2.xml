@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Z5J+094TE9vC0xHcKYRgaAjXnLU</id>
+  <title>arXiv Query: search_query=au:Basor AND au:Ehrhardt AND all:"Toeplitz" AND all:"Hankel" AND all:determinant&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:51:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=au:Basor+AND+(au:Ehrhardt+AND+(all:%22Toeplitz%22+AND+(all:%22Hankel%22+AND+all:determinant)))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/math/0202078v1</id>
+    <title>Asymptotic formulas for the determinants of symmetric Toeplitz + Hankel matrices</title>
+    <updated>2002-02-08T22:13:54Z</updated>
+    <link href="https://arxiv.org/abs/math/0202078v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0202078v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We establish asymptotic formulas for the determinants of finite Toeplitz + Hankel matrices of size N, as N goes to infinity for singular generating functions defined on the unit circle in the special case where the generating function is even, i.e., where the Toeplitz + Hankel matrices are symmetric.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2002-02-08T22:13:54Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/9809088v1</id>
+    <title>Asymptotic formulas for determinants of a sum of finite Toeplitz and Hankel matrices</title>
+    <updated>1998-09-16T20:56:50Z</updated>
+    <link href="https://arxiv.org/abs/math/9809088v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/9809088v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of this paper is to describe asymptotic formulas for determinants of a sum of finite Toeplitz and Hankel matrices with singular generating functions. The formulas are similar to those of the analogous problem for finite Toeplitz matrices for a certain class of symbols. However, the appearance of the Hankel matrices changes the nature of the asymptotics in some instances depending on the location of the singularities. Several concrete examples are also described in the paper.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1998-09-16T20:56:50Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1603.00506v1</id>
+    <title>Asymptotic formulas for determinants of a special class of Toeplitz + Hankel matrices</title>
+    <updated>2016-03-01T22:08:18Z</updated>
+    <link href="https://arxiv.org/abs/1603.00506v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1603.00506v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We compute the asymptotics of the determinants of certain $n\times n$ Toeplitz + Hankel matrices $T_n(a)+H_n(b)$ as $n\to\infty$ with symbols of Fisher-Hartwig type. More specifically we consider the case where $a$ has zeros and poles and where $b$ is related to $a$ in specific ways. Previous results of Deift, Its and Krasovsky dealt with the case where $a$ is even. We are generalizing this in a mild way to certain non-even symbols.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-03-01T22:08:18Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0304002v1</id>
+    <title>On the Determinant of a Certain Wiener-Hopf + Hankel Operator</title>
+    <updated>2003-03-31T22:56:55Z</updated>
+    <link href="https://arxiv.org/abs/math/0304002v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0304002v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We establish an asymptotic formula for determinants of truncated Wiener-Hopf+Hankel operators with symbol equal to the exponential of a constant times the characteristic function of an interval. This is done by reducing it to the corresponding (known) asymptotics for truncated Toeplitz+Hankel operators. The determinants in question arise in random matrix theory in determining the limiting distribution for the number of eigenvalues in an interval for a scaled Laguerre ensemble of positive Hermitian matrices.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-03-31T22:56:55Z</published>
+    <arxiv:comment>LaTeX file, 14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+    <author>
+      <name>Harold Widom</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0804.3073v1</id>
+    <title>Determinant computations for some classes of Toeplitz-Hankel matrices</title>
+    <updated>2008-04-18T17:21:45Z</updated>
+    <link href="https://arxiv.org/abs/0804.3073v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0804.3073v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The purpose of this paper is to compute the asymptotics of determinants of finite sections of operators that are trace class perturbations of Toeplitz operators. For example, we consider the asymptotics in the case where the matrices are of the form $ (a_{i-j} \pm a_{i+j+1-k})_{i,j=0... N-1} $ with $k$ is fixed. We will show that this example as well as some general classes of operators have expansions that are similar to those that appear in the Strong Szegö Limit Theorem. We also obtain exact identitities for some of the determinants that are analogous to the one derived independently by Geronimo and Case and by Borodin and Okounkov for finite Toeplitz matrices. These problems were motivated by considering certain statistical quantities that appear in random matrix theory.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-04-18T17:21:45Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0008075v1</id>
+    <title>Some identities for determinants of structured matrices</title>
+    <updated>2000-08-09T23:40:26Z</updated>
+    <link href="https://arxiv.org/abs/math/0008075v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0008075v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we establish several relations between the determinants of the following structured matrices: Hankel matrices, symmetric Toeplitz + Hankel matrices and Toeplitz matrices. Using known results for the asymptotic behavior of Toeplitz determinants, these identities are used in order to obtain Fisher-Hartwig type results on the asymptotics of certain skewsymmetric Toeplitz determinants and certain Hankel determinants.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2000-08-09T23:40:26Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Estelle L. Basor</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.21222v1</id>
+    <title>A survey of asymptotics of determinants for structured matrices</title>
+    <updated>2024-07-30T22:22:34Z</updated>
+    <link href="https://arxiv.org/abs/2407.21222v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.21222v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this survey we show how to produce asymptotics of determinants of structured matrices using operator theory methods. We describe the asymptotics for finite Toeplitz matrices, finite Toeplitz plus Hankel matrices and generalizations of these, and also finite sections of functions of Toeplitz operators, all with smooth matrix-valued symbols. Many of these results are well-known. However, the results for certain Toeplitz plus Hankel operators with matrix-valued symbol are presented for the first time and the result for the finite sections of functions of Toeplitz operators is new.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-30T22:22:34Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>E. Basor</name>
+    </author>
+    <author>
+      <name>T. Ehrhardt</name>
+    </author>
+    <author>
+      <name>J. A. Virtanen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0905.2620v1</id>
+    <title>Painlevé V and time dependent Jacobi polynomials</title>
+    <updated>2009-05-15T20:54:32Z</updated>
+    <link href="https://arxiv.org/abs/0905.2620v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0905.2620v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper we study the simplest deformation on a sequence of orthogonal polynomials, namely, replacing the original (or reference) weight $w_0(x)$ defined on an interval by $w_0(x)e^{-tx}.$ It is a well-known fact that under such a deformation the recurrence coefficients denoted as $α_n$ and $β_n$ evolve in $t$ according to the Toda equations, giving rise to the time dependent orthogonal polynomials, using Sogo's terminology. The resulting "time-dependent" Jacobi polynomials satisfy a linear second order ode. We will show that the coefficients of this ode are intimately related to a particular Painlevé V. In addition, we show that the coefficient of $z^{n-1}$ of the monic orthogonal polynomials associated with the "time-dependent" Jacobi weight, satisfies, up to a translation in $t,$ the Jimbo-Miwa $σ$-form of the same $P_{V};$ while a recurrence coefficient $α_n(t),$ is up to a translation in $t$ and a linear fractional transformation $P_{V}(α^2/2,-β^2/2, 2n+1+α+β,-1/2).$ These results are found from combining a pair of non-linear difference equations and a pair of Toda equations. This will in turn allow us to show that a certain Fredholm determinant related to a class of Toeplitz plus Hankel operators has a connection to a Painlevé equation.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2009-05-15T20:54:32Z</published>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Estelle Basor</name>
+    </author>
+    <author>
+      <name>Yang Chen</name>
+    </author>
+    <author>
+      <name>Torsten Ehrhardt</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8113/43/1/015204</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8113/43/1/015204" title="doi"/>
+  </entry>
+</feed>

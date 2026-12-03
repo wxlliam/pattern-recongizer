@@ -1,0 +1,1 @@
+{"sigma(n) == 10 mod 12": 31213, "d4(n) == 0 mod 9": 46656, "d4(n) in {2,3} mod 5": null, "sigma(phi(n)) in {5,10,11} mod 12": 39817, "d(sigma(n)) in {5,7} mod 12": 32430, "n*d(n)-sigma(n) == 7 mod 12": 31250, "sigma(n)*d(n) in {2,10} mod 12": null, "sigma(d(n)) in {5,10,11} mod 12": null, "pillai == 2 mod 4": null}

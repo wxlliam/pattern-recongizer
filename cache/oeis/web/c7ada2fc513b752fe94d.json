@@ -1,0 +1,36 @@
+[
+	{
+		"number": 334504,
+		"data": "1,1,6,1,20,2,28,1,72,6,88,4,104,14,120,1,272,14,304,12,336,62,368,8,400,126,432,28,464,30,496,1,1056,30,1120,28,1184,1022,1248,24,1312,126,1376,124,1440,4094,1504,16,1568,2046,1632,252,1696,1022,1760",
+		"name": "Eventual period of a single cell in rule 26 cellular automaton in a cyclic universe of width n.",
+		"comment": [
+			"_Bradley Klee_ computed a(1)-a(10).",
+			"For odd n \u003e= 3, the orbit is purely periodic: at time t, cell i is alive iff s = (i+t) mod n is even and binomial(t, s/2) is odd, i.e., a window of Pascal's triangle mod 2 drifting around the ring. For even n = 2m \u003e= 4, from time 1 on the orbit is a mirror-symmetric copy of rule 90 on m-1 cells with null boundaries started from an end cell, which is the system computed in A268754. - _Chi Hsia_, Nov 22 2026"
+		],
+		"reference": [
+			"Bradley Klee, Posting to Math Fun Mailing List, Apr 26 2020"
+		],
+		"link": [
+			"Bert Dobbelaere, \u003ca href=\"/A334504/b334504.txt\"\u003eTable of n, a(n) for n = 1..120\u003c/a\u003e",
+			"Chi Hsia, \u003ca href=\"https://github.com/Bonnie9981/Project-Discovery/blob/main/paper/a334504.pdf\"\u003eProof of the formulas for a(2n+1) and a(2n+2)\u003c/a\u003e, 2026. Proof and Lean 4 formalization generated with an LLM (Claude) and machine-checked; see the acknowledgements."
+		],
+		"formula": [
+			"It seems that a(2*n+2) = A268754(n) and a(2*n+1) = (2*n+1) * 2^A070939(n) = A363121(n+1)/2 for n \u003e 0. - _Andrei Zabolotskii_, Sep 04 2024",
+			"The two formulas conjectured above, a(2*n+1) = (2*n+1) * 2^A070939(n) and a(2*n+2) = A268754(n) for n \u003e 0, are true; see the proof in the links. - _Chi Hsia_, Nov 22 2026"
+		],
+		"xref": [
+			"Cf. A180001, A334496, A334499-A334515, A070939, A268754, A363121."
+		],
+		"keyword": "nonn,changed",
+		"offset": "1,3",
+		"author": "_N. J. A. Sloane_, May 05 2020",
+		"ext": [
+			"a(11)-a(40) from _Jinyuan Wang_, May 09 2020",
+			"More terms from _Bert Dobbelaere_, May 09 2020"
+		],
+		"references": 2,
+		"revision": 26,
+		"time": "2026-11-26T23:03:21-05:00",
+		"created": "2020-05-05T19:56:38-04:00"
+	}
+]

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/6PvLI80rhyzB4CK6v85HvF8ajOE</id>
+  <title>arXiv Query: search_query=ti:"Congruences involving g_n(x)"&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:37:32Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Congruences+involving+g_n(x)%22&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1407.0967v8</id>
+    <title>Congruences involving $g_n(x)=\sum_{k=0}^n\binom nk^2\binom{2k}kx^k$</title>
+    <updated>2016-07-19T15:51:14Z</updated>
+    <link href="https://arxiv.org/abs/1407.0967v8" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.0967v8" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Define $g_n(x)=\sum_{k=0}^n\binom nk^2\binom{2k}kx^k$ for $n=0,1,2,...$. Those numbers $g_n=g_n(1)$ are closely related to Apéry numbers and Franel numbers. In this paper we establish some fundamental congruences involving $g_n(x)$. For example, for any prime $p&gt;5$ we have $$\sum_{k=1}^{p-1}\frac{g_k(-1)}{k}\equiv 0\pmod{p^2}\quad{and}\quad\sum_{k=1}^{p-1}\frac{g_k(-1)}{k^2}\equiv 0\pmod p.$$ This is similar to Wolstenholme's classical congruences $$\sum_{k=1}^{p-1}\frac1k\equiv0\pmod{p^2}\quad{and}\quad\sum_{k=1}^{p-1}\frac{1}{k^2}\equiv0\pmod p$$ for any prime $p&gt;3$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-03T15:58:17Z</published>
+    <arxiv:comment>22 pages, final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Ramanujan J. 40(2016), no.3, 511-533</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+</feed>

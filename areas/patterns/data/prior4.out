@@ -1,0 +1,53 @@
+== A151498 Number of walks within N^2 (the first quadrant of Z^2) starting at (0,0), ending on the vertical axis and consisting of 2 n steps taken from {(-1, 1), FOUND: []
+== A059715 Number of multi-directed animals on the triangular lattice. FOUND: []
+     | Bultel-Giraudo (2014), Prop. 3.2, give a g.f. - _N. J. A. Sloane_, Sep 21 2014
+== A151128 Number of walks within N^3 (the first octant of Z^3) starting at (0,0,0) and consisting of n steps taken from {(-1, -1, 1), (0, 0, 1), (0, 1, 0), (1,  FOUND: []
+== A026671 Number of lattice paths from (0,0) to (n,n) with steps (0,1), (1,0) and, when on the diagonal, (1,1). FOUND: ['pattern']
+     | a(n) is the image of F(2n+2) under the Catalan matrix (1,xc(x)) where c(x) is the g.f. of A000108.
+     | The sequence 1,1,3,... is the image of A001519 under (1,xc(x)). This sequence has g.f. given by 1/(1-x-2x^2/(1-3x-x^2/(1-2x-x^2/(1-2x-x^2/(1-... (continued fraction). (End)
+     | The sequence 1,1,3,... has g.f. 1/(1-x/sqrt(1-4x)), INVERT transform of A000984.
+     | G.f.: 1/(sqrt(1-4*x)-x).
+     | G.f.: 1/(1 -x -2*x*c(x)) where c(x) = g.f. for Catalan numbers A000108. - _Michael Somos_, Apr 20 2007
+     | G.f.: 1/(1 - 3xc(x) + x^2*c(x)^2);
+== A035009 STIRLING transform of [1,1,2,4,8,16,32,...]. FOUND: []
+     | E.g.f.: (1 + exp(2*exp(x)-2))/2. - _Emeric Deutsch_, Feb 09 2002
+     | G.f.: 1 + x/(Q(0) - 2*x) where Q(k) =  1 - x*(k+1)/( 1 - 2*x/Q(k+1) ); (continued fraction ). - _Sergei N. Gladkovskii_, Mar 22 2013
+     | G.f.: 1/Q(0), where Q(k)= 1 - x - 2*x/(1 - x*(2*k+1)/(1 - x - 2*x/(1 - x*(2*k+2)/Q(k+1)))); (continued fraction). - _Sergei N. Gladkovskii_, May 13 2013
+     | G.f.: 1 + Sum_{k>=1} 2^(k-1)*x^k/Product_{j=1..k} (1 - j*x). - _Ilya Gutkovskiy_, Jun 19 2018
+== A086972 a(n) = n*3^(n-1) + (3^n + 1)/2. FOUND: []
+     | G.f.: (1-4*x+5*x^2)/((1-x)*(1-3*x)^2).
+     | E.g.f.: (1/2)*( exp(x) + (2*x+1)*exp(3*x) ). - _G. C. Greubel_, Nov 24 2023
+== A207556 G.f.: Sum_{n>=0} (1+x)^n * Product_{k=1..n} ((1+x)^k - 1). FOUND: []
+     | Compare g.f. to: Sum_{n>=0} Product_{k=1..n} ((1+x)^k - 1), which is the g.f. of A179525.
+     | G.f.: A(x) = 1 + x + 3*x^2 + 11*x^3 + 55*x^4 + 339*x^5 + 2499*x^6 +...
+== A207433 G.f.: Sum_{n>=0} Product_{k=1..n} (q^k - 1) where q = (1-x^3)/(1-x). FOUND: []
+     | G.f.: Sum_{n>=0} q^(-n^2) * Product_{k=1..n} (q^(2*k-1) - 1) where q = (1-x^3)/(1-x). [Based on Peter Bala's conjecture in A158690]
+     | G.f.: A(x) = 1 + x + 3*x^2 + 11*x^3 + 56*x^4 + 350*x^5 + 2609*x^6 +...
+== A158691 The number of upper-triangular matrices with at least one nonzero entry in each row and whose entries sum to n. FOUND: []
+     | G.f.: Sum_{n>=0} Product_{k=1..n} [1/(1-x)^k - 1].
+     | G.f.: 1/(1 - (1-(1-x))/(1 - (1-x)*(1-(1-x)^2)/(1 - (1-x)^2*(1-(1-x)^3)/(1 - (1-x)^3*(1-(1-x)^4)/(1 - (1-x)^4*(1-(1-x)^5)/(1 -...)))))), a continued fraction. - _Paul D. Hanna_, Jan 29 2012
+     | G.f. 1/2*( 1 + Sum_{n >= 0} 1/(1 - x)^((n+1)*(n+2)/2) * Product_{i = 1..n} (1 - (1 - x)^i) ).
+     | Conjectural g.f.: Sum_{n >= 0} 1/(1 - x)^((n+1)*(2*n+1)) * Product_{i = 1..2*n} ((1 - x)^i - 1). (End)
+     | G.f.: A(x) = 1 + x + 3*x^2 + 12*x^3 + 61*x^4 + 380*x^5 + 2815*x^6 +...
+== A226316 Expansion of g.f. 1/2 + 1/(1+sqrt(1-8*x+8*x^2)). FOUND: ['avoid', 'Cayley', 'ordered set partition', 'pattern', 'weak order']
+     | a(n) is the number of words of length n on {1,2,...,r} with positive multiplicities as 1 <= r <= n avoiding the pattern 123. [This is easy to see from the next comment.]
+     | a(n) is the number of 123-avoiding ordered set partitions of {1,2,...,n}. [This is Cor. 2.3 of the Chen-Dai-Zhou reference.] (End)
+     | Conjecture verified using differential equation -4*x^3 + 6*x^2 - 4*x + 1 + (8*x^3 - 12*x^2 + 6*x - 1)*g(x) + (8*x^4 - 16*x^3 + 9*x^2 - x)*g'(x) = 0 satisfied by the g.f. - _Robert Israel_, Feb 23 2026
+     | W. Y. C. Chen, A. Y. L. Dai and R. D. P. Zhou, <a href="https://arxiv.org/abs/1304.3187">Ordered Partitions Avoiding a Permutation of Length 3</a>, arXiv preprint arXiv:1304.3187 [math.CO], 2013.
+     | Anders Claesson, Giulio Cerbai, Dana C. Ernst, and Hannah Golab, <a href="https://arxiv.org/abs/2407.19583">Pattern-avoiding Cayley permutations via combinatorial species</a>, arXiv:2407.19583 [math.CO], 2024.
+     | Gus Wiseman, <a href="/A102726/a102726.txt">Sequences counting and ranking compositions by the patterns they match or avoid.</a>
+## arxiv S3-C all:"Cayley permutations" AND all:"vincular" a45616883b78 None
+## arxiv S3-C all:"Cayley permutations" AND all:"pattern avoidance" 9bbc4c0ef902 None
+     - 2003.02536v2 2020 Sorting Cayley permutations with pattern-avoiding machines
+     - 2407.19583v1 2024 Pattern-avoiding Cayley permutations via combinatorial species
+     - 2505.05171v1 2025 Pattern avoidance in revised ascent sequences
+     - 2005.07950v3 2020 Transport of patterns by Burge transpose
+     - 2004.01812v2 2020 Catalan and Schröder permutations sortable by two restricted stacks
+## arxiv S3-C all:"ordered set partitions" AND all:"vincular patterns" 8fb5c88b37ed None
+     - 1810.06052v2 2018 From $q$-Stirling numbers to the Delta Conjecture: a viewpoint from vincular patterns
+## arxiv S3-C2 all:"multi-directed animals" AND all:"pattern" 8429d2047895 None
+## arxiv S3-C2 all:"Cayley permutations" AND all:"heaps" f44c5833ad59 None
+## arxiv S3-C1 all:"Cayley permutations" AND all:"quadrant" AND all:walks 9644f6f66030 None
+## arxiv S3-C1 all:"pattern-avoiding" AND all:"words" AND all:"walks in the quarter plane" AND all:bijection 888d76ce6f93 None
+## arxiv S3-C9 all:"Cayley permutations" AND all:"Fishburn" fae8d9b2f246 None
+     - 2005.07950v3 2020 Transport of patterns by Burge transpose

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/zcxMklbSMiZ/1KV67uFpZbFfFAA</id>
+  <title>arXiv Query: search_query=all:"quartered Aztec diamond"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:27:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22quartered+Aztec+diamond%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1309.6720v1</id>
+    <title>A simple proof for the number of tilings of quartered Aztec diamonds</title>
+    <updated>2013-09-26T04:21:20Z</updated>
+    <link href="https://arxiv.org/abs/1309.6720v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1309.6720v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We get four quartered Aztec diamonds by dividing an Aztec diamond region by two zigzag cuts passing its center. W. Jockusch and J. Propp (in an unpublished work) found that the number of tilings of quartered Aztec diamonds is given by simple product formulas. In this paper we present a simple proof for this result.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-09-26T04:21:20Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Tri Lai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1507.08652v2</id>
+    <title>Asymptotics for the determinant of the combinatorial Laplacian on hypercubic lattices</title>
+    <updated>2015-08-13T15:32:16Z</updated>
+    <link href="https://arxiv.org/abs/1507.08652v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1507.08652v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we compute asymptotics for the determinant of the combinatorial Laplacian on a sequence of $d$-dimensional orthotope square lattices as the number of vertices in each dimension grows at the same rate. It is related to the number of spanning trees by the well-known matrix tree theorem. Asymptotics for $2$ and $3$ component rooted spanning forests in these graphs are also derived. Moreover, we express the number of spanning trees in a $2$-dimensional square lattice in terms of the one in a $2$-dimensional discrete torus and also in the quartered Aztec diamond. As a consequence, we find an asymptotic expansion of the number of spanning trees in a subgraph of $\mathbb{Z}^2$ with a triangular boundary.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-07-30T19:56:53Z</published>
+    <arxiv:comment>20 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Justine Louis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0710.4500v1</id>
+    <title>Symmetry classes of spanning trees of Aztec diamonds and perfect matchings of odd squares with a unit hole</title>
+    <updated>2007-10-24T15:40:44Z</updated>
+    <link href="https://arxiv.org/abs/0710.4500v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0710.4500v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We say that two graphs are similar if their adjacency matrices are similar matrices. We show that the square grid $G_n$ of order $n$ is similar to the disjoint union of two copies of the quartered Aztec diamond $QAD_{n-1}$ of order $n-1$ with the path $P_n^{(2)}$ on $n$ vertices having edge weights equal to~2. Our proof is based on an explicit change of basis in the vector space on which the adjacency matrix acts. The arguments verifying that this change of basis works are combinatorial. In particular, this allows computing the number of spanning trees of quartered Aztec diamonds.
+  We present and analyze three more families of graphs that share the above described ``linear squarishness'' property of square grids: odd Aztec diamonds, mixed Aztec diamonds, and Aztec pillowcases--graphs obtained from two copies of an Aztec diamond by identifying the corresponding vertices on their convex hulls.
+  We apply the above results to enumerate all the symmetry classes of spanning trees of the even Aztec diamonds, and all the symmetry classes not involving rotations of the spanning trees of odd and mixed Aztec diamonds. We also enumerate all but the base case of the symmetry classes of perfect matchings of odd square grids with the central vertex removed. In addition, we obtain a product formula for the number of spanning trees of Aztec pillowcases.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-10-24T15:40:44Z</published>
+    <arxiv:comment>35 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Mihai Ciucu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1403.4493v3</id>
+    <title>Enumeration of tilings of quartered Aztec rectangles</title>
+    <updated>2014-04-14T23:25:30Z</updated>
+    <link href="https://arxiv.org/abs/1403.4493v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1403.4493v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize a theorem of W. Jockusch and J. Propp on quartered Aztec diamonds by enumerating the tilings of quartered Aztec rectangles. We use subgraph replacement method to transform the dual graph of a quartered Aztec rectangle to the dual graph of a quartered lozenge hexagon, and then use Lindström-Gessel-Viennot methodology to find the number of tilings of a quartered lozenge hexagon.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-03-18T15:13:28Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Tri Lai</name>
+    </author>
+  </entry>
+</feed>

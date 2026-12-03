@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/xm4Zu4hErZtgijy3IJ5g1jLTy+Q</id>
+  <title>arXiv Query: search_query=all:"Laurent phenomenon sequences"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:36:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Laurent+phenomenon+sequences%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1309.0751v2</id>
+    <title>Laurent Phenomenon Sequences</title>
+    <updated>2013-10-04T22:00:26Z</updated>
+    <link href="https://arxiv.org/abs/1309.0751v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1309.0751v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we undertake a systematic study of recurrences x_{m+n}x_{m} = P(x_{m+1}, ..., x_{m+n-1}) which exhibit the Laurent phenomenon. Some of the most famous among these sequences come from the Somos and the Gale-Robinson recurrences. Our approach is based on finding period 1 seeds of Laurent phenomenon algebras of Lam-Pylyavskyy. We completely classify polynomials P that generate period 1 seeds in the cases of n=2,3 and of mutual binomial seeds. We also find several other interesting families of polynomials P whose generated sequences exhibit the Laurent phenomenon. Our classification for binomial seeds is a direct generalization of a result by Fordy and Marsh, that employs a new combinatorial gadget we call a double quiver.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.RT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-09-03T17:23:43Z</published>
+    <arxiv:comment>38 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joshua Alman</name>
+    </author>
+    <author>
+      <name>Cesar Cuenca</name>
+    </author>
+    <author>
+      <name>Jiaoyang Huang</name>
+    </author>
+  </entry>
+</feed>

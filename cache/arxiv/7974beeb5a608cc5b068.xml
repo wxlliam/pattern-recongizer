@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3ByEbFmdcRy8zt4WWgGH0hDNm/s</id>
+  <title>arXiv Query: search_query=ti:"Congruences for Franel numbers"&amp;id_list=&amp;start=0&amp;max_results=5</title>
+  <updated>2026-12-03T04:42:20Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Congruences+for+Franel+numbers%22&amp;start=0&amp;max_results=5&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1112.1034v11</id>
+    <title>Congruences for Franel numbers</title>
+    <updated>2013-10-29T15:53:47Z</updated>
+    <link href="https://arxiv.org/abs/1112.1034v11" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1112.1034v11" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Franel numbers given by $f_n=\sum_{k=0}^n\binom{n}{k}^3$ ($n=0,1,2,\ldots$) play important roles in both combinatorics and number theory. In this paper we initiate the systematic investigation of fundamental congruences for the Franel numbers. We mainly establish for any prime $p&gt;3$ the following congruences:
+  \begin{align*}\sum_{k=0}^{p-1}(-1)^kf_k&amp;\equiv\left(\frac p3\right)\ \ (\mbox{mod}\ p^2), \\ \sum_{k=0}^{p-1}(-1)^k\,kf_k&amp;\equiv-\frac 23\left(\frac p3\right)\ \ (\mbox{mod}\ p^2), \\ \sum_{k=1}^{p-1}\frac{(-1)^k}kf_k &amp;\equiv0\ \ (\mbox{mod}\ p^2), \\ \sum_{k=1}^{p-1}\frac{(-1)^k}{k^2}f_k&amp;\equiv0\ \ (\mbox{mod}\ p). \end{align*}</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-12-05T19:38:56Z</published>
+    <arxiv:comment>12 pages. Final published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Adv. in Appl. Math. 51(2013), no. 4, 524-535</arxiv:journal_ref>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.03650v1</id>
+    <title>On two congruences involving Franel numbers</title>
+    <updated>2020-02-10T10:53:36Z</updated>
+    <link href="https://arxiv.org/abs/2002.03650v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.03650v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Via symbolic summation method, we establish the following series for $π^2$: \begin{align*} \sum_{k=1}^\infty \frac{H_k-2H_{2k}}{(-3)^k k} = \frac{π^2}{18}, \end{align*} where $H_k=\sum_{j=1}^k 1/j$. We also derive a $p$-adic congruence related to this series. As an application, we prove two congruences involving Franel numbers, one of which was originally conjectured by Sun.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-10T10:53:36Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Ji-Cai Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1201.0617v3</id>
+    <title>Proof of two conjectures of Z.-W. Sun on congruences for Franel numbers</title>
+    <updated>2012-07-21T12:29:37Z</updated>
+    <link href="https://arxiv.org/abs/1201.0617v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1201.0617v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For all nonnegative integers n, the Franel numbers are defined as $$ f_n=\sum_{k=0}^n {n\choose k}^3.$$ We confirm two conjectures of Z.-W. Sun on congruences for Franel numbers: \sum_{k=0}^{n-1}(3k+2)(-1)^k f_k &amp;\equiv 0 \pmod{2n^2}, \sum_{k=0}^{p-1}(3k+2)(-1)^k f_k &amp;\equiv 2p^2 (2^p-1)^2 \pmod{p^5}, where n is a positive integer and p&gt;3 is a prime.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-01-03T12:40:50Z</published>
+    <arxiv:comment>8 pages, minor changes, to appear in Integral Transforms Spec. Funct</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Victor J. W. Guo</name>
+    </author>
+    <arxiv:doi>10.1080/10652469.2012.715160</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10652469.2012.715160" title="doi"/>
+  </entry>
+</feed>

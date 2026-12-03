@@ -1,0 +1,149 @@
+{
+"S7-0007 lueroth-sparse d": {
+"qid": "4a778898299b",
+"hits": []
+},
+"S7-pierce-sparse d": {
+"qid": "81c75d3814f9",
+"hits": []
+},
+"S7-pierce-generic d": {
+"qid": "d0694ed4fe50",
+"hits": []
+},
+"S7-engel-sparse d": {
+"qid": "bdcfdfd9c3a8",
+"hits": []
+},
+"S7-engel-generic d": {
+"qid": "1533fea7d194",
+"hits": []
+},
+"S7-0006 lueroth sqrt3": {
+"qid": "976ac6f7d286",
+"hits": []
+},
+"S7-0006 big terms": {
+"qid": "340e14615016",
+"hits": []
+},
+"S7-0006 c_n": {
+"qid": "5cc064e47945",
+"hits": [
+[
+"A002812",
+"a(n) = 2*a(n-1)^2 - 1, starting a(0) = 2.",
+"as given"
+]
+]
+},
+"S7-0008 pierce squares": {
+"qid": "09bfedbd282e",
+"hits": []
+},
+"S7-0008 roots": {
+"qid": "de97f68812ca",
+"hits": []
+},
+"S7-0008 c=4": {
+"qid": "f4a00eb36b09",
+"hits": []
+},
+"S7-0010 cf fermat": {
+"qid": "c6d0d5fd1f1d",
+"hits": [
+[
+"A048650",
+"Continued fraction for Sum_{m>=0} 1/(2^2^m - 1).",
+"drop first 2"
+]
+]
+},
+"S7-0010 cf mersenne-type": {
+"qid": "76ae061d3b2e",
+"hits": [
+[
+"A048650",
+"Continued fraction for Sum_{m>=0} 1/(2^2^m - 1).",
+"as given"
+]
+]
+},
+"S7-0013 engel": {
+"qid": "97a864aa693d",
+"hits": [
+[
+"A073096",
+"Maximal element in continued fraction for s(n) = sum( k>=n,1/2^(2^k) ).",
+"drop first 1"
+]
+]
+},
+"S7 engel doubled": {
+"qid": "6a0c1a4c78d2",
+"hits": []
+},
+"S7 x^2+x-1 orbit": {
+"qid": "80915e9daa5a",
+"hits": [
+[
+"A005267",
+"a(n) = -1 + a(0)*a(1)*...*a(n-1) with a(0) = 3.",
+"as given"
+],
+[
+"A072880",
+"A recurrence of order 6: a(1)=a(2)=a(3)=a(4)=a(5)=a(6)=1; a(n) = (a(n-1)^2 + a(n-2)^2 + a(",
+"drop first 1"
+],
+[
+"A110389",
+"Integers with mutual residues -1.",
+"drop first 1"
+],
+[
+"A112959",
+"a(1) = a(2) = a(3) = a(4) = a(5) = 1; for n>1: a(n+5) = (a(n))^2 + (a(n+1))^2 + (a(n+2))^2",
+"drop first 1"
+]
+]
+},
+"S7 cahen-type cf c=2": {
+"qid": "3dfa0b81eb85",
+"hits": [
+[
+"A006280",
+"Partial quotients in continued fraction expansion of Cahen's constant.",
+"drop first 1"
+]
+]
+},
+"S7 cahen-type cf c=3": {
+"qid": "d1cdece25249",
+"hits": []
+},
+"S7 sum1/F(3^n) cf": {
+"qid": "3d209c5f15af",
+"hits": []
+},
+"S7 sum1/F(3^n) pierce": {
+"qid": "bbc5b0f346c0",
+"hits": []
+},
+"S7 engel L(2^n)-1 sums": {
+"qid": "177d80c450df",
+"hits": []
+},
+"S7 pierce P+[3^|2n+1]": {
+"qid": "99dc0fb4b703",
+"hits": []
+},
+"S7 engel P-[2^+1|n]": {
+"qid": "c5bfd5422934",
+"hits": []
+},
+"S7 pierce sqrt7": {
+"qid": "a4c2e4452025",
+"hits": []
+}
+}

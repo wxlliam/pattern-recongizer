@@ -1,0 +1,4 @@
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 8.66, "cpu_s": 8.6, "raw_hypotheses": 35718, "ts": "2026-12-03T04:43:09Z"}
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 1.1, "cpu_s": 1.09, "raw_hypotheses": 35718, "ts": "2026-12-03T04:43:18Z"}
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 2.19, "cpu_s": 2.15, "raw_hypotheses": 35718, "ts": "2026-12-03T04:47:36Z"}
+{"strategy": "S3-patterns", "label": "census of pattern classes: record candidates", "wall_s": 2.49, "cpu_s": 2.42, "raw_hypotheses": 35718, "ts": "2026-12-03T04:55:13Z"}

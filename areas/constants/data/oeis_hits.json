@@ -1,0 +1,5517 @@
+{
+"engel:S+[F|2^n]": {
+"qid": "e7afef8306f7",
+"hits": [
+[
+"A001566",
+"a(0) = 3; thereafter, a(n) = a(n-1)^2 - 2.",
+"as given"
+]
+]
+},
+"pierce:S+[F|2^n]": {
+"qid": "f7283c90ef7b",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"as given"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"as given"
+]
+]
+},
+"sylv:S+[F|2^n]": {
+"qid": "196bec3aeb77",
+"hits": [
+[
+"A058635",
+"a(n) = Fibonacci(2^n).",
+"as given"
+]
+]
+},
+"altsylv:S+[F|2^n]": {
+"qid": "ea442fd29d0b",
+"hits": [
+[
+"A304798",
+"Denominators of sign-alternating Egyptian fraction expansion for 1/phi (=(sqrt(5)-1)/2).",
+"as given"
+]
+]
+},
+"lueroth:S+[F|3^n]": {
+"qid": "1607935cb9dd",
+"hits": [
+[
+"A003016",
+"Number of occurrences of n as an entry in rows <= n of Pascal's triangle (A007318).",
+"drop first 3"
+],
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 3"
+],
+[
+"A023575",
+"Number of distinct prime divisors of prime(n)+3.",
+"drop first 3"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"drop first 3"
+],
+[
+"A036452",
+"a(n) = d(d(d(d(n)))), the 4th iterate of number-of-divisors function with initial value of n.",
+"drop first 3"
+]
+]
+},
+"sylv:S+[F|2^n+1]": {
+"qid": "1f80cc3ea2a2",
+"hits": [
+[
+"A192222",
+"a(n) = Fibonacci(2^n + 1).",
+"as given"
+]
+]
+},
+"sylv:S+[F|2^n-1]": {
+"qid": "68876093dbee",
+"hits": [
+[
+"A101342",
+"Fibonacci-Mersenne numbers: a(n) = Fibonacci(2^n-1).",
+"as given"
+]
+]
+},
+"engel:P+[F|2^n-1]": {
+"qid": "0f65be34e98b",
+"hits": [
+[
+"A028259",
+"Engel expansion of the golden ratio, (1 + sqrt(5))/2 = 1.61803... .",
+"as given"
+],
+[
+"A059176",
+"Engel expansion of sqrt(5) = 2.23606...",
+"drop first 1"
+]
+]
+},
+"pierce:P+[F|2^n-1]": {
+"qid": "24d5bf7cbff9",
+"hits": [
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"as given"
+],
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 1"
+]
+]
+},
+"sylv:P+[F|2^n-1]": {
+"qid": "731bd7336172",
+"hits": [
+[
+"A117116",
+"Denominators of an Egyptian Fraction for phi = (1+sqrt(5))/2.",
+"as given"
+]
+]
+},
+"altsylv:P+[F|2^n-1]": {
+"qid": "551fa10de79b",
+"hits": [
+[
+"A304798",
+"Denominators of sign-alternating Egyptian fraction expansion for 1/phi (=(sqrt(5)-1)/2).",
+"as given"
+]
+]
+},
+"sylv:S+[F|3*2^n]": {
+"qid": "fba03561f280",
+"hits": [
+[
+"A079613",
+"a(n) = F(3*2^n) where F(k) denotes the k-th Fibonacci number.",
+"as given"
+],
+[
+"A083523",
+"Smallest Fibonacci number divisible by 2^n.",
+"drop first 1"
+]
+]
+},
+"lueroth:P-[F|F(n)]": {
+"qid": "069ea306b98b",
+"hits": [
+[
+"A052010",
+"Smallest k such that the sum of the digits of n each raised to k-th power is greater than n, or 0 if",
+"drop first 3"
+],
+[
+"A071838",
+"a(n) = Pi(8,3)(n) + Pi(8,5)(n) - Pi(8,1)(n) - Pi(8,7)(n) where Pi(a,b)(x) denotes the number of prim",
+"drop first 3"
+],
+[
+"A096838",
+"Number of primes in the neighborhood of prime(n), the n-th prime in the center with radius ceiling(l",
+"drop first 3"
+],
+[
+"A098396",
+"Number of primes that are not less than prime(n)-Log2(n) and not greater than prime(n)+Log2(n), wher",
+"drop first 3"
+],
+[
+"A098397",
+"Number of primes that are not less than prime(n)-Log2(prime(n)) and not greater than prime(n)+Log2(p",
+"drop first 3"
+]
+]
+},
+"cf:S-[F|L(n)]": {
+"qid": "0f6794cf0e6a",
+"hits": [
+[
+"A236325",
+"a(n) = |{0 < k < n: m = phi(k)/2 + phi(n-k)/12 is an integer with m! + prime(m) prime}|, where phi(.",
+"drop first 3"
+]
+]
+},
+"lueroth:P-[F|n!]": {
+"qid": "dcabaef879bf",
+"hits": [
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"as given"
+],
+[
+"A036444",
+"Integer-sided squares, no more than a(n) of any size, can tile the square with side n.",
+"as given"
+],
+[
+"A036452",
+"a(n) = d(d(d(d(n)))), the 4th iterate of number-of-divisors function with initial value of n.",
+"as given"
+],
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"as given"
+],
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"as given"
+]
+]
+},
+"lueroth:S+[F|n^2]": {
+"qid": "c0f198de47be",
+"hits": [
+[
+"A126433",
+"Class+ number of prime(n) according to the Erd\u0151s-Selfridge classification of primes.",
+"drop first 3"
+],
+[
+"A340382",
+"Lexicographically earliest  infinite sequence such that a(i) = a(j) => A278222(A291759(i)) = A278222",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[F|n^2]": {
+"qid": "114d031ecfcb",
+"hits": [
+[
+"A082065",
+"Greatest common prime-divisor of phi(n)=A000010(n) and sigma(2,n) = A001157(n); a(n) = 1 if no commo",
+"drop first 1"
+],
+[
+"A023575",
+"Number of distinct prime divisors of prime(n)+3.",
+"drop first 2"
+],
+[
+"A025452",
+"Number of partitions of n into 8 nonnegative cubes.",
+"drop first 2"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"drop first 2"
+],
+[
+"A036444",
+"Integer-sided squares, no more than a(n) of any size, can tile the square with side n.",
+"drop first 2"
+]
+]
+},
+"cf:P-[F|T(n)]": {
+"qid": "89398ee30ed2",
+"hits": [
+[
+"A063014",
+"Number of solutions to n^2 = b^2 + c^2 (with c >= b >= 0).",
+"drop first 3"
+]
+]
+},
+"cf:S+[F|n]": {
+"qid": "caedced79034",
+"hits": [
+[
+"A079587",
+"Continued fraction expansion of Sum_{k>=1} 1/F(k) where F(k) is the k-th Fibonacci number A000045(k)",
+"as given"
+]
+]
+},
+"cf:S+[F|2n+1]": {
+"qid": "d8c4576a2bb0",
+"hits": [
+[
+"A190649",
+"Continued fraction expansion of the constant A153387.",
+"as given"
+]
+]
+},
+"pierce:P+[F|2n]": {
+"qid": "7130e210d815",
+"hits": [
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"as given"
+],
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 1"
+]
+]
+},
+"pierce:P-[F|2n]": {
+"qid": "9845a7d81452",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 3"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[L|2^n]": {
+"qid": "2e6c35290d82",
+"hits": [
+[
+"A086286",
+"Smallest prime factor of 7-smooth numbers.",
+"drop first 3"
+]
+]
+},
+"pierce:P-[L|2^n]": {
+"qid": "422b3ff34bf3",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 3"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"drop first 3"
+]
+]
+},
+"pierce:P+[L|2^n+1]": {
+"qid": "9b1bafd78c50",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 2"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"drop first 2"
+]
+]
+},
+"sylv:S+[L|2^n-1]": {
+"qid": "62635fd96d93",
+"hits": [
+[
+"A230600",
+"a(n) = Lucas(2^n - 1).",
+"drop first 1"
+]
+]
+},
+"lueroth:S-[L|3*2^n]": {
+"qid": "2182bed0d1c4",
+"hits": [
+[
+"A130635",
+"Additive persistence of factorial numbers.",
+"drop first 1"
+],
+[
+"A374383",
+"Triangle T(n, k), n > 0, k = 0..n-1, read by rows; T(n, k) is the least base b >= 2 where n and k ha",
+"drop first 1"
+],
+[
+"A130633",
+"Additive persistence of Fibonacci numbers.",
+"drop first 2"
+],
+[
+"A087896",
+"Least prime p such that n^p - (n-1)^p is composite.",
+"drop first 3"
+],
+[
+"A164886",
+"(Length of preperiodic part) + (length of cycle) of trajectory of n under iteration of the base-2 Ka",
+"drop first 3"
+]
+]
+},
+"lueroth:P-[L|n!]": {
+"qid": "47d8663f88ef",
+"hits": [
+[
+"A240666",
+"Least k such that k^m == -1 (mod prime(n)) has a solution for some m.",
+"drop first 3"
+]
+]
+},
+"engel:S+[P|2^n]": {
+"qid": "2694be60cee6",
+"hits": [
+[
+"A003423",
+"a(n) = a(n-1)^2 - 2, with a(0) = 6.",
+"drop first 1"
+]
+]
+},
+"pierce:S+[P|2^n]": {
+"qid": "f1d496abe728",
+"hits": [
+[
+"A006275",
+"Pierce expansion of sqrt(2) - 1.",
+"drop first 1"
+]
+]
+},
+"sylv:S+[P|2^n]": {
+"qid": "fa492450eafa",
+"hits": [
+[
+"A051009",
+"Reduced denominators of Newton's iteration for sqrt(2).",
+"as given"
+]
+]
+},
+"pierce:P+[P|2^n-1]": {
+"qid": "168a93ee3ac4",
+"hits": [
+[
+"A006275",
+"Pierce expansion of sqrt(2) - 1.",
+"drop first 1"
+]
+]
+},
+"sylv:S+[Q|2^n]": {
+"qid": "83fff98f5866",
+"hits": [
+[
+"A003423",
+"a(n) = a(n-1)^2 - 2, with a(0) = 6.",
+"drop first 1"
+]
+]
+},
+"lueroth:P+[Q|2^n-1]": {
+"qid": "24a1aebe3a22",
+"hits": [
+[
+"A169818",
+"Rank of n-th prime as defined in A177854.",
+"drop first 1"
+],
+[
+"A174886",
+"2^a(n)=A105154(n).",
+"drop first 1"
+],
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 2"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"drop first 2"
+],
+[
+"A074592",
+"Smallest prime factors of numbers that are not prime powers.",
+"drop first 2"
+]
+]
+},
+"lueroth:S-[Q|n!]": {
+"qid": "91be10e87891",
+"hits": [
+[
+"A000195",
+"a(n) = floor(log(n)).",
+"drop first 2"
+],
+[
+"A000520",
+"Nearest integer to log_10(n).",
+"drop first 2"
+],
+[
+"A001069",
+"Log2*(n) (version 2): take log_2 of n this many times to get a number < 2.",
+"drop first 2"
+],
+[
+"A004218",
+"a(n) = log_10(n) rounded up.",
+"drop first 2"
+],
+[
+"A007395",
+"Constant sequence: the all 2's sequence.",
+"drop first 2"
+]
+]
+},
+"cf:P+[Q|2n+1]": {
+"qid": "ee0bf98ea24d",
+"hits": [
+[
+"A335191",
+"Number of Heronian triangles with perimeter A335103(n) whose smallest side length is a square.",
+"drop first 3"
+]
+]
+},
+"cf:S+[Q|2n]": {
+"qid": "e368a5a1cacd",
+"hits": [
+[
+"A341406",
+"Run lengths of the bits in A308092, read in binary.",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[Q|2n]": {
+"qid": "477916357533",
+"hits": [
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"drop first 3"
+],
+[
+"A085398",
+"Let Cn(x) be the n-th cyclotomic polynomial; a(n) is the least k>1 such that Cn(k) is prime.",
+"drop first 3"
+],
+[
+"A112763",
+"Smallest prime factor of the n-th 5-smooth number.",
+"drop first 3"
+],
+[
+"A161872",
+"Smallest unhappy number in base n (or 0 if no unhappy numbers in the base).",
+"drop first 3"
+],
+[
+"A181696",
+"Number of iterations p -> ap+b needed to get a composite number, starting with p=prime(n) and the le",
+"drop first 3"
+]
+]
+},
+"pierce:P+[U31|2^n+1]": {
+"qid": "b8e5aaa0011a",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"drop first 2"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"drop first 2"
+]
+]
+},
+"cf:P+[U31|2^n-1]": {
+"qid": "d14ea7c9e7e7",
+"hits": [
+[
+"A076558",
+"a(n) = r * min(e_1, ..., e_r), where n = p_1^e_1 . .... p_r^e_r is the canonical prime factorization",
+"drop first 3"
+],
+[
+"A121382",
+"Number of ways of writing n as x*y*z, with x <= y <= z and gcd(x,y) = gcd(y,z) = 1.",
+"drop first 3"
+],
+[
+"A277446",
+"Longest partition of the binary digits of n read from left to right into contiguous blocks so that t",
+"drop first 3"
+],
+[
+"A304465",
+"If n is prime, set a(n) = 1. Otherwise, start with the multiset of prime factors of n, and given a m",
+"drop first 3"
+],
+[
+"A304687",
+"Start with the multiset of prime multiplicities of n. Given a multiset, take the multiset of its mul",
+"drop first 3"
+]
+]
+},
+"lueroth:P-[U31|3*2^n]": {
+"qid": "12c904a3b8c8",
+"hits": [
+[
+"A082091",
+"a(n) = one more than the number of iterations of A005361 needed to reach 1 from the starting value n",
+"as given"
+],
+[
+"A127656",
+"Lengths of the exponential aliquot sequences.",
+"as given"
+],
+[
+"A278744",
+"Number of steps (modular reductions) in calculating the GCD of n-th consecutive primes p(n) and p(n+",
+"as given"
+],
+[
+"A346213",
+"Number of iterations of A000688 needed to reach 1 starting at n (n is counted).",
+"as given"
+],
+[
+"A023575",
+"Number of distinct prime divisors of prime(n)+3.",
+"drop first 3"
+]
+]
+},
+"lueroth:P-[U31|n!]": {
+"qid": "74c7c531d559",
+"hits": [
+[
+"A072865",
+"Smallest k > 1 dividing tau(k*n) (cf. A000005).",
+"drop first 2"
+]
+]
+},
+"sylv:S+[V31|2^n-1]": {
+"qid": "0e49b1f02428",
+"hits": [
+[
+"A230602",
+"a(n) = Lucas(2^n - 2).",
+"as given"
+]
+]
+},
+"cf:P-[V31|3*2^n]": {
+"qid": "fa6d891417a9",
+"hits": [
+[
+"A014491",
+"a(n) = gcd(n, 2^n - 1).",
+"drop first 3"
+],
+[
+"A031178",
+"Periods of sum of cubes of digits iterated until the sequence becomes periodic.",
+"drop first 3"
+],
+[
+"A058663",
+"a(n) = gcd(n-1, n-phi(n)).",
+"drop first 3"
+],
+[
+"A058665",
+"a(n) = gcd(n+1, n-phi(n)).",
+"drop first 3"
+],
+[
+"A060268",
+"Distance of 2n from the closest prime.",
+"drop first 3"
+]
+]
+},
+"engel:S+[U41|2^n]": {
+"qid": "6dc3339af6d2",
+"hits": [
+[
+"A003010",
+"A Lucas-Lehmer sequence: a(0) = 4; for n>0, a(n) = a(n-1)^2 - 2.",
+"as given"
+]
+]
+},
+"pierce:S+[U41|2^n]": {
+"qid": "00ab14dfc7e1",
+"hits": [
+[
+"A219506",
+"Pierce expansion of 2 - sqrt(3).",
+"as given"
+]
+]
+},
+"sylv:S+[U41|2^n]": {
+"qid": "f8550723d3d3",
+"hits": [
+[
+"A071579",
+"a(n) = 2*a(n-1)*A002812(n-1), starting a(0)=1.",
+"as given"
+]
+]
+},
+"engel:P-[U41|2^n-1]": {
+"qid": "417a4acd0aed",
+"hits": [
+[
+"A028257",
+"Engel expansion of sqrt(3).",
+"drop first 2"
+]
+]
+},
+"pierce:P+[U41|n]": {
+"qid": "e8dff2572b69",
+"hits": [
+[
+"A219506",
+"Pierce expansion of 2 - sqrt(3).",
+"drop first 1"
+]
+]
+},
+"pierce:P-[U41|n]": {
+"qid": "bb7dfcd8fbd8",
+"hits": [
+[
+"A219506",
+"Pierce expansion of 2 - sqrt(3).",
+"drop first 3"
+]
+]
+},
+"cf:P-[V41|2^n-1]": {
+"qid": "a88a9e41aca4",
+"hits": [
+[
+"A030360",
+"Length of n-th run of digit 2 in A030353.",
+"drop first 2"
+],
+[
+"A111625",
+"n divided by the second lower diagonal of A109626 & 3/2 -> 2.",
+"drop first 3"
+],
+[
+"A275888",
+"First differences of A275884.",
+"drop first 3"
+]
+]
+},
+"cf:S-[V41|n^2]": {
+"qid": "8fdc585def2b",
+"hits": [
+[
+"A255826",
+"a(n) = n for n < 6; a(6n) = a(n); if every 6th term (a(6), a(12), a(18),...) is deleted, this gives ",
+"drop first 3"
+]
+]
+},
+"cf:S-[V41|T(n)]": {
+"qid": "793be761b693",
+"hits": [
+[
+"A282749",
+"Triangle read by rows: T(n,k) is the number of partitions of n into k parts x_1, x_2, ..., x_k such ",
+"drop first 3"
+]
+]
+},
+"engel:S+[U3m1|2^n]": {
+"qid": "b690a54cc51f",
+"hits": [
+[
+"A319749",
+"a(n) is the numerator of the Heron sequence with h(0)=3.",
+"as given"
+]
+]
+},
+"sylv:S+[U3m1|2^n]": {
+"qid": "0d12fbe7a67d",
+"hits": [
+[
+"A319750",
+"a(n) is the denominator of the Heron sequence with h(0) = 3.",
+"as given"
+]
+]
+},
+"lueroth:S-[U3m1|3^n]": {
+"qid": "122e513a03f9",
+"hits": [
+[
+"A081412",
+"Largest prime divisors of differences between consecutive primes.",
+"drop first 1"
+],
+[
+"A104230",
+"Minimal number of primes needed to sum to n^2.",
+"drop first 1"
+],
+[
+"A179938",
+"Third largest prime factor of numbers that are divisible by at least three different primes (A000977",
+"drop first 1"
+],
+[
+"A369377",
+"a(n) is the number of elements p(j) < j (left displacements) in the n-th permutation in lexicographi",
+"drop first 1"
+],
+[
+"A036450",
+"a(n) = d(d(d(n))), the 3rd iterate of the number-of-divisors function with an initial value of n.",
+"drop first 2"
+]
+]
+},
+"lueroth:P+[U3m1|n^2]": {
+"qid": "1710597dc48d",
+"hits": [
+[
+"A006839",
+"Minimum of largest partial quotient of continued fraction for k/n, (k,n) = 1.",
+"drop first 3"
+],
+[
+"A008335",
+"Number of distinct primes dividing p+1 as p runs through the primes.",
+"drop first 3"
+],
+[
+"A053812",
+"Exponents occurring in A053810.",
+"drop first 3"
+],
+[
+"A060500",
+"a(n) = number of drops in the n-th permutation of list A060118; the average of digits (where \"digits",
+"drop first 3"
+],
+[
+"A064656",
+"Length of n-th run of odd numbers in A064413.",
+"drop first 3"
+]
+]
+},
+"lueroth:S-[V3m1|2^n]": {
+"qid": "be66c1a331a1",
+"hits": [
+[
+"A359477",
+"a(n) = 2^m(n), where m(n) is the number of distinct primes, neither 2 nor 7, dividing A359476(n).",
+"drop first 2"
+],
+[
+"A082508",
+"Differences between consecutive primes that are powers of 2 in order of their appearance. Difference",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[V3m1|T(n)]": {
+"qid": "6936ce5f27a9",
+"hits": [
+[
+"A080942",
+"Number of divisors of n that are also suffixes of n in binary representation.",
+"drop first 2"
+],
+[
+"A126306",
+"a(n) = number of double-rises (UU-subsequences) in the n-th Dyck path encoded by A014486(n).",
+"drop first 2"
+],
+[
+"A209323",
+"Values of omega(n) (A001221) as n runs through the triprimes (A014612).",
+"drop first 2"
+],
+[
+"A249615",
+"Number of non-singleton blocks in the n-th set partition (A231428).",
+"drop first 2"
+],
+[
+"A294087",
+"Least prime p_k such that (p_k)^n has p_{k+1} as substring.",
+"drop first 2"
+]
+]
+},
+"cf:S+[J|2^n]": {
+"qid": "6a38c97d7ad7",
+"hits": [
+[
+"A083019",
+"Number of common divisors of n and F(n) where F(n) denotes the n-th Fibonacci number.",
+"drop first 3"
+]
+]
+},
+"cf:S-[J|2^n]": {
+"qid": "475c7a9fca2e",
+"hits": [
+[
+"A088422",
+"Number of primes in arithmetic progression starting with 7 and with d=2n.",
+"drop first 3"
+]
+]
+},
+"sylv:S+[J|2^n+1]": {
+"qid": "0c6a68a951ec",
+"hits": [
+[
+"A006485",
+"a(n) = (2^(2^n + 1) + 1)/3.",
+"as given"
+]
+]
+},
+"lueroth:S-[J|2^n+1]": {
+"qid": "79bdc6afb7fd",
+"hits": [
+[
+"A099910",
+"Number of distinct prime-factors of ((prime(n)*(prime(n+1)-1)+(prime(n)-1)*prime(n+1))/2).",
+"drop first 1"
+]
+]
+},
+"lueroth:S+[J|n!]": {
+"qid": "f4c152708994",
+"hits": [
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 2"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"drop first 2"
+],
+[
+"A036444",
+"Integer-sided squares, no more than a(n) of any size, can tile the square with side n.",
+"drop first 2"
+],
+[
+"A036452",
+"a(n) = d(d(d(d(n)))), the 4th iterate of number-of-divisors function with initial value of n.",
+"drop first 2"
+],
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"drop first 2"
+]
+]
+},
+"lueroth:S-[J|n!]": {
+"qid": "76eb69ab2401",
+"hits": [
+[
+"A045870",
+"Number of times the digits are repeated in A045869.",
+"as given"
+],
+[
+"A333657",
+"a(n) is the number of convex polyhedra whose faces are regular polygons and whose largest face is an",
+"as given"
+],
+[
+"A000195",
+"a(n) = floor(log(n)).",
+"drop first 1"
+],
+[
+"A000520",
+"Nearest integer to log_10(n).",
+"drop first 1"
+],
+[
+"A004218",
+"a(n) = log_10(n) rounded up.",
+"drop first 1"
+]
+]
+},
+"lueroth:P+[J|n]": {
+"qid": "bb9710d4486e",
+"hits": [
+[
+"A111145",
+"Length of the Cunningham chain initiated by the n-th Sophie Germain prime.",
+"as given"
+],
+[
+"A374383",
+"Triangle T(n, k), n > 0, k = 0..n-1, read by rows; T(n, k) is the least base b >= 2 where n and k ha",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[J|2n]": {
+"qid": "65d37094499c",
+"hits": [
+[
+"A080942",
+"Number of divisors of n that are also suffixes of n in binary representation.",
+"drop first 2"
+],
+[
+"A087976",
+"a(n) = A001221(A025586(n)), the number of distinct prime-factors of maximal term in 3x+1 iteration l",
+"drop first 2"
+],
+[
+"A094916",
+"a(1) = 1; for n > 1, a(n) = curling number of (b(1),...,b(n-1)), where b() = Fibonacci word A003849 ",
+"drop first 2"
+],
+[
+"A097295",
+"Length of longest non-overlapping repeated subword of n in binary representation.",
+"drop first 2"
+],
+[
+"A099812",
+"Number of distinct primes dividing 2n (i.e., omega(2n)).",
+"drop first 2"
+]
+]
+},
+"engel:S+[2^|2^n]": {
+"qid": "03300111c957",
+"hits": [
+[
+"A165420",
+"a(1) = 1, a(2) = 2, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A171163",
+"Number of children at height n in a doubly logarithmic tree. Leaves are at height 0.",
+"as given"
+],
+[
+"A001146",
+"a(n) = 2^(2^n).",
+"drop first 1"
+],
+[
+"A165422",
+"a(1) = 1, a(2) = 4, a(n) = product of the previous terms for n >= 3.",
+"drop first 2"
+]
+]
+},
+"sylv:S+[2^|2^n]": {
+"qid": "ed2cccd2624f",
+"hits": [
+[
+"A001146",
+"a(n) = 2^(2^n).",
+"as given"
+],
+[
+"A165420",
+"a(1) = 1, a(2) = 2, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A171163",
+"Number of children at height n in a doubly logarithmic tree. Leaves are at height 0.",
+"as given"
+],
+[
+"A165422",
+"a(1) = 1, a(2) = 4, a(n) = product of the previous terms for n >= 3.",
+"drop first 1"
+]
+]
+},
+"cf:S+[2^|3^n]": {
+"qid": "22c0f6f8b572",
+"hits": [
+[
+"A347589",
+"Continued fraction for Sum_{k>=0} 1/2^(3^k).",
+"as given"
+]
+]
+},
+"lueroth:S-[2^|3^n]": {
+"qid": "d8dd7ed21374",
+"hits": [
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 3"
+],
+[
+"A023575",
+"Number of distinct prime divisors of prime(n)+3.",
+"drop first 3"
+],
+[
+"A025452",
+"Number of partitions of n into 8 nonnegative cubes.",
+"drop first 3"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"drop first 3"
+],
+[
+"A036444",
+"Integer-sided squares, no more than a(n) of any size, can tile the square with side n.",
+"drop first 3"
+]
+]
+},
+"cf:S+[2^|2^n+1]": {
+"qid": "78177928adec",
+"hits": [
+[
+"A235063",
+"Continued fraction expansion of Sum(i=1..inf, 1/2^(2^i+1) ).",
+"as given"
+]
+]
+},
+"engel:S+[2^|2^n-1]": {
+"qid": "0b11da26b44f",
+"hits": [
+[
+"A001146",
+"a(n) = 2^(2^n).",
+"as given"
+],
+[
+"A165420",
+"a(1) = 1, a(2) = 2, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A171163",
+"Number of children at height n in a doubly logarithmic tree. Leaves are at height 0.",
+"as given"
+],
+[
+"A165422",
+"a(1) = 1, a(2) = 4, a(n) = product of the previous terms for n >= 3.",
+"drop first 1"
+]
+]
+},
+"pierce:S+[2^|2^n-1]": {
+"qid": "3bb46a5466e9",
+"hits": [
+[
+"A283526",
+"Pierce expansion of the number Sum_{k >= 1} 1/(2^(2^k - 1)).",
+"as given"
+]
+]
+},
+"sylv:S+[2^|2^n-1]": {
+"qid": "f0eeda091301",
+"hits": [
+[
+"A058891",
+"a(n) = 2^(2^(n-1) - 1).",
+"as given"
+]
+]
+},
+"engel:S+[2^|3*2^n]": {
+"qid": "c276114511bf",
+"hits": [
+[
+"A165426",
+"a(1) = 1, a(2) = 8, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A167182",
+"a(0) = 1, a(1) = 2; for n >= 2, a(n) = 2^A042950(n-2).",
+"drop first 1"
+]
+]
+},
+"sylv:S+[2^|3*2^n]": {
+"qid": "1639ccbc7719",
+"hits": [
+[
+"A165426",
+"a(1) = 1, a(2) = 8, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A167182",
+"a(0) = 1, a(1) = 2; for n >= 2, a(n) = 2^A042950(n-2).",
+"as given"
+]
+]
+},
+"cf:S+[2^|F(n)]": {
+"qid": "dea7ba6ddb7d",
+"hits": [
+[
+"A006518",
+"Continued fraction for Sum_{k >= 2} 2^(-Fibonacci(k)).",
+"as given"
+]
+]
+},
+"engel:S+[2^|F(n)]": {
+"qid": "869543c07824",
+"hits": [
+[
+"A000301",
+"a(n) = a(n-1)*a(n-2) with a(0) = 1, a(1) = 2; also a(n) = 2^Fibonacci(n).",
+"drop first 1"
+]
+]
+},
+"engel:S+[2^|L(n)]": {
+"qid": "1aa370ad3a45",
+"hits": [
+[
+"A230900",
+"a(n) = 2^Lucas(n).",
+"drop first 3"
+]
+]
+},
+"lueroth:P+[2^|L(n)]": {
+"qid": "1e06163b07e4",
+"hits": [
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 2"
+],
+[
+"A062501",
+"Number of distinct prime divisors of the nonprimes (including 1).",
+"drop first 2"
+],
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"drop first 2"
+],
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"drop first 2"
+],
+[
+"A072814",
+"Smallest exponents of perfect powers: A001597(n)=A072813(n)^a(n).",
+"drop first 2"
+]
+]
+},
+"cf:S+[2^|n!]": {
+"qid": "fd02861454ab",
+"hits": [
+[
+"A317413",
+"Continued fraction for binary expansion of Liouville's number interpreted in base 2 (A092874).",
+"as given"
+]
+]
+},
+"lueroth:S-[2^|n!]": {
+"qid": "ed1ba22d2eeb",
+"hits": [
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"drop first 2"
+],
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"drop first 2"
+],
+[
+"A161872",
+"Smallest unhappy number in base n (or 0 if no unhappy numbers in the base).",
+"drop first 2"
+],
+[
+"A161966",
+"Primes in A161849 in order of appearance.",
+"drop first 2"
+],
+[
+"A329614",
+"Smallest prime factor of the number of divisors of A108951(n).",
+"drop first 2"
+]
+]
+},
+"engel:S+[2^|n^2]": {
+"qid": "12f648f62eda",
+"hits": [
+[
+"A004171",
+"a(n) = 2^(2n+1).",
+"as given"
+],
+[
+"A081294",
+"Expansion of (1-2*x)/(1-4*x).",
+"as given"
+],
+[
+"A081654",
+"a(n) = 2*4^n - 0^n.",
+"drop first 1"
+]
+]
+},
+"engel:S+[2^|T(n)]": {
+"qid": "39670ed30678",
+"hits": [
+[
+"A000079",
+"Powers of 2: a(n) = 2^n.",
+"as given"
+],
+[
+"A011782",
+"Coefficients of expansion of (1-x)/(1-2*x) in powers of x.",
+"as given"
+],
+[
+"A034008",
+"a(n) = floor(2^|n-1|/2). Or: 1, 0, followed by powers of 2.",
+"as given"
+],
+[
+"A050732",
+"Numbers of form 2^k (for values of k see A050723) containing no pair of consecutive equal digits (pr",
+"as given"
+],
+[
+"A090129",
+"Smallest exponent such that -1 + 3^a(n) is divisible by 2^n.",
+"as given"
+]
+]
+},
+"cf:P+[2^|n]": {
+"qid": "23cfe20f9f57",
+"hits": [
+[
+"A079674",
+"Continued fraction expansion of Product_{k>=1} (1 + 1/2^k) = 2.384231029031371...",
+"as given"
+]
+]
+},
+"engel:P+[2^|n]": {
+"qid": "6ccc4cc67361",
+"hits": [
+[
+"A000225",
+"a(n) = 2^n - 1. (Sometimes called Mersenne numbers, although that name is usually reserved for A0013",
+"as given"
+],
+[
+"A060152",
+"Nim-factorial(a(n))=1.",
+"as given"
+],
+[
+"A088041",
+"Smallest k such that k^4 - 1 is divisible by an n-th power, k > 1.",
+"as given"
+],
+[
+"A126646",
+"a(n) = 2^(n+1) - 1.",
+"as given"
+],
+[
+"A153010",
+"Indices of A153007 where the entry equals zero.",
+"as given"
+]
+]
+},
+"cf:P-[2^|n]": {
+"qid": "98a26913efb6",
+"hits": [
+[
+"A048652",
+"Continued fraction for Product_{k >= 1} (1-1/2^k) (Cf. A048651).",
+"as given"
+],
+[
+"A065021",
+"Duplicate of A048652.",
+"as given"
+]
+]
+},
+"engel:P+[2^|2n+1]": {
+"qid": "08f73d246fb6",
+"hits": [
+[
+"A267851",
+"Decimal representation of the n-th iteration of the \"Rule 229\" elementary cellular automaton startin",
+"drop first 1"
+],
+[
+"A002446",
+"a(n) = 2^(2*n+1) - 2.",
+"drop first 2"
+]
+]
+},
+"cf:P-[2^|2n+1]": {
+"qid": "f4b9ccab4877",
+"hits": [
+[
+"A079674",
+"Continued fraction expansion of Product_{k>=1} (1 + 1/2^k) = 2.384231029031371...",
+"as given"
+]
+]
+},
+"pierce:P-[2^|2n+1]": {
+"qid": "27c31516932b",
+"hits": [
+[
+"A002446",
+"a(n) = 2^(2*n+1) - 2.",
+"drop first 1"
+],
+[
+"A267851",
+"Decimal representation of the n-th iteration of the \"Rule 229\" elementary cellular automaton startin",
+"drop first 2"
+]
+]
+},
+"engel:P+[2^|2n]": {
+"qid": "64ef780f867d",
+"hits": [
+[
+"A024036",
+"a(n) = 4^n - 1.",
+"as given"
+],
+[
+"A103454",
+"a(n) = 0^n + 4^n - 1.",
+"as given"
+],
+[
+"A267596",
+"Decimal representation of the n-th iteration of the \"Rule 173\" elementary cellular automaton startin",
+"drop first 1"
+]
+]
+},
+"pierce:P-[2^|2n]": {
+"qid": "c00341a879c4",
+"hits": [
+[
+"A103454",
+"a(n) = 0^n + 4^n - 1.",
+"as given"
+],
+[
+"A024036",
+"a(n) = 4^n - 1.",
+"drop first 1"
+],
+[
+"A267596",
+"Decimal representation of the n-th iteration of the \"Rule 173\" elementary cellular automaton startin",
+"drop first 2"
+]
+]
+},
+"engel:S+[3^|2^n]": {
+"qid": "6d9a2e791705",
+"hits": [
+[
+"A165421",
+"a(1) = 1, a(2) = 3, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A011764",
+"a(n) = 3^(2^n) (or: write in base 3, read in base 9).",
+"drop first 1"
+],
+[
+"A165427",
+"a(1) = 1, a(2) = 9, a(n) = product of the previous terms for n >= 3.",
+"drop first 2"
+]
+]
+},
+"sylv:S+[3^|2^n]": {
+"qid": "33d7292a866f",
+"hits": [
+[
+"A011764",
+"a(n) = 3^(2^n) (or: write in base 3, read in base 9).",
+"as given"
+],
+[
+"A165421",
+"a(1) = 1, a(2) = 3, a(n) = product of the previous terms for n >= 3.",
+"as given"
+],
+[
+"A165427",
+"a(1) = 1, a(2) = 9, a(n) = product of the previous terms for n >= 3.",
+"drop first 1"
+]
+]
+},
+"cf:S+[3^|3^n]": {
+"qid": "a051e9087681",
+"hits": [
+[
+"A061678",
+"Continued fraction for Sum_{k>=0} 1/3^(3^k).",
+"as given"
+]
+]
+},
+"cf:P+[3^|3^n]": {
+"qid": "d011e0b44a15",
+"hits": [
+[
+"A046214",
+"First denominator and then numerator of 1/2-Pascal triangle (by row).",
+"drop first 1"
+]
+]
+},
+"pierce:S+[3^|2^n-1]": {
+"qid": "fcc47c3e24ec",
+"hits": [
+[
+"A283874",
+"The Pierce expansion of the number Sum_{k>=1} 1/3^((2^k) - 1).",
+"as given"
+]
+]
+},
+"sylv:S+[3^|2^n-1]": {
+"qid": "c7cabcfe2295",
+"hits": [
+[
+"A398565",
+"a(n) = 3^(2^n - 1).",
+"as given"
+]
+]
+},
+"lueroth:S+[3^|2^n-1]": {
+"qid": "2383ba49a4fa",
+"hits": [
+[
+"A387542",
+"a(n) is the distance from the n-th term of A386482 to the nearest term of A386482 coprime to it.",
+"as given"
+],
+[
+"A023575",
+"Number of distinct prime divisors of prime(n)+3.",
+"drop first 2"
+],
+[
+"A053619",
+"a(n) = round(n/(log(n)-1) - pi(n)).",
+"drop first 2"
+],
+[
+"A053812",
+"Exponents occurring in A053810.",
+"drop first 2"
+],
+[
+"A060500",
+"a(n) = number of drops in the n-th permutation of list A060118; the average of digits (where \"digits",
+"drop first 2"
+]
+]
+},
+"engel:S+[3^|F(n)]": {
+"qid": "7861a6c2c2d8",
+"hits": [
+[
+"A010098",
+"a(n) = a(n-1)*a(n-2) with a(0)=1, a(1)=3.",
+"drop first 1"
+]
+]
+},
+"cf:S+[3^|n!]": {
+"qid": "dc7ca2a5a43a",
+"hits": [
+[
+"A317414",
+"Continued fraction for ternary expansion of Liouville's number interpreted in base 3 (A012245).",
+"as given"
+]
+]
+},
+"engel:S+[3^|n^2]": {
+"qid": "5f55a1cf6411",
+"hits": [
+[
+"A013708",
+"a(n) = 3^(2*n+1).",
+"as given"
+],
+[
+"A102518",
+"a(n) = Sum_{k=0..n} binomial(n, k) * Sum_{j=0..k} binomial(3k, 3j).",
+"as given"
+]
+]
+},
+"engel:S+[3^|T(n)]": {
+"qid": "95e48731b147",
+"hits": [
+[
+"A000244",
+"Powers of 3: a(n) = 3^n.",
+"as given"
+],
+[
+"A133494",
+"Diagonal of the array of iterated differences of A047848.",
+"as given"
+],
+[
+"A140429",
+"a(n) = floor(3^(n-1)).",
+"as given"
+],
+[
+"A155734",
+"Binomial transform of A154879.",
+"as given"
+],
+[
+"A354269",
+"Numbers b such that b^(11-1) == 1 (mod 11^2) and b^(1006003-1) == 1 (mod 1006003^2), i.e., common Wi",
+"as given"
+]
+]
+},
+"engel:P+[3^|n]": {
+"qid": "ed92842f3a69",
+"hits": [
+[
+"A024023",
+"a(n) = 3^n - 1.",
+"as given"
+],
+[
+"A103453",
+"a(n) = 0^n + 3^n - 1.",
+"as given"
+]
+]
+},
+"pierce:P-[3^|n]": {
+"qid": "9edb1ff786b7",
+"hits": [
+[
+"A103453",
+"a(n) = 0^n + 3^n - 1.",
+"as given"
+],
+[
+"A024023",
+"a(n) = 3^n - 1.",
+"drop first 1"
+]
+]
+},
+"engel:P+[3^|2n]": {
+"qid": "f62ad0bf38ef",
+"hits": [
+[
+"A024101",
+"a(n) = 9^n-1.",
+"as given"
+]
+]
+},
+"pierce:P-[3^|2n]": {
+"qid": "99ed3aaa2197",
+"hits": [
+[
+"A024101",
+"a(n) = 9^n-1.",
+"drop first 1"
+]
+]
+},
+"cf:S+[2^+1|2^n]": {
+"qid": "93d5c673ef3f",
+"hits": [
+[
+"A048650",
+"Continued fraction for Sum_{m>=0} 1/(2^2^m - 1).",
+"drop first 2"
+]
+]
+},
+"lueroth:P+[2^+1|3^n]": {
+"qid": "88a4dafba5c1",
+"hits": [
+[
+"A159580",
+"Integral quotients occur consecutively this many times (in sequence associated with A051838 and A116",
+"as given"
+]
+]
+},
+"sylv:S+[2^+1|2^n-1]": {
+"qid": "85c67366d36a",
+"hits": [
+[
+"A332203",
+"a(n) = 2^(2^n-1) + 1.",
+"as given"
+]
+]
+},
+"engel:P-[2^+1|2^n-1]": {
+"qid": "4e85ff8544b9",
+"hits": [
+[
+"A073096",
+"Maximal element in continued fraction for s(n) = sum( k>=n,1/2^(2^k) ).",
+"drop first 1"
+]
+]
+},
+"cf:S-[2^+1|3*2^n]": {
+"qid": "5ab3956ea971",
+"hits": [
+[
+"A025454",
+"Number of partitions of n into 10 nonnegative cubes.",
+"drop first 1"
+],
+[
+"A030422",
+"Length of n-th run of digit 3 in A030413.",
+"drop first 1"
+],
+[
+"A037805",
+"Number of i such that d(i) < d(i-1), where Sum_{i=0..m} d(i)*7^i is the base-7 representation of n.",
+"drop first 1"
+],
+[
+"A058188",
+"Number of primes between prime(n) and prime(n) + sqrt(prime(n)), where prime(n) is the n-th prime.",
+"drop first 1"
+],
+[
+"A284259",
+"a(n) = number of distinct prime factors of n that are < the square of smallest prime factor of n, a(",
+"drop first 1"
+]
+]
+},
+"lueroth:P-[2^+1|T(n)]": {
+"qid": "ce80dfa75864",
+"hits": [
+[
+"A076882",
+"pi(n) - ceiling(n / log(n)), where pi(n) = the number of primes <= n.",
+"drop first 1"
+],
+[
+"A113121",
+"a(n) = smallest number of syllables necessary to communicate n by phone, in English.",
+"drop first 2"
+],
+[
+"A272604",
+"Maximum subrange sum over n written out in binary with -1 for each zero (cf. A276691).",
+"drop first 2"
+],
+[
+"A337301",
+"Triangle read by rows in which row n lists the closest integers to diagonal lengths of regular n-gon",
+"drop first 2"
+],
+[
+"A337788",
+"The number of primes between n exclusive and n+primepi(n) inclusive.",
+"drop first 2"
+]
+]
+},
+"cf:P-[2^+1|n]": {
+"qid": "80c9740e0fbc",
+"hits": [
+[
+"A084118",
+"Continued fraction expansion of Product_{k>=0} (1 - 1/(2^k+1)).",
+"as given"
+]
+]
+},
+"pierce:P-[2^+1|n]": {
+"qid": "3111cc03573d",
+"hits": [
+[
+"A002446",
+"a(n) = 2^(2*n+1) - 2.",
+"drop first 1"
+],
+[
+"A267851",
+"Decimal representation of the n-th iteration of the \"Rule 229\" elementary cellular automaton startin",
+"drop first 2"
+]
+]
+},
+"lueroth:S-[2^+1|2n+1]": {
+"qid": "38900d33a6a3",
+"hits": [
+[
+"A131840",
+"Additive persistence of Cullen numbers.",
+"drop first 1"
+],
+[
+"A383748",
+"a(n) = q is the smallest integer, such that the numbers -1/q, i/q, -i/q with i = sqrt(-1), are three",
+"drop first 1"
+],
+[
+"A182006",
+"Lengths of periods of iterations described in A182005 for terms of A182005.",
+"drop first 3"
+]
+]
+},
+"cf:S+[2^-1|2^n]": {
+"qid": "81499883d6c8",
+"hits": [
+[
+"A048650",
+"Continued fraction for Sum_{m>=0} 1/(2^2^m - 1).",
+"as given"
+]
+]
+},
+"engel:S+[2^-1|2^n]": {
+"qid": "fa5c449372c5",
+"hits": [
+[
+"A000215",
+"Fermat numbers: a(n) = 2^(2^n) + 1.",
+"as given"
+]
+]
+},
+"sylv:S+[2^-1|2^n]": {
+"qid": "5c2f323295a2",
+"hits": [
+[
+"A051179",
+"a(n) = 2^(2^n) - 1.",
+"as given"
+]
+]
+},
+"cf:S+[2^-1|2^n-1]": {
+"qid": "14370b49bc5f",
+"hits": [
+[
+"A094293",
+"At the n-th step, append the number n and n copies of the list of all preceding terms, starting with",
+"drop first 1"
+],
+[
+"A118663",
+"Index of the least prime dividing the n-th composite number: A000720(A020639(A002808(n))).",
+"drop first 1"
+],
+[
+"A249949",
+"Number of generations between each single 1 in the Kolakoski sequence A000002 and its nearest double",
+"drop first 3"
+]
+]
+},
+"lueroth:S+[2^-1|2^n-1]": {
+"qid": "19634e5b44c6",
+"hits": [
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"drop first 2"
+],
+[
+"A072814",
+"Smallest exponents of perfect powers: A001597(n)=A072813(n)^a(n).",
+"drop first 2"
+],
+[
+"A086286",
+"Smallest prime factor of 7-smooth numbers.",
+"drop first 2"
+],
+[
+"A397699",
+"Associated primes of A397698.",
+"drop first 2"
+],
+[
+"A258570",
+"Smallest prime factors of 5-full numbers, a(1)=1.",
+"drop first 3"
+]
+]
+},
+"engel:S+[2^-1|3*2^n]": {
+"qid": "179133d65603",
+"hits": [
+[
+"A178427",
+"7 followed by the Fermat numbers A152581.",
+"as given"
+],
+[
+"A152581",
+"Generalized Fermat numbers: a(n) = 8^(2^n) + 1, n >= 0.",
+"drop first 1"
+]
+]
+},
+"cf:S+[2^-1|n]": {
+"qid": "a43e93e63f2c",
+"hits": [
+[
+"A038631",
+"Continued fraction expansion of Sum_{k>=1} 1/(2^k - 1).",
+"as given"
+]
+]
+},
+"engel:P+[2^-1|n]": {
+"qid": "ec06bc72557e",
+"hits": [
+[
+"A052551",
+"Expansion of 1/((1 - x)*(1 - 2*x^2)).",
+"drop first 1"
+]
+]
+},
+"cf:P+[2^-1|2n+1]": {
+"qid": "0c0d2d6effaa",
+"hits": [
+[
+"A084129",
+"Continued fraction expansion of 4*Product_{k>=0} (1 - 1/(2^k+1)).",
+"as given"
+]
+]
+},
+"engel:P+[2^-1|2n+1]": {
+"qid": "7bc074d5a6c1",
+"hits": [
+[
+"A000225",
+"a(n) = 2^n - 1. (Sometimes called Mersenne numbers, although that name is usually reserved for A0013",
+"drop first 1"
+],
+[
+"A060152",
+"Nim-factorial(a(n))=1.",
+"drop first 1"
+],
+[
+"A078485",
+"Number of irreducible indecomposable permutations of degree n.",
+"drop first 1"
+],
+[
+"A088041",
+"Smallest k such that k^4 - 1 is divisible by an n-th power, k > 1.",
+"drop first 1"
+],
+[
+"A126646",
+"a(n) = 2^(n+1) - 1.",
+"drop first 1"
+]
+]
+},
+"engel:P-[2^-1|2n+1]": {
+"qid": "a13a573757f4",
+"hits": [
+[
+"A090129",
+"Smallest exponent such that -1 + 3^a(n) is divisible by 2^n.",
+"as given"
+],
+[
+"A171869",
+"a(n) is the period of A175555(n) in the sequence {A175555}.",
+"as given"
+],
+[
+"A000079",
+"Powers of 2: a(n) = 2^n.",
+"drop first 1"
+],
+[
+"A011782",
+"Coefficients of expansion of (1-x)/(1-2*x) in powers of x.",
+"drop first 1"
+],
+[
+"A034008",
+"a(n) = floor(2^|n-1|/2). Or: 1, 0, followed by powers of 2.",
+"drop first 1"
+]
+]
+},
+"engel:S+[3^-1|2^n]": {
+"qid": "b4356f758a7f",
+"hits": [
+[
+"A059919",
+"Generalized Fermat numbers: 3^(2^n)+1, n >= 0.",
+"drop first 1"
+]
+]
+},
+"lueroth:P+[3^-1|F(n)]": {
+"qid": "5d6fa8000c7c",
+"hits": [
+[
+"A072865",
+"Smallest k > 1 dividing tau(k*n) (cf. A000005).",
+"drop first 3"
+]
+]
+},
+"lueroth:S-[3^-1|n^2]": {
+"qid": "5336a84f6254",
+"hits": [
+[
+"A071820",
+"Kolakoski-(2,3) sequence: a(n) is length of n-th run.",
+"as given"
+],
+[
+"A074804",
+"Kolakoski-(3,2) sequence: a(n) is length of n-th run.",
+"as given"
+]
+]
+},
+"lueroth:P-[3^-1|2n+1]": {
+"qid": "16ee300dc988",
+"hits": [
+[
+"A183027",
+"Conjectured list of multiplicities of fully multisociable cycles sorted by smallest term.",
+"drop first 3"
+]
+]
+},
+"cf:P-[3^+1|3^n]": {
+"qid": "7bf0fe322fcb",
+"hits": [
+[
+"A139549",
+"Triangle read by rows: T(n,k) = if n>=2*k and n<2*k*A014963(k-1) then k else 1 T(n,0)=1.",
+"as given"
+],
+[
+"A046214",
+"First denominator and then numerator of 1/2-Pascal triangle (by row).",
+"drop first 2"
+],
+[
+"A305936",
+"Irregular triangle whose n-th row is the multiset spanning an initial interval of positive integers ",
+"drop first 2"
+],
+[
+"A339790",
+"Not well defined.",
+"drop first 2"
+],
+[
+"A353755",
+"a(n) = A062401(n) / gcd(A062401(n), A353752(n)), where A062401(n) = phi(sigma(n)), and A353752(n) = ",
+"drop first 2"
+]
+]
+},
+"lueroth:P-[3^+1|2^n+1]": {
+"qid": "8dbb63ec264b",
+"hits": [
+[
+"A025479",
+"Largest exponents of perfect powers (A001597).",
+"drop first 3"
+],
+[
+"A072814",
+"Smallest exponents of perfect powers: A001597(n)=A072813(n)^a(n).",
+"drop first 3"
+],
+[
+"A121358",
+"Least prime factor of pyramidal number A000292(n), a(1) = 1.",
+"drop first 3"
+],
+[
+"A163671",
+"Expansion of Sum_{k>=1} x^k / (1 - x^(k^2)).",
+"drop first 3"
+],
+[
+"A270776",
+"Smallest non-Wieferich prime to base n, i.e., smallest prime p such that n^(p-1) != 1 (mod p^2).",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[2,-1,2]": {
+"qid": "bb5fc9168810",
+"hits": [
+[
+"A166105",
+"Quadratic recurrence from Sylvester's sequence, but starting with a(0)=1 and a(1)=2.",
+"as given"
+]
+]
+},
+"sylv:QS+[2,0,1]": {
+"qid": "f826960a63e4",
+"hits": [
+[
+"A003095",
+"a(n) = a(n-1)^2 + 1 for n >= 1, with a(0) = 0.",
+"as given"
+]
+]
+},
+"cantor:QP+[2,0,1]": {
+"qid": "4abf19902481",
+"hits": [
+[
+"A003095",
+"a(n) = a(n-1)^2 + 1 for n >= 1, with a(0) = 0.",
+"as given"
+]
+]
+},
+"sylv:QS+[2,0,2]": {
+"qid": "97449bd8839a",
+"hits": [
+[
+"A072191",
+"a(n) = a(n-1)^2 + 2.",
+"as given"
+]
+]
+},
+"lueroth:QS-[2,0,2]": {
+"qid": "f4d4cded9b7b",
+"hits": [
+[
+"A072086",
+"Number of steps to reach 1, starting with n and applying the A072084-map repeatedly.",
+"drop first 2"
+],
+[
+"A332334",
+"Let a(1) = a(2) = 1, and for n > 2 let a(n) = p where p is the largest prime such that p# divides ph",
+"drop first 2"
+],
+[
+"A023568",
+"Number of distinct prime divisors of prime(n)-3.",
+"drop first 3"
+],
+[
+"A230362",
+"Least prime p with 2*p^2 - 1 and 2*(n-p)^2 -1 both prime, or 0 if such a prime p does not exist.",
+"drop first 3"
+],
+[
+"A282625",
+"Number of cyclic groups in the total direct product factorization of the multiplicative group of int",
+"drop first 3"
+]
+]
+},
+"cantor:QP+[2,0,2]": {
+"qid": "b6fa40f628fb",
+"hits": [
+[
+"A072191",
+"a(n) = a(n-1)^2 + 2.",
+"as given"
+]
+]
+},
+"lueroth:QS+[2,1,-2]": {
+"qid": "79cf0a7d3214",
+"hits": [
+[
+"A071188",
+"Largest prime factor of number of divisors of n; a(1)=1.",
+"drop first 3"
+],
+[
+"A078545",
+"Duplicate of A071188.",
+"drop first 3"
+],
+[
+"A100549",
+"Let n = 2^e_2 * 3^e_ * 5^e_ * ... be the prime factorization of n; then a(n) = largest prime <= 1 + ",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[2,1,-1]": {
+"qid": "766308380a17",
+"hits": [
+[
+"A005267",
+"a(n) = -1 + a(0)*a(1)*...*a(n-1) with a(0) = 3.",
+"as given"
+],
+[
+"A110389",
+"Integers with mutual residues -1.",
+"drop first 1"
+]
+]
+},
+"engel:QS+[2,1,0]": {
+"qid": "08d100172ef6",
+"hits": [
+[
+"A000058",
+"Sylvester's sequence: a(n+1) = a(n)^2 - a(n) + 1, with a(0) = 2.",
+"as given"
+],
+[
+"A129871",
+"A variant of Sylvester's sequence: a(0)=1 and for n>0, a(n) = (a(0)*a(1)*...*a(n-1)) + 1.",
+"as given"
+]
+]
+},
+"sylv:QS+[2,1,0]": {
+"qid": "b2f24b112fbe",
+"hits": [
+[
+"A007018",
+"a(n) = a(n-1)^2 + a(n-1), a(0)=1.",
+"as given"
+]
+]
+},
+"cf:QS-[2,1,0]": {
+"qid": "9560380da101",
+"hits": [
+[
+"A006280",
+"Partial quotients in continued fraction expansion of Cahen's constant.",
+"drop first 1"
+]
+]
+},
+"engel:QP+[2,1,0]": {
+"qid": "e68604e2c57c",
+"hits": [
+[
+"A007018",
+"a(n) = a(n-1)^2 + a(n-1), a(0)=1.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[2,1,1]": {
+"qid": "009f774e9e6d",
+"hits": [
+[
+"A105183",
+"a(n) = 1 + a(n-1)*(a(n-1) + 1), with a(0)=2.",
+"as given"
+]
+]
+},
+"lueroth:QS-[2,1,1]": {
+"qid": "6a8d0d6908e6",
+"hits": [
+[
+"A008334",
+"Number of distinct primes dividing p-1, where p = n-th prime.",
+"drop first 2"
+],
+[
+"A327390",
+"Number of connected divisors of n.",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[2,2,-2]": {
+"qid": "57fe10f17f6d",
+"hits": [
+[
+"A145502",
+"a(n+1) = a(n)^2 + 2*a(n) - 2 and a(1) = 2.",
+"as given"
+],
+[
+"A145506",
+"a(n+1) = a(n)^2 + 2*a(n) - 2 and a(1) = 6.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[2,2,-1]": {
+"qid": "b5496f58703a",
+"hits": [
+[
+"A100523",
+"a(n) = a(n-1)^2 + 2*a(n-1) - 1 with a(0) = 1.",
+"as given"
+]
+]
+},
+"engel:QP+[2,2,1]": {
+"qid": "77ab6046822e",
+"hits": [
+[
+"A062013",
+"a(1) = 3, a(n) = a(n-1)^2 + 1.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[3,0,-1]": {
+"qid": "eba4175c5a68",
+"hits": [
+[
+"A003096",
+"a(n) = a(n-1)^2 - 1, a(0) = 2.",
+"as given"
+]
+]
+},
+"lueroth:QS-[3,0,-1]": {
+"qid": "33ea5b56c67d",
+"hits": [
+[
+"A368541",
+"The number of exponential divisors of the nonsquarefree numbers.",
+"drop first 2"
+],
+[
+"A064131",
+"Number of divisors of 3^n + 1 that are relatively prime to 3^m + 1 for all 0 < m < n.",
+"drop first 3"
+]
+]
+},
+"lueroth:QP+[3,0,-1]": {
+"qid": "40b4adb6636e",
+"hits": [
+[
+"A033183",
+"a(n) = number of pairs (p,q) such that 4*p + 9*q = n.",
+"drop first 3"
+],
+[
+"A082091",
+"a(n) = one more than the number of iterations of A005361 needed to reach 1 from the starting value n",
+"drop first 3"
+],
+[
+"A085424",
+"Number of ones in the symmetric signed digit expansion of n with q=2 (i.e., the representation of n ",
+"drop first 3"
+],
+[
+"A100549",
+"Let n = 2^e_2 * 3^e_ * 5^e_ * ... be the prime factorization of n; then a(n) = largest prime <= 1 + ",
+"drop first 3"
+],
+[
+"A127656",
+"Lengths of the exponential aliquot sequences.",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[3,0,1]": {
+"qid": "66d9f163e663",
+"hits": [
+[
+"A062013",
+"a(1) = 3, a(n) = a(n-1)^2 + 1.",
+"as given"
+]
+]
+},
+"sylv:QS+[3,0,2]": {
+"qid": "04299aa38fb6",
+"hits": [
+[
+"A102847",
+"a(0) = 1, a(n) = a(n-1)*a(n-1) + 2.",
+"as given"
+]
+]
+},
+"sylv:QS+[3,1,-1]": {
+"qid": "436305da3d9b",
+"hits": [
+[
+"A126604",
+"a(1) = 4; a(2) = 3; for n > 2, a(n) = a(n-1)^2 + a(n-1) - 1.",
+"as given"
+]
+]
+},
+"engel:QS+[3,1,0]": {
+"qid": "fe4fb669fed5",
+"hits": [
+[
+"A082732",
+"a(1) = 1, a(2) = 3, a(n) = LCM of all the previous terms + 1.",
+"as given"
+],
+[
+"A376062",
+"Lexicographically earliest sequence of positive integers a(1), a(2), a(3), ... such that for any n >",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[3,1,0]": {
+"qid": "fb98de43349d",
+"hits": [
+[
+"A004168",
+"a(n+1) = a(n)*(a(n)+1).",
+"as given"
+]
+]
+},
+"engel:QP+[3,1,0]": {
+"qid": "a0bd5b3b5157",
+"hits": [
+[
+"A004168",
+"a(n+1) = a(n)*(a(n)+1).",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[3,1,1]": {
+"qid": "20dbc07bde97",
+"hits": [
+[
+"A002065",
+"a(n+1) = a(n)^2 + a(n) + 1.",
+"as given"
+]
+]
+},
+"cf:QP-[3,1,1]": {
+"qid": "3a73a3418b3b",
+"hits": [
+[
+"A358236",
+"Number of factorizations of n where the sum of the factors is carryfree when the addition is done in",
+"as given"
+],
+[
+"A361691",
+"Number of divisors of 7*n-1 of form 7*k+1.",
+"as given"
+],
+[
+"A253051",
+"A compressed version of A253050 (A252867 mod 2): replace every substring 01 in A253050 with 1, every",
+"drop first 2"
+],
+[
+"A322480",
+"Irregular triangular array read by rows: T(n,k), n>=1, is the number of ordered factorizations corre",
+"drop first 2"
+],
+[
+"A030328",
+"Length of n-th run of 0's in A030324.",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[3,2,-2]": {
+"qid": "9721112be226",
+"hits": [
+[
+"A178497",
+"5 followed by A145503.",
+"as given"
+],
+[
+"A110407",
+"Integers with mutual residues -2.",
+"drop first 1"
+]
+]
+},
+"lueroth:QS+[3,2,1]": {
+"qid": "533fd4feaf10",
+"hits": [
+[
+"A082071",
+"Smallest common prime-divisor of phi(n) = A000010(n) and sigma_2(n) = A001157(n); a(n)=1 if no commo",
+"drop first 2"
+],
+[
+"A067025",
+"Exponents of prime-powers corresponding to terms of A053705(n)+2.",
+"drop first 3"
+],
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"drop first 3"
+],
+[
+"A106591",
+"Irregular triangle read by rows generated by the morphism 1->456, 2->444, 3->555, 4->222, 5->333, 6-",
+"drop first 3"
+],
+[
+"A161872",
+"Smallest unhappy number in base n (or 0 if no unhappy numbers in the base).",
+"drop first 3"
+]
+]
+},
+"lueroth:QP-[4,-2,0]": {
+"qid": "e423ad9760f6",
+"hits": [
+[
+"A094321",
+"a(1) = 2. For n>1, let k = largest integer such that the word a(1)a(2)...a(n-1) is of the form xy^k ",
+"drop first 2"
+],
+[
+"A335108",
+"Number of periods of the length-n prefix of the Thue-Morse sequence (A010060).",
+"drop first 2"
+],
+[
+"A053619",
+"a(n) = round(n/(log(n)-1) - pi(n)).",
+"drop first 3"
+],
+[
+"A091787",
+"a(1) = 2. To get a(n+1), write the string a(1)a(2)...a(n) as xy^k for words x and y (where y has pos",
+"drop first 3"
+],
+[
+"A190593",
+"Maximal digit in base-4 expansion of n.",
+"drop first 3"
+]
+]
+},
+"lueroth:QS-[4,-1,-1]": {
+"qid": "312e92a5d284",
+"hits": [
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"drop first 2"
+],
+[
+"A071187",
+"Smallest prime factor of number of divisors of n; a(1) = 1.",
+"drop first 2"
+],
+[
+"A082072",
+"Smallest prime that divides sigma(n) = A000203(n) and sigma_2(n) = A001157(n), or 1 if sigma(n) and ",
+"drop first 2"
+],
+[
+"A085398",
+"Let Cn(x) be the n-th cyclotomic polynomial; a(n) is the least k>1 such that Cn(k) is prime.",
+"drop first 2"
+],
+[
+"A101777",
+"Triangle read by rows where n-th row is the lexicographically least set of n not-necessarily-distinc",
+"drop first 2"
+]
+]
+},
+"sylv:QS+[4,-1,2]": {
+"qid": "58be8876afb6",
+"hits": [
+[
+"A166105",
+"Quadratic recurrence from Sylvester's sequence, but starting with a(0)=1 and a(1)=2.",
+"as given"
+]
+]
+},
+"sylv:QS+[4,0,-1]": {
+"qid": "9837a6197130",
+"hits": [
+[
+"A139244",
+"a(0) = 4; a(n) = a(n-1)^2 - 1.",
+"as given"
+]
+]
+},
+"lueroth:QP+[4,0,1]": {
+"qid": "a8bca41400bb",
+"hits": [
+[
+"A111145",
+"Length of the Cunningham chain initiated by the n-th Sophie Germain prime.",
+"drop first 1"
+],
+[
+"A359455",
+"Expansion of Sum_{k>0} x^k / (1 - x^(k^3)).",
+"drop first 1"
+],
+[
+"A383748",
+"a(n) = q is the smallest integer, such that the numbers -1/q, i/q, -i/q with i = sqrt(-1), are three",
+"drop first 1"
+],
+[
+"A394398",
+"Number of integers k, 1 <= k < n, such that n divides k^2-1 and k divides n^2-1.",
+"drop first 1"
+],
+[
+"A096917",
+"Smallest prime factor of the n-th product of 3 distinct primes.",
+"drop first 2"
+]
+]
+},
+"engel:QS+[4,1,0]": {
+"qid": "b591f2144283",
+"hits": [
+[
+"A144779",
+"Variant of Sylvester's sequence: a(n+1) = a(n)^2 - a(n) + 1, with a(1) = 5.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[4,2,-2]": {
+"qid": "0db6d8cfcf03",
+"hits": [
+[
+"A145504",
+"a(n+1) = a(n)^2 + 2*a(n) - 2 and a(1) = 4.",
+"as given"
+]
+]
+},
+"engel:QS+[4,2,0]": {
+"qid": "da2ba11119ba",
+"hits": [
+[
+"A199591",
+"Generalized Fermat numbers: 5^(2^n) + 1, n >= 0.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[4,2,1]": {
+"qid": "12c7e51e7cb3",
+"hits": [
+[
+"A004019",
+"a(0) = 0; for n > 0, a(n) = (a(n-1) + 1)^2.",
+"as given"
+]
+]
+},
+"engel:QP+[4,2,1]": {
+"qid": "b5b699a3b6dd",
+"hits": [
+[
+"A003095",
+"a(n) = a(n-1)^2 + 1 for n >= 1, with a(0) = 0.",
+"drop first 1"
+]
+]
+},
+"lueroth:QS-[5,-2,-1]": {
+"qid": "0194facd4d8a",
+"hits": [
+[
+"A235052",
+"a(n) = smallest number > 1 such that a(n)^n contains a(n) as a substring.",
+"drop first 3"
+],
+[
+"A361746",
+"Number of occurrences of the most frequently occurring letter(s) in US English name of n.",
+"drop first 3"
+],
+[
+"A362367",
+"Square array A(n, k), n, k >= 0, read by antidiagonals; A(n, k) is the least base >= 2 where the pro",
+"drop first 3"
+]
+]
+},
+"lueroth:QP-[5,-2,1]": {
+"qid": "3bc207678853",
+"hits": [
+[
+"A355034",
+"a(n) is the least base b >= 2 where the sum of digits of n is a prime number.",
+"drop first 2"
+]
+]
+},
+"cf:QS+[5,0,-2]": {
+"qid": "f2b7fd6cb2bf",
+"hits": [
+[
+"A280801",
+"Least k > 0 such that (2*n)^k is in A002202, or 0 if no such k exists.",
+"drop first 2"
+],
+[
+"A030615",
+"Length of n-th run of digit 3 in A030604.",
+"drop first 3"
+],
+[
+"A035942",
+"Number of partitions of n into distinct prime power parts (1 and 2 excluded).",
+"drop first 3"
+],
+[
+"A051904",
+"Minimum exponent in the prime factorization of n.",
+"drop first 3"
+],
+[
+"A052409",
+"a(n) = largest integer power m for which a representation of the form n = k^m exists (for some k).",
+"drop first 3"
+]
+]
+},
+"sylv:QS+[5,0,-2]": {
+"qid": "d4e6034515ec",
+"hits": [
+[
+"A003487",
+"a(n) = a(n-1)^2 - 2, with a(0) = 5.",
+"as given"
+]
+]
+},
+"pierce:QP-[5,0,-2]": {
+"qid": "c8284621c0d8",
+"hits": [
+[
+"A219507",
+"Pierce expansion of (5 - sqrt(21))/2.",
+"drop first 3"
+]
+]
+},
+"lueroth:QS-[5,0,-1]": {
+"qid": "9c37ee2788ba",
+"hits": [
+[
+"A115039",
+"a(n) is the greatest k such that A115038(n)^2 + prime(n) is a k-th power.",
+"drop first 3"
+]
+]
+},
+"lueroth:QP+[5,0,-1]": {
+"qid": "28ebbceb5de2",
+"hits": [
+[
+"A082844",
+"Start with 3,2 and apply the rule a(a(1)+a(2)+...+a(n)) = a(n), fill in any undefined terms with a(t",
+"drop first 2"
+],
+[
+"A085239",
+"Sort the numbers 2^i and 3^j. Then a(n) is the base of the n-th term. Set a(1)=1.",
+"drop first 2"
+],
+[
+"A096917",
+"Smallest prime factor of the n-th product of 3 distinct primes.",
+"drop first 2"
+],
+[
+"A097509",
+"a(n) is the number of times that n occurs as floor(k * sqrt(2)) - k.",
+"drop first 2"
+],
+[
+"A111497",
+"Difference between successive terms of floor(10^n/Li(10^n) - 1).",
+"drop first 2"
+]
+]
+},
+"sylv:QS+[5,0,1]": {
+"qid": "3edfde0cc4f4",
+"hits": [
+[
+"A003095",
+"a(n) = a(n-1)^2 + 1 for n >= 1, with a(0) = 0.",
+"as given"
+]
+]
+},
+"sylv:QS+[5,1,-1]": {
+"qid": "2252367634ea",
+"hits": [
+[
+"A005267",
+"a(n) = -1 + a(0)*a(1)*...*a(n-1) with a(0) = 3.",
+"as given"
+],
+[
+"A110389",
+"Integers with mutual residues -1.",
+"as given"
+]
+]
+},
+"engel:QS+[5,1,0]": {
+"qid": "34d17fa1130f",
+"hits": [
+[
+"A144780",
+"Variant of Sylvester's sequence: a(n+1) = a(n)^2 - a(n) + 1, with a(1) = 6.",
+"drop first 1"
+]
+]
+},
+"sylv:QS+[5,2,-2]": {
+"qid": "e1c2eda882fe",
+"hits": [
+[
+"A145505",
+"a(n+1) = a(n)^2 + 2*a(n) - 2 and a(1) = 5.",
+"as given"
+]
+]
+},
+"engel:QS+[5,2,0]": {
+"qid": "0233933efe12",
+"hits": [
+[
+"A178428",
+"5 followed by the generalized Fermat numbers 6^(2^n)+1 (A078303).",
+"as given"
+],
+[
+"A078303",
+"Generalized Fermat numbers: 6^(2^n) + 1, n >= 0.",
+"drop first 1"
+]
+]
+},
+"cf:exp(1/1)": {
+"qid": "47402be0a0e1",
+"hits": [
+[
+"A003417",
+"Continued fraction for e.",
+"as given"
+],
+[
+"A005131",
+"A generalized continued fraction for Euler's number e.",
+"as given"
+],
+[
+"A208648",
+"Denominators of Pokrovskiy's lower bound on the ratio of e(G^n) the number of edges in the n-th powe",
+"drop first 1"
+]
+]
+},
+"engel:exp(1/1)": {
+"qid": "89490be5e29e",
+"hits": [
+[
+"A000027",
+"The positive integers. Also called the natural numbers, the whole numbers or the counting numbers, b",
+"as given"
+],
+[
+"A001477",
+"The nonnegative integers.",
+"as given"
+],
+[
+"A002377",
+"Least number of 4th powers needed to represent n.",
+"as given"
+],
+[
+"A002837",
+"Numbers k such that k^2 - k + 41 is prime.",
+"as given"
+],
+[
+"A004438",
+"Numbers that are not the sum of 5 distinct squares.",
+"as given"
+]
+]
+},
+"altsylv:exp(1/1)": {
+"qid": "0e45f9e5a183",
+"hits": [
+[
+"A014015",
+"Denominators of sign-alternating Egyptian fraction expansion of e - 2.",
+"as given"
+]
+]
+},
+"lueroth:exp(1/1)": {
+"qid": "3920978d021f",
+"hits": [
+[
+"A262597",
+"L\u00fcroth expansion of the fractional part of e.",
+"as given"
+]
+]
+},
+"cf:exp(1/2)": {
+"qid": "4be2c209a524",
+"hits": [
+[
+"A058281",
+"Continued fraction for square root of e.",
+"as given"
+]
+]
+},
+"engel:exp(1/2)": {
+"qid": "b772a54a20f6",
+"hits": [
+[
+"A004275",
+"1 together with nonnegative even numbers.",
+"as given"
+],
+[
+"A004277",
+"1 together with positive even numbers.",
+"as given"
+],
+[
+"A005843",
+"The nonnegative even numbers: a(n) = 2n.",
+"as given"
+],
+[
+"A043274",
+"Sum of the digits of the n-th base 15 palindrome.",
+"as given"
+],
+[
+"A043275",
+"Sum of the digits of the n-th base 16 palindrome.",
+"as given"
+]
+]
+},
+"cf:exp(1/3)": {
+"qid": "a7ebbf51ea3b",
+"hits": [
+[
+"A078689",
+"Continued fraction expansion of e^(1/3).",
+"as given"
+]
+]
+},
+"engel:exp(1/3)": {
+"qid": "7d4ed988a41c",
+"hits": [
+[
+"A008486",
+"Expansion of (1 + x + x^2)/(1 - x)^2.",
+"as given"
+],
+[
+"A008585",
+"a(n) = 3*n.",
+"as given"
+],
+[
+"A031193",
+"Numbers having period-22 5-digitized sequences.",
+"as given"
+],
+[
+"A036686",
+"Single-heap P-positions in misere version of Grundy's game.",
+"as given"
+],
+[
+"A135943",
+"Numbers with a digit-sum which is a multiple of 3 and with sorted digits forming an arithmetic progr",
+"as given"
+]
+]
+},
+"cf:exp(1/4)": {
+"qid": "2d83b35d53fa",
+"hits": [
+[
+"A078688",
+"Continued fraction expansion of e^(1/4).",
+"as given"
+]
+]
+},
+"engel:exp(1/4)": {
+"qid": "767ae548107a",
+"hits": [
+[
+"A008574",
+"a(0) = 1, thereafter a(n) = 4n.",
+"as given"
+],
+[
+"A008586",
+"Multiples of 4.",
+"as given"
+],
+[
+"A019442",
+"Numbers m such that a Hadamard matrix of order m exists.",
+"as given"
+],
+[
+"A048166",
+"Numbers k that are divisible by the number of unitary divisors of k (A034444).",
+"as given"
+],
+[
+"A059558",
+"Beatty sequence for 1 + 1/gamma^2.",
+"as given"
+]
+]
+},
+"cf:exp(1/5)": {
+"qid": "dbfaccb51cad",
+"hits": [
+[
+"A267318",
+"Continued fraction expansion of e^(1/5).",
+"as given"
+]
+]
+},
+"engel:exp(1/5)": {
+"qid": "d6c56eba313b",
+"hits": [
+[
+"A008587",
+"Multiples of 5: a(n) = 5 * n.",
+"as given"
+],
+[
+"A008706",
+"Coordination sequence for 3.3.3.4.4 planar net.",
+"as given"
+],
+[
+"A135042",
+"a(n) = 5*(n - 1) for n >= 2; a(0) = 1, a(1) = 2.",
+"as given"
+],
+[
+"A140233",
+"a(n) = floor(n*e^((1+sqrt(5))/2)) = floor(n*A139341).",
+"as given"
+],
+[
+"A172328",
+"a(n) = floor(n*(sqrt(11)+sqrt(3))).",
+"as given"
+]
+]
+},
+"cf:exp(2/1)": {
+"qid": "8d4817ef6816",
+"hits": [
+[
+"A001204",
+"Continued fraction for e^2.",
+"as given"
+]
+]
+},
+"engel:exp(2/1)": {
+"qid": "8da93573b465",
+"hits": [
+[
+"A068375",
+"Engel expansion of exp(2).",
+"as given"
+]
+]
+},
+"lueroth:exp(2/1)": {
+"qid": "7e78ae5dc4ef",
+"hits": [
+[
+"A036450",
+"a(n) = d(d(d(n))), the 3rd iterate of the number-of-divisors function with an initial value of n.",
+"drop first 3"
+],
+[
+"A050252",
+"Number of digits in the prime factorization of n (counting terms of the form p^1 as p).",
+"drop first 3"
+],
+[
+"A055734",
+"Number of distinct primes dividing phi(n).",
+"drop first 3"
+],
+[
+"A078545",
+"Duplicate of A071188.",
+"drop first 3"
+],
+[
+"A104230",
+"Minimal number of primes needed to sum to n^2.",
+"drop first 3"
+]
+]
+},
+"cf:exp(2/3)": {
+"qid": "be61a9cbde9d",
+"hits": [
+[
+"A069951",
+"Continued fraction expansion of the number e^(2/3).",
+"as given"
+]
+]
+},
+"cf:exp(2/5)": {
+"qid": "470838dec398",
+"hits": [
+[
+"A078690",
+"Continued fraction expansion of e^(2/5).",
+"as given"
+]
+]
+},
+"lueroth:exp(2/7)": {
+"qid": "2ae6d9c6351b",
+"hits": [
+[
+"A399092",
+"The maximum exponent in the prime factorization of the nonsquarefree numbers k such that k+1 is also",
+"drop first 1"
+]
+]
+},
+"cf:exp(3/1)": {
+"qid": "fc157fbfda42",
+"hits": [
+[
+"A058282",
+"Continued fraction for e^3.",
+"as given"
+]
+]
+},
+"cf:exp(4/1)": {
+"qid": "4228f3ecd5b3",
+"hits": [
+[
+"A058283",
+"Continued fraction for e^4.",
+"as given"
+]
+]
+},
+"cf:tanh(1/1)": {
+"qid": "27edb72cdc2e",
+"hits": [
+[
+"A004273",
+"0 together with odd numbers.",
+"as given"
+],
+[
+"A005408",
+"The odd numbers: a(n) = 2*n + 1.",
+"as given"
+],
+[
+"A006257",
+"Josephus problem: a(2*n) = 2*a(n)-1, a(2*n+1) = 2*a(n)+1.",
+"as given"
+],
+[
+"A024601",
+"a(n) = s(1)*t(n) + s(2)*t(n-1) + ... + s(k)*t(n+1-k), where k = floor((n+1)/2), s = (odd natural num",
+"as given"
+],
+[
+"A025115",
+"a(n) = s(1)*t(n) + s(2)*t(n-1) + ... + s(k)*t(n-k+1), where k = floor(n/2), s = A005408 (odd natural",
+"as given"
+]
+]
+},
+"engel:tanh(1/1)": {
+"qid": "820cdeb7deea",
+"hits": [
+[
+"A118326",
+"Engel expansion of tanh(1).",
+"as given"
+]
+]
+},
+"pierce:tanh(1/1)": {
+"qid": "14938c723c5e",
+"hits": [
+[
+"A280091",
+"Pierce Expansion of tanh(1).",
+"as given"
+]
+]
+},
+"cf:tan(1/1)": {
+"qid": "046a10801142",
+"hits": [
+[
+"A093178",
+"If n is even then 1, otherwise n.",
+"as given"
+],
+[
+"A327514",
+"Quotient of n over the maximum divisor of n that is 1, 2, or a nonprime number whose prime indices a",
+"as given"
+],
+[
+"A327531",
+"a(n) = 1 if the prime indices of n are relatively prime, otherwise a(n) = n.",
+"as given"
+]
+]
+},
+"engel:tan(1/1)": {
+"qid": "7afef923beb4",
+"hits": [
+[
+"A084652",
+"Engel expansion for tan(1).",
+"as given"
+]
+]
+},
+"pierce:tan(1/1)": {
+"qid": "0702efe62405",
+"hits": [
+[
+"A280092",
+"Pierce Expansion of tan(1).",
+"as given"
+]
+]
+},
+"cf:sinh(1/1)": {
+"qid": "e11dd316fdc1",
+"hits": [
+[
+"A068139",
+"Continued fraction expansion for sinh(1).",
+"as given"
+]
+]
+},
+"engel:sinh(1/1)": {
+"qid": "f0681023c7c1",
+"hits": [
+[
+"A002943",
+"a(n) = 2*n*(2*n+1).",
+"as given"
+],
+[
+"A068377",
+"Engel expansion of sinh(1).",
+"as given"
+]
+]
+},
+"cf:cosh(1/1)": {
+"qid": "220b08eeb643",
+"hits": [
+[
+"A068118",
+"Continued fraction expansion for cosh(1).",
+"as given"
+]
+]
+},
+"engel:cosh(1/1)": {
+"qid": "0fc667d5bfa8",
+"hits": [
+[
+"A002939",
+"a(n) = 2*n*(2*n-1).",
+"as given"
+],
+[
+"A118239",
+"Engel expansion of cosh(1).",
+"as given"
+],
+[
+"A280344",
+"Number of 2 X 2 matrices with all elements in {0,...,n} with determinant = permanent^n.",
+"drop first 1"
+]
+]
+},
+"cf:sin(1/1)": {
+"qid": "78a5a7679eb9",
+"hits": [
+[
+"A068116",
+"Continued fraction expansion for sin(1).",
+"as given"
+]
+]
+},
+"engel:sin(1/1)": {
+"qid": "aee8558f8dba",
+"hits": [
+[
+"A067919",
+"Engel expansion of sin(1).",
+"as given"
+],
+[
+"A084650",
+"Duplicate of A067919.",
+"as given"
+]
+]
+},
+"pierce:sin(1/1)": {
+"qid": "5d3a6e5bfc66",
+"hits": [
+[
+"A068377",
+"Engel expansion of sinh(1).",
+"as given"
+],
+[
+"A002943",
+"a(n) = 2*n*(2*n+1).",
+"drop first 1"
+]
+]
+},
+"cf:cos(1/1)": {
+"qid": "1f86413d1969",
+"hits": [
+[
+"A068115",
+"Continued fraction expansion for cos(1).",
+"as given"
+],
+[
+"A222481",
+"Continued fraction for cos(1)/(1+cos(1)).",
+"drop first 1"
+]
+]
+},
+"engel:cos(1/1)": {
+"qid": "5764f81efc3b",
+"hits": [
+[
+"A084651",
+"Engel expansion for cos(1).",
+"as given"
+]
+]
+},
+"pierce:cos(1/1)": {
+"qid": "8c24ad787533",
+"hits": [
+[
+"A118239",
+"Engel expansion of cosh(1).",
+"as given"
+],
+[
+"A002939",
+"a(n) = 2*n*(2*n-1).",
+"drop first 1"
+],
+[
+"A280344",
+"Number of 2 X 2 matrices with all elements in {0,...,n} with determinant = permanent^n.",
+"drop first 2"
+]
+]
+},
+"cf:I0(2/1)": {
+"qid": "736f10b6d39c",
+"hits": [
+[
+"A070913",
+"Continued fraction expansion for BesselI(0,2).",
+"as given"
+]
+]
+},
+"engel:I0(2/1)": {
+"qid": "80b64ffd132e",
+"hits": [
+[
+"A000290",
+"The squares: a(n) = n^2.",
+"as given"
+],
+[
+"A069821",
+"a(n) is the smallest k > n such that (k^3 - 1)/(n^3 - 1) is an integer.",
+"as given"
+],
+[
+"A144913",
+"Integers which are the product of even powers of primes up to 13.",
+"as given"
+],
+[
+"A174452",
+"a(n) = n^2 mod 1000.",
+"as given"
+],
+[
+"A174902",
+"Denominator of 1 - 1/n^2, using 0 at the pole where n=0.",
+"as given"
+]
+]
+},
+"cf:I1(2/1)": {
+"qid": "9f5097f5527e",
+"hits": [
+[
+"A318198",
+"Simple continued fraction expansion of BesselI(1,2).",
+"as given"
+]
+]
+},
+"engel:I1(2/1)": {
+"qid": "bf5e069f6be8",
+"hits": [
+[
+"A002378",
+"Oblong (or promic, pronic, or heteromecic) numbers: a(n) = n*(n+1).",
+"as given"
+],
+[
+"A103505",
+"Denominator in expansion of (1-x)*log(1-x).",
+"as given"
+],
+[
+"A279019",
+"Least possible number of diagonals of simple convex polyhedron with n faces.",
+"as given"
+],
+[
+"A401498",
+"Place n points at the integer polar angles of the Archimedean spiral r = k, 0 <= k < n, then around ",
+"as given"
+],
+[
+"A060798",
+"Numbers k such that difference between the upper and lower central divisors of k is 1.",
+"drop first 1"
+]
+]
+},
+"pierce:J1(2/1)": {
+"qid": "ed638af2e405",
+"hits": [
+[
+"A103505",
+"Denominator in expansion of (1-x)*log(1-x).",
+"as given"
+],
+[
+"A002378",
+"Oblong (or promic, pronic, or heteromecic) numbers: a(n) = n*(n+1).",
+"drop first 1"
+],
+[
+"A279019",
+"Least possible number of diagonals of simple convex polyhedron with n faces.",
+"drop first 1"
+],
+[
+"A401498",
+"Place n points at the integer polar angles of the Archimedean spiral r = k, 0 <= k < n, then around ",
+"drop first 1"
+],
+[
+"A060798",
+"Numbers k such that difference between the upper and lower central divisors of k is 1.",
+"drop first 2"
+]
+]
+},
+"cf:I1/I0(2/1)": {
+"qid": "a9a23a9f7ff9",
+"hits": [
+[
+"A000027",
+"The positive integers. Also called the natural numbers, the whole numbers or the counting numbers, b",
+"as given"
+],
+[
+"A001477",
+"The nonnegative integers.",
+"as given"
+],
+[
+"A002260",
+"Triangle read by rows: T(n,k) = k for n >= 1, k = 1..n.",
+"as given"
+],
+[
+"A002377",
+"Least number of 4th powers needed to represent n.",
+"as given"
+],
+[
+"A002837",
+"Numbers k such that k^2 - k + 41 is prime.",
+"as given"
+]
+]
+},
+"engel:I2/I1(2/1)": {
+"qid": "e13100ca9379",
+"hits": [
+[
+"A185443",
+"Engel expansion of A060997 = 1.433127...",
+"as given"
+]
+]
+},
+"cf:J1/J0(2/1)": {
+"qid": "05ea8b747d7c",
+"hits": [
+[
+"A007376",
+"The almost-natural numbers: write n in base 10 and juxtapose digits.",
+"as given"
+],
+[
+"A007879",
+"Chimes made by clock striking the hour and half-hour.",
+"as given"
+],
+[
+"A031045",
+"Triangle T(n,k): write n in base 8, reverse order of digits.",
+"as given"
+],
+[
+"A031076",
+"Write n in base 9 and juxtapose.",
+"as given"
+],
+[
+"A031087",
+"Triangle T(n,k): write n in base 9, reverse order of digits.",
+"as given"
+]
+]
+},
+"engel:I0(1/1)": {
+"qid": "86594ecbb20a",
+"hits": [
+[
+"A016742",
+"Even squares: a(n) = (2*n)^2.",
+"as given"
+],
+[
+"A055808",
+"a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squares when written in base 4 an",
+"as given"
+],
+[
+"A144916",
+"Integers k for which |A144912| attains a new maximal odd value.",
+"drop first 1"
+],
+[
+"A184635",
+"a(n) = floor(1/{(n+n^4)^(1/4)}), where {} = fractional part.",
+"drop first 1"
+],
+[
+"A215285",
+"Numbers m such that Sum_{k=1..m} (m - k | k) = phi(m), where (i|j) is the Kronecker symbol and phi(m",
+"drop first 1"
+]
+]
+},
+"lueroth:0F1(;1/3;1/1)": {
+"qid": "e97845d463de",
+"hits": [
+[
+"A258115",
+"a(n) = A208570(n)/n.",
+"drop first 1"
+],
+[
+"A023397",
+"In base 10, if any power of 2 ends with k 2's and 3's, they must be the first k terms of this sequen",
+"drop first 3"
+],
+[
+"A023568",
+"Number of distinct prime divisors of prime(n)-3.",
+"drop first 3"
+],
+[
+"A024677",
+"Smallest prime divisor of n-th terms of sequence A024675 (averages of two consecutive odd primes).",
+"drop first 3"
+],
+[
+"A051265",
+"Maximal value of prime divisors of numbers in reduced residue system for n.",
+"drop first 3"
+]
+]
+},
+"cf:tanh(1/2)": {
+"qid": "eafb19391150",
+"hits": [
+[
+"A016825",
+"Positive integers congruent to 2 (mod 4): a(n) = 4*n+2, for n >= 0.",
+"as given"
+],
+[
+"A103747",
+"Trajectory of 2 under repeated application of the map n -> A102370(n).",
+"as given"
+],
+[
+"A111284",
+"Number of permutations of [n] avoiding the patterns {2143, 2341, 2413, 2431, 3142, 3241, 3412, 3421,",
+"as given"
+],
+[
+"A122905",
+"Numbers m such that in Z/mZ the number of squares is strictly greater than the number of invertible ",
+"as given"
+],
+[
+"A130824",
+"a(n) = 2*A004273(n).",
+"as given"
+]
+]
+},
+"cf:tan(1/2)": {
+"qid": "035e193d9c7e",
+"hits": [
+[
+"A019425",
+"Continued fraction for tan(1/2).",
+"as given"
+],
+[
+"A265722",
+"Number of ON (black) cells in the n-th iteration of the \"Rule 1\" elementary cellular automaton start",
+"drop first 1"
+]
+]
+},
+"engel:tan(1/2)": {
+"qid": "232a9665949a",
+"hits": [
+[
+"A161559",
+"Engel expansion of tan(1/2).",
+"as given"
+]
+]
+},
+"engel:sinh(1/2)": {
+"qid": "411953e15c79",
+"hits": [
+[
+"A068379",
+"Engel expansion of sinh(1/2).",
+"as given"
+]
+]
+},
+"engel:cosh(1/2)": {
+"qid": "3b153aa68e6b",
+"hits": [
+[
+"A067239",
+"a(0)=1, a(n) = 8*n*(2*n-1).",
+"as given"
+],
+[
+"A152750",
+"Eight times hexagonal numbers: a(n) = 8*n*(2*n-1).",
+"as given"
+]
+]
+},
+"pierce:cos(1/2)": {
+"qid": "f8beec783e4b",
+"hits": [
+[
+"A067239",
+"a(0)=1, a(n) = 8*n*(2*n-1).",
+"as given"
+],
+[
+"A152750",
+"Eight times hexagonal numbers: a(n) = 8*n*(2*n-1).",
+"drop first 1"
+]
+]
+},
+"engel:I1(2/2)": {
+"qid": "1fea37c6fdda",
+"hits": [
+[
+"A033996",
+"8 times triangular numbers: a(n) = 4*n*(n+1).",
+"drop first 1"
+],
+[
+"A333714",
+"Squares visited by a chess king moving on a square-spiral numbered board where the king moves to the",
+"drop first 1"
+],
+[
+"A273334",
+"Number of active (ON, black) cells in n-th stage of growth of two-dimensional cellular automaton def",
+"drop first 3"
+]
+]
+},
+"pierce:J0(2/2)": {
+"qid": "7ee882ec6a47",
+"hits": [
+[
+"A055808",
+"a(n) and floor(a(n)/4) are both squares; i.e., squares that remain squares when written in base 4 an",
+"as given"
+],
+[
+"A016742",
+"Even squares: a(n) = (2*n)^2.",
+"drop first 1"
+],
+[
+"A144916",
+"Integers k for which |A144912| attains a new maximal odd value.",
+"drop first 2"
+],
+[
+"A184635",
+"a(n) = floor(1/{(n+n^4)^(1/4)}), where {} = fractional part.",
+"drop first 2"
+],
+[
+"A215285",
+"Numbers m such that Sum_{k=1..m} (m - k | k) = phi(m), where (i|j) is the Kronecker symbol and phi(m",
+"drop first 2"
+]
+]
+},
+"cf:I2/I1(2/2)": {
+"qid": "44a4c212befd",
+"hits": [
+[
+"A004271",
+"1, 3 and the nonnegative even numbers.",
+"as given"
+],
+[
+"A004275",
+"1 together with nonnegative even numbers.",
+"as given"
+],
+[
+"A004277",
+"1 together with positive even numbers.",
+"as given"
+],
+[
+"A004278",
+"1, 3 and the positive even numbers.",
+"as given"
+],
+[
+"A005843",
+"The nonnegative even numbers: a(n) = 2n.",
+"as given"
+]
+]
+},
+"cf:J1/J0(2/2)": {
+"qid": "b4987d1a3410",
+"hits": [
+[
+"A124625",
+"Even numbers sandwiched between 1's.",
+"drop first 1"
+],
+[
+"A128221",
+"A128174 * A127701.",
+"drop first 1"
+],
+[
+"A327512",
+"Maximum divisor of n that is 1, 2, or a nonprime number whose prime indices are pairwise coprime.",
+"drop first 1"
+],
+[
+"A327529",
+"Maximum divisor of n that is 1 or whose prime indices are relatively prime.",
+"drop first 1"
+]
+]
+},
+"engel:I0(1/2)": {
+"qid": "31a52b0c3200",
+"hits": [
+[
+"A016802",
+"a(n) = (4*n)^2.",
+"as given"
+]
+]
+},
+"engel:0F1(;1/2;1/2)": {
+"qid": "b4ca37ec3887",
+"hits": [
+[
+"A000384",
+"Hexagonal numbers: a(n) = n*(2*n-1).",
+"as given"
+]
+]
+},
+"lueroth:0F1(;2/3;1/2)": {
+"qid": "8c061f1025e6",
+"hits": [
+[
+"A020649",
+"Least quadratic nonresidue modulo n (with n >= 3).",
+"as given"
+],
+[
+"A031217",
+"Number of terms in longest arithmetic progression of consecutive primes starting at n-th prime (conj",
+"as given"
+],
+[
+"A080942",
+"Number of divisors of n that are also suffixes of n in binary representation.",
+"as given"
+],
+[
+"A117183",
+"a(n) = smallest prime dividing n-th nonsquarefree positive integer.",
+"as given"
+],
+[
+"A212185",
+"Number of exponents >= 2 in canonical prime factorization of n-th highly composite number (A002182(n",
+"as given"
+]
+]
+},
+"engel:1F1(1;1/2;1/2)": {
+"qid": "f1a721f5b30a",
+"hits": [
+[
+"A004273",
+"0 together with odd numbers.",
+"as given"
+],
+[
+"A004274",
+"0, 2 and the odd numbers.",
+"as given"
+],
+[
+"A004280",
+"2 together with the odd numbers (essentially the result of the first stage of the sieve of Eratosthe",
+"as given"
+],
+[
+"A005408",
+"The odd numbers: a(n) = 2*n + 1.",
+"as given"
+],
+[
+"A006257",
+"Josephus problem: a(2*n) = 2*a(n)-1, a(2*n+1) = 2*a(n)+1.",
+"as given"
+]
+]
+},
+"cf:tanh(1/3)": {
+"qid": "e39f73c7d430",
+"hits": [
+[
+"A016945",
+"a(n) = 6*n+3.",
+"as given"
+],
+[
+"A091361",
+"Numbers n such that A001840(n) == 0 (mod n).",
+"as given"
+],
+[
+"A241717",
+"The number of P-positions in the game of Nim with up to 3 piles, allowing for piles of zero, such th",
+"as given"
+],
+[
+"A366849",
+"Odd numbers whose halved even prime indices are relatively prime.",
+"as given"
+],
+[
+"A270545",
+"Number of equilateral triangle units forming perimeter of equilateral triangle.",
+"drop first 1"
+]
+]
+},
+"cf:tan(1/3)": {
+"qid": "0f100990e39d",
+"hits": [
+[
+"A019426",
+"Continued fraction for tan(1/3).",
+"as given"
+]
+]
+},
+"engel:sinh(1/3)": {
+"qid": "eb3b1541ba37",
+"hits": [
+[
+"A068380",
+"Engel expansion of sinh(1/3).",
+"as given"
+]
+]
+},
+"engel:cosh(1/3)": {
+"qid": "9ed4ecfb8984",
+"hits": [
+[
+"A060787",
+"a(n) = 18*(n - 2)*(2*n - 5).",
+"as given"
+]
+]
+},
+"pierce:cos(1/3)": {
+"qid": "4f2e2354aa1d",
+"hits": [
+[
+"A060787",
+"a(n) = 18*(n - 2)*(2*n - 5).",
+"drop first 1"
+]
+]
+},
+"engel:I0(2/3)": {
+"qid": "28cdf5b6b3b3",
+"hits": [
+[
+"A016766",
+"a(n) = (3*n)^2.",
+"as given"
+],
+[
+"A204503",
+"Squares n^2 such that floor(n^2/9) is again a square.",
+"drop first 1"
+]
+]
+},
+"engel:I1(2/3)": {
+"qid": "e839d529dbed",
+"hits": [
+[
+"A163758",
+"a(n) = 9*n*(n+1).",
+"drop first 1"
+]
+]
+},
+"pierce:J0(2/3)": {
+"qid": "43973a902bc2",
+"hits": [
+[
+"A016766",
+"a(n) = (3*n)^2.",
+"drop first 1"
+],
+[
+"A204503",
+"Squares n^2 such that floor(n^2/9) is again a square.",
+"drop first 2"
+]
+]
+},
+"cf:I2/I1(2/3)": {
+"qid": "e2b15b90dc18",
+"hits": [
+[
+"A008486",
+"Expansion of (1 + x + x^2)/(1 - x)^2.",
+"as given"
+],
+[
+"A008585",
+"a(n) = 3*n.",
+"as given"
+],
+[
+"A031193",
+"Numbers having period-22 5-digitized sequences.",
+"as given"
+],
+[
+"A036686",
+"Single-heap P-positions in misere version of Grundy's game.",
+"as given"
+],
+[
+"A135943",
+"Numbers with a digit-sum which is a multiple of 3 and with sorted digits forming an arithmetic progr",
+"as given"
+]
+]
+},
+"engel:I0(1/3)": {
+"qid": "7e207b1df98e",
+"hits": [
+[
+"A016910",
+"a(n) = (6*n)^2.",
+"as given"
+]
+]
+},
+"cf:I1/I0(1/3)": {
+"qid": "5161565bbc42",
+"hits": [
+[
+"A008458",
+"Coordination sequence for hexagonal lattice.",
+"as given"
+],
+[
+"A008588",
+"Nonnegative multiples of 6.",
+"as given"
+],
+[
+"A175130",
+"Indices of Fibonacci numbers that are not cubefree.",
+"as given"
+],
+[
+"A065385",
+"Numbers m at which value of cototient function (A051953) reaches a new record: cototient(m) > cototi",
+"drop first 1"
+],
+[
+"A079212",
+"Numbers n in which the last k digits of n form an integer divisible by the k-th prime, for k = 1, 2,",
+"drop first 1"
+]
+]
+},
+"engel:0F1(;1/3;1/3)": {
+"qid": "787ac78f1fbd",
+"hits": [
+[
+"A000567",
+"Octagonal numbers: n*(3*n-2). Also called star numbers.",
+"as given"
+],
+[
+"A074155",
+"Group the natural numbers so that the product of members of a group is a multiple of the sum: (1),(2",
+"drop first 1"
+]
+]
+},
+"engel:0F1(;2/3;1/3)": {
+"qid": "532a84f989cb",
+"hits": [
+[
+"A049450",
+"Pentagonal numbers multiplied by 2: a(n) = n*(3*n-1).",
+"as given"
+]
+]
+},
+"engel:1F1(1;1/3;1/3)": {
+"qid": "503886d57f41",
+"hits": [
+[
+"A016777",
+"a(n) = 3*n + 1.",
+"as given"
+],
+[
+"A026488",
+"a(n) is the least positive integer > a(n-1) and not a(i)*a(j)-a(k) for 1 <= i <= j <= k <= n, where ",
+"as given"
+],
+[
+"A033627",
+"0-additive sequence: not the sum of any previous pair.",
+"as given"
+],
+[
+"A048787",
+"Write n in base 3 then rotate left one place.",
+"as given"
+],
+[
+"A054995",
+"A version of Josephus problem: a(n) is the surviving integer under the following elimination process",
+"as given"
+]
+]
+},
+"cf:tanh(1/4)": {
+"qid": "dd0cc27f165e",
+"hits": [
+[
+"A017113",
+"a(n) = 8*n + 4.",
+"as given"
+],
+[
+"A256251",
+"First differences of A256250.",
+"as given"
+],
+[
+"A086570",
+"Expansion of (1 + 3x + 5x^2 + 7x^3 + ...) / (1 - 2x + 3x^2 - 4x^3 + ...).",
+"drop first 1"
+],
+[
+"A181389",
+"Absolute difference between (sum of previous terms) and (n-th-even square) with a(1) = 2.",
+"drop first 1"
+],
+[
+"A281813",
+"a(0) = 3, a(n) = 8*n + 4 for n > 0.",
+"drop first 1"
+]
+]
+},
+"cf:tan(1/4)": {
+"qid": "b2df5a7d3c03",
+"hits": [
+[
+"A019427",
+"Continued fraction for tan(1/4).",
+"as given"
+]
+]
+},
+"pierce:J0(2/4)": {
+"qid": "68f67c93e527",
+"hits": [
+[
+"A016802",
+"a(n) = (4*n)^2.",
+"drop first 1"
+]
+]
+},
+"cf:I2/I1(2/4)": {
+"qid": "cf025b007f4b",
+"hits": [
+[
+"A008574",
+"a(0) = 1, thereafter a(n) = 4n.",
+"as given"
+],
+[
+"A008586",
+"Multiples of 4.",
+"as given"
+],
+[
+"A019442",
+"Numbers m such that a Hadamard matrix of order m exists.",
+"as given"
+],
+[
+"A050622",
+"Numbers m that are divisible by 2^k, where k is the digit length of m.",
+"as given"
+],
+[
+"A059558",
+"Beatty sequence for 1 + 1/gamma^2.",
+"as given"
+]
+]
+},
+"cf:J1/J0(2/4)": {
+"qid": "518973e39579",
+"hits": [
+[
+"A266303",
+"Number of ON (black) cells in the n-th iteration of the \"Rule 15\" elementary cellular automaton star",
+"drop first 1"
+],
+[
+"A267354",
+"Number of OFF (white) cells in the n-th iteration of the \"Rule 123\" elementary cellular automaton st",
+"drop first 1"
+]
+]
+},
+"engel:I0(1/4)": {
+"qid": "e650db490913",
+"hits": [
+[
+"A017066",
+"a(n) = (8*n)^2.",
+"as given"
+]
+]
+},
+"cf:I1/I0(1/4)": {
+"qid": "d5985f67a5a0",
+"hits": [
+[
+"A008590",
+"Multiples of 8.",
+"as given"
+],
+[
+"A022144",
+"Coordination sequence for root lattice B_2.",
+"as given"
+],
+[
+"A181390",
+"Absolute difference between (sum of previous terms) and (n-th-odd square) with a(1) = 1.",
+"as given"
+],
+[
+"A186544",
+"a(n) = floor((Pi-2)*n/(Pi-3)); complement of A187320.",
+"as given"
+],
+[
+"A327724",
+"Product of A003059 and A071797.",
+"as given"
+]
+]
+},
+"engel:1F1(1;3/2;1/4)": {
+"qid": "411199a32238",
+"hits": [
+[
+"A016825",
+"Positive integers congruent to 2 (mod 4): a(n) = 4*n+2, for n >= 0.",
+"as given"
+],
+[
+"A073760",
+"Integers m such that A073758(m) = 4.",
+"as given"
+],
+[
+"A103747",
+"Trajectory of 2 under repeated application of the map n -> A102370(n).",
+"as given"
+],
+[
+"A111284",
+"Number of permutations of [n] avoiding the patterns {2143, 2341, 2413, 2431, 3142, 3241, 3412, 3421,",
+"as given"
+],
+[
+"A113127",
+"Expansion of (1 + x + x^2 + x^3)/(1-x)^2.",
+"as given"
+]
+]
+},
+"cf:tanh(1/5)": {
+"qid": "b440a17a37b4",
+"hits": [
+[
+"A017329",
+"a(n) = 10*n + 5.",
+"as given"
+],
+[
+"A068528",
+"Let N(2k) denote the numerator of B(2k), the 2k-th Bernoulli number, and D(2k) the denominator; sequ",
+"as given"
+],
+[
+"A088648",
+"a(1) = 1, then the smallest odd number not occurring earlier such that the concatenation a(r), a(s) ",
+"drop first 2"
+]
+]
+},
+"cf:tan(1/5)": {
+"qid": "be26d4719c13",
+"hits": [
+[
+"A019428",
+"Continued fraction for tan(1/5).",
+"as given"
+]
+]
+},
+"engel:I0(2/5)": {
+"qid": "631f5dea79a2",
+"hits": [
+[
+"A016850",
+"a(n) = (5*n)^2.",
+"as given"
+]
+]
+},
+"pierce:J0(2/5)": {
+"qid": "df69098a3f91",
+"hits": [
+[
+"A016850",
+"a(n) = (5*n)^2.",
+"drop first 1"
+]
+]
+},
+"cf:I2/I1(2/5)": {
+"qid": "443b4ad8bbf8",
+"hits": [
+[
+"A008587",
+"Multiples of 5: a(n) = 5 * n.",
+"as given"
+],
+[
+"A008706",
+"Coordination sequence for 3.3.3.4.4 planar net.",
+"as given"
+],
+[
+"A135042",
+"a(n) = 5*(n - 1) for n >= 2; a(0) = 1, a(1) = 2.",
+"as given"
+],
+[
+"A140233",
+"a(n) = floor(n*e^((1+sqrt(5))/2)) = floor(n*A139341).",
+"as given"
+],
+[
+"A168101",
+"a(n) = sum of natural numbers m such that n - 2 <= m <= n + 2.",
+"as given"
+]
+]
+},
+"lueroth:J1/J0(2/5)": {
+"qid": "6e287b63d7ed",
+"hits": [
+[
+"A035207",
+"Coefficients in expansion of Dirichlet series Product_p (1 - (Kronecker(m,p) + 1)*p^(-s) + Kronecker",
+"drop first 3"
+]
+]
+},
+"engel:I0(1/5)": {
+"qid": "9a3806858a93",
+"hits": [
+[
+"A017270",
+"a(n) = (10*n)^2.",
+"as given"
+]
+]
+},
+"cf:I1/I0(1/5)": {
+"qid": "28abb57f7a79",
+"hits": [
+[
+"A008592",
+"Multiples of 10: a(n) = 10*n.",
+"as given"
+],
+[
+"A158814",
+"Multiples of 10 in the EKG sequence A064413.",
+"as given"
+],
+[
+"A370532",
+"Integers m > 0 such that m^m and m^(m^m) have the same rightmost m digits.",
+"as given"
+],
+[
+"A380904",
+"An integer sequence giving a counterexample to a theorem of Sz\u00fcsz and Volkmann.",
+"as given"
+],
+[
+"A030696",
+"Cube root of A030695.",
+"drop first 3"
+]
+]
+},
+"cf:tanh(1/6)": {
+"qid": "a617e3a3775c",
+"hits": [
+[
+"A017593",
+"a(n) = 12*n + 6.",
+"as given"
+],
+[
+"A352061",
+"Numbers n = 2^m * q, m > 0 and q > 1 odd, where the smallest odd divisor p > 1 is the m-th Mersenne ",
+"drop first 2"
+]
+]
+},
+"cf:tan(1/6)": {
+"qid": "5ba7919fff07",
+"hits": [
+[
+"A019429",
+"Continued fraction for tan(1/6).",
+"as given"
+]
+]
+},
+"pierce:J0(2/6)": {
+"qid": "6654511bb1b0",
+"hits": [
+[
+"A016910",
+"a(n) = (6*n)^2.",
+"drop first 1"
+]
+]
+},
+"cf:I2/I1(2/6)": {
+"qid": "0db14a180289",
+"hits": [
+[
+"A008458",
+"Coordination sequence for hexagonal lattice.",
+"as given"
+],
+[
+"A008588",
+"Nonnegative multiples of 6.",
+"as given"
+],
+[
+"A065385",
+"Numbers m at which value of cototient function (A051953) reaches a new record: cototient(m) > cototi",
+"as given"
+],
+[
+"A079212",
+"Numbers n in which the last k digits of n form an integer divisible by the k-th prime, for k = 1, 2,",
+"as given"
+],
+[
+"A175130",
+"Indices of Fibonacci numbers that are not cubefree.",
+"as given"
+]
+]
+},
+"engel:I0(1/6)": {
+"qid": "e6e54abce2d9",
+"hits": [
+[
+"A017522",
+"a(n) = (12*n)^2.",
+"as given"
+]
+]
+},
+"cf:I1/I0(1/6)": {
+"qid": "53e74ce6138a",
+"hits": [
+[
+"A008594",
+"Multiples of 12.",
+"as given"
+],
+[
+"A055960",
+"n + reversal of base 11 digits of n (written in base 10).",
+"drop first 3"
+],
+[
+"A332019",
+"The number of cells added in the n-th generation of the following procedure: start by coloring any t",
+"drop first 3"
+]
+]
+},
+"engel:0F1(;1/2;1/6)": {
+"qid": "6048411d08aa",
+"hits": [
+[
+"A094159",
+"3 times hexagonal numbers: a(n) = 3*n*(2*n-1).",
+"as given"
+]
+]
+},
+"engel:0F1(;1/3;1/6)": {
+"qid": "bf14de0fa5e8",
+"hits": [
+[
+"A139267",
+"Twice octagonal numbers: 2*n*(3*n-2).",
+"as given"
+]
+]
+},
+"engel:0F1(;2/3;1/6)": {
+"qid": "e79075367028",
+"hits": [
+[
+"A033579",
+"Four times pentagonal numbers: a(n) = 2*n*(3*n-1).",
+"as given"
+]
+]
+},
+"engel:1F1(1;3/2;1/6)": {
+"qid": "f2d9c2e2dd78",
+"hits": [
+[
+"A016945",
+"a(n) = 6*n+3.",
+"as given"
+],
+[
+"A091361",
+"Numbers n such that A001840(n) == 0 (mod n).",
+"as given"
+],
+[
+"A241717",
+"The number of P-positions in the game of Nim with up to 3 piles, allowing for piles of zero, such th",
+"as given"
+],
+[
+"A270545",
+"Number of equilateral triangle units forming perimeter of equilateral triangle.",
+"as given"
+],
+[
+"A366849",
+"Odd numbers whose halved even prime indices are relatively prime.",
+"as given"
+]
+]
+},
+"engel:1F1(1;1/3;1/6)": {
+"qid": "6da5f07683bc",
+"hits": [
+[
+"A016933",
+"a(n) = 6*n + 2.",
+"as given"
+],
+[
+"A140164",
+"Binomial transform of [1, 1, 1, 1, -1, -1, 5, -11, 19, -29, 41, ...].",
+"drop first 1"
+],
+[
+"A274968",
+"Even numbers n >= 4 which are not m-gonal number for 3 <= m < n.",
+"drop first 1"
+]
+]
+},
+"cf:tanh(1/7)": {
+"qid": "897311e5eddc",
+"hits": [
+[
+"A147587",
+"a(n) = 14*n + 7.",
+"as given"
+]
+]
+},
+"cf:tan(1/7)": {
+"qid": "fb14a11d7385",
+"hits": [
+[
+"A019430",
+"Continued fraction for tan(1/7).",
+"as given"
+]
+]
+},
+"engel:I0(2/7)": {
+"qid": "e000b63c30af",
+"hits": [
+[
+"A016982",
+"a(n) = (7*n)^2.",
+"as given"
+]
+]
+},
+"pierce:J0(2/7)": {
+"qid": "8f3f377a6d5f",
+"hits": [
+[
+"A016982",
+"a(n) = (7*n)^2.",
+"drop first 1"
+]
+]
+},
+"cf:I1/I0(2/7)": {
+"qid": "73cb899acd90",
+"hits": [
+[
+"A008589",
+"Multiples of 7.",
+"as given"
+],
+[
+"A182341",
+"List of positive integers whose prime tower factorization, as defined in comments, contains the prim",
+"as given"
+],
+[
+"A168102",
+"a(n) = sum of natural numbers m such that n - 3 <= m <= n + 3.",
+"drop first 2"
+],
+[
+"A398261",
+"Irregular triangular array read by rows: the first row is 1, 2. Thereafter, if the last entry of the",
+"drop first 3"
+]
+]
+},
+"cf:I2/I1(2/7)": {
+"qid": "ba75a8486bf6",
+"hits": [
+[
+"A008589",
+"Multiples of 7.",
+"as given"
+],
+[
+"A182341",
+"List of positive integers whose prime tower factorization, as defined in comments, contains the prim",
+"as given"
+],
+[
+"A168102",
+"a(n) = sum of natural numbers m such that n - 3 <= m <= n + 3.",
+"drop first 1"
+],
+[
+"A398261",
+"Irregular triangular array read by rows: the first row is 1, 2. Thereafter, if the last entry of the",
+"drop first 2"
+],
+[
+"A356314",
+"Positions of primorial numbers (A002110) in A356309.",
+"drop first 3"
+]
+]
+},
+"cf:I1/I0(1/7)": {
+"qid": "d8e7987ee69a",
+"hits": [
+[
+"A008596",
+"Multiples of 14.",
+"as given"
+],
+[
+"A032949",
+"Numbers whose base-14 representation Sum_{i=0..m} d(i)*14^i has d(i)=0 for all odd i.",
+"as given"
+]
+]
+},
+"lueroth:1F1(1;1/3;1/7)": {
+"qid": "a78912d13789",
+"hits": [
+[
+"A130635",
+"Additive persistence of factorial numbers.",
+"as given"
+],
+[
+"A108128",
+"Number of distinct prime factors of concatenated twin primes.",
+"drop first 1"
+],
+[
+"A248138",
+"Consider the partition of consecutive evil numbers (A001969) into minimal blocks such that concatena",
+"drop first 1"
+],
+[
+"A332297",
+"Number of narrowly totally strongly normal integer partitions of n.",
+"drop first 1"
+],
+[
+"A024677",
+"Smallest prime divisor of n-th terms of sequence A024675 (averages of two consecutive odd primes).",
+"drop first 2"
+]
+]
+},
+"cf:mob_e(1,0,0,2)": {
+"qid": "f6d903f139c7",
+"hits": [
+[
+"A006083",
+"Continued fraction for e/2.",
+"as given"
+]
+]
+},
+"cf:mob_e(2,1,1,1)": {
+"qid": "127cb382d570",
+"hits": [
+[
+"A003417",
+"Continued fraction for e.",
+"drop first 1"
+],
+[
+"A005131",
+"A generalized continued fraction for Euler's number e.",
+"drop first 2"
+],
+[
+"A208648",
+"Denominators of Pokrovskiy's lower bound on the ratio of e(G^n) the number of edges in the n-th powe",
+"drop first 3"
+]
+]
+},
+"cf:mob_e(1,1,0,3)": {
+"qid": "e81af96319b2",
+"hits": [
+[
+"A028360",
+"Continued fraction for (e + 1)/3.",
+"as given"
+]
+]
+},
+"cf:pi": {
+"qid": "eb57f9b89300",
+"hits": [
+[
+"A001203",
+"Simple continued fraction expansion of Pi.",
+"as given"
+]
+]
+},
+"engel:pi": {
+"qid": "88b71ed0e173",
+"hits": [
+[
+"A006784",
+"Engel expansion of Pi.",
+"as given"
+]
+]
+},
+"pierce:pi": {
+"qid": "c22cc75043ab",
+"hits": [
+[
+"A014014",
+"Alternating Engel expansion of Pi.",
+"as given"
+],
+[
+"A061233",
+"Pierce expansion for 4 - Pi.",
+"as given"
+]
+]
+},
+"sylv:pi": {
+"qid": "ede8e68448fb",
+"hits": [
+[
+"A001466",
+"Denominators of greedy Egyptian fraction expansion of Pi - 3.",
+"as given"
+],
+[
+"A182257",
+"Denominators of Egyptian fraction expansion of Pi.",
+"as given"
+],
+[
+"A224230",
+"Egyptian fraction expansion of Pi.",
+"as given"
+]
+]
+},
+"cf:pi^2": {
+"qid": "772aa24d682a",
+"hits": [
+[
+"A058284",
+"Continued fraction for Pi^2.",
+"as given"
+]
+]
+},
+"engel:pi^2": {
+"qid": "656bc6e209c9",
+"hits": [
+[
+"A059185",
+"Engel expansion of Pi^2 = 9.8696...",
+"as given"
+]
+]
+},
+"cf:log2": {
+"qid": "51cdfc7016f8",
+"hits": [
+[
+"A016730",
+"Continued fraction for log(2).",
+"as given"
+]
+]
+},
+"engel:log2": {
+"qid": "3f3c57a1a586",
+"hits": [
+[
+"A059180",
+"Engel expansion of log(2).",
+"as given"
+]
+]
+},
+"pierce:log2": {
+"qid": "937d35239480",
+"hits": [
+[
+"A091846",
+"Pierce expansion of log(2).",
+"as given"
+]
+]
+},
+"sylv:log2": {
+"qid": "349e0b9f9a43",
+"hits": [
+[
+"A118324",
+"(Greedy) Egyptian fraction expansion of log 2.",
+"as given"
+]
+]
+},
+"cf:zeta3": {
+"qid": "8cb19a786ab2",
+"hits": [
+[
+"A013631",
+"Continued fraction for zeta(3).",
+"as given"
+]
+]
+},
+"engel:zeta3": {
+"qid": "9296f8f3a8da",
+"hits": [
+[
+"A053980",
+"Engel expansion of zeta(3) = 1.20206... .",
+"as given"
+]
+]
+},
+"cf:catalan": {
+"qid": "948a3381f623",
+"hits": [
+[
+"A014538",
+"Continued fraction for Catalan's constant 1 - 1/9 + 1/25 - 1/49 + 1/81 - ...",
+"as given"
+]
+]
+},
+"engel:catalan": {
+"qid": "4ef8a44a09a4",
+"hits": [
+[
+"A054543",
+"Engel series expansion (or \"Egyptian product\") for Catalan's constant G.",
+"as given"
+]
+]
+},
+"pierce:catalan": {
+"qid": "1981498a0257",
+"hits": [
+[
+"A132201",
+"Pierce expansion of Catalan's Constant A006752.",
+"as given"
+]
+]
+},
+"cf:gamma": {
+"qid": "76fdcef1ab51",
+"hits": [
+[
+"A002852",
+"Continued fraction for Euler's constant (or Euler-Mascheroni constant) gamma.",
+"as given"
+]
+]
+},
+"engel:gamma": {
+"qid": "3c94cb9a57ff",
+"hits": [
+[
+"A053977",
+"Engel expansion of the Euler-Mascheroni constant gamma A001620 = 0.57721566... .",
+"as given"
+]
+]
+},
+"pierce:gamma": {
+"qid": "8d2036c6201a",
+"hits": [
+[
+"A006284",
+"Pierce expansion for Euler's constant.",
+"as given"
+]
+]
+},
+"sylv:gamma": {
+"qid": "7044237e2d82",
+"hits": [
+[
+"A110820",
+"Denominator of Egyptian fraction for Euler's constant (or Euler-Mascheroni constant) gamma.",
+"as given"
+]
+]
+},
+"cf:e^pi": {
+"qid": "44e7eaf3fb7d",
+"hits": [
+[
+"A058287",
+"Continued fraction for e^Pi.",
+"as given"
+]
+]
+},
+"engel:e^pi": {
+"qid": "5de8801c9581",
+"hits": [
+[
+"A059196",
+"Engel expansion of e^Pi = 23.14069... .",
+"as given"
+]
+]
+},
+"cf:cbrt(2)": {
+"qid": "365abfe22130",
+"hits": [
+[
+"A002945",
+"Continued fraction for cube root of 2.",
+"as given"
+]
+]
+},
+"engel:cbrt(2)": {
+"qid": "ff02d864e60b",
+"hits": [
+[
+"A059178",
+"Engel expansion of 2^(1/3) = 1.25992.",
+"as given"
+]
+]
+},
+"engel:sqrt(2)": {
+"qid": "5f7882a6071e",
+"hits": [
+[
+"A028254",
+"Engel expansion of sqrt(2).",
+"as given"
+]
+]
+},
+"pierce:sqrt(2)": {
+"qid": "c1bc8c1691f2",
+"hits": [
+[
+"A006275",
+"Pierce expansion of sqrt(2) - 1.",
+"as given"
+]
+]
+},
+"sylv:sqrt(2)": {
+"qid": "e0ad531009a7",
+"hits": [
+[
+"A006487",
+"Denominators of greedy Egyptian fraction for square root of 2.",
+"as given"
+]
+]
+},
+"cantor:sqrt(2)": {
+"qid": "ebe99cc9b585",
+"hits": [
+[
+"A001601",
+"a(n) = 2*a(n-1)^2 - 1, if n>1. a(0)=1, a(1)=3.",
+"as given"
+]
+]
+},
+"cf:cbrt(3)": {
+"qid": "4a2e76617034",
+"hits": [
+[
+"A002946",
+"Continued fraction for cube root of 3.",
+"as given"
+]
+]
+},
+"engel:cbrt(3)": {
+"qid": "4e4993796fec",
+"hits": [
+[
+"A059179",
+"Engel expansion of 3^(1/3) = 1.44225.",
+"as given"
+]
+]
+},
+"sylv:cbrt(3)": {
+"qid": "d144c69b9cc8",
+"hits": [
+[
+"A132480",
+"Egyptian fraction representation for the cube root of 3.",
+"as given"
+]
+]
+},
+"engel:sqrt(3)": {
+"qid": "22f1a2dc8274",
+"hits": [
+[
+"A028257",
+"Engel expansion of sqrt(3).",
+"as given"
+]
+]
+},
+"pierce:sqrt(3)": {
+"qid": "daf1ab160ec9",
+"hits": [
+[
+"A219506",
+"Pierce expansion of 2 - sqrt(3).",
+"drop first 1"
+]
+]
+},
+"sylv:sqrt(3)": {
+"qid": "0fabee3b945e",
+"hits": [
+[
+"A118325",
+"(Greedy) Egyptian fraction expansion of frac(sqrt(3)) = sqrt(3)-1.",
+"as given"
+],
+[
+"A224231",
+"Egyptian fraction expansion of sqrt(3).",
+"as given"
+]
+]
+},
+"cantor:sqrt(3)": {
+"qid": "6d7de30589bd",
+"hits": [
+[
+"A002812",
+"a(n) = 2*a(n-1)^2 - 1, starting a(0) = 2.",
+"as given"
+]
+]
+},
+"cf:log(3)": {
+"qid": "742bee9f0e92",
+"hits": [
+[
+"A016731",
+"Continued fraction for log(3).",
+"as given"
+]
+]
+},
+"engel:log(3)": {
+"qid": "28640f55d885",
+"hits": [
+[
+"A059181",
+"Engel expansion of log(3) = 1.09861... .",
+"as given"
+]
+]
+},
+"cf:cbrt(5)": {
+"qid": "970fbbf8d290",
+"hits": [
+[
+"A002948",
+"Continued fraction for cube root of 5.",
+"as given"
+]
+]
+},
+"sylv:cbrt(5)": {
+"qid": "3c5bf81710c0",
+"hits": [
+[
+"A132482",
+"Egyptian fraction representation for the cube root of 5.",
+"as given"
+]
+]
+},
+"engel:sqrt(5)": {
+"qid": "69de22bfb697",
+"hits": [
+[
+"A028259",
+"Engel expansion of the golden ratio, (1 + sqrt(5))/2 = 1.61803... .",
+"as given"
+],
+[
+"A059176",
+"Engel expansion of sqrt(5) = 2.23606...",
+"as given"
+]
+]
+},
+"pierce:sqrt(5)": {
+"qid": "b5ad3db33231",
+"hits": [
+[
+"A006276",
+"Pierce expansion of (3 - sqrt(5))/2.",
+"as given"
+],
+[
+"A118242",
+"Pierce expansion of 1/phi.",
+"as given"
+]
+]
+},
+"sylv:sqrt(5)": {
+"qid": "7bb62b044a12",
+"hits": [
+[
+"A248235",
+"Egyptian fraction representation of sqrt(5) (A002163) using a greedy function.",
+"as given"
+]
+]
+},
+"cantor:sqrt(5)": {
+"qid": "05daf68cc926",
+"hits": [
+[
+"A192222",
+"a(n) = Fibonacci(2^n + 1).",
+"as given"
+]
+]
+},
+"cf:log(5)": {
+"qid": "2178d6dcd7ca",
+"hits": [
+[
+"A016733",
+"Continued fraction for log(5).",
+"as given"
+]
+]
+},
+"engel:log(5)": {
+"qid": "db4c9c28e25a",
+"hits": [
+[
+"A067922",
+"Engel expansion of log(5).",
+"as given"
+]
+]
+},
+"cf:cbrt(7)": {
+"qid": "1cd8849a8ff4",
+"hits": [
+[
+"A005483",
+"Continued fraction for cube root of 7.",
+"as given"
+]
+]
+},
+"sylv:cbrt(7)": {
+"qid": "e780aab91076",
+"hits": [
+[
+"A132484",
+"Egyptian fraction representation for the cube root of 7.",
+"as given"
+]
+]
+},
+"engel:sqrt(7)": {
+"qid": "e36c3ab8ac97",
+"hits": [
+[
+"A161368",
+"Engel expansion of sqrt(7).",
+"as given"
+]
+]
+},
+"sylv:sqrt(7)": {
+"qid": "8a0fcd99d4dc",
+"hits": [
+[
+"A248237",
+"Egyptian fraction representation of sqrt(7) (A010465) using a greedy function.",
+"as given"
+]
+]
+},
+"cf:log(7)": {
+"qid": "5b9a4b8601c5",
+"hits": [
+[
+"A016735",
+"Continued fraction for log(7).",
+"as given"
+]
+]
+},
+"engel:sum1/(n!^2 choose)[3]": {
+"qid": "9762a0e313cd",
+"hits": [
+[
+"A000578",
+"The cubes: a(n) = n^3.",
+"as given"
+],
+[
+"A066023",
+"(a(n)^7+1)/(n^7+1) is the smallest integer > 1.",
+"as given"
+],
+[
+"A184628",
+"Floor(1/frac((4+n^4)^(1/4))), where frac(x) is the fractional part of x.",
+"as given"
+]
+]
+},
+"engel:sum1/(n!^2 choose)[4]": {
+"qid": "99a43b5734c6",
+"hits": [
+[
+"A000583",
+"Fourth powers: a(n) = n^4.",
+"as given"
+]
+]
+},
+"engel:sum1/(n!^2 choose)[5]": {
+"qid": "b2fd07e768ad",
+"hits": [
+[
+"A000584",
+"Fifth powers: a(n) = n^5.",
+"as given"
+]
+]
+},
+"engel:sum1/(n!^2 choose)[6]": {
+"qid": "9def4dd2d80a",
+"hits": [
+[
+"A001014",
+"Sixth powers: a(n) = n^6.",
+"as given"
+],
+[
+"A070931",
+"Numbers k such that the smallest integer value >= 0 of the form x^3 - k^2 equals the smallest intege",
+"drop first 1"
+]
+]
+},
+"engel:sum1/(n!^2 choose)[7]": {
+"qid": "d3bc07c31399",
+"hits": [
+[
+"A001015",
+"Seventh powers: a(n) = n^7.",
+"as given"
+]
+]
+}
+}

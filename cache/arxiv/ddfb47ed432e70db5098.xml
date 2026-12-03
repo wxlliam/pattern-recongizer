@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/I/i/bL3lt3j+6yP7xa7S0Ol3Rio</id>
+  <title>arXiv Query: search_query=all:"Göbel sequence"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:36:13Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22G%C3%B6bel+sequence%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2402.09064v1</id>
+    <title>On integrality and asymptotic behavior of the $(k, l)$-Göbel sequences</title>
+    <updated>2024-02-14T10:20:27Z</updated>
+    <link href="https://arxiv.org/abs/2402.09064v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.09064v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, Matsuhira, Matsusaka, and Tsuchida revisited old studies on the integrality of $k$-Göbel sequences and showed that the first 19 terms are always integers for any integer $k\ge 2$. In this article, we further explore two topics: Ibstedt's $(k,l)$-Göbel sequences and Zagier's asymptotic formula for the $2$-Göbel sequence, and extend their results.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-14T10:20:27Z</published>
+    <arxiv:comment>10 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Hibiki Gima</name>
+    </author>
+    <author>
+      <name>Toshiki Matsusaka</name>
+    </author>
+    <author>
+      <name>Taichi Miyazaki</name>
+    </author>
+    <author>
+      <name>Shunta Yara</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.17448v1</id>
+    <title>On the length over which $k$-Göbel sequences remain integers</title>
+    <updated>2025-02-05T09:49:36Z</updated>
+    <link href="https://arxiv.org/abs/2502.17448v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.17448v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that the sequence $(N_k)_k$, where each $N_k$ is defined as the smallest positive integer $n$ for which the $n$th term $g_{k,n}$ of the $k$-Göbel sequence is not an integer, is unbounded.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-05T09:49:36Z</published>
+    <arxiv:comment>2 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Yuh Kobayashi</name>
+    </author>
+    <author>
+      <name>Shin-ichiro Seki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.23240v3</id>
+    <title>A note on non-integrality of the $(k,l)$-Göbel sequences</title>
+    <updated>2024-12-23T10:34:21Z</updated>
+    <link href="https://arxiv.org/abs/2410.23240v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.23240v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The $(k,l)$-Göbel sequences defined by Ibstedt remain integers for the first (in some cases, many) terms, but for selected values of $(k,l)$, computations show that the terms eventually stop being integers. It is still unresolved whether the integrality of these sequences breaks down for all $k, l\geq 2$. In this article, we prove the non-integrality for a specific class of $(k,l)$ values. Our proof is based on geometric arguments related to the distribution of quadratic residues modulo a prime.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-30T17:26:32Z</published>
+    <arxiv:comment>20 pages, 5 figures, Only the introduction to the paper is changed; there is no change to its mathematical content</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Yuh Kobayashi</name>
+    </author>
+    <author>
+      <name>Shin-ichiro Seki</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.09741v1</id>
+    <title>How long can $k$-Göbel sequences remain integers?</title>
+    <updated>2023-07-19T03:59:05Z</updated>
+    <link href="https://arxiv.org/abs/2307.09741v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.09741v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inspired by Episode 3 of the Japanese manga "Seisu-tan" by Doom Kobayashi and Shin-ichiro Seki, we investigate the $k$-Göbel sequence $(g_{k,n})_n$ named after Fritz Göbel. Although the sequence is generally defined as rational, quite a few initial terms behave like an integer sequence. This article addresses a question raised in Seisu-tan and shows that $g_{k,n}$ is always an integer for any $k \geq 2$ and $0 \leq n \leq 18$.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-19T03:59:05Z</published>
+    <arxiv:comment>6 pages</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Rinnosuke Matsuhira</name>
+    </author>
+    <author>
+      <name>Toshiki Matsusaka</name>
+    </author>
+    <author>
+      <name>Koki Tsuchida</name>
+    </author>
+    <arxiv:doi>10.1080/00029890.2024.2379748</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/00029890.2024.2379748" title="doi"/>
+  </entry>
+</feed>

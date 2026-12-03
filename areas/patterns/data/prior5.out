@@ -1,0 +1,23 @@
+== A001181 Number of Baxter permutations of length n (also called Baxter numbers). FOUND: ['avoid', 'inversion sequence', 'pattern']
+     | Megan A. Martinez and Carla D. Savage, <a href="https://arxiv.org/abs/1609.08106">Patterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations</a>, arXiv:1609.08106 [math.CO], 2016 [Section 2.25].
+== A254314 Hankel transform of a(n) is A006720(n). Hankel transform of a(n+1) is A006720(n+2). FOUND: []
+== A254316 Hankel transform of a(n) is A006720(n+1). Hankel transform of a(n+1) is A006720(n+3). FOUND: []
+== A121988 Number of vertices of the n-th multiplihedron. FOUND: []
+== A129442 Expansion of c(x)*c(x*c(x)) where c(x) is the g.f. of A000108. FOUND: []
+== A049401 Number of Young tableaux of height <= 5. FOUND: []
+== A084261 A binomial transform of factorial numbers. FOUND: ['avoid', 'pattern']
+== A127782 G.f. satisfies A(x) = 1 + x*A(x+x^2). FOUND: []
+== A138265 Number of upper triangular zero-one matrices with n ones and no zero rows or columns. FOUND: ['ascent sequence', 'pattern']
+     | Number of length-n ascent sequences without flat steps (i.e., no two adjacent digits are equal).  An ascent sequence is a sequence [d(1), d(2), ..., d(n)] where d(k)>=0 and d(k) <= 1 + asc([d(1), d(2), ..., d(k-1)]) and asc(.) giv
+     | The a(5)=16 ascent sequences without flat steps are (dots for zeros):
+== A225588 Number of descent sequences of length n. FOUND: ['ascent sequence']
+     | Replacing the function desc(.) by a function asc(.) that counts ascents in the prefix gives A022493 (ascent sequences).
+== A229046 G.f.: Sum_{n>=0} n! * x^n * (1+x)^n / Product_{k=1..n} (1 + k*x). FOUND: ['avoid', 'inversion sequence', 'pattern']
+     | Wenqin Cao, Emma Yu Jin, and Zhicong Lin, <a href="https://doi.org/10.1016/j.dam.2019.01.035">Enumeration of inversion sequences avoiding triples of relations</a>, Discrete Applied Mathematics (2019); see also <a href="http://www.
+     | Megan A. Martinez and Carla D. Savage, <a href="https://arxiv.org/abs/1609.08106">Patterns in Inversion Sequences II: Inversion Sequences Avoiding Triples of Relations</a>, arXiv:1609.08106 [math.CO], 2016.
+## arxiv S3-baxter all:"inversion sequences" AND all:"Baxter numbers" ae11cfaed764 None
+     - 1706.07208v2 2017 Refined restricted inversion sequences
+## arxiv S3-baxter all:"inversion sequences" AND all:"Baxter" AND all:"vincular" b970540ed388 None
+     - 1906.07365v1 2019 Consecutive patterns in inversion sequences II: avoiding patterns of relations
+## arxiv S3-somos all:"ascent sequences" AND all:"Hankel" AND all:"Somos" 3c292342e279 None
+## arxiv S3-multi all:"inversion sequences" AND all:"multiplihedron" 3ee1a150ba80 None

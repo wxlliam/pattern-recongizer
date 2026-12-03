@@ -1,0 +1,35 @@
+[
+	{
+		"number": 309790,
+		"data": "0,1,1,3,-1,3,-1,7,-5,-1,3,7,-5,-1,3,15,-13,-9,11,-1,3,7,-5,15,-13,-9,11,-1,3,7,-5,31,-29,-25,27,-17,19,23,-21,-1,3,7,-5,15,-13,-9,11,31,-29,-25,27,-17,19,23,-21,-1,3,7,-5,15,-13,-9,11,63,-61,-57,59",
+		"name": "G.f. A(x) satisfies: A(x) = 2*x*(1 - x)*A(x^2) + x/(1 - x).",
+		"link": [
+			"Alois P. Heinz, \u003ca href=\"/A309790/b309790.txt\"\u003eTable of n, a(n) for n = 0..65534\u003c/a\u003e",
+			"Ilya Gutkovskiy, \u003ca href=\"/A309790/a309790.jpg\"\u003eScatter plot of a(n) up to n=1000\u003c/a\u003e"
+		],
+		"formula": [
+			"a(0) = 0; a(2*n+2) = -2*a(n) + 1, a(2*n+1) = 2*a(n) + 1."
+		],
+		"maple": [
+			"a:= proc(n) option remember; `if`(n=0, 0, 2*",
+			"     `if`(irem(n, 2, 'r')=0, -a(r-1), a(r))+1)",
+			"    end:",
+			"seq(a(n), n=0..2^7-2);  # _Alois P. Heinz_, Aug 29 2019"
+		],
+		"mathematica": [
+			"nmax = 66; A[_] = 0; Do[A[x_] = 2 x (1 - x) A[x^2] + x/(1 - x) + O[x]^(nmax + 1) // Normal, nmax + 1]; CoefficientList[A[x], x]",
+			"a[0] = 0; a[n_] := If[EvenQ[n], -2 a[(n - 2)/2] + 1, 2 a[(n - 1)/2] + 1]; Table[a[n], {n, 0, 66}]"
+		],
+		"xref": [
+			"Cf. A000225 (fixed points), A006257.",
+			"Compare also to the scatter plots of A117966, A317825."
+		],
+		"keyword": "sign,look,hear",
+		"offset": "0,4",
+		"author": "_Ilya Gutkovskiy_, Aug 28 2019",
+		"references": 1,
+		"revision": 41,
+		"time": "2019-08-29T18:58:40-04:00",
+		"created": "2019-08-29T17:35:44-04:00"
+	}
+]

@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/JHuMpZ53lf7qZdDuD09w7Pyb0n0</id>
+  <title>arXiv Query: search_query=all:cellular OR all:automaton OR all:single OR all:seed OR all:sum OR all:of OR all:cell OR all:values OR all:binary OR all:reflected OR all:Gray OR all:code OR all:2-regular OR all:sequence&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:44:08Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:cellular+OR+(all:automaton+OR+(all:single+OR+(all:seed+OR+(all:sum+OR+(all:of+OR+(all:cell+OR+(all:values+OR+(all:binary+OR+(all:reflected+OR+(all:Gray+OR+(all:code+OR+(all:2-regular+OR+all:sequence))))))))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>1103159</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01434v2</id>
+    <title>The X-rule: universal computation in a non-isotropic Life-like Cellular Automaton</title>
+    <updated>2015-04-26T16:11:07Z</updated>
+    <link href="https://arxiv.org/abs/1504.01434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new Life-like cellular automaton (CA) capable of logic universality -- the X-rule. The CA is 2D, binary, with a Moore neighborhood and $λ$ parameter similar to the game-of-Life, but is not based on birth/survival and is non-isotropic. We outline the search method. Several glider types and stable structures emerge spontaneously within X-rule dynamics. We construct glider-guns based on periodic oscillations between stable barriers, and interactions to create logical gates.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-06T23:01:19Z</published>
+    <arxiv:comment>34 pages, 45 figures, to appear in "Journal of Cellular Automata"</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of CELLULAR AUTOMATA (JCA), Vol.10, No.3-4 (2015)</arxiv:journal_ref>
+    <author>
+      <name>José Manuel Gómez Soto</name>
+    </author>
+    <author>
+      <name>Andrew Wuensche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2203.16534v4</id>
+    <title>A cellular automaton decoder for a noise-bias tailored color code</title>
+    <updated>2023-03-06T19:36:50Z</updated>
+    <link href="https://arxiv.org/abs/2203.16534v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2203.16534v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Self-correcting quantum memories demonstrate robust properties that can be exploited to improve active quantum error-correction protocols. Here we propose a cellular automaton decoder for a variation of the color code where the bases of the physical qubits are locally rotated, which we call the XYZ color code. The local transformation means our decoder demonstrates key properties of a two-dimensional fractal code if the noise acting on the system is infinitely biased towards dephasing, namely, no string-like logical operators. As such, in the high-bias limit, our local decoder reproduces the behavior of a partially self-correcting memory. At low error rates, our simulations show that the memory time diverges polynomially with system size without intervention from a global decoder, up to some critical system size that grows as the error rate is lowered. Furthermore, although we find that we cannot reproduce partially self-correcting behavior at finite bias, our numerics demonstrate improved memory times at realistic noise biases. Our results therefore motivate the design of tailored cellular automaton decoders that help to reduce the bandwidth demands of global decoding for realistic noise models.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.str-el" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-03-30T17:59:59Z</published>
+    <arxiv:comment>19 pages, 10 figures. v2 fixed error where an incorrect cellular automaton rule was referenced</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Quantum 7, 940 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Jonathan F. San Miguel</name>
+    </author>
+    <author>
+      <name>Dominic J. Williamson</name>
+    </author>
+    <author>
+      <name>Benjamin J. Brown</name>
+    </author>
+    <arxiv:doi>10.22331/q-2023-03-09-940</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.22331/q-2023-03-09-940" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.07612v2</id>
+    <title>Minimal cellular automaton model with heterogeneous cell sizes predicts epithelial colony growth</title>
+    <updated>2024-06-28T07:30:49Z</updated>
+    <link href="https://arxiv.org/abs/2403.07612v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.07612v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Regulation of cell proliferation is a crucial aspect of tissue development and homeostasis and plays a major role in morphogenesis, wound healing, and tumor invasion. A phenomenon of such regulation is contact inhibition, which describes the dramatic slowing of proliferation, cell migration and individual cell growth when multiple cells are in contact with each other. While many physiological, molecular and genetic factors are known, the mechanism of contact inhibition is still not fully understood. In particular, the relevance of cellular signaling due to interfacial contact for contact inhibition is still debated. Cellular automata (CA) have been employed in the past as numerically efficient mathematical models to study the dynamics of cell ensembles, but they are not suitable to explore the origins of contact inhibition as such agent-based models assume fixed cell sizes. We develop a minimal, data-driven model to simulate the dynamics of planar cell cultures by extending a probabilistic CA to incorporate size changes of individual cells during growth and cell division. We successfully apply this model to previous in-vitro experiments on contact inhibition in epithelial tissue: After a systematic calibration of the model parameters to measurements of single-cell dynamics, our CA model quantitatively reproduces independent measurements of emergent, culture-wide features, like colony size, cell density and collective cell migration. In particular, the dynamics of the CA model also exhibit the transition from a low-density confluent regime to a stationary postconfluent regime with a rapid decrease in cell size and motion. This implies that the volume exclusion principle, a mechanical constraint which is the only inter-cellular interaction incorporated in the model, paired with a size-dependent proliferation rate is sufficient to generate the observed contact inhibition.</summary>
+    <category term="q-bio.CB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.bio-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.data-an" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-bio.TO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-12T12:49:47Z</published>
+    <arxiv:comment>15 pages, 17 figures</arxiv:comment>
+    <arxiv:primary_category term="q-bio.CB"/>
+    <arxiv:journal_ref>Journal of Theoretical Biology: Biomechanical regulation of cell shape, cell migration, and cell-cell interactions (2024)</arxiv:journal_ref>
+    <author>
+      <name>Steffen Lange</name>
+    </author>
+    <author>
+      <name>Jannik Schmied</name>
+    </author>
+    <author>
+      <name>Paul Willam</name>
+    </author>
+    <author>
+      <name>Anja Voss-Böhme</name>
+    </author>
+    <arxiv:doi>10.1016/j.jtbi.2024.111882</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jtbi.2024.111882" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.24758v1</id>
+    <title>Optimal single-track Gray codes from Gray-ordered necklaces</title>
+    <updated>2026-10-17T15:55:59Z</updated>
+    <link href="https://arxiv.org/abs/2610.24758v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.24758v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A single-track Gray code of length $n$ is a cyclic Gray code of $n$-bit words in which every column is a cyclic shift of the first. For prime $n$ the longest possible period is $2^n-2$. Whether it is attained for every prime has been open since Hiltgen, Paterson and Brandestini introduced these codes in 1996, and optimal codes were known for primes $n\le 19$. We show that a conjecture of Degni and Drisko (2007) on the reflected Gray code order of necklaces implies optimal single-track Gray codes for every prime. Their list of necklaces, conjecturally a Gray path for prime $n$, closes into a Hamilton cycle of the necklace graph after $(n-3)/2$ explicit Pósa rotations, and such a cycle lifts to an optimal code. This implication is formalized in Lean 4. Together with computation it gives optimal single-track Gray codes for every odd prime $n\le 47$: for $n\le 37$ explicit codes checked word by word by a program independent of the generator, and for $n=41$, $43$ and $47$ codes obtained from the implication after the Degni-Drisko property was verified at these lengths by two independently written programs.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-17T15:55:59Z</published>
+    <arxiv:comment>7 pages, 1 table. Ancillary files: Lean 4 formalization, construction and verification programs, the codes for n &lt;= 23, and verification logs. All codes (n &lt;= 31): https://github.com/dzoba/single-track-gray-codes</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Chris Dzoba</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1306.5577v2</id>
+    <title>A Note on Elementary Cellular Automata Classification</title>
+    <updated>2013-06-27T13:40:35Z</updated>
+    <link href="https://arxiv.org/abs/1306.5577v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1306.5577v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We overview and compare classifications of elementary cellular automata, including Wolfram's, Wuensche's, Li and Packard, communication complexity, power spectral, topological, surface, compression, lattices, and morphological diversity classifications. This paper summarises several classifications of elementary cellular automata (ECA) and compares them with a newly proposed one, that induced by endowing rules with memory.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-06-24T11:15:17Z</published>
+    <arxiv:comment>26 pages, 4 figures, accepted by publish in Journal of Cellular Automata</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of Cellular Automata, Volume 8, Number 3-4, p. 233-259, 2013</arxiv:journal_ref>
+    <author>
+      <name>Genaro J. Martinez</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1809.10892v1</id>
+    <title>A hierarchical cellular automaton model of distributed traffic signal control</title>
+    <updated>2018-09-28T07:33:05Z</updated>
+    <link href="https://arxiv.org/abs/1809.10892v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.10892v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces a hierarchical cellular automaton (HCA)model for simulation of distributed self-organizing control of traffic signals at intersections in road network. The proposed HCA consists of three hierarchy levels that describe the movement of particular vehicles, occupancy of traffic lanes, and signal phases at intersections. Update rule of the HCA was designed to control traffic signals and minimize delays of vehicles in the road network. The introduced update rule takes into account states of cells from different hierarchy levels of the HCA that represent neighboring traffic lanes and intersections. Simulation experiments were conducted for a wide range of traffic conditions - from free flow to saturated traffic in two scenarios: anhattan-like grid road network, and arterial road. Results of the simulations show that the proposed HCA-based traffic control strategy achieves better effectiveness in comparison with the state-of-the-art back pressure algorithm.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-28T07:33:05Z</published>
+    <arxiv:comment>12 pages, 5 figures, 24th IFIP WG 1.5 International Workshop, AUTOMATA 2018, Ghent, Belgium, June 20-22, 2018</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <arxiv:journal_ref>Bartłomiej Płaczek, A hierarchical cellular automaton model of distributed traffic signal control. Cellular Automata and Discrete Complex Systems, 2018, pp. 1-12</arxiv:journal_ref>
+    <author>
+      <name>Bartłomiej Płaczek</name>
+    </author>
+  </entry>
+</feed>

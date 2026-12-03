@@ -1,0 +1,46 @@
+[
+	{
+		"number": 7726,
+		"data": "1,1,4,56,2640,411840,210613312,351102230528,1901049105201408,33349238079515381760,1892086487183556298556416,346728396311328694807284940800,205021218459835103075295973360128000,390870571052378289975757743555515137130496",
+		"name": "Number of spanning trees of quarter Aztec diamonds of order n.",
+		"reference": [
+			"Mihai Ciucu (ciucu(AT)math.gatech.edu), in preparation, 2001."
+		],
+		"link": [
+			"Seiichi Manyama, \u003ca href=\"/A007726/b007726.txt\"\u003eTable of n, a(n) for n = 1..50\u003c/a\u003e",
+			"A. Chervov et al., \u003ca href=\"https://arxiv.org/abs/2603.22195\"\u003eCayleyPy-4: AI-Holography. Towards analogs of holographic string dualities for AI tasks\u003c/a\u003e, arXiv:2603.22195 [hep-th], 2026. See pp. 42, 54.",
+			"Timothy Y. Chow, \u003ca href=\"https://doi.org/10.1090/S0002-9939-97-04049-5\"\u003eThe Q-spectrum and spanning trees of tensor products of bipartite graphs\u003c/a\u003e, Proc. Amer. Math. Soc. 125(11) (1997), 3155-3161.",
+			"Richard Kenyon, James Propp, and David Wilson, \u003ca href=\"https://doi.org/10.37236/1503\"\u003eTrees and matchings\u003c/a\u003e, Elect. J. Comb. 7(1) (2000), R25.",
+			"Donald E. Knuth, \u003ca href=\"https://arxiv.org/abs/math/9501234\"\u003eAztec Diamonds, Checkerboard Graphs, and Spanning Trees\u003c/a\u003e, arXiv:math/9501234 [math.CO], 1995; J. Alg. Combinatorics 6 (1997), 253-257.",
+			"Richard P. Stanley, \u003ca href=\"https://doi.org/10.1016/S0012-365X(96)83024-X\"\u003eSpanning trees of Aztec diamonds\u003c/a\u003e, Discrete Math. 157 (1996), 375-388 (Problem 251).",
+			"\u003ca href=\"/index/Tra#trees\"\u003eIndex entries for sequences related to trees\u003c/a\u003e"
+		],
+		"formula": [
+			"a(n) = Product_{0\u003cj\u003ck\u003cn} (4 - 2*cos(j*Pi/n) - 2*cos(k*Pi/n)) [from Chow]. - _Sean A. Irvine_, Jan 20 2018",
+			"From _Vaclav Kotesovec_, Dec 30 2020: (Start)",
+			"a(n) ~ sqrt(Gamma(1/4)) * 2^(5/8) * exp(2*G*n^2/Pi) / (Pi^(3/8) * n^(3/4) * 2^(n/2) * (1 + sqrt(2))^n), where G is Catalan's constant A006752.",
+			"a(n) = sqrt(A007341(n) / (n * 2^(n-1))). (End)"
+		],
+		"mathematica": [
+			"Table[Product[Product[4 - 2*Cos[j*Pi/n] - 2*Cos[k*Pi/n], {j, 1, k-1}], {k, 2, n-1}], {n, 1, 15}] // Round (* _Vaclav Kotesovec_, Dec 30 2020 *)",
+			"Table[Sqrt[Resultant[ChebyshevU[n-1, x/2], ChebyshevU[n-1, (4-x)/2], x] / (n * 2^(n-1))], {n, 1, 15}] (* _Vaclav Kotesovec_, Dec 30 2020 *)"
+		],
+		"program": [
+			"(PARI) default(realprecision, 120);",
+			"{a(n) = round(prod(j=2, n-1, prod(i=1, j-1, 4*sin(i*Pi/(2*n))^2+4*sin(j*Pi/(2*n))^2)))} \\\\ _Seiichi Manyama_, Dec 29 2020"
+		],
+		"xref": [
+			"Cf. A007725, A007341, A065072, A340052."
+		],
+		"keyword": "nonn",
+		"offset": "1,3",
+		"author": "_Richard Stanley_",
+		"ext": [
+			"More terms from _Sean A. Irvine_, Jan 20 2018"
+		],
+		"references": 8,
+		"revision": 48,
+		"time": "2026-03-27T16:43:36-04:00",
+		"created": "1996-03-15T03:00:00-05:00"
+	}
+]

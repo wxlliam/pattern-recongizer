@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jSLj4kTUbWLqsbIhubj5TKXmfo0</id>
+  <title>arXiv Query: search_query=all:"inversion sequences" AND all:"vincular patterns"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-12-03T04:54:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22inversion+sequences%22+AND+all:%22vincular+patterns%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>5</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2003.11533v1</id>
+    <title>Wilf equivalences between vincular patterns in inversion sequences</title>
+    <updated>2020-03-25T17:47:50Z</updated>
+    <link href="https://arxiv.org/abs/2003.11533v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.11533v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inversion sequences are finite sequences of non-negative integers, where the value of each entry is bounded from above by its position. Patterns in inversion sequences have been studied by Corteel-Martinez-Savage-Weselcouch and Mansour-Shattuck in the classical case, where patterns can occur in any positions, and by Auli-Elizalde in the consecutive case, where only adjacent entries can form an occurrence of a pattern. These papers classify classical and consecutive patterns of length 3 into Wilf equivalence classes according to the number of inversion sequences avoiding them.
+  In this paper we consider vincular patterns in inversion sequences, which, in analogy to Babson-Steingrímsson patterns in permutations, require only certain entries of an occurrence to be adjacent, and thus generalize both classical and consecutive patterns. Solving a conjecture of Lin and Yan, we provide a complete classification of vincular patterns of length 3 in inversion sequences into Wilf equivalence classes, and into more restrictive classes that consider the number of occurrences of the pattern and the positions of such occurrences. We find the first known instance of patterns in inversion sequences where these two more restrictive classes do not coincide.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-25T17:47:50Z</published>
+    <arxiv:comment>18 pages, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Juan S. Auli</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1912.03674v3</id>
+    <title>Inversion sequences avoiding pairs of patterns</title>
+    <updated>2020-06-07T07:53:07Z</updated>
+    <link href="https://arxiv.org/abs/1912.03674v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1912.03674v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The enumeration of inversion sequences avoiding a single pattern was initiated by Corteel--Martinez--Savage--Weselcouch and Mansour--Shattuck independently. Their work has sparked various investigations of generalized patterns in inversion sequences, including patterns of relation triples by Martinez and Savage, consecutive patterns by Auli and Elizalde, and vincular patterns by Lin and Yan. In this paper, we carried out the systematic study of inversion sequences avoiding two patterns of length $3$. Our enumerative results establish further connections to the OEIS sequences and some classical combinatorial objects, such as restricted permutations, weighted ordered trees and set partitions. Since patterns of relation triples are some special multiple patterns of length $3$, our results complement the work by Martinez and Savage. In particular, one of their conjectures regarding the enumeration of $(021,120)$-avoiding inversion sequences is solved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-12-08T13:08:27Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Discrete Mathematics &amp; Theoretical Computer Science, vol. 22 no. 1, Combinatorics (June 29, 2020) dmtcs:5964</arxiv:journal_ref>
+    <author>
+      <name>Chunyan Yan</name>
+    </author>
+    <author>
+      <name>Zhicong Lin</name>
+    </author>
+    <arxiv:doi>10.23638/DMTCS-22-1-23</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/DMTCS-22-1-23" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.07365v1</id>
+    <title>Consecutive patterns in inversion sequences II: avoiding patterns of relations</title>
+    <updated>2019-06-18T03:55:37Z</updated>
+    <link href="https://arxiv.org/abs/1906.07365v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.07365v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Inversion sequences are integer sequences $e=e_{1}e_{2}\dots e_{n}$ such that $0\leq e_{i}&lt;i$ for each $i$. The study of patterns in inversion sequences was initiated by Corteel--Martinez--Savage--Weselcouch and Mansour--Shattuck in the classical (non-consecutive) case, and later by Auli--Elizalde in the consecutive case, where the entries of a pattern are required to occur in adjacent positions. In this paper we continue this investigation by considering {\em consecutive patterns of relations}, in analogy to the work of Martinez--Savage in the classical case. Specifically, given two binary relations $R_{1},R_2\in\{\leq,\geq,&lt;,&gt;,=,\neq\}$, we study inversion sequences $e$ with no subindex $i$ such that $e_{i}R_{1}e_{i+1}R_{2}e_{i+2}$.
+  By enumerating such inversion sequences according to their length, we obtain well-known quantities such as Catalan numbers, Fibonacci numbers and central polynomial numbers, relating inversion sequences to other combinatorial structures. We also classify consecutive patterns of relations into Wilf equivalence classes, according to the number of inversion sequences avoiding them, and into more restrictive classes that consider the positions of the occurrences of the patterns.
+  As a byproduct of our techniques, we obtain a simple bijective proof of a result of Baxter--Shattuck and Kasraoui about Wilf-equivalence of vincular patterns, and we prove a conjecture of Martinez and Savage, as well as related enumeration formulas for inversion sequences satisfying certain unimodality conditions.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-18T03:55:37Z</published>
+    <arxiv:comment>32 papes, 9 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Juan S. Auli</name>
+    </author>
+    <author>
+      <name>Sergi Elizalde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.04114v2</id>
+    <title>Enumerating five families of pattern-avoiding inversion sequences; and introducing the powered Catalan numbers</title>
+    <updated>2018-12-14T13:35:38Z</updated>
+    <link href="https://arxiv.org/abs/1808.04114v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.04114v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The first problem addressed by this article is the enumeration of some families of pattern-avoiding inversion sequences. We solve some enumerative conjectures left open by the foundational work on the topics by Corteel et al., some of these being also solved independently by Lin, and Kim and Lin. The strength of our approach is its robustness: we enumerate four families $F_1 \subset F_2 \subset F_3 \subset F_4$ of pattern-avoiding inversion sequences ordered by inclusion using the same approach. More precisely, we provide a generating tree (with associated succession rule) for each family $F_i$ which generalizes the one for the family $F_{i-1}$.
+  The second topic of the paper is the enumeration of a fifth family $F_5$ of pattern-avoiding inversion sequences (containing $F_4$). This enumeration is also solved \emph{via} a succession rule, which however does not generalize the one for $F_4$. The associated enumeration sequence, which we call the \emph{powered Catalan numbers}, is quite intriguing, and further investigated. We provide two different succession rules for it, denoted $Ω_{pCat}$ and $Ω_{steady}$, and show that they define two types of families enumerated by powered Catalan numbers. Among such families, we introduce the \emph{steady paths}, which are naturally associated with $Ω_{steady}$. They allow us to bridge the gap between the two types of families enumerated by powered Catalan numbers: indeed, we provide a size-preserving bijection between steady paths and valley-marked Dyck paths (which are naturally associated with $Ω_{pCat}$).
+  Along the way, we provide several nice connections to families of permutations defined by the avoidance of vincular patterns, and some enumerative conjectures.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-13T09:07:05Z</published>
+    <arxiv:comment>V2 includes modifications suggested by referees (in particular, a much shorter Section 3, to account for arXiv:1706.07213)</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Nicholas R. Beaton</name>
+    </author>
+    <author>
+      <name>Mathilde Bouvel</name>
+    </author>
+    <author>
+      <name>Veronica Guerrini</name>
+    </author>
+    <author>
+      <name>Simone Rinaldi</name>
+    </author>
+    <arxiv:doi>10.1016/j.tcs.2019.02.003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.tcs.2019.02.003" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.00357v3</id>
+    <title>Joint equidistributions of mesh patterns 123 and 321 with symmetric and minus-antipodal shadings</title>
+    <updated>2026-02-25T10:29:40Z</updated>
+    <link href="https://arxiv.org/abs/2501.00357v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.00357v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we extend recent results by Lv and Kitaev by proving 20 (out of 22 possible) joint equidistributions of mesh patterns 123 and 321 with symmetric shadings, as well as all 36 joint equidistributions of these patterns with minus-antipodal shadings. Our results link several joint equidistributions of mesh patterns to various integer sequences, including unsigned Stirling numbers of the first kind, harmonic numbers, and the numbers of inversion sequences avoiding a certain vincular pattern studied by Lin and Yan.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-31T09:21:04Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Shuzhen Lv</name>
+    </author>
+    <author>
+      <name>Philip B. Zhang</name>
+    </author>
+  </entry>
+</feed>

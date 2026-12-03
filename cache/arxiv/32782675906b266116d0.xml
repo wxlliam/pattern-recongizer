@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/qWef/gdZLIZKK12OHY+ttXHINbY</id>
+  <title>arXiv Query: search_query=all:rule OR all:126 OR all:rule OR all:18 OR all:cellular OR all:automaton OR all:factor OR all:map OR all:cycles OR all:periodic OR all:boundary&amp;id_list=&amp;start=0&amp;max_results=6</title>
+  <updated>2026-12-03T04:44:23Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:rule+OR+(all:126+OR+(all:rule+OR+(all:18+OR+(all:cellular+OR+(all:automaton+OR+(all:factor+OR+(all:map+OR+(all:cycles+OR+(all:periodic+OR+all:boundary)))))))))&amp;start=0&amp;max_results=6&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>6</opensearch:itemsPerPage>
+  <opensearch:totalResults>805110</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2312.11377v1</id>
+    <title>Four state deterministic cellular automaton rule emulating random diffusion</title>
+    <updated>2023-12-18T17:40:05Z</updated>
+    <link href="https://arxiv.org/abs/2312.11377v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.11377v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show how to construct a deterministic nearest-neighbour cellular automaton (CA) with four states which emulates diffusion on a one-dimensional lattice. The pseudo-random numbers needed for directing random walkers in the diffusion process are generated with the help of rule 30. This CA produces density profiles which agree very well with solutions of the diffusion equation, and we discuss this agreement for two different boundary and initial conditions. We also show how our construction can be generalized to higher dimensions.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-18T17:40:05Z</published>
+    <arxiv:comment>11 pages, 5 figures. Video demo at http://hdl.handle.net/10464/18210 , files defining the 2D rule in golly .rule format at http://hdl.handle.net/10464/18209</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>In B. Chopard, editor, Cellular Automata, ACRI 2022, LNCS 13402, pages 142--152. Springer, 2022</arxiv:journal_ref>
+    <author>
+      <name>Henryk Fukś</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-031-14926-9_13</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-031-14926-9_13" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1504.01434v2</id>
+    <title>The X-rule: universal computation in a non-isotropic Life-like Cellular Automaton</title>
+    <updated>2015-04-26T16:11:07Z</updated>
+    <link href="https://arxiv.org/abs/1504.01434v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1504.01434v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new Life-like cellular automaton (CA) capable of logic universality -- the X-rule. The CA is 2D, binary, with a Moore neighborhood and $λ$ parameter similar to the game-of-Life, but is not based on birth/survival and is non-isotropic. We outline the search method. Several glider types and stable structures emerge spontaneously within X-rule dynamics. We construct glider-guns based on periodic oscillations between stable barriers, and interactions to create logical gates.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-04-06T23:01:19Z</published>
+    <arxiv:comment>34 pages, 45 figures, to appear in "Journal of Cellular Automata"</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of CELLULAR AUTOMATA (JCA), Vol.10, No.3-4 (2015)</arxiv:journal_ref>
+    <author>
+      <name>José Manuel Gómez Soto</name>
+    </author>
+    <author>
+      <name>Andrew Wuensche</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.05097v1</id>
+    <title>Local learning rules to attenuate forgetting in neural networks</title>
+    <updated>2018-07-13T14:12:49Z</updated>
+    <link href="https://arxiv.org/abs/1807.05097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.05097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hebbian synaptic plasticity inevitably leads to interference and forgetting when different, overlapping memory patterns are sequentially stored in the same network. Recent work on artificial neural networks shows that an information-geometric approach can be used to protect important weights to slow down forgetting. This strategy however is biologically implausible as it requires knowledge of the history of previously learned patterns. In this work, we show that a purely local weight consolidation mechanism, based on estimating energy landscape curvatures from locally available statistics, prevents pattern interference. Exploring a local calculation of energy curvature in the sparse-coding limit, we demonstrate that curvature-aware learning rules reduce forgetting in the Hopfield network. We further show that this method connects information-geometric global learning rules based on the Fisher information to local spike-dependent rules accessible to biological neural networks. We conjecture that, if combined with other learning procedures, it could provide a building-block for content-aware learning strategies that use only quantities computable in biological neural networks to attenuate pattern interference and catastrophic forgetting. Additionally, this work clarifies how global information-geometric structure in a learning problem can be exposed in local model statistics, building a deeper theoretical connection between the statistics of single units in a network, and the global structure of the collective learning space.</summary>
+    <category term="q-bio.NC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-13T14:12:49Z</published>
+    <arxiv:primary_category term="q-bio.NC"/>
+    <author>
+      <name>Michael Deistler</name>
+    </author>
+    <author>
+      <name>Martino Sorbaro</name>
+    </author>
+    <author>
+      <name>Michael E. Rule</name>
+    </author>
+    <author>
+      <name>Matthias H. Hennig</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1810.08055v1</id>
+    <title>Ten Simple Rules for Reproducible Research in Jupyter Notebooks</title>
+    <updated>2018-10-13T07:42:14Z</updated>
+    <link href="https://arxiv.org/abs/1810.08055v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1810.08055v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reproducibility of computational studies is a hallmark of scientific methodology. It enables researchers to build with confidence on the methods and findings of others, reuse and extend computational pipelines, and thereby drive scientific progress. Since many experimental studies rely on computational analyses, biologists need guidance on how to set up and document reproducible data analyses or simulations.
+  In this paper, we address several questions about reproducibility. For example, what are the technical and non-technical barriers to reproducible computational studies? What opportunities and challenges do computational notebooks offer to overcome some of these barriers? What tools are available and how can they be used effectively?
+  We have developed a set of rules to serve as a guide to scientists with a specific focus on computational notebook systems, such as Jupyter Notebooks, which have become a tool of choice for many applications. Notebooks combine detailed workflows with narrative text and visualization of results. Combined with software repositories and open source licensing, notebooks are powerful tools for transparent, collaborative, reproducible, and reusable data analyses.</summary>
+    <category term="cs.OH" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-10-13T07:42:14Z</published>
+    <arxiv:primary_category term="cs.OH"/>
+    <author>
+      <name>Adam Rule</name>
+    </author>
+    <author>
+      <name>Amanda Birmingham</name>
+    </author>
+    <author>
+      <name>Cristal Zuniga</name>
+    </author>
+    <author>
+      <name>Ilkay Altintas</name>
+    </author>
+    <author>
+      <name>Shih-Cheng Huang</name>
+    </author>
+    <author>
+      <name>Rob Knight</name>
+    </author>
+    <author>
+      <name>Niema Moshiri</name>
+    </author>
+    <author>
+      <name>Mai H. Nguyen</name>
+    </author>
+    <author>
+      <name>Sara Brin Rosenthal</name>
+    </author>
+    <author>
+      <name>Fernando Pérez</name>
+    </author>
+    <author>
+      <name>Peter W. Rose</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.11279v2</id>
+    <title>Isotropic Cellular Automata: the DDLab iso-rule paradigm</title>
+    <updated>2021-03-01T13:25:57Z</updated>
+    <link href="https://arxiv.org/abs/2008.11279v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.11279v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To respect physics and nature, cellular automata (CA) models of self-organisation, emergence, computation and logical universality should be isotropic, having equivalent dynamics in all directions. We present a novel paradigm, the iso-rule, a concise expression for isotropic CA by the output table for each isotropic neighborhood group, allowing an efficient method of navigating and exploring iso-rule-space. We describe new functions and tools in DDLab to generate iso-groups and iso-rules, for multi-value as well as binary, in one, two and three dimensions. These methods include filing, filtering, mutating, analysing dynamics by input-frequency and entropy, identifying the critical iso-groups for glider-gun/eater dynamics, and automatically classifying iso-rule-space. We illustrate these ideas and methods for two dimensional CA on square and hexagonal lattices.</summary>
+    <category term="nlin.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-25T21:25:20Z</published>
+    <arxiv:comment>to appear in Journal of Cellular Automata, minor revisions, 32 pages, 31 figures</arxiv:comment>
+    <arxiv:primary_category term="nlin.CG"/>
+    <arxiv:journal_ref>Journal of CELLULAR AUTOMATA (JCA) ,Vol.15, No.5-6,439-470, 2021</arxiv:journal_ref>
+    <author>
+      <name>Andrew Wuensche</name>
+    </author>
+    <author>
+      <name>José Manuel Gómez Soto</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0805.1511v3</id>
+    <title>Detection model based on representation of quantum particles by classical random fields: Born's rule and beyond</title>
+    <updated>2009-04-02T06:56:06Z</updated>
+    <link href="https://arxiv.org/abs/0805.1511v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0805.1511v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Recently a new attempt to go beyond quantum mechanics (QM) was presented in the form of so called prequantum classical statistical field theory (PCSFT). Its main experimental prediction is violation of Born's rule which provides only an approximative description of real probabilities. We expect that it will be possible to design numerous experiments demonstrating violation of Born's rule. Moreover, recently the first experimental evidence of violation was found in the triple slits interference experiment, see \cite{WWW}. Although this experimental test was motivated by another prequantum model, it can be definitely considered as at least preliminary confirmation of the main prediction of PCSFT. In our approach quantum particles are just symbolic representations of "prequantum random fields," e.g., "electron-field" or "neutron-field"; photon is associated with classical random electromagnetic field. Such prequantum fields fluctuate on time and space scales which are essentially finer than scales of QM, cf. `t Hooft's attempt to go beyond QM \cite{H1}--\cite{TH2}. In this paper we elaborate a detection model in the PCSFT-framework. In this model classical random fields (corresponding to "quantum particles") interact with detectors inducing probabilities which match with Born's rule only approximately. Thus QM arises from PCSFT as an approximative theory. New tests of violation of Born's rule are proposed.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-05-11T08:07:39Z</published>
+    <arxiv:comment>Relation with recent experiment on violation of Born's rule in the triple slit experiment is discussed; new experimental test which might confirm violation of Born's rule are presented (double stochsticity test and interference magnitude test); the problem of "double clicks" is discussed</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Physics Letters A 372, N 44, 6588-6592 (2008) [version reproducing Bron's rule, i.e., without its violation]</arxiv:journal_ref>
+    <author>
+      <name>Andrei Khrennikov</name>
+    </author>
+    <arxiv:doi>10.1007/s10701-009-9312-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10701-009-9312-y" title="doi"/>
+  </entry>
+</feed>

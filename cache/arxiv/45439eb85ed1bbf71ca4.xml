@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/FxQdS35ZYlEvasJfSK4Pw6dvICA</id>
+  <title>arXiv Query: search_query=all:Rowland AND all:"prime-generating" AND all:gcd&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T04:36:37Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:Rowland+AND+(all:%22prime-generating%22+AND+all:gcd)&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/0710.3217v3</id>
+    <title>A natural prime-generating recurrence</title>
+    <updated>2008-07-23T18:07:14Z</updated>
+    <link href="https://arxiv.org/abs/0710.3217v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0710.3217v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  For the sequence defined by a(n) = a(n-1) + gcd(n, a(n-1)) with a(1) = 7 we prove that a(n) - a(n-1) takes on only 1s and primes, making this recurrence a rare "naturally occurring" generator of primes. Toward a generalization of this result to an arbitrary initial condition, we also study the limiting behavior of a(n)/n and a transience property of the evolution.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-10-17T05:12:01Z</published>
+    <arxiv:comment>11 pages, 2 figures; published version</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Journal of Integer Sequences 11 (2008) 08.2.8</arxiv:journal_ref>
+    <author>
+      <name>Eric S. Rowland</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.09745v1</id>
+    <title>A New Primes-Generating Sequence</title>
+    <updated>2025-09-11T08:21:10Z</updated>
+    <link href="https://arxiv.org/abs/2509.09745v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.09745v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For the sequence defined by \[ a(n) = \frac{n^2 - n - 1}{\gcd\big(n^2 - n - 1,\, b(n-3) + n\,b(n-4)\big)} \] Where $b(n) = (n+2)\big(b(n-1) - b(n-2)\big),$ with initial conditions $b(-1) = 0$ and $b(0) = 1$, we find that $a(n)$ contains only $1$'s and primes, and can be represented as a finite continued fraction. It is more efficient for generating prime numbers than the Rowland sequence.</summary>
+    <category term="math.GM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-11T08:21:10Z</published>
+    <arxiv:comment>5 pages</arxiv:comment>
+    <arxiv:primary_category term="math.GM"/>
+    <author>
+      <name>Mohammed Bouras</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.18891v3</id>
+    <title>Primes in LCM recurrences</title>
+    <updated>2026-04-21T16:32:09Z</updated>
+    <link href="https://arxiv.org/abs/2510.18891v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.18891v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study an LCM-based analogue of Rowland's GCD-based prime-generating recurrence, introduced by the author in 2008. The multiplicative increments of this sequence are conjectured always to be $1$ or prime, but a complete proof requires a strengthening of Linnik's theorem on the least prime in an arithmetic progression that lies beyond current reach. We develop a Companion--Sieve framework that reduces the conjecture to an equidistribution problem for primes in the progression $-1\bmod p$, and applying the Bombieri--Vinogradov theorem we prove unconditionally that the conjecture holds for a set of integers of asymptotic density $1$. We also give an effective finite reduction showing that any counterexample beyond a computable threshold involves only large prime factors. A closely related recurrence turns out to encode twin prime pairs through its increment pattern, and we prove a conditional density-$1$ result for it under a prime-index detection hypothesis, using an upper-bound Selberg sieve estimate for twin primes in arithmetic progressions. The analysis also leads to three new conjectures on the distribution of primes in arithmetic progressions.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-18T16:09:23Z</published>
+    <arxiv:comment>v3, 25 pages. Minor changes and use of Selberg sieve</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Benoit Cloitre</name>
+    </author>
+  </entry>
+</feed>
