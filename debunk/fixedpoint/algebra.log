@@ -1,0 +1,14 @@
+equation for t : -t**3 - 3*t**2*x + 2*t**2 - 2*t*x**2 + 3*t*x - t + x**3 = 0
+A - xC = ( 1 ) * (equation for t) / -(t + x - 1)**2   remainder: 0
+identity (1-x-t)(A - xC) = [(i) defect] + [(ii) defect]  verified
+equation for u = 1/B : -u**3 + u**2 + u*x**2 - u*x - x**3 = 0
+equation for C : Cs**3*x - Cs**2*x - Cs**2 + 2*Cs*x + Cs - x = 0
+B satisfies the A102403 equation and C the A135307 equation (given C = 1/(1-xB)).
+b: [1, 1, 1, 2, 6, 17, 46, 128, 372, 1109, 3349, 10221, 31527, 98178]
+c: [1, 1, 2, 4, 9, 23, 63, 178, 514, 1515, 4545, 13827, 42540, 132124]
+DP (count, hills) vs series from the cubic, n = 1..1000: mismatches = []
+by-position vectors of brute2.log (n <= 14) equal c_{k-1} b_{n-k}: OK
+
+real	0m6.792s
+user	0m2.782s
+sys	0m0.020s

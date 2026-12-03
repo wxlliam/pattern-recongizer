@@ -3,3 +3,9 @@ orbit size (twisted states): 33   BFS complete: True
 constant terms over the orbit: [(1, 33)]
 PROOF A (all orbit states have CT == 1 mod 16): PASS
 max support radius over orbit: 7
+sanity: automaton vs definition for n <= 3000: mismatches = 0
+minimal number of states of the twisted automaton (output CT): 1
+module closure: 24 pivot rows, 26 generators added, 60 steps
+  contains start vectors: True;  closed under T_0,T_1: True;  CT[Q]-c vanishes on all rows: True
+PROOF B (invariant submodule on which CT[Q] - c == 0): PASS
+certificate written to automaton_mod16.json

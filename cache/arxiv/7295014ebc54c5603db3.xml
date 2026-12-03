@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/jLQ3itdsQXZF3TNv6mLHR05JPrI</id>
+  <title>arXiv Query: search_query=abs:"ascent sequences" AND abs:"avoiding" AND abs:"set partitions"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-03T05:28:58Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22ascent+sequences%22+AND+(abs:%22avoiding%22+AND+abs:%22set+partitions%22)&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>7</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2401.10027v2</id>
+    <title>Pattern-avoiding modified ascent sequences</title>
+    <updated>2025-06-17T07:04:06Z</updated>
+    <link href="https://arxiv.org/abs/2401.10027v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.10027v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We initiate an in-depth study of pattern avoidance on modified ascent sequences. Our main technique consists in using Stanley's standardization to obtain a transport theorem between primitive modified ascent sequences and permutations avoiding a bivincular pattern of length three. We enumerate some patterns via bijections with other combinatorial structures such as Fishburn permutations, lattice paths and set partitions. We settle the last remaining case of a conjecture by Duncan and Steingrímsson by proving that modified ascent sequences avoiding 2321 are counted by the Bell numbers.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-18T14:53:14Z</published>
+    <arxiv:comment>32 pages, 4 figures, 2 tables</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giulio Cerbai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.3641v2</id>
+    <title>Pattern avoidance in ascent sequences</title>
+    <updated>2011-10-30T14:13:35Z</updated>
+    <link href="https://arxiv.org/abs/1109.3641v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.3641v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences are sequences of nonnegative integers with restrictions on the size of each letter, depending on the number of ascents preceding it in the sequence. Ascent sequences have recently been related to (2+2)-free posets and various other combinatorial structures. We study pattern avoidance in ascent sequences, giving several results for patterns of lengths up to 4, for Wilf equivalence and for growth rates. We establish bijective connections between pattern avoiding ascent sequences and various other combinatorial objects, in particular with set partitions. We also make a number of conjectures related to all of these aspects.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-16T15:01:44Z</published>
+    <arxiv:comment>Substantially reorganized, bijection in Thm. 2.15 (previously 2.14) defined formally and proof rewritten. 18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Paul Duncan</name>
+    </author>
+    <author>
+      <name>Einar Steingrimsson</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1208.1915v2</id>
+    <title>Ascent sequences and 3-nonnesting set partitions</title>
+    <updated>2012-08-21T05:57:41Z</updated>
+    <link href="https://arxiv.org/abs/1208.1915v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1208.1915v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A sequence x=x_1 x_2...x_n $ is said to be an ascent sequence of length $n$ if it satisfies x_1=0 and $0\leq x_i\leq asc(x_1x_2...x_{i-1})+1$ for all $2\leq i\leq n$, where $asc(x_1x_2... x_{i-1})$ is the number of ascents in the sequence $x_1x_2... x_{i-1}$. Recently, Duncan and Steingrímsson proposed the conjecture that 210-avoiding ascent sequences of length $n$ are equinumerous with 3-nonnesting set partitions of $\{1,2,..., n\}$. In this paper, we confirm this conjecture by showing that 210-avoiding ascent sequences of length $n$ are in bijection with 3-nonnesting set partitions of $\{1,2,..., n\}$ via an intermediate structure of growth diagrams for 01-fillings of Ferrers shapes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-08-09T14:03:10Z</published>
+    <arxiv:comment> arXiv admin note: text overlap with arXiv:math/0510676 by other authors</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sherry H. F. Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2111.01279v1</id>
+    <title>Pattern-avoiding ascent sequences of length 3</title>
+    <updated>2021-11-01T22:05:10Z</updated>
+    <link href="https://arxiv.org/abs/2111.01279v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.01279v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pattern-avoiding ascent sequences have recently been related to set-partition problems and stack-sorting problems. While the generating functions for several length-3 pattern-avoiding ascent sequences are known, those avoiding 000, 100, 110, 120 are not known. We have generated extensive series expansions for these four cases, and analysed them in order to conjecture the asymptotic behaviour.
+  We provide polynomial time algorithms for the 000 and 110 cases, and exponential time algorithms for the 100 and 120 cases. We also describe how the 000 polynomial time algorithm was detected somewhat mechanically given an exponential time algorithm.
+  For 120-avoiding ascent sequences we find that the generating function has stretched-exponential behaviour and prove that the growth constant is the same as that for 201-avoiding ascent sequences, which is known.
+  The other three generating functions have zero radius of convergence, which we also prove. For 000-avoiding ascent sequences we give what we believe to be the exact growth constant. We give the conjectured asymptotic behaviour for all four cases.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-01T22:05:10Z</published>
+    <arxiv:comment>38 pages, 30 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Andrew R Conway</name>
+    </author>
+    <author>
+      <name>Miles Conway</name>
+    </author>
+    <author>
+      <name>Andrew Elvey Price</name>
+    </author>
+    <author>
+      <name>Anthony J Guttmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1009.4535v1</id>
+    <title>Partitions and Partial Matchings Avoiding Neighbor Patterns</title>
+    <updated>2010-09-23T07:51:49Z</updated>
+    <link href="https://arxiv.org/abs/1009.4535v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1009.4535v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We obtain the generating functions for partial matchings avoiding neighbor alignments and for partial matchings avoiding neighbor alignments and left nestings. We show that there is a bijection between partial matchings avoiding three neighbor patterns (neighbor alignments, left nestings and right nestings) and set partitions avoiding right nestings via an intermediate structure of integer compositions. Such integer compositions are known to be in one-to-one correspondence with self-modified ascent sequences or $3\bar{1}52\bar{4}$-avoiding permutations, as shown by Bousquet-Mélou, Claesson, Dukes and Kitaev.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-09-23T07:51:49Z</published>
+    <arxiv:comment>15 pages, 8 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>William Y. C. Chen</name>
+    </author>
+    <author>
+      <name>Neil J. Y. Fan</name>
+    </author>
+    <author>
+      <name>Alina F. Y. Zhao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2305.10820v2</id>
+    <title>Modified ascent sequences and Bell numbers</title>
+    <updated>2024-10-16T10:47:00Z</updated>
+    <link href="https://arxiv.org/abs/2305.10820v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2305.10820v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 2011, Duncan and Steingrímsson conjectured that modified ascent sequences avoiding any of the patterns 212, 1212, 2132, 2213, 2231 and 2321 are counted by the Bell numbers. Furthermore, the distribution of the number of ascents is the reverse of the distribution of blocks on set partitions. We solve the conjecture for all the patterns except 2321. We describe the corresponding sets of Fishburn permutations by pattern avoidance, and leave some open questions for future work.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-05-18T08:59:46Z</published>
+    <arxiv:comment>28 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Giulio Cerbai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1403.6933v1</id>
+    <title>Restricted ascent sequences and Catalan numbers</title>
+    <updated>2014-03-27T07:33:56Z</updated>
+    <link href="https://arxiv.org/abs/1403.6933v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1403.6933v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences are those consisting of non-negative integers in which the size of each letter is restricted by the number of ascents preceding it and have been shown to be equinumerous with the (2+2)-free posets of the same size. Furthermore, connections to a variety of other combinatorial structures, including set partitions, permutations, and certain integer matrices, have been made. In this paper, we identify all members of the (4,4)-Wilf equivalence class for ascent sequences corresponding to the Catalan number C_n=\frac{1}{n+1}\binom{2n}{n}. This extends recent work concerning avoidance of a single pattern and provides apparently new combinatorial interpretations for C_n. In several cases, the subset of the class consisting of those members having exactly m ascents is given by the Narayana number N_{n,m+1}=\frac{1}{n}\binom{n}{m+1}\binom{n}{m}.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-03-27T07:33:56Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>David Callan</name>
+    </author>
+    <author>
+      <name>Toufik Mansour</name>
+    </author>
+    <author>
+      <name>Mark Shattuck</name>
+    </author>
+  </entry>
+</feed>

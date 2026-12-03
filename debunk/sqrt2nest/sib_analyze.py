@@ -15,7 +15,8 @@ def gen(s,t,u,seed,N):
 
 def beatty_fit(b):
     # b[1..N] ints. minimise g(alpha)=max(b-alpha n)-min(b-alpha n); Beatty iff min g < 1.
-    n=np.arange(1,len(b)); y=np.array(b[1:],dtype=np.float64)
+    n0=min(100,len(b)//4)   # ignore a transient: 'eventually Beatty'
+    n=np.arange(n0,len(b)); y=np.array(b[n0:],dtype=np.float64)
     lo=(y[-1]-y[0]-2)/(n[-1]-1); hi=(y[-1]-y[0]+2)/(n[-1]-1)
     g=lambda al: (y-al*n).max()-(y-al*n).min()
     for _ in range(200):
@@ -43,7 +44,7 @@ N=int(sys.argv[2]) if len(sys.argv)>2 else 200000
 seen={}
 for l in open(sys.argv[1]):
     if 'ALIVE' not in l: continue
-    m=re.search(r's=(\d+) t=(\d+) u=(\d+) seed=(\S+) .*lam=([\d.]+) dev=\[([-\d.]+),([-\d.]+)\] diffs=(\S+)',l)
+    m=re.search(r's=(\d+) t=(\d+) u=(\d+) seed=(\S+) .*lam=([-\d.]+) dev=\[([-\d.]+),([-\d.]+)\] diffs=(\S+)',l)
     s,t,u=int(m.group(1)),int(m.group(2)),int(m.group(3)); seed=[int(v) for v in m.group(4).split(',')]
     lam=float(m.group(5)); lo=float(m.group(6)); hi=float(m.group(7))
     c=math.gcd(*seed)
@@ -55,7 +56,7 @@ for l in open(sys.argv[1]):
     al,g=beatty_fit(b)
     slope=c*al
     q=quad_guess(al)
-    kind='BEATTY' if g<1-1e-9 else 'bounded-not-Beatty'
+    kind='BEATTY(n>=100)' if g<1-1e-7 else 'bounded-not-Beatty'
     if q and q[0]==0: sl='rational %s'%Fraction(-q[2],q[1])
     elif q: sl='quadratic %dx^2%+dx%+d disc=%d'%(q[0],q[1],q[2],q[1]*q[1]-4*q[0]*q[2])
     else: sl='unidentified'

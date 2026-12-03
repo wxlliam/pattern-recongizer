@@ -1,0 +1,11 @@
+=== classical 321: sizes [1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786]
+    no consecutive pattern: fixed points [1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786]  equal=True
+    + consecutive 123: fails first at n=3 (count 4, fixed 2)   counts [1, 2, 4, 7, 10, 19, 28, 56, 84]
+    + consecutive 132: EQUAL for all n<=11   counts [1, 2, 4, 9, 23, 63, 178, 514, 1515]
+    + consecutive 213: EQUAL for all n<=11   counts [1, 2, 4, 9, 23, 63, 178, 514, 1515]
+    + consecutive 231: fails first at n=3 (count 4, fixed 5)   counts [1, 2, 4, 9, 21, 51, 127, 323, 835]
+    + consecutive 312: fails first at n=3 (count 4, fixed 5)   counts [1, 2, 4, 9, 21, 51, 127, 323, 835]
+    + consecutive 1234: fails first at n=4 (count 13, fixed 10)   counts [1, 2, 5, 13, 33, 84, 210, 564, 1485]
+    + consecutive 1243: fails first at n=4 (count 13, fixed 12)   counts [1, 2, 5, 13, 36, 104, 312, 961, 3022]
+    + consecutive 1324: fails first at n=4 (count 13, fixed 12)   counts [1, 2, 5, 13, 36, 106, 324, 1014, 3238]
+    + consecutive 1342: EQUAL for all n<=11   counts [1, 2, 5, 13, 36, 104, 312, 963, 3040]

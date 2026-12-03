@@ -11,3 +11,4 @@ n=500000 bits=1160943 elapsed=104s violations=0
 n=550000 bits=1277041 elapsed=129s violations=0
 n=600000 bits=1393136 elapsed=156s violations=0
 n=650000 bits=1509233 elapsed=193s violations=0
+n=700000 bits=1625330 elapsed=237s violations=0

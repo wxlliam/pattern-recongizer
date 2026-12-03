@@ -138,4 +138,6 @@ def graveyard_figure(_cands=None) -> str:
 
 
 FIGURES = {1: fig_graycode}
-EXTRA = {"graveyard_figure": graveyard_figure}
+import sections  # noqa: E402
+
+EXTRA = {"graveyard_figure": graveyard_figure, **sections.EXTRA}

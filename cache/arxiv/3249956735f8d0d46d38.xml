@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/EBiNLd1U3beIg0yKCpmk9W8WYkw</id>
+  <title>arXiv Query: search_query=all:"pattern-avoiding ascent sequences"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-12-03T05:29:02Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22pattern-avoiding+ascent+sequences%22&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2111.01279v1</id>
+    <title>Pattern-avoiding ascent sequences of length 3</title>
+    <updated>2021-11-01T22:05:10Z</updated>
+    <link href="https://arxiv.org/abs/2111.01279v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2111.01279v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pattern-avoiding ascent sequences have recently been related to set-partition problems and stack-sorting problems. While the generating functions for several length-3 pattern-avoiding ascent sequences are known, those avoiding 000, 100, 110, 120 are not known. We have generated extensive series expansions for these four cases, and analysed them in order to conjecture the asymptotic behaviour.
+  We provide polynomial time algorithms for the 000 and 110 cases, and exponential time algorithms for the 100 and 120 cases. We also describe how the 000 polynomial time algorithm was detected somewhat mechanically given an exponential time algorithm.
+  For 120-avoiding ascent sequences we find that the generating function has stretched-exponential behaviour and prove that the growth constant is the same as that for 201-avoiding ascent sequences, which is known.
+  The other three generating functions have zero radius of convergence, which we also prove. For 000-avoiding ascent sequences we give what we believe to be the exact growth constant. We give the conjectured asymptotic behaviour for all four cases.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-11-01T22:05:10Z</published>
+    <arxiv:comment>38 pages, 30 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Andrew R Conway</name>
+    </author>
+    <author>
+      <name>Miles Conway</name>
+    </author>
+    <author>
+      <name>Andrew Elvey Price</name>
+    </author>
+    <author>
+      <name>Anthony J Guttmann</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1408.6823v2</id>
+    <title>Ascent sequences and the binomial convolution of Catalan numbers</title>
+    <updated>2014-10-27T20:33:12Z</updated>
+    <link href="https://arxiv.org/abs/1408.6823v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1408.6823v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we consider two sets of pattern-avoiding ascent sequences: those avoiding both 201 and 210 and those avoiding 0021. In each case we show that the number of such ascent sequences is given by the binomial convolution of the Catalan numbers. The result for $\{201, 210\}$-avoiders completes a family of results given by Baxter and the current author in a previous paper. The result for 0021-avoiders, together with previous work of Duncan, Steingrímsson, Mansour, and Shattuck, completes the Wilf classification of single patterns of length 4 for ascent sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-08-28T19:45:30Z</published>
+    <arxiv:comment>Revised according to the referees' comments. The proof of Lemma 5 has been moved to an appendix</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Lara K. Pudwell</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1109.3641v2</id>
+    <title>Pattern avoidance in ascent sequences</title>
+    <updated>2011-10-30T14:13:35Z</updated>
+    <link href="https://arxiv.org/abs/1109.3641v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1109.3641v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Ascent sequences are sequences of nonnegative integers with restrictions on the size of each letter, depending on the number of ascents preceding it in the sequence. Ascent sequences have recently been related to (2+2)-free posets and various other combinatorial structures. We study pattern avoidance in ascent sequences, giving several results for patterns of lengths up to 4, for Wilf equivalence and for growth rates. We establish bijective connections between pattern avoiding ascent sequences and various other combinatorial objects, in particular with set partitions. We also make a number of conjectures related to all of these aspects.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-09-16T15:01:44Z</published>
+    <arxiv:comment>Substantially reorganized, bijection in Thm. 2.15 (previously 2.14) defined formally and proof rewritten. 18 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Paul Duncan</name>
+    </author>
+    <author>
+      <name>Einar Steingrimsson</name>
+    </author>
+  </entry>
+</feed>

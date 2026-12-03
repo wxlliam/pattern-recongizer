@@ -70,6 +70,9 @@ figure{margin:1.4rem 0;background:var(--surface);border:1px solid var(--rule);bo
 figure svg{display:block;max-width:100%;height:auto;margin:0 auto}
 figcaption{font-size:.84rem;color:var(--ink2);margin-top:.6rem;line-height:1.45}
 table{border-collapse:collapse;font-size:.84rem;width:100%;margin:.8rem 0;font-variant-numeric:tabular-nums}
+table.wide{min-width:34rem}
+.t3x{color:var(--ink3);font-size:.78rem}
+td code{white-space:normal;word-break:break-word}
 th,td{text-align:left;padding:.36rem .55rem;border-bottom:1px solid var(--rule);vertical-align:top}
 th{color:var(--ink2);font-weight:600}
 td.num,th.num{text-align:right}
