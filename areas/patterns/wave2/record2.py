@@ -104,7 +104,7 @@ E(tag="CYC3421", status="lemma", kind="structure",
   check='''exe = HERE / "cyc2b"
 if not exe.exists(): subprocess.run(["gcc", "-O2", "-w", "-o", str(exe), str(HERE / "cyc2b.c")], check=True)
 out = subprocess.run([str(exe)], input="12 0 3-4-2-1 4-3-1-2\\n12 0 3-2-1\\n", capture_output=True, text=True, check=True).stdout
-d = {l.split(": ")[0]: l.split(": ")[1] for l in out.splitlines()}
+d = {l.split(": ")[0]: l.split(": ")[1] for l in out.splitlines() if ": " in l}
 ok = True
 for st in ("all", "cyc", "no12"):
     a, b = d["3-4-2-1,4-3-1-2|" + st], d["3-2-1|" + st]

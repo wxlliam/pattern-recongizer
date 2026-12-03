@@ -40,3 +40,13 @@ ALL OK
 real	0m21.367s
 user	0m17.921s
 == check_S5-0050 --far
+far B[3,0,0,0,0;1] [base], p=5: #digit 2 base 5; n = 1..20000; failures: 0
+far B[2,1,0,0,0;1] [base], p=3: #digit 1 base 3; n = 1..20000; failures: 0
+far B[2,0,1,0,0;1] [base], p=5: #digit 2 base 5; n = 1..20000; failures: 0
+far B[1,0,1,1,0;1] [base], p=7: #digit 3 base 7; n = 1..20000; failures: 0
+far B[0,0,1,1,1;1] [base], p=7: #digit 3 base 7; n = 1..20000; failures: 0
+far CLF [base], p=7: #digit 3 base 7; n = 1..20000; failures: 0
+far T0^6 [base], p=3: #digit 2 base 3; n = 1..20000; failures: 0
+ALL OK
+real	1m55.023s
+user	1m51.006s

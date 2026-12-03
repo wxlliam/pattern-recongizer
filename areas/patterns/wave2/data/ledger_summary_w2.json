@@ -1,0 +1,266 @@
+[
+[
+"S3-0059",
+"T2C",
+"survivor",
+"Tested to N",
+"Not found by us",
+202.8
+],
+[
+"S3-0060",
+"NEARFULL",
+"survivor",
+"Tested to N",
+"Not found by us",
+308.1
+],
+[
+"S3-0061",
+"CYC3421",
+"lemma",
+"Proven",
+"Not found by us",
+99.4
+],
+[
+"S3-0062",
+"A190737",
+"survivor",
+"Tested to N",
+"Not found by us",
+135.7
+],
+[
+"S3-0063",
+"SBPAIR",
+"weak",
+"Tested to N",
+"Not found by us",
+28.0
+],
+[
+"S3-0064",
+"SB2413",
+"weak",
+"Tested to N",
+"Not found by us",
+22.0
+],
+[
+"S3-0065",
+"SB1243",
+"weak",
+"Tested to N",
+"Not found by us",
+14.0
+],
+[
+"S3-0066",
+"SB132C",
+"weak",
+"Tested to N",
+"Not found by us",
+20.0
+],
+[
+"S3-0067",
+"IMB1234",
+"weak",
+"Tested to N",
+"Not found by us",
+10.0
+],
+[
+"S3-0068",
+"STRUCT",
+"lemma",
+"Proven",
+"Known",
+0.0
+],
+[
+"S3-0069",
+"DERFIX",
+"lemma",
+"Proven",
+"Known",
+97.1
+],
+[
+"S3-0070",
+"POW2",
+"lemma",
+"Proven",
+"Not found by us",
+83.7
+],
+[
+"S3-0071",
+"EXC",
+"lemma",
+"Proven",
+"Known",
+0.0
+],
+[
+"S3-0072",
+"SUM321",
+"lemma",
+"Proven",
+"Known",
+69.3
+],
+[
+"S3-0073",
+"COMP",
+"lemma",
+"Proven",
+"Known",
+0.0
+],
+[
+"S3-0074",
+"SWAP",
+"lemma",
+"Proven",
+"Known",
+0.0
+],
+[
+"S3-0075",
+"GEOM",
+"weak",
+"Tested to N",
+"Not found by us",
+129.7
+],
+[
+"S3-0076",
+"FIX12",
+"weak",
+"Tested to N",
+"Not found by us",
+104.7
+],
+[
+"S3-0077",
+"INVBELL",
+"survivor",
+"Tested to N",
+"Not found by us",
+97.9
+],
+[
+"S3-0078",
+"BOOL",
+"weak",
+"Tested to N",
+"Not found by us",
+99.8
+],
+[
+"S3-0079",
+"A094039",
+"weak",
+"Tested to N",
+"Not found by us",
+148.5
+],
+[
+"S3-0080",
+"SMALLSB",
+"weak",
+"Tested to N",
+"Not found by us",
+12.0
+],
+[
+"S3-0081",
+"CALIB",
+"known",
+"Tested to N",
+"Known",
+0.0
+],
+[
+"S3-0082",
+"MOTZ",
+"known",
+"Tested to N",
+"Known",
+0.0
+],
+[
+"S3-0083",
+"PEAK",
+"known",
+"Tested to N",
+"Known",
+0.0
+],
+[
+"S3-0084",
+"CYCKILL",
+"killed",
+"Refuted",
+"Known",
+0.0
+],
+[
+"S3-0085",
+"K-TOTFIX",
+"killed",
+"Refuted",
+"Not found by us",
+0.0
+],
+[
+"S3-0086",
+"K-INVOL",
+"killed",
+"Refuted",
+"Not found by us",
+0.0
+],
+[
+"S3-0087",
+"K-ORD3",
+"killed",
+"Refuted",
+"Not found by us",
+0.0
+],
+[
+"S3-0088",
+"K-EVEN1",
+"killed",
+"Refuted",
+"Not found by us",
+0.0
+],
+[
+"S3-0089",
+"K-EVEN2",
+"killed",
+"Refuted",
+"Not found by us",
+0.0
+],
+[
+"S3-0090",
+"INVSYM",
+"lemma",
+"Proven",
+"Known",
+0.0
+],
+[
+"S3-0091",
+"A384497",
+"weak",
+"Tested to N",
+"Not found by us",
+39.9
+]
+]

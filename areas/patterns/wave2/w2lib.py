@@ -45,6 +45,7 @@ def run(jobs):
     out = subprocess.run([str(exe)], input="\n".join(jobs) + "\n", capture_output=True, text=True, check=True).stdout
     d = {}
     for line in out.splitlines():
+        if ": " not in line: continue          # statistics switched off for this job (NSQ = 0) print an empty row
         name, t = line.split(": ")
         d[name] = [int(x) for x in t.split(",")]
     return d

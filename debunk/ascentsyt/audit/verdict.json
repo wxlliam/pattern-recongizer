@@ -1,0 +1,16 @@
+{
+  "verdict": "SOUND",
+  "errata": [],
+  "gaps": [],
+  "optional_clarifications": [
+    "Step 3: add that b_t lies in A_t (it is in A_{t-1} by (U3) and not in its own open interval), which is used when b_t, c_t are called consecutive elements of L_t.",
+    "Step 0(a): for i = 2 the bound uses asc(empty word) = 0."
+  ],
+  "external_dependency": "The identification with standard Young tableaux of at most 5 rows rests on the quoted Gouyou-Beauchamps formula. Not re-proved and the 1989 paper was not read. Confirmed numerically against a cell-adding tableau count for n <= 80 and the hook length formula for n <= 45, and against the formula and Stanley reference lines of OEIS A049401.",
+  "not_audited": [
+    "Remark 1 (3-noncrossing partial matchings) and Remark 3 (sketch for A108304).",
+    "The author's scripts."
+  ],
+  "machine_checked": "check3.py 12 7: theorem and distribution by ascents by direct enumeration n <= 12; cores in U_k; fibre size C(n,2k) for every core, n <= 12; block description (k <= 3); e/j recursion and E = 2k+1 for all cores k <= 7; (x,z) map injective with the stated image, k <= 7; Catalan-word/Dyck-path correspondence and pair count = M_k, k <= 7; LGV family and the always-meeting swapped family, k <= 5; M_k closed form; tableau formula as above. extras3.py, extras3b.py: Robinson-Schensted remark n <= 10 and the numbers of Remark 2. 0 failures.",
+  "summary": "No error or gap found. The core is well defined and lands in U_k; each core has exactly C(n,2k) preimages (E = 2k+1 for every core, also confirmed by counting fibres directly); the map from cores to (x,z) sequences is a bijection; the Lindstrom-Gessel-Viennot step uses the correct sources, sinks and half-plane and the crossing family contributes zero. The count C(n,2k)(C_k C_{k+2} - C_{k+1}^2) by ascents is proved; the tableau interpretation depends on the cited formula, which matches direct tableau counts for n <= 80."
+}

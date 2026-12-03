@@ -1,0 +1,5 @@
+('p|2N', 'p=3', 'no embedding') 362
+('p|2N', 'p>=5', 'no embedding') 342
+('p∤2N', 'p=3', 'no embedding') 210
+('p∤2N', 'p>=5', 'embedding exists') 6267
+('p∤2N', 'p>=5', 'no embedding') 18559

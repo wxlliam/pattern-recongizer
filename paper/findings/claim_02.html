@@ -1,0 +1,46 @@
+<!--statement-->
+The central Delannoy numbers 1, 3, 13, 63, 321, … count the routes of a chess king from one corner of a board to the opposite corner. Fill an <i>n</i>&nbsp;×&nbsp;<i>n</i> table by the rule "entry in row <i>i</i>, column <i>j</i> is <i>D</i>(|<i>i</i>−<i>j</i>|) − <i>D</i>(<i>i</i>+<i>j</i>+1)". Its determinant is a number with hundreds of digits whose only prime factors are smaller than 4<i>n</i>, and it has an exact product formula. Three sister tables behave the same way; one of them is exactly zero for every even size and a perfect square for every odd size.
+
+<!--caption-->
+Left: each row is one size <i>n</i> of the first table, each column a prime; a cell is filled when that prime divides the determinant, darker for higher powers. Right: the number of digits of the same determinant. At <i>n</i> = 24 it has 177 digits and no prime factor above 89. A typical 177-digit number has a prime factor dozens of digits long. Drawn from <code>evidence/claim_02.json</code>.
+
+<!--plain-->
+<p><i>D</i>(<i>k</i>) is the number of ways to walk from (0,0) to (<i>k</i>,<i>k</i>) using steps east, north and north-east. The four tables, with rows and columns numbered from 0, are</p>
+<ul>
+<li><b>a</b>: <i>D</i>(|<i>i</i>−<i>j</i>|) − <i>D</i>(<i>i</i>+<i>j</i>+1), determinant (−1)<sup><i>n</i></sup>·2<sup>2<i>n</i>−1</sup>·∏<sub><i>k</i>&lt;<i>n</i></sub> C(4<i>k</i>,2<i>k</i>)/C(2<i>k</i>,<i>k</i>) = −2, 24, −1120, 206976, …</li>
+<li><b>b</b>: <i>D</i>(|<i>i</i>−<i>j</i>|) + <i>D</i>(<i>i</i>+<i>j</i>), determinant ±2·∏<sub><i>m</i>&lt;<i>n</i></sub> 4·(4<i>m</i>−3)!!/((2<i>m</i>−3)!!·(2<i>m</i>−1)!!) = 2, −8, −160, 13440, …</li>
+<li><b>c</b>: <i>D</i>(|<i>i</i>−<i>j</i>|) + <i>D</i>(<i>i</i>+<i>j</i>+1), determinant 4, 0, −1600, 0, 188457984, 0, … (zero for even <i>n</i>, ± a square for odd <i>n</i>)</li>
+<li><b>d</b>: <i>D</i>(|<i>i</i>−<i>j</i>|) − <i>D</i>(<i>i</i>+<i>j</i>+2), determinant −12, 240, −24640, 8456448, … with a two-step product rule.</li>
+</ul>
+<p>The first half of each entry depends on the distance from the diagonal, the second on the distance from the corner. Determinants of such "Toeplitz plus Hankel" tables are studied in physics for large <i>n</i>, where only approximate formulas are expected. Exact products are rare, and they tend to appear when the table secretly counts something: tilings, or alternating-sign matrices. That is the case here in a way we cannot explain: up to powers of 2, the products in <b>a</b> and <b>b</b> are the numbers Kuperberg found in 2002 when he counted two symmetry classes of alternating-sign matrices with each −1 given weight 2.</p>
+<p>An analogy: multiply out a 24&nbsp;×&nbsp;24 table of unrelated-looking integers and find that the 177-digit answer is built only from the primes on a child's multiplication chart.</p>
+
+<!--evidence-->
+<ul>
+<li>Exact integer determinants for all four tables, <i>n</i> = 1 … 40 (up to 501 digits), equal to the formulas: this paper's script (FLINT).</li>
+<li>Independent implementation in Go (fraction-free elimination on big integers, cross-checked inside the program against cofactor expansion for <i>n</i> ≤ 12 and against elimination modulo four primes): the same 2,284 values, including every factorisation for <i>n</i> ≤ 24.</li>
+<li>The debunking agent's own code: exact for <i>n</i> ≤ 140, and modulo three large primes for 140 &lt; <i>n</i> ≤ 300.</li>
+<li>The hunter found the four on <i>n</i> ≤ 12 and tested them to <i>n</i> = 60.</li>
+<li>Siblings: replace <i>D</i>(<i>k</i>) by the Legendre polynomial value <i>P<sub>k</sub></i>(<i>x</i>) (Delannoy is <i>x</i> = 3). For symbolic <i>x</i> none of the four determinants is a product, already at <i>n</i> ≤ 5; a second-wave scan of 86 values of <i>x</i> found round determinants only at <i>x</i> = 0, 1 and 3. So this is not a statement that holds for everything of its shape.</li>
+</ul>
+
+<!--novelty-->
+<p>The <em>products</em> are in the OEIS: A059488 and A059490, from Kuperberg's "Symmetry classes of alternating-sign matrices under one roof" (2002). Neither entry mentions a determinant of Delannoy numbers, and the Delannoy entry A001850 lists Hankel determinants only.</p>
+<p>The <em>determinant evaluations</em> were not found: 15 OEIS term lookups on the values and their odd parts, 6 OEIS keyword searches, 12 arXiv phrasings and 2 web searches by the debunker (39 logged queries), plus the hunter's. The nearest papers (Basor and Ehrhardt on Toeplitz-plus-Hankel asymptotics; Barry and Hennessy; Cigler and Krattenthaler on Hankel determinants) were judged from their abstracts, not read through. Krattenthaler's two long surveys of determinant evaluations were not checked line by line; a formula there that specialises to these would make this Known.</p>
+
+<!--proof-->
+<p>Proved by the debunking agent, in about two pages (<code>debunk/delannoy/proof.md</code>); every step is machine-checked by <code>debunk/delannoy/verify_proof.py</code>. {{audit_delannoy}}</p>
+<div class="proof">
+<p><b>1. Change of language.</b> <i>D</i>(<i>k</i>) is the "<i>k</i>-th Chebyshev moment" of an explicit weight: the sum of two arcsine distributions minus a third, on the intervals [1,3], [−1,3] and [−1,1]. A classical identity then turns each of the four tables into a Hankel determinant, the kind governed by orthogonal polynomials, for that weight multiplied by 1, <i>x</i>−1, <i>x</i>+1 or (<i>x</i>−1)(<i>x</i>+1).</p>
+<p><b>2. One continued fraction.</b> For the last weight, the generating function of the moments is a ratio of two hypergeometric series with parameters 1/8 and 7/8, for which Gauss gave a continued fraction in 1812. Its coefficients are (4<i>k</i>−2±1)(4<i>k</i>+2±1)/((4<i>k</i>−2)(4<i>k</i>+2)), and the determinant is the running product of them: that is formula <b>d</b>.</p>
+<p><b>3. Three bordered determinants.</b> In the basis of orthogonal polynomials from step 2 the other three tables become tridiagonal with one extra border. Each satisfies a two-term recurrence that can be solved by hand; the solutions are <b>a</b>, <b>b</b> and <b>c</b>, including the vanishing of <b>c</b> for even <i>n</i>.</p>
+<p>The point 3 is special because it makes the three endpoints −1, 1, 3 equally spaced.</p>
+</div>
+<p>Tested, not proved (second-wave hunter, <code>areas/round/wave2/</code>, to <i>n</i> = 60): each of the four determinants is a power of 2 times a product of two half-size determinants built the same way from C(2<i>k</i>,<i>k</i>)/4<sup><i>k</i></sup>, which would explain the two-step rhythm of <b>c</b> and <b>d</b>.</p>
+
+<!--wrong-->
+<ul>
+<li><b>The proof leans on quoted classical results</b> (Gauss's continued fraction and two closed forms for hypergeometric series). They were checked numerically to 40 digits, and the recurrence they produce reproduces 120 moments exactly, but they were not re-derived.</li>
+<li><b>It may be a corollary of something in print.</b> The literature on Toeplitz-plus-Hankel determinants and on determinant evaluations is large, and the coincidence with Kuperberg's numbers suggests that a change of basis could turn his determinants into ours. We did not find that change of basis, and neither did the debunker.</li>
+<li><b>An expert might call it routine.</b> Once the weight is identified, the method is the standard one. The debunker judged the proof "not short enough to call trivial"; a specialist in orthogonal polynomials might disagree.</li>
+</ul>

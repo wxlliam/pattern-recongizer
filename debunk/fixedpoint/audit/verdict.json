@@ -1,0 +1,16 @@
+{
+  "verdict": "SOUND-WITH-ERRATA",
+  "errata": [
+    "(P2) direction (=>): the proof never states that block i+1 has type R rather than F. Add: 'block i+1 is not F, because block i+2 is N and an N block never follows an F block'.",
+    "Lemma 5(a), proof: 'when Q is a single prime, Q is always in W' is false as a sentence (a single prime that is not good is not in W). Replace by 'when Q is a single prime, Q never violates the end condition of Lemma 4(c)'. The lemma itself is correct.",
+    "Section 5: '1/B = 1 - x - t satisfies B = 1 + x(1-x)B^2 + x^3 B^3' should read 'B = 1/(1-x-t) satisfies ...'.",
+    "Section 7 (remark, not used in the proof): the sentence that the identity holds 'exactly' for 132, 1342, 13452, 213, 3124, 41235 and fails for all other consecutive patterns is false as written: it holds trivially for every consecutive pattern that contains 321 (the class is then all of Av(321), where total fixed points = Catalan number). Corrected: 'among consecutive patterns of length 3, 4, 5 that themselves avoid 321, it holds exactly for ...'; with that qualifier it is confirmed for n <= 10."
+  ],
+  "gaps": [],
+  "not_audited": [
+    "Citation of Pan, Qiu, Remmel (arXiv:1809.01384) in Section 5.",
+    "Section 6 (statements about the author's scripts) and the numerical claims for the family 1 3 4 ... k 2, k >= 6."
+  ],
+  "machine_checked": "check2.py 12 9: encoding bijection, (a), (P1), (P2) window by window, primes vs components for all 321-avoiders n <= 9; Lemma 3 both directions, Lemma 4(a)(b)(c), (*) for all Dyck words of semilength <= 12 (<= 11 where U P D is needed); Lemma 5 on 180231 pairs; Lemmas 1, 2, 6, Q, A = xC, F = C - 1 as coefficient identities to degree 12; positional refinement c_{k-1} b_{n-k} n <= 9; theorem by direct enumeration n <= 9. algebra2.py: Section 4 and both cubics with sympy, series to degree 40. 0 failures.",
+  "summary": "The proof is correct. The Dyck-word encoding sends fixed points to hills and the consecutive pattern to exactly the windows (N or F, R, N), with no boundary effect; both first-return decompositions count every word once; the generating-function algebra is exact. Four small corrections: two wording fixes inside the proof ((P2) and Lemma 5(a)), one wording slip in Section 5, and one false sentence in the closing remark on other patterns (needs the qualifier that the pattern itself avoids 321)."
+}

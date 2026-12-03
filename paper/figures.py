@@ -178,15 +178,29 @@ def _state_diagram(f: list[int], n: int, x0: float, y0: float, width: float, uid
     def depth(x):
         return 1 + max((depth(k) for k in kids[x]), default=0)
 
-    comps.sort(key=lambda c: (-sum(w(x) for x in c), -max(depth(x) for x in c), len(c)))
+    comps.sort(key=lambda c: (-max(depth(x) for x in c), -len(c), -sum(w(x) for x in c)))
     slot, lev, r = 13.0, 17.0, 4.2
-    out, cx, row_y = [], x0, y0
-    row_h = lev * 3 + 14
+    # break the components into rows, then give each row only the height it needs
+    rows, cur, used = [], [], 0.0
     for cyc in comps:
         cw_ = sum(w(x) for x in cyc) * slot + 9
-        if cx + cw_ > x0 + width:
-            cx, row_y = x0, row_y + row_h
-        base = row_y + lev * 2 + 6
+        if cur and used + cw_ > width:
+            rows.append(cur)
+            cur, used = [], 0.0
+        cur.append((cyc, cw_))
+        used += cw_
+    rows.append(cur)
+    out, row_y = [], y0
+    placed = []
+    for row in rows:
+        levels = max(depth(x) for cyc, _ in row for x in cyc)
+        base_row = row_y + lev * (levels - 1) + 6
+        cx = x0
+        for cyc, cw_ in row:
+            placed.append((cyc, cx, base_row))
+            cx += cw_
+        row_y = base_row + 24
+    for cyc, cx, base in placed:
         pos = {}
 
         def place(x, left, level):
@@ -224,8 +238,7 @@ def _state_diagram(f: list[int], n: int, x0: float, y0: float, width: float, uid
             else:
                 kind, style = "passed through once", 'fill="var(--s2)" stroke="var(--surface)" stroke-width="1.5"'
             out.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="{r}" {style}><title>state {bits}: {kind}</title></circle>')
-        cx += cw_
-    return "".join(out), row_y + row_h
+    return "".join(out), row_y
 
 
 def fig_autocorr(ev: dict) -> str:
@@ -240,7 +253,7 @@ def fig_autocorr(ev: dict) -> str:
         bottom = max(bottom, yb)
         c = ex[B]
         cyc = ", ".join(f"{cnt} of length {l}" for l, cnt in c["cycles"])
-        out.append(text(x0, bottom + 4, f"never reached: {c['leaves']}   returning: {c['recurrent']}   cycles: {cyc}", 10.5, cls="t2"))
+        out.append(text(x0, bottom + 4, f"never reached: {c['leaves']} \u00b7 returning: {c['recurrent']} \u00b7 cycles: {cyc}", 10.5, cls="t2"))
     ly = bottom + 30
     out.append(f'<circle cx="16" cy="{ly - 4}" r="4.2" fill="var(--s1)"/>')
     out.append(text(26, ly, "state that returns forever (on a cycle)", 10.5, cls="t2"))
@@ -295,7 +308,7 @@ def fig_involutions(ev: dict) -> str:
             out.append(f'<circle cx="{ax:.1f}" cy="{ay:.1f}" r="7" fill="var(--surface)" stroke="{col}" stroke-width="1.4"/>')
             out.append(text(ax, ay + 3.6, i + 1, 9.5, "middle"))
         if one:
-            out.append(text(cx0 + cw - 18, cy0 + chh - 18, "one loop", 10, "end", "t2"))
+            out.append(text(cx0 + cw - 18, cy0 + 36, "one loop", 10.5, "end", weight="600"))
     ly = 30 + 2 * chh + 12
     out.append(f'<rect x="10" y="{ly - 10}" width="16" height="11" rx="3" fill="var(--surface)" stroke="var(--s1)" stroke-width="2"/>')
     out.append(text(32, ly, "the word sends 1 through all four positions in one loop", 10.5, cls="t2"))
@@ -310,11 +323,10 @@ def fig_fixedpoints(ev: dict) -> str:
     d = ev["data"]
     sib = d["siblings"]
     ns = d["N_siblings"]
-    series = [("low-high-middle forbidden (this lemma): exactly 1", "132", "var(--s1)"),
-              ("high-low-middle... ", "231", "var(--s2)"),
-              ("three rising in a row forbidden", "123", "var(--s3)")]
-    series[1] = ("middle-high-low forbidden", "231", "var(--s2)")
-    W, H, left, right, top, bot = 760, 330, 52, 250, 34, 44
+    series = [("this lemma: exactly 1", "132", "var(--s1)"),
+              ("middle-high-low forbidden", "231", "var(--s2)"),
+              ("three rising forbidden", "123", "var(--s3)")]
+    W, H, left, right, top, bot = 760, 340, 52, 250, 58, 40
     pw, ph = W - left - right, H - top - bot
     ymax = 2.0
 
@@ -340,12 +352,12 @@ def fig_fixedpoints(ev: dict) -> str:
                        f'<title>n = {i + 1}: {sib[key]["fixed"][i]:,} fixed points in {sib[key]["count"][i]:,} shuffles = {v:.3f}</title></circle>')
         out.append(text(X(ns) + 12, Y(vals[-1]) + 4, lab.split(":")[0], 11))
         out.append(text(X(ns) + 12, Y(vals[-1]) + 18, f"{sib[key]['fixed'][-1]:,} / {sib[key]['count'][-1]:,} at n = {ns}", 10.5, cls="t2"))
-    lx = left
+    lx = 8
     for lab, key, col in series:
-        out.append(f'<line x1="{lx}" y1="{H - 22}" x2="{lx + 16}" y2="{H - 22}" stroke="{col}" stroke-width="2" stroke-linecap="round"/>')
-        short = {"132": "this lemma", "231": "middle-high-low", "123": "three rising"}[key]
-        out.append(text(lx + 22, H - 18, short, 10.5, cls="t2"))
-        lx += 44 + 7 * len(short)
+        out.append(f'<line x1="{lx}" y1="34" x2="{lx + 16}" y2="34" stroke="{col}" stroke-width="2" stroke-linecap="round"/>')
+        short = {"132": "low-high-middle forbidden (this lemma)", "231": "middle-high-low forbidden", "123": "three rising forbidden"}[key]
+        out.append(text(lx + 22, 38, short, 10.5, cls="t2"))
+        lx += 40 + 5.6 * len(short)
     return svg(W, H, "".join(out), "Average number of fixed points in three classes of permutations for sizes 1 to 12")
 
 

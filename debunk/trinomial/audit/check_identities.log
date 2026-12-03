@@ -1,0 +1,10 @@
+OK   a a' = c
+OK   d^2 = D
+OK   (a-u)(a'-u) = u
+OK   (a-v)(a'-v) = v
+OK   (a-u)(a-v) = -a
+OK   (a'-u)(a'-v) = -a'
+OK   (a-u)+(a'-u) = v-u-1
+OK   Lemma R: (a-u)^2 v - (a-v)^2 u = (v-u) a d
+OK   D as a polynomial in u has discriminant 16 v
+trigonometric identities of the Corollary verified exactly in Q(zeta_2N) for 8120 angle pairs (N<=30, including non-genuine triangles)

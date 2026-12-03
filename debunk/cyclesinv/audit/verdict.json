@@ -1,0 +1,15 @@
+{
+  "verdict": "SOUND",
+  "errata": [],
+  "gaps": [],
+  "optional_clarifications": [
+    "Corollary 2: for k = 1 the factor (2k-3)!! is (-1)!! and must be read as 1.",
+    "Lemma 2(b): a clause saying why m(psi.u) = m(u) (m(u) <= p by (O2), and psi(V(u)) and V(u) have the same elements <= p) would make the step self-contained."
+  ],
+  "not_audited": [
+    "The 'further refinement' (cycle length of 1) is explicitly unproved in proof.md; confirmed numerically per block structure for n <= 9 only.",
+    "The author's scripts named in 'Numerical checks' were not opened."
+  ],
+  "machine_checked": "check1.py 12 10: Lemma 1 and the Theorem over all n! permutations for n <= 10; for every block structure with b_1 = 2 and every boundary, n <= 12: f_u bijection, (O1), (O2), Lemma 2(a),(b) on 2.59 million (prefix, psi) pairs, equal fibres H_p/r, Lemma 3 pointwise including the three-case criterion, Lemma 4, H_p = W_p(n-p)/(n-1), Refinement, Corollary 2 (n <= 11). 0 failures.",
+  "summary": "No error or gap found. The exchangeability lemma is correct as written: relabelling by a permutation that fixes 1..p pointwise maps block-built prefixes to block-built prefixes with the same block sizes and minima, commutes with the path-end map, and the equal-fibre conclusion needs only transitivity on {p+1..n}. The three-case count and the telescoping are correct. The result holds for all n >= 2 by the written argument; all lemmas were also confirmed exhaustively for n <= 12."
+}

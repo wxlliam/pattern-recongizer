@@ -1,0 +1,36 @@
+<!--statement-->
+Put <i>n</i> lamps in a ring and choose a short on/off pattern <i>B</i>, say 1100. At every tick, each lamp that sees <i>B</i> written in the lamps just to its right flips. Now follow all 2<sup><i>n</i></sup> settings of the ring at once. How many settings can never be reached, how many keep coming back, the length of every cycle, and the longest run-in before a cycle: all of this depends only on the length of <i>B</i> and on which shifts of <i>B</i> overlap itself. Patterns as different as 1000 and 1100 always give the same census.
+
+<!--caption-->
+All 64 settings of a ring of six lamps, with a line from each setting to the one that follows it, for the patterns 100 (left) and 110 (right). Neither pattern can overlap a shifted copy of itself. The two diagrams are not the same shape: on the right three branches feed one resting state, on the left they feed three different ones. The census underneath is identical. Drawn from the maps stored in <code>evidence/claim_03.json</code>.
+
+<!--plain-->
+<p>The <b>overlap set</b> of a pattern records the shifts at which it matches itself: 1010 matches itself two places along, 1001 three places along, 1000 and 1100 not at all. This is the "autocorrelation" that Guibas and Odlyzko used in 1981 to answer a different question: how many strings avoid a given pattern. Conway's well-known observation that in coin tossing HTH takes longer to appear than HTT comes from the same overlap sets.</p>
+<p>Here the overlap set governs a <em>dynamical</em> system. Take the census of the state diagram: the number of leaves, the number of recurrent states, the multiset of cycle lengths, the longest run-in. The claim is that two patterns with the same length and the same overlap set have the same census on every ring. Complementing a pattern (swap on and off) is an obvious symmetry. Reversing it is not: the mirror image of the rule flips the lamp on the other side. And pairs like 1000 and 1100, or 100001, 100101 and 100111, are related by neither.</p>
+<p>The diagrams themselves are usually isomorphic, but not always; the picture shows the smallest exception. So the explanation cannot simply be "the two systems are the same system relabelled".</p>
+
+<!--evidence-->
+<ul>
+<li>This paper's script: every pattern of length 2 to 7 on every ring up to 16 lamps, 2,496 state diagrams in 33 classes, no disagreement inside any class.</li>
+<li>Independent implementation in Go (two methods on all 2,496 diagrams and a third, from the bare definitions, on the 984 smallest): the same 4,017 values.</li>
+<li>The hunter (C program): 10,936 diagrams, pattern lengths up to 10, rings up to 26 lamps for lengths up to 5.</li>
+<li>The debunker (its own C and Python programs): all patterns of length up to 8 on rings up to 16; lengths up to 6 on rings up to 22; lengths 9 and 10 up to 19; lengths 11 to 14 on rings up to 16–19; lengths 3 to 5 on rings up to 26–27; and two pairs of length 4 on 28 lamps. No class disagreed.</li>
+<li>The debunker also found where the sameness stops: the number of settings with exactly <i>d</i> predecessors differs between patterns in 52 of 455 classes. And it found something stronger that still held everywhere it was tested: the whole history of <em>where</em> the pattern occurs, tick by tick, has the same statistics for patterns with the same overlap set.</li>
+<li>A by-product, tested on 43,176 (pattern, ring) pairs and not proved: the rule shuffles all settings perfectly (no leaves at all) exactly when the ring size is not a sum of numbers taken from the overlap set and the pattern length.</li>
+</ul>
+
+<!--novelty-->
+<p>These rules are known objects: they are Coven's "block maps" (1980), studied on infinite rows of cells for patterns with no self-overlap, by Coven and by Blanchard and Maass (1996). The count of resting states is the classical Guibas–Odlyzko count of rings avoiding <i>B</i>.</p>
+<p>The statement about rings and overlap classes was not found: 12 arXiv phrasings, 9 web lookups and 24 OEIS lookups of the census sequences by the debunker (43 logged queries), plus the hunter's. One paper that studies exactly these maps as shift registers could not be read (Coven and Hedlund, "Periods of some nonlinear shift registers", 1979; paywalled). If the statement is in print, that is the most likely place, at least for patterns with no self-overlap.</p>
+
+<!--proof-->
+<p>Half proved. For patterns with <b>no self-overlap</b> the debunker gave a complete elementary proof (<code>debunk/autocorr/proof.md</code>, about a page and a half): the settings split into resting states, a part on which the rule acts like a set of independent binary counters, and, only when the pattern length <i>r</i> divides <i>n</i>, a small "wrapped" part. Everything in the census then depends on <i>r</i> and <i>n</i> alone; the rule is a perfect shuffle unless <i>r</i> divides <i>n</i>, and otherwise exactly <i>r</i>·2<sup><i>n</i>/<i>r</i>−1</sup> settings are unreachable. That half is a lemma.</p>
+<p>For patterns that <b>do overlap themselves</b> there is no proof. Two general lemmas are proved (an occurrence of <i>B</i> survives a tick exactly when no other occurrence starts within the next <i>r</i> places; a fresh occurrence is created in one precisely described situation), and they reduce the claim to the statement about occurrence histories above. The remaining step needs an analysis of chains of overlapping copies that nobody has written.</p>
+
+<!--wrong-->
+<ul>
+<li><b>It is only tested.</b> For self-overlapping patterns a counterexample could exist beyond length 14 or beyond rings of 28 lamps. The large rings were only run for short patterns.</li>
+<li><b>It will probably become a lemma.</b> The debunker expects the proof for the self-overlapping case to be "a few pages of the same kind". If so, this is a true statement that nobody happened to need, not a mystery.</li>
+<li><b>It may be in the unread 1979 paper</b>, or follow quickly from it.</li>
+<li><b>Part of the stronger statement rests on hashing.</b> The occurrence-history check compared 64-bit fingerprints over 4<i>n</i> ticks, not the histories themselves.</li>
+</ul>
